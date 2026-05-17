@@ -259,7 +259,7 @@
     <div class="instructions">
         <div class="instructions-title">🎮 How to Claim Your Items</div>
         <p><strong>1.</strong> Login to the game using the username: <strong>{{ $order->username }}</strong></p>
-        <p><strong>2.</strong> Type the command: <span class="command-code">::claim</span></p>
+        <p><strong>2.</strong> Type the command: <span class="command-code">::claimdonation</span></p>
         <p><strong>3.</strong> Your items will be automatically added to your inventory!</p>
     </div>
 

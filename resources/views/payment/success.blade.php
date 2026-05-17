@@ -277,7 +277,7 @@
                 <h4 class="font-bold mb-2" style="color: #22c55e;">How to Claim Your Items</h4>
                 <div style="color: #22c55e; font-size: 0.875rem; display: flex; flex-direction: column; gap: 0.5rem;">
                     <p>1. Login to the game using the username: <strong>{{ $order->username }}</strong></p>
-                    <p>2. Type the command: <code style="background: rgba(34, 197, 94, 0.2); padding: 0.25rem 0.5rem; border-radius: 4px;">::claim</code></p>
+                    <p>2. Type the command: <code style="background: rgba(34, 197, 94, 0.2); padding: 0.25rem 0.5rem; border-radius: 4px;">::claimdonation</code></p>
                     <p>3. Your items will be automatically added to your inventory!</p>
                 </div>
             </div>
