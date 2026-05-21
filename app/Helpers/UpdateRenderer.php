@@ -80,16 +80,36 @@ class UpdateRenderer
 
         $lines = explode("\n", $text);
         $html = '';
-        $inList = false;
         $listStack = [];
         
         foreach ($lines as $line) {
             $trimmedLine = ltrim($line);
             $indentLevel = (strlen($line) - strlen($trimmedLine)) / 2; // Assuming 2 spaces per indent
             
-            // Check if line is a list item
-            if (preg_match('/^-\s+(.*)$/', $trimmedLine, $matches)) {
-                $itemContent = $matches[1];
+            // Check for markdown heading (# H1, ## H2, ### H3)
+            if (preg_match('/^(#{1,3})\s+(.+)$/', $trimmedLine, $matches)) {
+                // Close any open lists
+                while (!empty($listStack)) {
+                    array_pop($listStack);
+                    $html .= '</ul>';
+                }
+                
+                $level = strlen($matches[1]);
+                $headingText = $matches[2];
+                $headingText = self::formatInlineStyles($headingText);
+                
+                $headingSizes = [
+                    1 => 'font-size: 2rem; font-weight: 800; margin-top: 1.5rem; margin-bottom: 1rem; color: var(--primary-color, #d40000);',
+                    2 => 'font-size: 1.5rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.875rem; color: var(--primary-color, #d40000);',
+                    3 => 'font-size: 1.25rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.75rem; color: var(--primary-color, #d40000);',
+                ];
+                
+                $style = $headingSizes[$level] ?? $headingSizes[2];
+                $html .= "<h" . ($level + 1) . " style='" . $style . "'>" . $headingText . "</h" . ($level + 1) . ">";
+            }
+            // Check if line is a list item (- or *)
+            elseif (preg_match('/^([-*])\s+(.*)$/', $trimmedLine, $matches)) {
+                $itemContent = $matches[2];
                 $itemContent = self::formatInlineStyles($itemContent);
                 
                 // Close deeper nested lists if we went back up
@@ -102,7 +122,6 @@ class UpdateRenderer
                 if (empty($listStack) || end($listStack) < $indentLevel) {
                     $html .= '<ul style="list-style-type: disc; margin-left: 1.5rem; margin-top: 0.25rem; margin-bottom: 0.25rem;">';
                     $listStack[] = $indentLevel;
-                    $inList = true;
                 }
                 
                 $html .= '<li style="margin-bottom: 0.25rem; color: var(--text-color, #ccc);">' . $itemContent . '</li>';
@@ -112,7 +131,6 @@ class UpdateRenderer
                     array_pop($listStack);
                     $html .= '</ul>';
                 }
-                $inList = false;
                 
                 // Regular paragraph line
                 if (trim($line) !== '') {
