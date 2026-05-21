@@ -705,6 +705,67 @@ class UpdateController extends Controller
         return implode("\n\n", $output);
     }
 
+    private function formatParagraphForDiscord($text)
+    {
+        if (empty($text)) {
+            return '';
+        }
+
+        $lines = explode("\n", $text);
+        $output = [];
+        $listStack = [];
+
+        foreach ($lines as $line) {
+            $trimmedLine = ltrim($line);
+            $indentLevel = (strlen($line) - strlen($trimmedLine)) / 2; // Assuming 2 spaces per indent
+
+            // Check for markdown heading (# H1, ## H2, ### H3)
+            if (preg_match('/^(#{1,3})\s+(.+)$/', $trimmedLine, $matches)) {
+                // Flush any pending list items
+                if (!empty($listStack)) {
+                    $output[] = implode("\n", $listStack);
+                    $listStack = [];
+                }
+
+                $level = strlen($matches[1]);
+                $headingText = $matches[2];
+                $prefix = str_repeat('#', $level);
+                $output[] = "$prefix **$headingText**";
+            }
+            // Check for list items (- or *)
+            elseif (preg_match('/^([-*])\s+(.*)$/', $trimmedLine, $matches)) {
+                $itemContent = $matches[2];
+
+                // Close deeper nested lists if we went back up
+                while (!empty($listStack) && (count(end($listStack)) > 0) && $indentLevel < (count(end($listStack)) - 1) * 2) {
+                    array_pop($listStack);
+                }
+
+                // Add proper indentation for nested items
+                $prefix = str_repeat('  ', (int)$indentLevel) . '• ';
+                $listStack[] = $prefix . $itemContent;
+            } else {
+                // Flush any pending list items
+                if (!empty($listStack)) {
+                    $output[] = implode("\n", $listStack);
+                    $listStack = [];
+                }
+
+                // Regular line
+                if (trim($line) !== '') {
+                    $output[] = $line;
+                }
+            }
+        }
+
+        // Flush remaining list items
+        if (!empty($listStack)) {
+            $output[] = implode("\n", $listStack);
+        }
+
+        return implode("\n\n", $output);
+    }
+
     private function convertBlockToDiscord($block)
     {
         $type = $block['type'] ?? 'paragraph';
@@ -718,7 +779,8 @@ class UpdateController extends Controller
                 return "$prefix **$text**";
 
             case 'paragraph':
-                return $data['text'] ?? '';
+                $text = $data['text'] ?? '';
+                return $this->formatParagraphForDiscord($text);
 
             case 'list':
                 $items = $data['items'] ?? [];
