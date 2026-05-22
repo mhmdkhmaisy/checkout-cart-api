@@ -736,10 +736,6 @@ class UpdateController extends Controller
             elseif (preg_match('/^([-*])\s+(.*)$/', $trimmedLine, $matches)) {
                 $itemContent = $matches[2];
 
-                // Close deeper nested lists if we went back up
-                while (!empty($listStack) && (count(end($listStack)) > 0) && $indentLevel < (count(end($listStack)) - 1) * 2) {
-                    array_pop($listStack);
-                }
 
                 // Add proper indentation for nested items
                 $prefix = str_repeat('  ', (int)$indentLevel) . '• ';
