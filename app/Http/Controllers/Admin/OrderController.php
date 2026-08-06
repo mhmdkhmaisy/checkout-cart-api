@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Models\Order;
 use App\Models\OrderItem;
+use Barryvdh\DomPDF\Facade\Pdf;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
@@ -65,6 +66,42 @@ class OrderController extends Controller
     {
         $order->load('orderItems.product');
         return view('admin.orders.show', compact('order'));
+    }
+
+    public function generateDisputeResponse(Order $order, Request $request)
+    {
+        $claimTypes = [
+            'item_not_received'    => 'Item Not Received',
+            'unauthorized'         => 'Unauthorized Purchase',
+            'significantly_not_as_described' => 'Item Significantly Not as Described',
+            'duplicate'            => 'Duplicate Transaction',
+            'subscription_cancelled' => 'Cancelled Subscription / Recurring Charge',
+            'general'              => 'General Dispute',
+        ];
+
+        $claimTypeKey   = $request->input('claim_type', 'general');
+        $claimTypeLabel = $claimTypes[$claimTypeKey] ?? 'General Dispute';
+        $notes          = $request->input('notes', '');
+
+        $order->load(['orderItems', 'events']);
+
+        // Pull any claim-related events from order_events
+        $claimEvents = $order->events
+            ->filter(fn($e) => str_contains(strtolower($e->event_type ?? ''), 'claim'))
+            ->values();
+
+        $pdf = Pdf::loadView('admin.orders.dispute-response-pdf', [
+            'order'          => $order,
+            'claimTypeKey'   => $claimTypeKey,
+            'claimTypeLabel' => $claimTypeLabel,
+            'notes'          => $notes,
+            'claimEvents'    => $claimEvents,
+            'generatedAt'    => now(),
+        ])->setPaper('a4', 'portrait');
+
+        $filename = 'dispute-response-order-' . $order->id . '-' . $claimTypeKey . '.pdf';
+
+        return $pdf->download($filename);
     }
 
     public function store(Request $request)

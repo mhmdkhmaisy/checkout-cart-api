@@ -142,6 +142,11 @@
                                         <i class="fas fa-timeline mr-1"></i>
                                         Timeline
                                     </a>
+                                    <button onclick="openDisputeModal({{ $log->order_id ?? $log->id }})"
+                                            class="inline-flex items-center px-3 py-1 bg-yellow-600 hover:bg-yellow-500 text-white text-xs rounded-md transition-colors">
+                                        <i class="fas fa-file-pdf mr-1"></i>
+                                        Dispute PDF
+                                    </button>
                                 </div>
                             </td>
                         </tr>
@@ -188,7 +193,72 @@
     </div>
 </div>
 
+{{-- ── Dispute Response Modal ──────────────────────────── --}}
+<div id="disputeModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-70">
+    <div class="glass-effect border border-dragon-border rounded-xl w-full max-w-lg mx-4 p-6">
+        <div class="flex justify-between items-center mb-5">
+            <h3 class="text-xl font-bold text-dragon-red">
+                <i class="fas fa-file-pdf mr-2"></i>Generate PayPal Dispute Response
+            </h3>
+            <button onclick="closeDisputeModal()"
+                    class="text-dragon-silver-dark hover:text-dragon-silver text-2xl leading-none">&times;</button>
+        </div>
+
+        <p class="text-dragon-silver-dark text-sm mb-5">
+            Select the type of claim you are responding to. A professional PDF will be generated and downloaded for
+            <span id="disputeOrderLabel" class="text-dragon-silver font-medium">this order</span>.
+        </p>
+
+        <form id="disputeForm" action="" method="GET" target="_blank">
+            <div class="mb-4">
+                <label class="block text-sm font-medium text-dragon-silver mb-2">Claim / Dispute Type</label>
+                <select name="claim_type" required
+                        class="w-full px-3 py-2 bg-dragon-black border border-dragon-border rounded-md text-dragon-silver focus:ring-2 focus:ring-dragon-red focus:border-transparent">
+                    <option value="item_not_received">Item Not Received</option>
+                    <option value="unauthorized">Unauthorized Purchase</option>
+                    <option value="significantly_not_as_described">Item Significantly Not as Described</option>
+                    <option value="duplicate">Duplicate Transaction</option>
+                    <option value="subscription_cancelled">Cancelled Subscription / Recurring Charge</option>
+                    <option value="general">General Dispute</option>
+                </select>
+            </div>
+
+            <div class="mb-5">
+                <label class="block text-sm font-medium text-dragon-silver mb-2">
+                    Additional Notes <span class="text-dragon-silver-dark font-normal">(optional)</span>
+                </label>
+                <textarea name="notes" rows="3"
+                          placeholder="Any extra context to include in the document…"
+                          class="w-full px-3 py-2 bg-dragon-black border border-dragon-border rounded-md text-dragon-silver focus:ring-2 focus:ring-dragon-red focus:border-transparent resize-none"></textarea>
+            </div>
+
+            <div class="flex justify-end space-x-3">
+                <button type="button" onclick="closeDisputeModal()"
+                        class="px-4 py-2 bg-dragon-border hover:bg-dragon-silver-dark text-dragon-silver rounded-lg transition-colors">
+                    Cancel
+                </button>
+                <button type="submit"
+                        class="inline-flex items-center px-4 py-2 bg-yellow-600 hover:bg-yellow-500 text-white rounded-lg font-medium transition-colors">
+                    <i class="fas fa-download mr-2"></i>Download PDF
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
 <script>
+var disputeBaseUrl = '{{ url("admin/orders") }}';
+
+function openDisputeModal(orderId) {
+    document.getElementById('disputeOrderLabel').textContent = 'Order #' + orderId;
+    document.getElementById('disputeForm').action = disputeBaseUrl + '/' + orderId + '/dispute-pdf';
+    document.getElementById('disputeModal').classList.remove('hidden');
+}
+
+function closeDisputeModal() {
+    document.getElementById('disputeModal').classList.add('hidden');
+}
+
 function refreshLogs() {
     window.location.reload();
 }

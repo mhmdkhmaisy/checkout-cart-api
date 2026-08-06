@@ -40,6 +40,7 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
     Route::get('orders', [OrderController::class, 'index'])->name('orders.index');
     Route::post('orders', [OrderController::class, 'store'])->name('orders.store');
     Route::get('orders/{order}', [OrderController::class, 'show'])->name('orders.show');
+    Route::get('orders/{order}/dispute-pdf', [OrderController::class, 'generateDisputeResponse'])->name('orders.dispute-pdf');
 
     // Fixed order logs and events routes
     Route::get('order-logs', function () {
