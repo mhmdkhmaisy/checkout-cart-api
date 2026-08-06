@@ -410,11 +410,12 @@
             @elseif($claimTypeKey === 'unauthorized')
             <p>
                 Our records show this order was placed using the PayPal account associated with the
-                transaction ID <strong>{{ $order->payment_id }}</strong>. The checkout was completed
-                with a confirmed payment (Capture ID: <strong>{{ $order->paypal_capture_id ?? 'N/A' }}</strong>),
-                and the in-game items were subsequently claimed by player <strong>{{ $order->username }}</strong>.
-                Fulfilment of a digital good to the correct account associated with the transaction
-                is inconsistent with an unauthorized use claim.
+                transaction ID <strong>{{ $order->payment_id }}</strong>. The checkout was successfully
+                completed with a confirmed payment (Capture ID:
+                <strong>{{ $order->paypal_capture_id ?? 'N/A' }}</strong>), after which the purchased
+                digital goods were manually claimed in-game by player
+                <strong>{{ $order->username }}</strong>. The corresponding fulfilment records, timestamps,
+                and claim information are included in this document for PayPal's review.
             </p>
             @elseif($claimTypeKey === 'significantly_not_as_described')
             <p>
