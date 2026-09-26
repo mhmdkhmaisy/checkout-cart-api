@@ -551,6 +551,42 @@
             border: 1px solid rgba(59, 130, 246, 0.3);
             color: #3b82f6;
         }
+        .btn-wiki {
+            background: linear-gradient(135deg, #3a2a2a 0%, #241a1a 100%);
+            color: var(--text-light) !important;
+            padding: 0.5rem 1rem !important;
+            border: 1px solid var(--border-gold);
+            border-radius: 6px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 700 !important;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+        }
+
+        .btn-wiki::before {
+            display: none;
+        }
+
+        .btn-wiki i {
+            color: var(--accent-gold);
+            transition: all 0.3s ease;
+        }
+
+        .btn-wiki:hover {
+            color: #fff !important;
+            background: linear-gradient(135deg, #4a3030 0%, #2d2020 100%);
+            border-color: var(--accent-gold);
+            box-shadow: 0 4px 18px var(--glow-gold);
+            transform: translateY(-2px);
+        }
+
+        .btn-wiki:hover i {
+            color: #f0c890;
+            filter: drop-shadow(0 0 5px var(--glow-gold));
+        }
+
     </style>
 
     @stack('styles')
@@ -574,6 +610,9 @@
                     </a></li>
                     <li><a href="{{ route('vote.index') }}" class="{{ request()->routeIs('vote.*') ? 'active' : '' }}">
                         <i class="fas fa-vote-yea"></i> Vote
+                    </a></li>
+                    <li> <a href="{{ config('services.wiki.wiki_url', '#') }}" target="_blank" class="btn-wiki">
+                            <i class="fas fa-book-open"></i> Wiki
                     </a></li>
                     <li><a href="{{ config('services.discord.invite_url', '#') }}" target="_blank" class="btn-discord" style="background: #5865F2; color: white; padding: 0.5rem 1rem; border-radius: 6px; display: inline-flex; align-items: center; gap: 0.5rem;">
                         <i class="fab fa-discord"></i> Discord

@@ -53,5 +53,9 @@ return [
         'arena_top100_secret' => env('VOTE_ARENA_TOP100_SECRET'),
         'rsps_list_secret' => env('VOTE_RSPS_LIST_SECRET'),
     ],
+    
+    'wiki' => [
+        'wiki_url' => env('WIKI_URL', 'https://aragon-wiki.pages.dev/'),
+    ],
 
 ];
