@@ -139,6 +139,7 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
     Route::resource('events', EventController::class);
 
     // Update management
+    Route::post('updates/import', [UpdateController::class, 'import'])->name('updates.import');
     Route::resource('updates', UpdateController::class);
     Route::patch('updates/{update}/toggle-publish', [UpdateController::class, 'togglePublish'])->name('updates.toggle-publish');
     Route::patch('updates/{update}/toggle-featured', [UpdateController::class, 'toggleFeatured'])->name('updates.toggle-featured');

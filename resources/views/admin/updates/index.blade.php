@@ -11,6 +11,9 @@
         <button onclick="openNotifyModal()" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition-colors">
             <i class="fab fa-discord mr-2"></i> Notify Client Update
         </button>
+        <button type="button" onclick="openImportModal()" class="px-4 py-2 bg-dragon-black border border-dragon-border text-dragon-silver hover:bg-dragon-border rounded-lg transition-colors">
+            <i class="fas fa-file-import mr-2"></i> Import Update
+        </button>
         <a href="{{ route('admin.updates.create') }}" class="px-4 py-2 bg-dragon-red hover:bg-dragon-red-bright text-white rounded-lg transition-colors">
             <i class="fas fa-plus mr-2"></i> Create Update
         </a>
@@ -199,6 +202,64 @@
         </form>
     </div>
 </div>
+
+<div id="importModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
+    <div class="bg-dragon-surface border border-dragon-border rounded-lg shadow-xl max-w-3xl w-full mx-4 max-h-[90vh] flex flex-col">
+        <div class="px-6 py-4 border-b border-dragon-border flex items-center justify-between">
+            <h3 class="text-xl font-bold text-dragon-silver">
+                <i class="fas fa-file-import text-dragon-red mr-2"></i>
+                Import Update from JSON
+            </h3>
+            <button type="button" onclick="closeImportModal()" class="text-dragon-silver-dark hover:text-dragon-silver" title="Close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <form id="importForm" method="POST" action="{{ route('admin.updates.import') }}" class="flex flex-col min-h-0">
+            @csrf
+            <div class="px-6 py-4 overflow-y-auto">
+                <p class="text-dragon-silver-dark text-sm mb-3">
+                    Paste an update as JSON with a <code class="text-dragon-red">title</code> and a <code class="text-dragon-red">blocks</code> array
+                    (or <code class="text-dragon-red">content: { blocks: [...] }</code>). See <strong>UPDATE_SYSTEM_GUIDE.md</strong> for the format.
+                    Imports are saved as a <strong>draft</strong> unless the JSON sets <code class="text-dragon-red">"is_published": true</code>.
+                </p>
+
+                <div id="importError" class="mb-3 p-3 bg-red-600 text-red-100 rounded-lg text-sm {{ session('import_error') ? '' : 'hidden' }}">
+                    <i class="fas fa-exclamation-circle mr-1"></i>
+                    <span id="importErrorText">{{ session('import_error') }}</span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3 mb-3">
+                    <label class="px-3 py-1.5 bg-dragon-black border border-dragon-border text-dragon-silver hover:bg-dragon-border rounded-lg text-sm cursor-pointer transition-colors">
+                        <i class="fas fa-folder-open mr-1"></i> Load .json file
+                        <input type="file" id="importFile" accept=".json,application/json" class="hidden">
+                    </label>
+                    <button type="button" onclick="insertImportExample()" class="px-3 py-1.5 bg-dragon-black border border-dragon-border text-dragon-silver hover:bg-dragon-border rounded-lg text-sm transition-colors">
+                        <i class="fas fa-code mr-1"></i> Insert example
+                    </button>
+                    <button type="button" onclick="formatImportJson()" class="px-3 py-1.5 bg-dragon-black border border-dragon-border text-dragon-silver hover:bg-dragon-border rounded-lg text-sm transition-colors">
+                        <i class="fas fa-align-left mr-1"></i> Format
+                    </button>
+                    <span id="importSummary" class="text-xs text-dragon-silver-dark"></span>
+                </div>
+
+                <textarea name="import_json"
+                          id="importJson"
+                          rows="18"
+                          spellcheck="false"
+                          class="w-full px-4 py-3 bg-dragon-black border border-dragon-border rounded-lg text-dragon-silver font-mono text-xs focus:border-dragon-red focus:outline-none"
+                          placeholder='{ "title": "My Update", "blocks": [ ... ] }'>{{ old('import_json') }}</textarea>
+            </div>
+            <div class="px-6 py-4 border-t border-dragon-border flex justify-end gap-3">
+                <button type="button" onclick="closeImportModal()" class="px-4 py-2 bg-dragon-black border border-dragon-border text-dragon-silver hover:bg-dragon-border rounded-lg transition-colors">
+                    Cancel
+                </button>
+                <button type="submit" class="px-4 py-2 bg-dragon-red hover:bg-dragon-red-bright text-white rounded-lg transition-colors">
+                    <i class="fas fa-file-import mr-2"></i> Import
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
 @endsection
 
 @push('scripts')
@@ -235,5 +296,126 @@ document.getElementById('notifyModal').addEventListener('click', function(e) {
         closeNotifyModal();
     }
 });
+
+// ── Import Update modal ─────────────────────────────────────────────
+const IMPORT_EXAMPLE = {
+    title: "Example Update",
+    category: "Game Update",
+    author: "Aragon Team",
+    excerpt: "A short summary shown on cards and the API.",
+    is_published: false,
+    blocks: [
+        {
+            type: "custom_section",
+            data: {
+                title: "New Content",
+                tag: "NEW",
+                color: "orange",
+                children: [
+                    { type: "paragraph", data: { text: "## Highlights\n- **Bold** item\n- Item with `code`\n  - Nested item\nA closing line in *italics*." } },
+                    { type: "image", data: { url: "/assets/updates/example.png", caption: "Image caption" } }
+                ]
+            }
+        }
+    ]
+};
+
+function openImportModal() {
+    document.getElementById('importModal').classList.remove('hidden');
+    updateImportSummary();
+    document.getElementById('importJson').focus();
+}
+
+function closeImportModal() {
+    document.getElementById('importModal').classList.add('hidden');
+}
+
+function showImportError(message) {
+    document.getElementById('importErrorText').textContent = message;
+    document.getElementById('importError').classList.toggle('hidden', !message);
+}
+
+function insertImportExample() {
+    const textarea = document.getElementById('importJson');
+    if (textarea.value.trim() && !confirm('Replace the current JSON with the example?')) {
+        return;
+    }
+    textarea.value = JSON.stringify(IMPORT_EXAMPLE, null, 2);
+    showImportError('');
+    updateImportSummary();
+}
+
+function formatImportJson() {
+    const textarea = document.getElementById('importJson');
+    try {
+        textarea.value = JSON.stringify(JSON.parse(textarea.value), null, 2);
+        showImportError('');
+    } catch (err) {
+        showImportError('Invalid JSON: ' + err.message);
+    }
+}
+
+function updateImportSummary() {
+    const summary = document.getElementById('importSummary');
+    const raw = document.getElementById('importJson').value.trim();
+    if (!raw) { summary.textContent = ''; return; }
+    try {
+        const data = JSON.parse(raw);
+        const blocks = data.blocks || (data.content && data.content.blocks) || [];
+        const sections = blocks.filter(b => b && (b.type === 'custom_section' || b.type === 'patch_notes_section')).length;
+        summary.textContent = `✔ "${data.title || '(no title)'}" — ${blocks.length} block(s), ${sections} section(s)`;
+        summary.className = 'text-xs text-green-400';
+    } catch (err) {
+        summary.textContent = '✖ Not valid JSON yet';
+        summary.className = 'text-xs text-red-400';
+    }
+}
+
+document.getElementById('importJson').addEventListener('input', updateImportSummary);
+
+document.getElementById('importFile').addEventListener('change', function () {
+    const file = this.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function (e) {
+        document.getElementById('importJson').value = e.target.result;
+        showImportError('');
+        formatImportJson();
+        updateImportSummary();
+    };
+    reader.readAsText(file);
+    this.value = '';
+});
+
+document.getElementById('importForm').addEventListener('submit', function (e) {
+    let data;
+    try {
+        data = JSON.parse(document.getElementById('importJson').value);
+    } catch (err) {
+        e.preventDefault();
+        showImportError('Invalid JSON: ' + err.message);
+        return;
+    }
+    if (!data || typeof data !== 'object' || Array.isArray(data) || !data.title) {
+        e.preventDefault();
+        showImportError('The JSON must be an object with a "title".');
+        return;
+    }
+    const blocks = data.blocks || (data.content && data.content.blocks);
+    if (!Array.isArray(blocks) || blocks.length === 0) {
+        e.preventDefault();
+        showImportError('The JSON must contain a non-empty "blocks" array.');
+    }
+});
+
+document.getElementById('importModal').addEventListener('click', function (e) {
+    if (e.target === this) {
+        closeImportModal();
+    }
+});
+
+@if(session('import_error'))
+    openImportModal();
+@endif
 </script>
 @endpush

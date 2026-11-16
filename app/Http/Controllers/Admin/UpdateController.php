@@ -109,6 +109,138 @@ class UpdateController extends Controller
             ->with('success', 'Update created successfully.');
     }
 
+    /**
+     * Block types the editor/renderer understand. Sections may only appear at the top level.
+     */
+    private const IMPORT_BLOCK_TYPES = [
+        'header', 'paragraph', 'list', 'code', 'image', 'alert', 'callout', 'table',
+        'separator', 'osrs_header', 'quote', 'delimiter', 'raw',
+        'patch_notes_section', 'custom_section',
+    ];
+
+    private const IMPORT_SECTION_TYPES = ['patch_notes_section', 'custom_section'];
+
+    /**
+     * Import an update from pasted JSON.
+     *
+     * Accepted shape:
+     * {
+     *   "title": "Required",
+     *   "excerpt" | "category" | "author" | "featured_image" | "meta_description": optional strings,
+     *   "client_update" | "is_published" | "is_featured" | "is_pinned": optional booleans (is_published defaults to false),
+     *   "published_at": optional date,
+     *   "blocks": [ ... ]            // or "content": { "blocks": [ ... ] }
+     * }
+     */
+    public function import(Request $request)
+    {
+        $request->validate([
+            'import_json' => 'required|string',
+        ]);
+
+        $fail = fn (string $message) => redirect()->route('admin.updates.index')
+            ->withInput()
+            ->with('import_error', $message);
+
+        $payload = json_decode($request->input('import_json'), true);
+        if (json_last_error() !== JSON_ERROR_NONE || !is_array($payload) || array_is_list($payload)) {
+            return $fail('Invalid JSON: ' . (json_last_error() !== JSON_ERROR_NONE ? json_last_error_msg() : 'expected a JSON object.'));
+        }
+
+        // Accept "blocks" at the root, or "content" as an object / JSON string containing "blocks".
+        $blocks = $payload['blocks'] ?? null;
+        if ($blocks === null && isset($payload['content'])) {
+            $content = is_string($payload['content']) ? json_decode($payload['content'], true) : $payload['content'];
+            $blocks = is_array($content) ? ($content['blocks'] ?? null) : null;
+        }
+
+        $validator = \Illuminate\Support\Facades\Validator::make($payload, [
+            'title' => 'required|string|max:255',
+            'excerpt' => 'nullable|string|max:500',
+            'featured_image' => 'nullable|string|max:500',
+            'category' => 'nullable|string|max:100',
+            'author' => 'nullable|string|max:100',
+            'meta_description' => 'nullable|string|max:160',
+            'client_update' => 'nullable|boolean',
+            'is_published' => 'nullable|boolean',
+            'is_featured' => 'nullable|boolean',
+            'is_pinned' => 'nullable|boolean',
+            'published_at' => 'nullable|date',
+        ]);
+
+        if ($validator->fails()) {
+            return $fail(implode(' ', $validator->errors()->all()));
+        }
+
+        if (!is_array($blocks) || empty($blocks) || !array_is_list($blocks)) {
+            return $fail('The JSON must contain a non-empty "blocks" array (or "content": { "blocks": [...] }).');
+        }
+
+        $blockError = $this->validateImportBlocks($blocks, 'blocks', true);
+        if ($blockError) {
+            return $fail($blockError);
+        }
+
+        $update = Update::create([
+            'title' => $payload['title'],
+            'content' => json_encode(['blocks' => $blocks], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
+            'excerpt' => $payload['excerpt'] ?? null,
+            'featured_image' => $payload['featured_image'] ?? null,
+            'category' => $payload['category'] ?? null,
+            'author' => $payload['author'] ?? null,
+            'meta_description' => $payload['meta_description'] ?? null,
+            'client_update' => (bool) ($payload['client_update'] ?? false),
+            'is_published' => (bool) ($payload['is_published'] ?? false),
+            'is_featured' => (bool) ($payload['is_featured'] ?? false),
+            'is_pinned' => (bool) ($payload['is_pinned'] ?? false),
+            'published_at' => $payload['published_at'] ?? null,
+        ]);
+
+        return redirect()->route('admin.updates.edit', $update)
+            ->with('success', "Update \"{$update->title}\" imported successfully" . ($update->is_published ? '.' : ' as a draft. Review it, then publish.'));
+    }
+
+    /**
+     * Returns an error message for the first invalid block, or null if all blocks are valid.
+     */
+    private function validateImportBlocks(array $blocks, string $path, bool $allowSections): ?string
+    {
+        foreach ($blocks as $i => $block) {
+            $at = "{$path}[{$i}]";
+
+            if (!is_array($block) || !isset($block['type']) || !is_string($block['type'])) {
+                return "{$at} must be an object with a \"type\" string.";
+            }
+
+            $type = $block['type'];
+            if (!in_array($type, self::IMPORT_BLOCK_TYPES, true)) {
+                return "{$at} has unknown type \"{$type}\". Allowed: " . implode(', ', self::IMPORT_BLOCK_TYPES) . '.';
+            }
+
+            if (isset($block['data']) && !is_array($block['data'])) {
+                return "{$at}.data must be an object.";
+            }
+
+            if (in_array($type, self::IMPORT_SECTION_TYPES, true)) {
+                if (!$allowSections) {
+                    return "{$at}: sections cannot be nested inside other sections.";
+                }
+
+                $children = $block['data']['children'] ?? [];
+                if (!is_array($children) || !array_is_list($children)) {
+                    return "{$at}.data.children must be an array of blocks.";
+                }
+
+                $childError = $this->validateImportBlocks($children, "{$at}.data.children", false);
+                if ($childError) {
+                    return $childError;
+                }
+            }
+        }
+
+        return null;
+    }
+
     public function edit(Update $update)
     {
         return view('admin.updates.edit', compact('update'));
