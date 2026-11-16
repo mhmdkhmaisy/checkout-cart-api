@@ -677,7 +677,7 @@ POST /admin/updates/import   (field: import_json)
    │   4. validate every block recursively (validateImportBlocks)
    │   5. Update::create(...): slug is generated automatically
    ▼
-Redirect to /admin/updates/{id}/edit with a success message
+Redirect to /admin/updates (the list) with a success message
 ```
 
 - **Imports are saved as drafts** unless the JSON says `"is_published": true`. This lets you review the post in the editor before it goes live. When it is published, `published_at` is set to now (unless you gave one).

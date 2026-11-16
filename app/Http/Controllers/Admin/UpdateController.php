@@ -196,7 +196,7 @@ class UpdateController extends Controller
             'published_at' => $payload['published_at'] ?? null,
         ]);
 
-        return redirect()->route('admin.updates.edit', $update)
+        return redirect()->route('admin.updates.index')
             ->with('success', "Update \"{$update->title}\" imported successfully" . ($update->is_published ? '.' : ' as a draft. Review it, then publish.'));
     }
 
