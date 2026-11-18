@@ -5,6 +5,9 @@ return [
     'env' => env('APP_ENV', 'production'),
     'debug' => (bool) env('APP_DEBUG', false),
     'url' => env('APP_URL', 'http://localhost'),
+
+    // CDN that serves patch zips (e.g. https://cdn.aragonrsps.com). Empty = serve them from this host.
+    'patch_cdn_url' => env('PATCH_CDN_URL'),
     'timezone' => 'Asia/Jerusalem',
     'locale' => 'en',
     'fallback_locale' => 'en',

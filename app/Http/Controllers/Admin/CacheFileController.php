@@ -2291,7 +2291,7 @@ class CacheFileController extends Controller
         }
 
         // Redirect to public URL for direct static file serving by Apache/Nginx
-        return redirect(url($combinedPath));
+        return redirect(CachePatch::publicUrlFor($combinedPath));
     }
     
     /**

@@ -70,7 +70,23 @@ class CachePatch extends Model
 
     public function getPublicUrlAttribute(): string
     {
-        return url($this->path);
+        return self::publicUrlFor($this->path);
+    }
+
+    /**
+     * Download URL for a patch file under public/. Patch zips go to the CDN when PATCH_CDN_URL is set;
+     * the CDN only serves patches/*.zip, so anything else stays on this host.
+     */
+    public static function publicUrlFor(string $path): string
+    {
+        $path = ltrim(str_replace('\\', '/', $path), '/');
+        $cdn = rtrim((string) config('app.patch_cdn_url'), '/');
+
+        if ($cdn !== '' && str_starts_with($path, 'patches/') && str_ends_with(strtolower($path), '.zip')) {
+            return $cdn . '/' . $path;
+        }
+
+        return url($path);
     }
 
     public function deleteFile(): bool
