@@ -1,6 +1,6 @@
 # Aragon Wiki: plan
 
-Status: phase 1 (data import and admin review) built 2026-11-19; phases 2-5 not started.
+Status: phases 1 (data import and admin review) and 2 (read side in both designs, wiki editors) built 2026-11-19; phases 3-5 not started.
 Goal: a wiki at `/wiki` on this site that replaces the fan wiki (`WIKI_URL`, `https://aragon-wiki.pages.dev/`) at the Reforged launch in 2027.
 Until then only admins can open it. It exists in both designs, current and Reforged.
 
@@ -46,7 +46,8 @@ Reforged view resolution already does this. `ReforgedPreview` prepends `resource
 
 - `resources/views/wiki/*.blade.php` extend `layouts.public` (current design).
 - `resources/views/reforged/wiki/*.blade.php` extend the Reforged layout and use `rf-*` components, with an `rf-pagehead` hero.
-- The blocks (infobox, drops table, stats, dropped-by) are partials in `wiki/blocks/`. Each gets a Reforged override in `reforged/wiki/blocks/`, so both designs show the same data.
+- The blocks (infobox, drops table, stats, dropped-by) and page bodies are partials in `wiki/blocks/` and `wiki/partials/`, **shared by both designs** (built 2026-11-19; this replaced the idea of a Reforged copy of each block). They use `wk-*` classes: `public/assets/wiki/wiki.css` styles them for the current design, and `public/assets/reforged/reforged-wiki.css` (loaded after it on `reforged/wiki/*` pages) restyles them as Reforged panels, slots and tags. So a block change shows in both designs at once; only the page chrome (hero, heading) differs per design.
+- Don't create `reforged/wiki/partials/*` or `reforged/wiki/blocks/*` unless a design really needs different markup: the preview's view lookup would pick them for owners only.
 - Controllers stay design-agnostic and pass the same variables to both. `?classic=1` works as everywhere else.
 - `/wiki` is **not** inside the `reforged` route group: it must work in the current design too.
 
@@ -160,6 +161,8 @@ Found in the remaster server code; both are additive, so `schemaVersion` stays 1
   - Cases: chance 2500 at D 0/50/100 for each rule, and the "floor(...) = 0 → every kill" edge.
   - This is the one place where a wrong number would quietly mislead players.
 - **Wording:** "Odds shown are the table's base odds; pets, perks, double drops and other effects aren't included", as the spec asks.
+
+Built in phase 2 from the server code (remaster `NPCDrops`), which differs from the export spec in two places: an entry is guaranteed when `floor(chance / (1 + D/100))` is **1 or less** (the spec says 0), so a chance of 1 is every kill even at 0%; and Elite commons are at least 1 in 3 (the spec says they follow `none`). The spec in the remaster repo should be corrected to match.
 
 ## 7. Derived lists (no author)
 

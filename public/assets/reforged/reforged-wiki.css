@@ -1,0 +1,99 @@
+/*
+ * Aragon wiki, Reforged design. Loaded after public/assets/wiki/wiki.css on the reforged/wiki/* pages and
+ * restyles the same wk-* markup with the Reforged system (riveted steel panels, Cinzel headings, inventory slots,
+ * pixel tags). Keep the markup shared; only style here.
+ */
+.wk-reforged {
+    --wk-bg: var(--rf-panel-fill);
+    --wk-border: var(--rf-steel-dark);
+    --wk-red: var(--rf-crimson);
+    --wk-gold: var(--rf-gold);
+    --wk-text: var(--rf-text);
+    --wk-dim: var(--rf-text-dim);
+    --wk-faint: var(--rf-text-faint);
+    padding-top: 0.5rem;
+}
+
+.wk-reforged a { color: var(--rf-silver); text-decoration: none; }
+.wk-reforged a:hover { color: var(--rf-crimson-bright); text-decoration: none; }
+
+/* Breadcrumb lives in the rf-pagehead hero */
+.rf-pagehead .wk-crumbs { margin-bottom: 0.6rem; font-size: 0.8rem; color: var(--rf-text-faint); }
+.rf-pagehead .wk-crumbs a { color: var(--rf-text-dim); text-decoration: none; }
+.rf-pagehead .wk-crumbs a:hover { color: var(--rf-white); }
+
+.wk-reforged .wk-note { border-radius: 2px; color: #f7e2b3; background: rgba(226, 182, 92, 0.07); border-color: rgba(226, 182, 92, 0.3); }
+
+.wk-reforged .wk-search { border-radius: 2px; background: #07070a; border-color: var(--rf-steel-dark); box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6); }
+.wk-reforged .wk-search input { color: var(--rf-white); font-family: var(--rf-font-body); }
+.wk-reforged .wk-search button {
+    font-family: var(--rf-font-display); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8rem;
+    background: var(--rf-crimson-fill); border-radius: 2px;
+    clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+
+/* Blocks and infobox as riveted steel panels */
+.wk-reforged .wk-block,
+.wk-reforged .wk-infobox {
+    background: var(--rf-panel-fill);
+    border: 1px solid var(--rf-steel-dark);
+    border-radius: var(--rf-radius);
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.8), inset 0 0 0 2px rgba(255, 255, 255, 0.035), 0 14px 34px rgba(0, 0, 0, 0.5);
+}
+.wk-reforged .wk-block::before,
+.wk-reforged .wk-block::after,
+.wk-reforged .wk-infobox::before,
+.wk-reforged .wk-infobox::after {
+    content: ''; position: absolute; top: 8px; width: 5px; height: 5px; border-radius: 50%; left: auto; right: auto; height: 5px;
+    background: radial-gradient(circle at 35% 35%, #c9ced8 0%, #5a5e69 60%, #24262d 100%);
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.8);
+}
+.wk-reforged .wk-block::before, .wk-reforged .wk-infobox::before { left: 8px; }
+.wk-reforged .wk-block::after, .wk-reforged .wk-infobox::after { right: 8px; }
+.wk-reforged .wk-infobox { position: relative; border-top: 1px solid var(--rf-steel-dark); }
+
+.wk-reforged .wk-block-head h2,
+.wk-reforged .wk-infobox-title {
+    font-family: var(--rf-font-display); font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+    background: var(--rf-steel-text); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+.wk-reforged .wk-block-head h2 { font-size: 1.15rem; display: flex; align-items: center; gap: 0.7rem; }
+.wk-reforged .wk-block-head h2::before {
+    content: ''; width: 8px; height: 8px; flex-shrink: 0; transform: rotate(45deg);
+    background: var(--rf-crimson); box-shadow: 0 0 8px var(--rf-crimson);
+}
+.wk-reforged .wk-infobox-title { font-size: 1.1rem; }
+.wk-reforged .wk-subhead { font-family: var(--rf-font-display); letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.85rem; color: var(--rf-gold); }
+.wk-reforged .wk-subhead small { font-family: var(--rf-font-body); text-transform: none; letter-spacing: 0; }
+
+.wk-reforged .wk-count,
+.wk-reforged .wk-tag {
+    font-family: var(--rf-font-pixel); font-size: 0.62rem; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--rf-silver); background: rgba(255, 255, 255, 0.05); border: 1px solid var(--rf-steel-dark); border-radius: 2px;
+}
+.wk-reforged .wk-tag-rare { color: #ffd3d9; background: rgba(192, 20, 47, 0.22); border-color: rgba(255, 61, 87, 0.45); }
+
+/* Inventory slots, as rf-slot */
+.wk-reforged .wk-slot {
+    background: radial-gradient(circle at 50% 40%, #2a2a33 0%, #131318 75%);
+    border: 1px solid #000; border-radius: 3px;
+    box-shadow: inset 0 0 0 1px #3a3c46, inset 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+.wk-reforged .wk-slot img { filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.8)); }
+.wk-reforged .wk-infobox-icon .wk-slot { width: 80px; height: 80px; }
+
+.wk-reforged .wk-table th { font-family: var(--rf-font-pixel); font-size: 0.6rem; font-weight: 400; color: var(--rf-text-faint); }
+.wk-reforged .wk-table td { border-bottom-color: rgba(43, 45, 54, 0.7); }
+.wk-reforged .wk-table tbody tr:hover { background: rgba(192, 20, 47, 0.07); }
+.wk-reforged .wk-odds { color: var(--rf-white); }
+.wk-reforged .wk-odds.is-boosted { color: var(--rf-green); }
+.wk-reforged .wk-droprate input { background: #07070a; border-color: var(--rf-steel-dark); border-radius: 2px; color: var(--rf-white); }
+
+.wk-reforged .wk-infobox dt, .wk-reforged .wk-infobox dd { border-bottom-color: rgba(43, 45, 54, 0.7); }
+.wk-reforged .wk-infobox dl { border-top-color: var(--rf-steel-dark); }
+.wk-reforged .wk-bonus-group h3 { font-family: var(--rf-font-pixel); font-weight: 400; font-size: 0.66rem; color: var(--rf-gold); }
+.wk-reforged .wk-bonus-group .is-pos { color: var(--rf-green); }
+.wk-reforged .wk-bonus-group .is-neg { color: var(--rf-crimson-bright); }
+.wk-reforged .wk-special { border-top-color: var(--rf-steel-dark); }
+
+.wk-reforged .wk-side { top: 1.5rem; }

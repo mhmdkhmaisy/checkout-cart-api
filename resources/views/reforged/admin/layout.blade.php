@@ -75,7 +75,9 @@
             ]],
             ['key' => 'content', 'label' => 'Content', 'links' => [
                 ['route' => 'admin.updates.index', 'active' => ['admin.updates.*'], 'icon' => 'fa-newspaper', 'label' => 'News & Updates'],
-                ['route' => 'admin.wiki.imports.index', 'active' => ['admin.wiki.*'], 'icon' => 'fa-book-open', 'label' => 'Wiki Data'],
+                ['route' => 'admin.wiki.imports.index', 'active' => ['admin.wiki.imports.*'], 'icon' => 'fa-book-open', 'label' => 'Wiki Data'],
+                ['route' => 'admin.wiki.editors.index', 'active' => ['admin.wiki.editors.*'], 'icon' => 'fa-user-pen', 'label' => 'Wiki Editors'],
+                ['route' => 'wiki.index', 'active' => [], 'icon' => 'fa-arrow-up-right-from-square', 'label' => 'Wiki (preview)', 'external' => true],
                 ['route' => 'admin.events.index', 'active' => ['admin.events.*'], 'icon' => 'fa-calendar-days', 'label' => 'Events'],
                 ['route' => 'admin.referrals.index', 'active' => ['admin.referrals.*'], 'icon' => 'fa-link', 'label' => 'Referral Links'],
             ]],

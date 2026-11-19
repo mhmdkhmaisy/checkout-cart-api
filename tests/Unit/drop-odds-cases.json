@@ -1,0 +1,221 @@
+{
+  "_comment": "Drop odds cases worked out by hand from the remaster server's NPCDrops. Used by DropOddsTest.php (PHP) and drop-odds.test.mjs (JS). oneIn null = every kill.",
+  "cases": {
+    "always": {
+      "rule": "normal",
+      "kind": "always",
+      "chance": 0,
+      "rare": false,
+      "bond": false,
+      "dropRate": 0,
+      "oneIn": null
+    },
+    "always, any rate": {
+      "rule": "none",
+      "kind": "always",
+      "chance": 0,
+      "rare": false,
+      "bond": false,
+      "dropRate": 300,
+      "oneIn": null
+    },
+    "extra ignores drop rate": {
+      "rule": "normal",
+      "kind": "extra",
+      "chance": 50,
+      "rare": false,
+      "bond": false,
+      "dropRate": 100,
+      "oneIn": 51
+    },
+    "extra on elite": {
+      "rule": "elite",
+      "kind": "extra",
+      "chance": 9,
+      "rare": false,
+      "bond": false,
+      "dropRate": 0,
+      "oneIn": 10
+    },
+    "normal at 0%": {
+      "rule": "normal",
+      "kind": "main",
+      "chance": 2500,
+      "rare": true,
+      "bond": false,
+      "dropRate": 0,
+      "oneIn": 2501
+    },
+    "normal at 50%": {
+      "rule": "normal",
+      "kind": "main",
+      "chance": 2500,
+      "rare": true,
+      "bond": false,
+      "dropRate": 50,
+      "oneIn": 1668
+    },
+    "normal at 100%": {
+      "rule": "normal",
+      "kind": "main",
+      "chance": 2500,
+      "rare": true,
+      "bond": false,
+      "dropRate": 100,
+      "oneIn": 1252
+    },
+    "normal chance 1 is every kill": {
+      "rule": "normal",
+      "kind": "main",
+      "chance": 1,
+      "rare": false,
+      "bond": false,
+      "dropRate": 0,
+      "oneIn": null
+    },
+    "normal chance 2 at 0%": {
+      "rule": "normal",
+      "kind": "main",
+      "chance": 2,
+      "rare": false,
+      "bond": false,
+      "dropRate": 0,
+      "oneIn": 3
+    },
+    "normal guaranteed by rate": {
+      "rule": "normal",
+      "kind": "main",
+      "chance": 3,
+      "rare": false,
+      "bond": false,
+      "dropRate": 100,
+      "oneIn": null
+    },
+    "normal just above guarantee": {
+      "rule": "normal",
+      "kind": "main",
+      "chance": 4,
+      "rare": false,
+      "bond": false,
+      "dropRate": 100,
+      "oneIn": 4
+    },
+    "negative rate counts as 0": {
+      "rule": "normal",
+      "kind": "main",
+      "chance": 20,
+      "rare": false,
+      "bond": false,
+      "dropRate": -50,
+      "oneIn": 21
+    },
+    "none ignores rate": {
+      "rule": "none",
+      "kind": "main",
+      "chance": 2500,
+      "rare": true,
+      "bond": false,
+      "dropRate": 100,
+      "oneIn": 2501
+    },
+    "none never guaranteed by rate": {
+      "rule": "none",
+      "kind": "main",
+      "chance": 3,
+      "rare": false,
+      "bond": false,
+      "dropRate": 500,
+      "oneIn": 4
+    },
+    "bondsOnly: bond uses rate": {
+      "rule": "bondsOnly",
+      "kind": "main",
+      "chance": 2500,
+      "rare": false,
+      "bond": true,
+      "dropRate": 100,
+      "oneIn": 1252
+    },
+    "bondsOnly: bond guaranteed": {
+      "rule": "bondsOnly",
+      "kind": "main",
+      "chance": 3,
+      "rare": false,
+      "bond": true,
+      "dropRate": 100,
+      "oneIn": null
+    },
+    "bondsOnly: other items ignore rate": {
+      "rule": "bondsOnly",
+      "kind": "main",
+      "chance": 2500,
+      "rare": true,
+      "bond": false,
+      "dropRate": 100,
+      "oneIn": 2501
+    },
+    "bondsOnly: other never guaranteed": {
+      "rule": "bondsOnly",
+      "kind": "main",
+      "chance": 3,
+      "rare": false,
+      "bond": false,
+      "dropRate": 500,
+      "oneIn": 4
+    },
+    "elite rare at 0%": {
+      "rule": "elite",
+      "kind": "main",
+      "chance": 2500,
+      "rare": true,
+      "bond": false,
+      "dropRate": 0,
+      "oneIn": 2501
+    },
+    "elite rare at 100%": {
+      "rule": "elite",
+      "kind": "main",
+      "chance": 2500,
+      "rare": true,
+      "bond": false,
+      "dropRate": 100,
+      "oneIn": 1252
+    },
+    "elite rare capped at 1 in 3": {
+      "rule": "elite",
+      "kind": "main",
+      "chance": 20,
+      "rare": true,
+      "bond": false,
+      "dropRate": 1000,
+      "oneIn": 3
+    },
+    "elite rare chance 1": {
+      "rule": "elite",
+      "kind": "main",
+      "chance": 1,
+      "rare": true,
+      "bond": false,
+      "dropRate": 0,
+      "oneIn": 3
+    },
+    "elite common ignores rate": {
+      "rule": "elite",
+      "kind": "main",
+      "chance": 700,
+      "rare": false,
+      "bond": false,
+      "dropRate": 100,
+      "oneIn": 701
+    },
+    "elite common at least 1 in 3": {
+      "rule": "elite",
+      "kind": "main",
+      "chance": 1,
+      "rare": false,
+      "bond": false,
+      "dropRate": 0,
+      "oneIn": 3
+    }
+  }
+}

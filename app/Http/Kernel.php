@@ -70,5 +70,6 @@ class Kernel extends HttpKernel
         'owner' => \App\Http\Middleware\EnsureUserIsOwner::class,
         'claim.auth' => \App\Http\Middleware\SecureClaimMiddleware::class,
         'reforged.only' => \App\Http\Middleware\ReforgedOnly::class,
+        'wiki.access' => \App\Http\Middleware\WikiAccess::class,
     ];
 }

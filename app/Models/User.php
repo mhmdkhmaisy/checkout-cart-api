@@ -24,6 +24,7 @@ class User extends Authenticatable
     protected $casts = [
         'rights' => 'integer',
         'reforged_preview' => 'boolean',
+        'wiki_editor' => 'boolean',
         'created_at' => 'datetime',
         'updated_at' => 'datetime',
     ];
@@ -31,6 +32,18 @@ class User extends Authenticatable
     public function isOwner(): bool
     {
         return $this->rights === 4;
+    }
+
+    /** Wiki editors may open the private wiki and edit pages; nothing else (docs/wiki-plan.md). */
+    public function isWikiEditor(): bool
+    {
+        return (bool) $this->wiki_editor;
+    }
+
+    /** May use the wiki while it is private, and edit it. */
+    public function canEditWiki(): bool
+    {
+        return $this->isOwner() || $this->isWikiEditor();
     }
 
     public function getAuthIdentifierName()

@@ -42,6 +42,9 @@
         <div class="rf-wrap">
             <div class="rf-topbar-tag">Aragon Reforged <span>&middot; Old School RuneScape private server</span></div>
             <div class="rf-topbar-links">
+                @if (!config('wiki.public') && auth()->user()?->canEditWiki())
+                    <a href="{{ route('wiki.index') }}"><i class="fas fa-lock"></i> Wiki (preview)</a>
+                @endif
                 <a href="{{ $wikiUrl }}" target="_blank" rel="noopener"><i class="fas fa-book-open"></i> Wiki</a>
                 <a href="{{ $discordUrl }}" target="_blank" rel="noopener"><i class="fab fa-discord"></i> Discord</a>
             </div>

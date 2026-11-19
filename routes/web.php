@@ -196,6 +196,11 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
     // Referral system management
     Route::resource('referrals', \App\Http\Controllers\Admin\ReferralController::class)->only(['index', 'store', 'show', 'destroy']);
 
+    // Wiki editors (accounts that may open the private wiki and edit pages; no admin access)
+    Route::get('wiki/editors', [\App\Http\Controllers\Admin\WikiEditorController::class, 'index'])->name('wiki.editors.index');
+    Route::post('wiki/editors', [\App\Http\Controllers\Admin\WikiEditorController::class, 'store'])->name('wiki.editors.store');
+    Route::delete('wiki/editors/{user}', [\App\Http\Controllers\Admin\WikiEditorController::class, 'destroy'])->name('wiki.editors.destroy');
+
     // Wiki game data imports (docs/wiki-plan.md): review, publish / roll back, discard drafts
     Route::prefix('wiki/imports')->name('wiki.imports.')->group(function () {
         Route::get('/', [\App\Http\Controllers\Admin\WikiImportController::class, 'index'])->name('index');
@@ -240,6 +245,14 @@ Route::prefix('store')->name('store.')->group(function () {
 
 // Public events and updates routes
 Route::get('/events', [HomeController::class, 'events'])->name('events');
+// Wiki (docs/wiki-plan.md): private until the Reforged launch (wiki.access: owners and wiki editors, 404 for others).
+Route::prefix('wiki')->name('wiki.')->middleware('wiki.access')->group(function () {
+    Route::get('/', [\App\Http\Controllers\WikiController::class, 'index'])->name('index');
+    Route::get('/search', [\App\Http\Controllers\WikiController::class, 'search'])->name('search');
+    Route::get('/npc/{id}', [\App\Http\Controllers\WikiController::class, 'npc'])->whereNumber('id')->name('npc');
+    Route::get('/item/{id}', [\App\Http\Controllers\WikiController::class, 'item'])->whereNumber('id')->name('item');
+});
+
 Route::get('/updates', [HomeController::class, 'updates'])->name('updates');
 Route::get('/updates/{slug}', [HomeController::class, 'showUpdate'])->name('updates.show');
 

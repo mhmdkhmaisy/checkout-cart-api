@@ -27,7 +27,10 @@ class LoginController extends Controller
         if (Auth::attempt($credentials, $remember)) {
             $request->session()->regenerate();
 
-            return redirect()->intended(route('admin.dashboard'))
+            // Wiki editors have no admin access: send them to the wiki, not the (owner-only) dashboard.
+            $home = $request->user()->isOwner() ? route('admin.dashboard') : route('wiki.index');
+
+            return redirect()->intended($home)
                 ->with('success', 'Welcome back!');
         }
 

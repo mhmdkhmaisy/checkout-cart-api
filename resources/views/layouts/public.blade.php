@@ -611,6 +611,12 @@
                     <li><a href="{{ route('vote.index') }}" class="{{ request()->routeIs('vote.*') ? 'active' : '' }}">
                         <i class="fas fa-vote-yea"></i> Vote
                     </a></li>
+                    @if (!config('wiki.public') && auth()->user()?->canEditWiki())
+                        {{-- Private wiki preview (owners and wiki editors only; docs/wiki-plan.md) --}}
+                        <li><a href="{{ route('wiki.index') }}" class="{{ request()->routeIs('wiki.*') ? 'active' : '' }}">
+                            <i class="fas fa-lock"></i> Wiki (preview)
+                        </a></li>
+                    @endif
                     <li> <a href="{{ config('services.wiki.wiki_url', '#') }}" target="_blank" class="btn-wiki">
                             <i class="fas fa-book-open"></i> Wiki
                     </a></li>

@@ -251,9 +251,21 @@
                             </a>
 
                             <a href="{{ route('admin.wiki.imports.index') }}" 
-                               class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg {{ request()->routeIs('admin.wiki.*') ? 'active' : '' }}">
+                               class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg {{ request()->routeIs('admin.wiki.imports.*') ? 'active' : '' }}">
                                 <i class="fas fa-book-open mr-3"></i>
                                 Wiki Data
+                            </a>
+
+                            <a href="{{ route('admin.wiki.editors.index') }}" 
+                               class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg {{ request()->routeIs('admin.wiki.editors.*') ? 'active' : '' }}">
+                                <i class="fas fa-user-pen mr-3"></i>
+                                Wiki Editors
+                            </a>
+
+                            <a href="{{ route('wiki.index') }}" target="_blank" rel="noopener"
+                               class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg">
+                                <i class="fas fa-external-link-alt mr-3"></i>
+                                Wiki (preview)
                             </a>
 
                             <a href="{{ route('admin.referrals.index') }}" 

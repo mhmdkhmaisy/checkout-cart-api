@@ -1,0 +1,60 @@
+<?php
+
+namespace App\Services\Wiki;
+
+/** Display helpers shared by the wiki blocks in both designs. */
+final class WikiFormat
+{
+    public const RULES = [
+        'normal' => 'Drop rate applies.',
+        'none' => 'Drop rate does not apply to this table.',
+        'bondsOnly' => 'Drop rate only applies to bonds.',
+        'elite' => 'Elite zone: drop rate only helps rare drops, and never past 1 in 3.',
+    ];
+
+    public const BONUS_GROUPS = [
+        'Attack' => ['attack_stab' => 'Stab', 'attack_slash' => 'Slash', 'attack_crush' => 'Crush', 'attack_magic' => 'Magic', 'attack_range' => 'Ranged'],
+        'Defence' => ['defence_stab' => 'Stab', 'defence_slash' => 'Slash', 'defence_crush' => 'Crush', 'defence_magic' => 'Magic', 'defence_range' => 'Ranged', 'defence_summoning' => 'Summoning'],
+        'Other' => ['strength' => 'Strength', 'ranged_strength' => 'Ranged str.', 'magic_damage' => 'Magic dmg', 'prayer' => 'Prayer'],
+        'Absorb' => ['absorb_melee' => 'Melee', 'absorb_magic' => 'Magic', 'absorb_ranged' => 'Ranged'],
+    ];
+
+    public const SLOTS = [
+        'FULL_HELMET' => 'Head (full helm)', 'HAT' => 'Head', 'FULL_MASK' => 'Head (mask)', 'PLATEBODY' => 'Body (platebody)',
+        'BODY' => 'Body', 'LEGS' => 'Legs', 'GLOVES' => 'Hands', 'BOOTS' => 'Feet', 'CAPE' => 'Cape', 'AMULET' => 'Neck',
+        'RING' => 'Ring', 'SHIELD' => 'Shield', 'ARROWS' => 'Ammo (quiver)', 'AURA' => 'Aura', 'PET' => 'Pet', 'WEAPON' => 'Weapon',
+    ];
+
+    private static array $iconCache = [];
+
+    /** URL of the item's 32x32 sprite, or null when public/assets/items has none yet (icon export is later work). */
+    public static function icon(int $itemId): ?string
+    {
+        return self::$iconCache[$itemId] ??= is_file(public_path("assets/items/{$itemId}.png"))
+            ? asset("assets/items/{$itemId}.png")
+            : null;
+    }
+
+    /** "6 ticks (3.6 s)" */
+    public static function ticks(int $ticks): string
+    {
+        $seconds = rtrim(rtrim(number_format($ticks * 0.6, 1), '0'), '.');
+
+        return $ticks . ' ' . ($ticks === 1 ? 'tick' : 'ticks') . " ({$seconds} s)";
+    }
+
+    public static function quantity(int $min, int $max): string
+    {
+        return $min === $max ? number_format($min) : number_format($min) . '–' . number_format($max);
+    }
+
+    public static function signed(int $value): string
+    {
+        return $value > 0 ? '+' . number_format($value) : number_format($value);
+    }
+
+    public static function slot(?string $slot): ?string
+    {
+        return $slot ? (self::SLOTS[$slot] ?? ucfirst(strtolower(str_replace('_', ' ', $slot)))) : null;
+    }
+}

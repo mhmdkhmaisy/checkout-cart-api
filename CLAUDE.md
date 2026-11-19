@@ -14,7 +14,7 @@ Laravel 10 (PHP 8.1+, MySQL) backend for the **Aragon RSPS** game server: donati
 - `app/Console/Commands/GenerateCacheManifest.php` (`cache:generate-manifest`): rebuilds the cache manifest and generates a new patch when files changed. Run after uploads/deletes and daily at 03:00 (`app/Console/Kernel.php`).
 - Other services: `PromotionManager`, `PayoutService` (PayPal revenue-share payouts), `DiscordWebhookService`, `WebhookService`.
 - Root `*.md` files other than README/this file are one-off fix notes from past sessions; root `*.php`/`*.sql` scripts are ad-hoc DB diagnostics. Neither is part of the app.
-- No PHPUnit suite; `tests/performance` holds k6 load tests.
+- `tests/Unit` holds the only PHPUnit tests (wiki drop odds; `vendor/bin/phpunit`); `tests/performance` holds k6 load tests.
 
 ## Local development
 
@@ -65,7 +65,10 @@ Owner-only preview of the redesigned site, added 2026-11-19. Everyone else alway
 Replaces the fan wiki (`WIKI_URL`) at launch. Plan, phases and decisions: `docs/wiki-plan.md`. Game data comes from the remaster repo's export script (spec: `Aragon-remaster/docs/wiki/api/wiki-data-export.md`, sample `sample-bundle.json`).
 - Phase 1 (done 2026-11-19): `POST /api/wiki/import` (Bearer `WIKI_IMPORT_TOKEN`, optional gzip) and `php artisan wiki:import <file> [--publish]` both go through `App\Services\Wiki\WikiImporter` (validation in `WikiBundleValidator`, diff in `WikiDiff`). Each import is a full snapshot in `wiki_imports` + `wiki_npcs` / `wiki_drop_tables` / `wiki_drops` / `wiki_items` (rows carry `import_id`); one import is `published`, older ones `superseded`. Owners review, publish, roll back and discard at `/admin/wiki/imports` ("Wiki Data" in the sidebar).
 - Wiki pages read data only through `App\Services\Wiki\WikiData` (singleton, published import only).
-- Next: phase 2 (`/wiki` read side in both designs, `wiki.access` for owners and wiki editors, `users.wiki_editor`), see the plan.
+- Phase 2 (done 2026-11-19): `/wiki`, `/wiki/search`, `/wiki/npc/{id}`, `/wiki/item/{id}` (`WikiController`), behind `wiki.access` (`WikiAccess`: owners and `users.wiki_editor` accounts until `WIKI_PUBLIC=true`, 404 for everyone else, no-store + noindex). Owners add editors at `/admin/wiki/editors` (creates a rights-0 account if the username is new); editors log in at `/login` and land on `/wiki`, get 403 on `/admin`, and see the current design only (the Reforged preview is owner-only).
+- Views: `wiki/*` (current) and `reforged/wiki/*` (Reforged chrome) both include the same bodies and blocks in `wiki/partials` and `wiki/blocks` (`wk-*` classes, styled by `public/assets/wiki/wiki.css` and `public/assets/reforged/reforged-wiki.css`).
+- Odds: `App\Services\Wiki\DropOdds` (PHP) and `public/assets/wiki/drop-odds.js` (the drop-rate calculator) implement the server's roll; both run the shared cases in `tests/Unit/drop-odds-cases.json` (`vendor/bin/phpunit`, `node tests/Unit/drop-odds.test.mjs`). Change all three together.
+- Next: phase 3 (pages: editor, revisions, `WikiRenderer`), see the plan.
 
 ## Production host
 

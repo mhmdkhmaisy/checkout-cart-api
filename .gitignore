@@ -20,3 +20,5 @@ public/manifest.json
 
 # Local-only test login (never commit)
 /.claude/local-test-owner.txt
+
+.phpunit.result.cache
