@@ -1,18 +1,17 @@
-@extends('layouts.public')
+@extends('wiki.layout')
 
-{{-- A derived list, current design. The Reforged version is reforged/wiki/list.blade.php; same block. --}}
+{{-- A derived list (both designs). --}}
 
-@section('title', $list['title'] . ' - Aragon Wiki')
+@section('wiki-title', $list['title'])
+@section('wiki-ns', 'List')
+@section('wiki-lead', $list['description'])
 
-@push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/wiki/wiki.css') }}?v={{ @filemtime(public_path('assets/wiki/wiki.css')) }}">
-@endpush
-
-@section('content')
-<div class="wk-page">
-    @include('wiki.partials.head', ['heading' => $list['title'], 'sub' => $list['description'], 'crumbs' => ['Lists' => route('wiki.lists'), $list['title'] => null]])
+@section('wiki-body')
     @include('wiki.blocks.list', ['embedded' => false])
-</div>
+@endsection
+
+@section('wiki-cats')
+    <span class="wk-catlinks-label">Lists:</span> <a href="{{ route('wiki.lists') }}">All lists</a>
 @endsection
 
 @push('scripts')

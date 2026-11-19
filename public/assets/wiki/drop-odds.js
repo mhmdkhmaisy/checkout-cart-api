@@ -37,7 +37,17 @@
         return n === null ? 'Always' : '1/' + n.toLocaleString('en-US');
     }
 
-    var api = { oneIn: oneIn, format: format };
+    // Rarity band, as DropOdds::rarity (PHP): colours the odds cell.
+    function rarity(n) {
+        if (n === null) return 'always';
+        if (n <= 25) return 'common';
+        if (n <= 99) return 'uncommon';
+        if (n <= 999) return 'rare';
+        return 'very-rare';
+    }
+
+    var api = { oneIn: oneIn, format: format, rarity: rarity };
+    var BANDS = ['always', 'common', 'uncommon', 'rare', 'very-rare'];
     if (typeof module === 'object' && module.exports) {
         module.exports = api;
         return;
@@ -49,7 +59,9 @@
     function update(rate) {
         document.querySelectorAll('[data-odds]').forEach(function (el) {
             var d = el.dataset;
-            el.textContent = format(oneIn(d.rule, d.kind, parseInt(d.chance, 10), d.rare === '1', d.bond === '1', rate));
+            var n = oneIn(d.rule, d.kind, parseInt(d.chance, 10), d.rare === '1', d.bond === '1', rate);
+            el.textContent = format(n);
+            BANDS.forEach(function (b) { el.classList.toggle('is-' + b, b === rarity(n)); });
             el.classList.toggle('is-boosted', rate > 0 && el.textContent !== el.dataset.base);
         });
     }

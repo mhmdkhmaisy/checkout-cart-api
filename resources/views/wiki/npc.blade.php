@@ -1,18 +1,23 @@
-@extends('layouts.public')
+@extends('wiki.layout')
 
-{{-- Wiki, current design. The Reforged version is reforged/wiki/npc.blade.php; both include the same body. --}}
+{{-- An NPC's game data, when no page has been written about it (both designs). --}}
 
-@section('title', $npc->name . ' - Aragon Wiki')
+@section('wiki-title', $npc->name)
+@section('wiki-ns', 'Monster')
 
-@push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/wiki/wiki.css') }}?v={{ @filemtime(public_path('assets/wiki/wiki.css')) }}">
-@endpush
+@section('wiki-views')
+    @include('wiki.partials.tabs', ['tabs' => [
+        ['label' => 'Read', 'active' => true],
+        auth()->user()?->canEditWiki() ? ['label' => 'Create page', 'icon' => 'pen', 'url' => route('wiki.manage.pages.create', ['type' => 'npc', 'subject' => $npc->npc_id])] : null,
+    ]])
+@endsection
 
-@section('content')
-<div class="wk-page">
-    @include('wiki.partials.head', ['heading' => $npc->name, 'sub' => 'Combat level ' . number_format($npc->combat) . ($categoryLabel ? ' · ' . $categoryLabel : ''), 'crumbs' => [$categoryLabel ?? 'Monsters' => null, $npc->name => null]])
+@section('wiki-body')
     @include('wiki.partials.npc-body')
-</div>
+@endsection
+
+@section('wiki-cats')
+    @include('wiki.partials.data-cats', ['npc' => $npc])
 @endsection
 
 @push('scripts')

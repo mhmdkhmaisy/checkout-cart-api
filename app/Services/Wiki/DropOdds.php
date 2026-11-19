@@ -56,6 +56,21 @@ final class DropOdds
         return self::adjusted($chance, $effective) + 1;
     }
 
+    /**
+     * Rarity band of "1 in N", for colouring (same bands as drop-odds.js): always, common (1/25 or better),
+     * uncommon (to 1/99), rare (to 1/999), very-rare.
+     */
+    public static function rarity(?int $oneIn): string
+    {
+        return match (true) {
+            $oneIn === null => 'always',
+            $oneIn <= 25 => 'common',
+            $oneIn <= 99 => 'uncommon',
+            $oneIn <= 999 => 'rare',
+            default => 'very-rare',
+        };
+    }
+
     /** "Always", "1/2,501" */
     public static function format(?int $oneIn): string
     {

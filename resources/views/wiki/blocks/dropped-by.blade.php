@@ -11,7 +11,7 @@
         <p class="wk-empty">No monster drops this item.</p>
     @else
         <table class="wk-table">
-            <thead><tr><th class="wk-col-item">Monster</th><th>Combat</th><th>Quantity</th><th>Odds</th></tr></thead>
+            <thead><tr><th class="wk-col-item">Monster</th><th>Combat</th><th>Quantity</th><th>Rarity</th></tr></thead>
             <tbody>
                 @foreach ($droppedBy as $row)
                     <tr>

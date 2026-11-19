@@ -13,9 +13,8 @@ use App\Services\Wiki\WikiMarkup;
 use Illuminate\Http\Request;
 
 /**
- * The wiki's read side (phase 2: data pages). Private until launch (wiki.access). Views exist in both designs:
- * wiki/* (current) and reforged/wiki/* (picked automatically for owners previewing Reforged); both get the same
- * variables and the same blocks (wiki/blocks/*).
+ * The wiki's read side: main page, search, NPC/item data pages, written pages, categories, random page. Private
+ * until launch (wiki.access). One set of views (wiki/*, all extending wiki/layout) serves both designs.
  */
 class WikiController extends Controller
 {
@@ -207,6 +206,25 @@ class WikiController extends Controller
             'defaults' => $defaults,
             'canEdit' => $this->canEdit($request->user()),
         ]);
+    }
+
+    /** /wiki/random: a random published page or monster (pages and monsters equally likely each). */
+    public function random()
+    {
+        $pages = WikiPage::published();
+        $pageCount = (clone $pages)->count();
+        $npcCount = $this->data->importId() ? WikiNpc::where('import_id', $this->data->importId())->count() : 0;
+        if ($pageCount + $npcCount === 0) {
+            return redirect()->route('wiki.index');
+        }
+
+        $pick = random_int(0, $pageCount + $npcCount - 1);
+        if ($pick < $pageCount) {
+            return redirect((clone $pages)->orderBy('id')->skip($pick)->first()->url());
+        }
+        $npc = WikiNpc::where('import_id', $this->data->importId())->orderBy('id')->skip($pick - $pageCount)->first();
+
+        return redirect()->route('wiki.npc', $npc->npc_id);
     }
 
     public function category(string $slug)

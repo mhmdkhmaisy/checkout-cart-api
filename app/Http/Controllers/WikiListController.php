@@ -7,8 +7,8 @@ use App\Services\Wiki\WikiLists;
 use Illuminate\Http\Request;
 
 /**
- * Derived lists (plan section 7): built from the published import, no author. Views in both designs
- * (wiki/list*, reforged/wiki/list*), same body partials.
+ * Derived lists (plan section 7): built from the published import, no author. Views wiki/list and wiki/lists
+ * (both designs, through wiki/layout).
  */
 class WikiListController extends Controller
 {

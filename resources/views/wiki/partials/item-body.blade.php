@@ -1,18 +1,23 @@
 {{-- Item page body (both designs). Default layout of an item page: infobox, stats and dropped-by. --}}
+@php
+    $dropperCount = $droppedBy->pluck('npc.npc_id')->unique()->count();
+    $slotName = \App\Services\Wiki\WikiFormat::slot($item->slot);
+@endphp
 @if (auth()->user()?->canEditWiki())
-    <div class="wk-pagebar">
-        <span class="wk-pagebar-note">No page has been written about {{ $item->name }} yet; this is its game data.</span>
-        <span class="wk-pagebar-actions">
-            <a href="{{ route('wiki.manage.pages.create', ['type' => 'item', 'subject' => $item->item_id]) }}" class="wk-btn wk-btn-sm"><i class="fas fa-pen" aria-hidden="true"></i> Write a page</a>
-        </span>
-    </div>
+    <div class="wk-notice">No page has been written about {{ $item->name }} yet; this is its game data. Use <b>Create page</b> to write one.</div>
 @endif
 <div class="wk-layout">
-    <div class="wk-main">
-        @include('wiki.blocks.stats')
-        @include('wiki.blocks.dropped-by')
-    </div>
     <div class="wk-side">
         @include('wiki.blocks.item-infobox')
+    </div>
+    <div class="wk-main">
+        <p class="wk-intro">
+            <b>{{ $item->name }}</b> is @if ($item->slot === 'PET') a pet. @elseif ($slotName) an item worn in the {{ strtolower($slotName) }} slot{{ $item->two_handed ? ' (two-handed)' : '' }}. @else an item. @endif
+            @if ($item->is_bond) It is a bond. @endif
+            @if ($dropperCount) It is dropped by {{ $dropperCount }} {{ $dropperCount === 1 ? 'monster' : 'monsters' }}. @endif
+            @if (!$item->tradeable) It cannot be traded. @endif
+        </p>
+        @include('wiki.blocks.stats')
+        @include('wiki.blocks.dropped-by')
     </div>
 </div>

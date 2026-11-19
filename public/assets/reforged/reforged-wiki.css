@@ -1,5 +1,5 @@
 /*
- * Aragon wiki, Reforged design. Loaded after public/assets/wiki/wiki.css on the reforged/wiki/* pages and
+ * Aragon wiki, Reforged design. Loaded after public/assets/wiki/wiki.css by wiki/layout.blade.php when previewing, and
  * restyles the same wk-* markup with the Reforged system (riveted steel panels, Cinzel headings, inventory slots,
  * pixel tags). Keep the markup shared; only style here.
  */
@@ -17,10 +17,6 @@
 .wk-reforged a { color: var(--rf-silver); text-decoration: none; }
 .wk-reforged a:hover { color: var(--rf-crimson-bright); text-decoration: none; }
 
-/* Breadcrumb lives in the rf-pagehead hero */
-.rf-pagehead .wk-crumbs { margin-bottom: 0.6rem; font-size: 0.8rem; color: var(--rf-text-faint); }
-.rf-pagehead .wk-crumbs a { color: var(--rf-text-dim); text-decoration: none; }
-.rf-pagehead .wk-crumbs a:hover { color: var(--rf-white); }
 
 .wk-reforged .wk-note { border-radius: 2px; color: #f7e2b3; background: rgba(226, 182, 92, 0.07); border-color: rgba(226, 182, 92, 0.3); }
 
@@ -135,3 +131,56 @@
 .wk-reforged .wk-quicklinks a { font-family: var(--rf-font-display); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.72rem; border-radius: 2px; border-color: var(--rf-steel-dark); }
 .wk-reforged .wk-quicklinks a:hover { border-color: var(--rf-gold); }
 .wk-reforged .wk-flash-info { border-radius: 2px; border-color: var(--rf-steel-dark); }
+
+/* ==== Wiki shell, Reforged (see the shell section of wiki.css) ======================================== */
+.wk-reforged.wk-wiki { --wk-sheet: #111117; --wk-head-bg: #17171f; --wk-serif: var(--rf-font-display); padding-top: 0; }
+
+.wk-reforged .wk-brand { border-bottom-color: var(--rf-steel-dark); font-family: var(--rf-font-display); letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.8rem; }
+.wk-reforged .wk-brand b { font-size: 1.3rem; color: var(--rf-white); letter-spacing: 0.08em; }
+.wk-reforged .wk-portlet h3 { font-family: var(--rf-font-pixel); font-weight: 400; font-size: 0.6rem; color: var(--rf-gold); border-bottom-color: var(--rf-steel-dark); }
+.wk-reforged .wk-portlet a { color: var(--rf-silver); border-radius: 2px; }
+.wk-reforged .wk-portlet a:hover { color: var(--rf-white); }
+.wk-reforged .wk-portlet a.is-active { color: var(--rf-white); background: rgba(192, 20, 47, 0.18); box-shadow: inset 2px 0 0 var(--rf-crimson-bright); }
+
+.wk-reforged .wk-ptab { font-family: var(--rf-font-display); font-weight: 700; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--rf-silver); background: linear-gradient(180deg, #1b1b23, #0e0e13); border-color: var(--rf-steel-dark); border-radius: 2px 2px 0 0; }
+.wk-reforged a.wk-ptab:hover { color: var(--rf-white); background: #1d1d26; }
+.wk-reforged .wk-ptab.is-active { color: var(--rf-white); background: var(--wk-sheet); box-shadow: inset 0 2px 0 var(--rf-crimson-bright); }
+.wk-reforged .wk-navtoggle { background: #15151c; border-color: var(--rf-steel-dark); border-radius: 2px; color: var(--rf-silver); }
+.wk-reforged .wk-topsearch input { background: #07070a; border-color: var(--rf-steel-dark); border-radius: 2px 0 0 2px; color: var(--rf-white); }
+.wk-reforged .wk-topsearch input:focus { border-color: var(--rf-crimson-bright); }
+.wk-reforged .wk-topsearch button { background: var(--rf-crimson-fill); border-radius: 0 2px 2px 0; }
+
+.wk-reforged .wk-sheet { background: linear-gradient(180deg, #121219 0%, #0d0d12 100%); border-color: var(--rf-steel-dark); border-radius: 0 0 2px 2px;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.8), 0 14px 34px rgba(0, 0, 0, 0.5); }
+.wk-reforged .wk-firsthead { font-weight: 700; letter-spacing: 0.04em; border-bottom-color: var(--rf-steel-dark); color: var(--rf-white); }
+.wk-reforged .wk-sheet .wk-block-head { border-bottom-color: var(--rf-steel-dark); }
+.wk-reforged .wk-catlinks, .wk-reforged .wk-notice, .wk-reforged .wk-toc { border-radius: 2px; border-color: var(--rf-steel-dark); }
+.wk-reforged .wk-catlinks { background: #15151c; }
+.wk-reforged .wk-catlinks a { color: var(--rf-gold); }
+
+/* Infobox: steel panel with a crimson title bar */
+.wk-reforged.wk-wiki .wk-sheet .wk-infobox, .wk-reforged.wk-wiki .wk-embed-infobox .wk-infobox {
+    position: relative; background: var(--rf-panel-fill); border-color: var(--rf-steel-dark); border-radius: 2px; }
+.wk-reforged.wk-wiki .wk-infobox-title { color: var(--rf-white); -webkit-text-fill-color: currentColor; background: var(--rf-crimson-fill);
+    font-size: 1rem; border-bottom-color: #000; }
+.wk-reforged.wk-wiki .wk-infobox::before, .wk-reforged.wk-wiki .wk-infobox::after { z-index: 1; }
+.wk-reforged.wk-wiki .wk-infobox dt, .wk-reforged.wk-wiki .wk-infobox dd, .wk-reforged.wk-wiki .wk-infobox-examine,
+.wk-reforged.wk-wiki .wk-infobox-icon { border-bottom-color: var(--rf-steel-dark); }
+.wk-reforged.wk-wiki .wk-infobox dt { color: var(--rf-text-dim); background: rgba(0, 0, 0, 0.3); }
+
+/* Tables */
+.wk-reforged.wk-wiki .wk-table { border-color: var(--rf-steel-dark); }
+.wk-reforged.wk-wiki .wk-table th { background: #17171f; border-color: var(--rf-steel-dark); color: var(--rf-text-dim); }
+.wk-reforged.wk-wiki .wk-table td { border-color: rgba(43, 45, 54, 0.9); }
+
+/* Main page */
+.wk-reforged .wk-welcome { border-color: var(--rf-steel-dark); border-radius: 2px; background: linear-gradient(135deg, rgba(192, 20, 47, 0.16), rgba(226, 182, 92, 0.05)); }
+.wk-reforged.wk-wiki .wk-sheet .wk-home-pages .wk-block, .wk-reforged.wk-wiki .wk-sheet .wk-index .wk-block { border-color: var(--rf-steel-dark); border-radius: 2px; }
+.wk-reforged.wk-wiki .wk-sheet .wk-home-pages .wk-block-head, .wk-reforged.wk-wiki .wk-sheet .wk-index .wk-block-head { background: #17171f; }
+.wk-reforged.wk-wiki .wk-home-pages .wk-block-head h2, .wk-reforged.wk-wiki .wk-index .wk-block-head h2 { font-size: 0.95rem; }
+
+@media (max-width: 1000px) {
+    .wk-reforged .wk-sidebar { background: #111117; border-color: var(--rf-steel-dark); border-radius: 2px; }
+}
+@media (max-width: 1000px) { .wk-reforged .wk-sidebar { background: #111117; border-right-color: var(--rf-steel-dark); } }

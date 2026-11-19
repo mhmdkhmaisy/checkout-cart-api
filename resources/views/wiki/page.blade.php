@@ -1,23 +1,34 @@
-@extends('layouts.public')
+@extends('wiki.layout')
 
-{{-- A written wiki page, current design. The Reforged version is reforged/wiki/page.blade.php; same body. --}}
+{{-- A written wiki page (both designs). --}}
 
-@section('title', $title . ' - Aragon Wiki')
+@section('wiki-title', $title)
 @if ($page->summary) @section('description', $page->summary) @endif
+@section('wiki-ns', ['article' => 'Page', 'npc' => 'Monster', 'item' => 'Item'][$page->type] ?? 'Page')
 
-@push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/wiki/wiki.css') }}?v={{ @filemtime(public_path('assets/wiki/wiki.css')) }}">
-@endpush
+@section('wiki-views')
+    @include('wiki.partials.tabs', ['tabs' => [
+        ['label' => 'Read', 'active' => true],
+        $canEdit ? ['label' => 'Edit', 'icon' => 'pen', 'url' => route('wiki.manage.pages.edit', $page)] : null,
+        $canEdit ? ['label' => 'History', 'icon' => 'clock-rotate-left', 'url' => route('wiki.manage.pages.history', $page)] : null,
+    ]])
+@endsection
 
-@section('content')
-<div class="wk-page">
-    @include('wiki.partials.head', [
-        'heading' => $title,
-        'sub' => $page->summary,
-        'crumbs' => array_merge($page->category ? [$page->category->name => route('wiki.category', $page->category->slug)] : [], [$title => null]),
-    ])
+@section('wiki-body')
     @include('wiki.partials.page-body')
-</div>
+@endsection
+
+@section('wiki-cats')
+    @if ($page->category)
+        <span class="wk-catlinks-label">Category:</span> <a href="{{ route('wiki.category', $page->category->slug) }}">{{ $page->category->name }}</a>
+    @endif
+    @if ($subject)
+        @include('wiki.partials.data-cats', [$page->type => $subject, 'inline' => (bool) $page->category])
+    @endif
+@endsection
+
+@section('wiki-foot')
+    This page was last edited {{ $page->updated_at->diffForHumans() }}@if ($page->editor) by {{ $page->editor->username }}@endif.
 @endsection
 
 @push('scripts')

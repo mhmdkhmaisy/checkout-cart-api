@@ -1,16 +1,11 @@
-@extends('layouts.public')
+@extends('wiki.layout')
 
-{{-- Wiki category, current design. The Reforged version is reforged/wiki/category.blade.php; same body. --}}
+{{-- A page category (both designs). --}}
 
-@section('title', $category->name . ' - Aragon Wiki')
+@section('wiki-title', 'Category: ' . $category->name)
+@section('wiki-ns', 'Category')
+@if ($category->description) @section('wiki-lead', $category->description) @endif
 
-@push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/wiki/wiki.css') }}?v={{ @filemtime(public_path('assets/wiki/wiki.css')) }}">
-@endpush
-
-@section('content')
-<div class="wk-page">
-    @include('wiki.partials.head', ['heading' => $category->name, 'sub' => $category->description, 'crumbs' => [$category->name => null]])
+@section('wiki-body')
     @include('wiki.partials.category-body')
-</div>
 @endsection

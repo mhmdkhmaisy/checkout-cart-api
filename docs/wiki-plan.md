@@ -42,12 +42,12 @@ Decided 2026-11-19: trusted staff or players can edit before launch, without adm
 
 ## 2. Both layouts
 
-Reforged view resolution already does this. `ReforgedPreview` prepends `resources/views/reforged/`, so:
+**Changed 2026-11-20:** the wiki now has a classic wiki layout (like the big game wikis, in our colours): a navigation sidebar (main page, lists, random page, monster and item lists, categories, editing tools), "Page/Monster/Item" and "Read/Edit/History" tabs on top of one article sheet, search in the top bar, a serif title with "From the Aragon Wiki", the infobox floated right with the text wrapping around it, bordered tables, drop odds coloured by rarity band, and a categories bar at the bottom. NPC and item data pages get a generated first sentence. Under 1000px the sidebar becomes a drawer.
 
-- `resources/views/wiki/*.blade.php` extend `layouts.public` (current design).
-- `resources/views/reforged/wiki/*.blade.php` extend the Reforged layout and use `rf-*` components, with an `rf-pagehead` hero.
-- The blocks (infobox, drops table, stats, dropped-by) and page bodies are partials in `wiki/blocks/` and `wiki/partials/`, **shared by both designs** (built 2026-11-19; this replaced the idea of a Reforged copy of each block). They use `wk-*` classes: `public/assets/wiki/wiki.css` styles them for the current design, and `public/assets/reforged/reforged-wiki.css` (loaded after it on `reforged/wiki/*` pages) restyles them as Reforged panels, slots and tags. So a block change shows in both designs at once; only the page chrome (hero, heading) differs per design.
-- Don't create `reforged/wiki/partials/*` or `reforged/wiki/blocks/*` unless a design really needs different markup: the preview's view lookup would pick them for owners only.
+- Every wiki page, including `/wiki/manage/*`, extends **one** layout, `resources/views/wiki/layout.blade.php`, which extends `layouts.public`. For owners previewing Reforged that is the Reforged layout, and the wiki layout adds `wk-reforged` and `reforged-wiki.css` when `$reforged` is set. So there are **no** `reforged/wiki/*` views any more (the earlier copies with an `rf-pagehead` hero were removed).
+- (Before 2026-11-20: `wiki/*` extended the current layout and `reforged/wiki/*` copies extended the Reforged one, each with its own heading.)
+- The blocks (infobox, drops table, stats, dropped-by) and page bodies are partials in `wiki/blocks/` and `wiki/partials/`, **shared by both designs** (built 2026-11-19; this replaced the idea of a Reforged copy of each block). They use `wk-*` classes: `public/assets/wiki/wiki.css` styles them for the current design, and `public/assets/reforged/reforged-wiki.css` (loaded after it when previewing Reforged) restyles them as Reforged panels, slots and tags. So a change shows in both designs at once; only the CSS differs per design.
+- Don't create `reforged/wiki/*` views unless a design really needs different markup: the preview's view lookup would pick them for owners only.
 - Controllers stay design-agnostic and pass the same variables to both. `?classic=1` works as everywhere else.
 - `/wiki` is **not** inside the `reforged` route group: it must work in the current design too.
 

@@ -1,16 +1,11 @@
-@extends('layouts.public')
+@extends('wiki.layout')
 
-{{-- Derived lists index, current design. The Reforged version is reforged/wiki/lists.blade.php; same body. --}}
+{{-- Derived lists index (both designs). --}}
 
-@section('title', 'Lists - Aragon Wiki')
+@section('wiki-title', 'Lists')
+@section('wiki-ns', 'Special')
+@section('wiki-lead', 'Monsters, items and drops, built straight from the game data.')
 
-@push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/wiki/wiki.css') }}?v={{ @filemtime(public_path('assets/wiki/wiki.css')) }}">
-@endpush
-
-@section('content')
-<div class="wk-page">
-    @include('wiki.partials.head', ['heading' => 'Lists', 'sub' => 'Monsters, items and drops, straight from the game data.', 'crumbs' => ['Lists' => null]])
+@section('wiki-body')
     @include('wiki.partials.lists-body')
-</div>
 @endsection

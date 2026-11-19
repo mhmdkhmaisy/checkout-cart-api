@@ -33,4 +33,16 @@ class DropOddsTest extends TestCase
         $this->assertSame('Always', DropOdds::format(null));
         $this->assertSame('1/2,501', DropOdds::format(2501));
     }
+
+    /** Colour bands of the odds cell; drop-odds.js uses the same limits. */
+    public function test_rarity_bands(): void
+    {
+        $this->assertSame('always', DropOdds::rarity(null));
+        $this->assertSame('common', DropOdds::rarity(25));
+        $this->assertSame('uncommon', DropOdds::rarity(26));
+        $this->assertSame('uncommon', DropOdds::rarity(99));
+        $this->assertSame('rare', DropOdds::rarity(100));
+        $this->assertSame('rare', DropOdds::rarity(999));
+        $this->assertSame('very-rare', DropOdds::rarity(1000));
+    }
 }

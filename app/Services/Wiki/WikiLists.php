@@ -30,11 +30,17 @@ class WikiLists
         'elite-drops' => ['Elite zone drops', 'drops', ['category' => 'ELITE'], 'Everything the Elite zone monsters drop.'],
     ];
 
+    /** NPC teleport category => the list that shows that group */
+    public const CATEGORY_LISTS = [
+        'BOSSES' => 'bosses', 'GROUP_BOSSES' => 'group-bosses', 'GLOBAL' => 'global-bosses',
+        'ELITE' => 'elite', 'ZONES' => 'zones', 'MONSTERS' => 'monsters',
+    ];
+
     /** kind => [column key => [label, sortable]] */
     public const COLUMNS = [
         'npcs' => ['name' => 'Monster', 'combat' => 'Combat', 'hitpoints' => 'Hitpoints', 'max_hit' => 'Max hit', 'slayer_level' => 'Slayer'],
         'items' => ['name' => 'Item', 'slot' => 'Slot', 'strength' => 'Str', 'ranged_strength' => 'Rng str', 'magic_damage' => 'Mag dmg', 'prayer' => 'Prayer', 'droppers' => 'Dropped by'],
-        'drops' => ['item' => 'Item', 'npc' => 'Monster', 'quantity' => 'Quantity', 'odds' => 'Odds'],
+        'drops' => ['item' => 'Item', 'npc' => 'Monster', 'quantity' => 'Quantity', 'odds' => 'Rarity'],
     ];
 
     private const SORTABLE = [

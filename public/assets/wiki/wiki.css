@@ -1,6 +1,7 @@
 /*
- * Aragon wiki, current design (layouts.public). The Reforged design restyles the same wk-* markup in
- * public/assets/reforged/reforged-wiki.css. Palette taken from the current site (vote stats cards).
+ * Aragon wiki, current design. The pages use wiki/layout.blade.php (wiki shell: see the "Wiki shell" section at
+ * the end, which overrides the earlier card styles inside the shell). The Reforged design restyles the same wk-*
+ * markup in public/assets/reforged/reforged-wiki.css. Palette taken from the current site (vote stats cards).
  */
 .wk-page {
     --wk-bg: rgba(20, 16, 16, 0.92);
@@ -306,3 +307,168 @@
 .wk-quicklinks { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: -0.4rem 0 1.2rem; }
 .wk-quicklinks a { padding: 0.3rem 0.8rem; font-size: 0.85rem; background: var(--wk-bg); border: 1px solid var(--wk-border); border-radius: 999px; }
 .wk-quicklinks a:hover { border-color: var(--wk-gold); }
+
+/* ==== Wiki shell (wiki/layout.blade.php): a classic wiki layout in the site's colours =====================
+ * Sidebar navigation, page tabs on top of one article sheet, flat sections with serif headings, an infobox that
+ * floats right with the text wrapping around it, bordered tables. Overrides the card look above for every page
+ * inside the shell (.wk-wiki). The Reforged design restyles the same classes in reforged-wiki.css. */
+.wk-wiki { --wk-sheet: #161010; --wk-head-bg: #241a1a; --wk-serif: Georgia, 'Times New Roman', serif; }
+
+.wk-shell { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+.wk-col { min-width: 0; }
+
+/* Sidebar */
+.wk-sidebar { font-size: 0.88rem; }
+.wk-brand { display: flex; align-items: center; gap: 0.65rem; margin-bottom: 1.1rem; padding: 0.2rem 0.2rem 0.9rem;
+    border-bottom: 1px solid var(--wk-border); color: var(--wk-text) !important; text-decoration: none !important;
+    font-family: var(--wk-serif); font-size: 1rem; line-height: 1.05; }
+.wk-brand img { width: 52px; height: 52px; object-fit: contain; }
+.wk-brand b { font-size: 1.45rem; color: var(--wk-gold); }
+.wk-portlet { margin-bottom: 1.1rem; }
+.wk-portlet h3 { margin: 0 0 0.3rem; padding: 0 0.45rem 0.25rem; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.09em; color: var(--wk-faint); border-bottom: 1px solid var(--wk-border); }
+.wk-portlet ul { list-style: none; margin: 0; padding: 0; }
+.wk-portlet a { display: block; padding: 0.22rem 0.45rem; border-radius: 4px; }
+.wk-portlet a i { width: 1.1em; font-size: 0.85em; opacity: 0.75; }
+.wk-portlet a:hover { background: rgba(255, 255, 255, 0.04); text-decoration: none !important; }
+.wk-portlet a.is-active { color: #fff; background: rgba(196, 30, 58, 0.18); }
+.wk-owner { font-size: 0.65em; opacity: 0.55; }
+
+/* Tabs and search on top of the sheet */
+.wk-topbar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.35rem; }
+.wk-navtoggle { display: none; align-items: center; gap: 0.45rem; margin-bottom: 0.35rem; padding: 0.4rem 0.8rem; color: var(--wk-text);
+    background: var(--wk-head-bg); border: 1px solid var(--wk-border); border-radius: 4px; font: inherit; font-size: 0.85rem; cursor: pointer; }
+.wk-ptabs { display: flex; gap: 3px; }
+.wk-ptabs-views { margin-left: auto; }
+.wk-ptab { position: relative; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.45rem 0.95rem; font-size: 0.85rem; line-height: 1.2;
+    color: var(--wk-gold); background: linear-gradient(180deg, rgba(36, 26, 26, 0.65), rgba(24, 18, 18, 0.95));
+    border: 1px solid var(--wk-border); border-bottom: 0; border-radius: 6px 6px 0 0; text-decoration: none !important; }
+a.wk-ptab:hover { color: #fff; background: var(--wk-head-bg); }
+.wk-ptab i { font-size: 0.8em; opacity: 0.8; }
+.wk-ptab.is-active { z-index: 1; margin-bottom: -1px; padding-bottom: calc(0.45rem + 1px); color: #fff; background: var(--wk-sheet);
+    box-shadow: inset 0 2px 0 var(--wk-red); }
+.wk-topsearch { display: flex; margin: 0 0 0.35rem 0.6rem; }
+.wk-topsearch input { width: 230px; padding: 0.4rem 0.65rem; color: var(--wk-text); background: rgba(0, 0, 0, 0.45); border: 1px solid var(--wk-border);
+    border-right: 0; border-radius: 4px 0 0 4px; font: inherit; font-size: 0.88rem; outline: none; }
+.wk-topsearch input:focus { border-color: var(--wk-gold); }
+.wk-topsearch button { padding: 0 0.75rem; color: #fff; background: var(--wk-red); border: 0; border-radius: 0 4px 4px 0; cursor: pointer; }
+
+/* The article sheet */
+.wk-sheet { position: relative; min-height: 60vh; padding: 1.3rem 1.8rem 1.8rem; background: var(--wk-sheet);
+    border: 1px solid var(--wk-border); border-radius: 0 0 6px 6px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45); }
+.wk-firsthead { margin: 0; padding-bottom: 0.2rem; font-family: var(--wk-serif); font-weight: 400; font-size: 2.05rem; line-height: 1.25;
+    color: #fff; border-bottom: 1px solid var(--wk-border); overflow-wrap: anywhere; }
+.wk-tagline { margin: 0.35rem 0 1.1rem; font-size: 0.8rem; color: var(--wk-faint); }
+.wk-lead { margin: 0 0 1.2rem; }
+.wk-intro { margin: 0 0 1.2rem; line-height: 1.7; }
+.wk-intro b { color: #fff; }
+.wk-notice { margin: 0 0 1.1rem; padding: 0.5rem 0.85rem; font-size: 0.85rem; color: var(--wk-dim);
+    background: rgba(212, 165, 116, 0.06); border: 1px solid rgba(212, 165, 116, 0.25); border-radius: 4px; }
+.wk-notice .wk-tag { margin: 0 0.4rem 0 0; }
+.wk-subnav { margin: -0.4rem 0 1rem; font-size: 0.85rem; color: var(--wk-faint); }
+.wk-catlinks { clear: both; margin-top: 2rem; padding: 0.5rem 0.85rem; font-size: 0.85rem; background: var(--wk-head-bg);
+    border: 1px solid var(--wk-border); border-radius: 4px; }
+.wk-catlinks-label { font-weight: 700; color: var(--wk-dim); }
+.wk-catlinks-sep { margin: 0 0.35rem; color: var(--wk-faint); }
+.wk-sheetfoot { padding: 0.6rem 0.3rem; font-size: 0.78rem; color: var(--wk-faint); }
+
+/* Sections are flat inside the sheet: a serif heading with a rule, no card */
+.wk-wiki .wk-sheet .wk-block { display: flow-root; margin: 0 0 1.9rem; padding: 0; background: none; border: 0; border-radius: 0; box-shadow: none; }
+.wk-wiki .wk-sheet .wk-block::before, .wk-wiki .wk-sheet .wk-block::after { display: none; }
+.wk-wiki .wk-sheet .wk-block-head { margin-bottom: 0.75rem; padding-bottom: 0.2rem; border-bottom: 1px solid var(--wk-border); }
+.wk-wiki .wk-block-head h2, .wk-wiki .wk-prose h2, .wk-wiki .wk-section-title {
+    font-family: var(--wk-serif); font-weight: 400; font-size: 1.55rem; color: #fff; }
+.wk-wiki .wk-section-title { margin: 0.5rem 0 0.9rem; padding-bottom: 0.2rem; border-bottom: 1px solid var(--wk-border); }
+.wk-wiki .wk-prose h3, .wk-wiki .wk-subhead { font-size: 1.1rem; font-weight: 700; }
+.wk-wiki .wk-prose::after { display: none; }
+.wk-wiki .wk-article { margin-bottom: 1.5rem; padding: 0; }
+.wk-wiki .wk-empty-state { padding: 2rem 1rem; }
+
+/* Infobox floats right; text wraps, sections sit beside it */
+.wk-wiki .wk-layout { display: block; }
+.wk-wiki .wk-layout::after { content: ''; display: block; clear: both; }
+.wk-wiki .wk-side { position: static; float: right; width: 300px; margin: 0 0 1.25rem 1.6rem; }
+.wk-wiki .wk-sheet .wk-infobox, .wk-wiki .wk-embed-infobox .wk-infobox { display: flex; flex-direction: column; padding: 0; overflow: hidden;
+    font-size: 0.88rem; background: var(--wk-head-bg); border: 1px solid var(--wk-border); border-radius: 4px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35); }
+.wk-wiki .wk-infobox-title { order: -1; padding: 0.55rem 0.8rem; font-family: var(--wk-serif); font-size: 1.15rem; font-weight: 700; text-align: center;
+    color: #fff; background: linear-gradient(180deg, #7a1424, #4d0d18); border-bottom: 1px solid var(--wk-border); }
+.wk-wiki .wk-infobox-icon { margin: 0; padding: 1rem 0; background: rgba(0, 0, 0, 0.3); border-bottom: 1px solid var(--wk-border); }
+.wk-wiki .wk-infobox-examine { margin: 0; padding: 0.55rem 0.8rem; font-size: 0.85rem; border-bottom: 1px solid var(--wk-border); }
+.wk-wiki .wk-infobox dl { grid-template-columns: minmax(0, 44%) minmax(0, 56%); border-top: 0; }
+.wk-wiki .wk-infobox dt, .wk-wiki .wk-infobox dd { padding: 0.4rem 0.75rem; border-bottom: 1px solid var(--wk-border); }
+.wk-wiki .wk-infobox dt { padding-right: 0.5rem; font-weight: 700; color: var(--wk-dim); background: rgba(0, 0, 0, 0.22); }
+.wk-wiki .wk-infobox dd { text-align: left; overflow-wrap: anywhere; }
+.wk-wiki .wk-infobox dl > :nth-last-child(-n + 2) { border-bottom: 0; }
+
+/* Bordered wiki tables */
+.wk-wiki .wk-table { border: 1px solid var(--wk-border); background: rgba(0, 0, 0, 0.18); font-size: 0.9rem; }
+.wk-wiki .wk-table th { padding: 0.45rem 0.65rem; font-size: 0.8rem; font-weight: 700; text-transform: none; letter-spacing: 0; color: var(--wk-text);
+    background: var(--wk-head-bg); border: 1px solid var(--wk-border); }
+.wk-wiki .wk-table td { padding: 0.35rem 0.65rem; border: 1px solid rgba(58, 42, 42, 0.85); }
+.wk-wiki .wk-table th:not(.wk-col-item), .wk-wiki .wk-table td:not(.wk-col-item) { text-align: center; }
+.wk-wiki .wk-table-text th, .wk-wiki .wk-table-text td { text-align: left !important; }
+.wk-wiki .wk-table .wk-actions { text-align: right !important; }
+.wk-wiki .wk-slot { width: 36px; height: 36px; border-radius: 3px; }
+.wk-wiki .wk-subhead { margin: 1.2rem 0 0.45rem; }
+
+/* Drop rarity bands (DropOdds::rarity / drop-odds.js) */
+.wk-wiki .wk-odds { display: inline-block; min-width: 4.8rem; padding: 0.1rem 0.45rem; border-radius: 3px; font-weight: 700; }
+.wk-wiki .wk-odds.is-always { color: #a9cdf0; background: rgba(110, 160, 220, 0.14); }
+.wk-wiki .wk-odds.is-common { color: #8ce6b0; background: rgba(61, 220, 132, 0.12); }
+.wk-wiki .wk-odds.is-uncommon { color: #f2d77f; background: rgba(240, 210, 122, 0.13); }
+.wk-wiki .wk-odds.is-rare { color: #f5ac6a; background: rgba(240, 150, 80, 0.14); }
+.wk-wiki .wk-odds.is-very-rare { color: #ff8396; background: rgba(196, 30, 58, 0.2); }
+.wk-wiki .wk-odds.is-boosted::after { content: ' \25B2'; font-size: 0.6em; vertical-align: 0.2em; }
+.wk-wiki .wk-droprate input { border-radius: 4px; }
+
+/* Contents box: inline, before the first heading */
+.wk-wiki .wk-toc { float: none; display: inline-block; width: auto; min-width: 210px; max-width: 100%; margin: 0 0 1.2rem; padding: 0.6rem 1rem 0.7rem;
+    background: var(--wk-head-bg); border-radius: 4px; }
+.wk-wiki .wk-toc-title { text-align: center; color: var(--wk-text); }
+
+/* Main page: welcome banner and portal boxes */
+.wk-welcome { margin: 0 0 1.6rem; padding: 1rem 1.2rem; border: 1px solid var(--wk-border); border-radius: 4px;
+    background: linear-gradient(135deg, rgba(196, 30, 58, 0.14), rgba(212, 165, 116, 0.05)); }
+.wk-welcome p { margin: 0 0 0.8rem; }
+.wk-welcome b { color: #fff; }
+.wk-welcome .wk-search { margin-bottom: 0.7rem; border-radius: 4px; }
+.wk-welcome .wk-search button { border-radius: 3px; }
+.wk-welcome .wk-quicklinks { margin: 0; }
+.wk-wiki .wk-sheet .wk-home-pages .wk-block, .wk-wiki .wk-sheet .wk-index .wk-block {
+    display: inline-block; width: 100%; margin-bottom: 1.2rem; padding: 0.7rem 1rem 0.85rem; background: rgba(0, 0, 0, 0.18);
+    border: 1px solid var(--wk-border); border-radius: 4px; }
+.wk-wiki .wk-sheet .wk-home-pages .wk-block-head, .wk-wiki .wk-sheet .wk-index .wk-block-head {
+    margin: -0.7rem -1rem 0.6rem; padding: 0.4rem 1rem; background: var(--wk-head-bg); }
+.wk-wiki .wk-home-pages .wk-block-head h2, .wk-wiki .wk-index .wk-block-head h2 { font-size: 1.15rem; }
+.wk-wiki .wk-home-pages, .wk-wiki .wk-index { column-gap: 1.2rem; }
+
+/* Editing area inside the shell */
+.wk-wiki.wk-manage .wk-sheet { min-height: 0; }
+.wk-wiki .wk-help, .wk-wiki .wk-preview-pane { background: rgba(0, 0, 0, 0.2); }
+
+@media (max-width: 1000px) {
+    .wk-shell { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .wk-sidebar { position: fixed; z-index: 2000; top: 0; bottom: 0; left: 0; width: min(290px, 86vw); overflow-y: auto;
+        padding: 1rem 1rem 2rem; background: var(--wk-sheet); border-right: 1px solid var(--wk-border);
+        box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0); transform: translateX(-105%); transition: transform 0.2s ease, box-shadow 0.2s ease; visibility: hidden; }
+    .wk-sidebar.is-open { transform: none; visibility: visible; box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.6); }
+    .wk-sidebar .wk-navclose { display: block; float: right; padding: 0.3rem 0.55rem; color: var(--wk-dim); background: none; border: 1px solid var(--wk-border);
+        border-radius: 4px; font-size: 1rem; cursor: pointer; }
+    html.wk-drawer-open { overflow: hidden; }
+    .wk-navtoggle { display: inline-flex; }
+    .wk-topsearch { order: 5; flex-basis: 100%; margin: 0 0 0.5rem; }
+    .wk-topsearch input { flex: 1; width: auto; }
+}
+@media (max-width: 720px) {
+    .wk-wiki .wk-side { float: none; width: auto; margin: 0 0 1.2rem; }
+    .wk-sheet { padding: 1rem 0.9rem 1.2rem; }
+    .wk-firsthead { font-size: 1.6rem; }
+    .wk-ptab { padding: 0.4rem 0.6rem; font-size: 0.8rem; }
+    .wk-ptabs-ns { display: none; }
+    .wk-ptabs-views { margin-left: 0; flex-wrap: wrap; }
+}
+.wk-wiki .wk-sheet .wk-home-pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; align-items: start; columns: auto; margin-bottom: 1.6rem; }
+.wk-wiki .wk-sheet .wk-home-pages .wk-block { margin-bottom: 0; }
+.wk-wiki .wk-infobox-icon .wk-slot { width: 76px; height: 76px; }
+.wk-wiki .wk-infobox-icon .wk-slot img { width: 64px; height: 64px; }
+.wk-navclose { display: none; }

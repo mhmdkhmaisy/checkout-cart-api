@@ -1,24 +1,24 @@
-{{-- Wiki home body (both designs). $import, $groups (category => NPCs), $categoryLabels, $categories (with listed,
+{{-- Wiki main page body (both designs). $import, $groups (category => NPCs), $categoryLabels, $categories (with listed,
      total), $recent, $pageCount --}}
-@if (auth()->user()?->canEditWiki())
-    <div class="wk-pagebar">
-        <span class="wk-pagebar-note"><i class="fas fa-pen-nib" aria-hidden="true"></i> You can edit the wiki.</span>
-        <span class="wk-pagebar-actions">
-            <a href="{{ route('wiki.manage.pages.create') }}" class="wk-btn wk-btn-sm"><i class="fas fa-plus" aria-hidden="true"></i> New page</a>
-            <a href="{{ route('wiki.manage.index') }}" class="wk-btn wk-btn-sm wk-btn-ghost"><i class="fas fa-list" aria-hidden="true"></i> Manage</a>
-        </span>
-    </div>
-@endif
-
-@include('wiki.partials.search-form')
-
-<nav class="wk-quicklinks" aria-label="Lists">
-    <a href="{{ route('wiki.lists') }}"><i class="fas fa-list" aria-hidden="true"></i> All lists</a>
-    <a href="{{ route('wiki.list', 'bosses') }}">Bosses</a>
-    <a href="{{ route('wiki.list', 'slayer') }}">Slayer</a>
-    <a href="{{ route('wiki.list', 'pets') }}">Pets</a>
-    <a href="{{ route('wiki.list', 'rare-drops') }}">Rare drops</a>
-</nav>
+<section class="wk-welcome" aria-label="Welcome">
+    <p>
+        The official wiki for <b>Aragon</b>, written by the team and built on the game's own data:
+        @if ($import)
+            <b>{{ number_format($pageCount) }}</b> written {{ $pageCount === 1 ? 'page' : 'pages' }},
+            <b>{{ number_format($import->counts['npcs'] ?? 0) }}</b> monsters and <b>{{ number_format($import->counts['items'] ?? 0) }}</b> items.
+        @else
+            <b>{{ number_format($pageCount) }}</b> written {{ $pageCount === 1 ? 'page' : 'pages' }}.
+        @endif
+    </p>
+    @include('wiki.partials.search-form')
+    <nav class="wk-quicklinks" aria-label="Popular lists">
+        <a href="{{ route('wiki.list', 'bosses') }}">Bosses</a>
+        <a href="{{ route('wiki.list', 'slayer') }}">Slayer</a>
+        <a href="{{ route('wiki.list', 'pets') }}">Pets</a>
+        <a href="{{ route('wiki.list', 'rare-drops') }}">Rare drops</a>
+        <a href="{{ route('wiki.lists') }}">All lists &rsaquo;</a>
+    </nav>
+</section>
 
 @if ($categories->isNotEmpty() || $recent->isNotEmpty())
     <div class="wk-home-pages">
@@ -76,9 +76,4 @@
             </section>
         @endforeach
     </div>
-    <p class="wk-footnote">
-        {{ number_format($pageCount) }} written {{ $pageCount === 1 ? 'page' : 'pages' }},
-        {{ number_format($import->counts['npcs'] ?? 0) }} monsters and {{ number_format($import->counts['items'] ?? 0) }} items from the game data.
-        Items are reached through the monsters that drop them, or through search.
-    </p>
 @endif

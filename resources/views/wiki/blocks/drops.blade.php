@@ -25,7 +25,7 @@
             @continue(!$byKind->has($kind))
             <h3 class="wk-subhead">{{ $title }} <small>{{ $hint }}</small></h3>
             <table class="wk-table">
-                <thead><tr><th class="wk-col-item">Item</th><th>Quantity</th><th>Odds</th></tr></thead>
+                <thead><tr><th class="wk-col-item">Item</th><th>Quantity</th><th>Rarity</th></tr></thead>
                 <tbody>
                     @foreach ($byKind[$kind] as $drop)
                         @php $item = $items[$drop->item_id] ?? null; @endphp
