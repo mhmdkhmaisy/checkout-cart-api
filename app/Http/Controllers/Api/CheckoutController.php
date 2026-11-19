@@ -26,15 +26,29 @@ class CheckoutController extends Controller
                 'payment_method' => 'required|in:paypal,coinbase',
                 'items' => 'required|array|min:1',
                 'items.*.product_id' => 'required|integer',
-                'items.*.name' => 'required|string',
-                'items.*.price' => 'required|numeric|min:0',
+                // name and price are still accepted for compatibility with the store pages, but ignored:
+                // the name and unit price always come from the products table.
+                'items.*.name' => 'nullable|string',
+                'items.*.price' => 'nullable|numeric',
                 'items.*.quantity' => 'required|integer|min:1',
                 'currency' => 'nullable|string|in:USD,EUR,GBP'
             ]);
 
             $currency = $validated['currency'] ?? 'USD';
-            $items = $validated['items'];
-            $totalAmount = collect($items)->sum(fn($item) => $item['price'] * $item['quantity']);
+
+            $items = $this->priceItemsFromDatabase($validated['items']);
+            if ($items instanceof JsonResponse) {
+                return $items;
+            }
+
+            $totalAmount = round(collect($items)->sum(fn($item) => $item['price'] * $item['quantity']), 2);
+
+            if ($totalAmount <= 0) {
+                return response()->json([
+                    'success' => false,
+                    'error' => 'Order total must be greater than zero'
+                ], 422);
+            }
 
             // Create order and order items in a transaction
             $order = DB::transaction(function () use ($validated, $items, $totalAmount, $currency) {
@@ -56,21 +70,12 @@ class CheckoutController extends Controller
 
                 // Create order items using the relationship
                 foreach ($items as $item) {
-                    $product = Product::find($item['product_id']);
-                    
-                    if (!$product) {
-                        Log::warning("Product not found during checkout", [
-                            'product_id' => $item['product_id'],
-                            'item_name' => $item['name']
-                        ]);
-                    }
-
                     $order->items()->create([
-                        'product_id' => $product ? $product->id : null,
-                        'product_name' => $product ? $product->product_name : $item['name'],
+                        'product_id' => $item['product_id'],
+                        'product_name' => $item['name'],
                         'price' => $item['price'],
                         'qty_units' => $item['quantity'],
-                        'total_qty' => $item['quantity'] * ($product ? $product->qty_unit : 1),
+                        'total_qty' => $item['quantity'] * $item['qty_unit'],
                         'claimed' => false
                     ]);
                 }
@@ -161,6 +166,48 @@ class CheckoutController extends Controller
                 'error' => 'Checkout processing failed'
             ], 500);
         }
+    }
+
+    /**
+     * Replace the name and price sent by the browser with the product's own, so a buyer cannot
+     * change what they pay. Returns the priced items, or a 422 response when a product does not
+     * exist or is not for sale.
+     */
+    private function priceItemsFromDatabase(array $requestItems): array|JsonResponse
+    {
+        $ids = collect($requestItems)->pluck('product_id')->unique()->all();
+        $products = Product::active()->whereIn('id', $ids)->get()->keyBy('id');
+
+        $missing = array_values(array_diff($ids, $products->keys()->all()));
+        if ($missing) {
+            Log::warning('Checkout rejected: unknown or inactive products', ['product_ids' => $missing]);
+            return response()->json([
+                'success' => false,
+                'error' => 'One or more items in your basket are no longer available. Please refresh the store.',
+                'details' => ['unavailable_product_ids' => $missing]
+            ], 422);
+        }
+
+        return collect($requestItems)->map(function ($item) use ($products) {
+            $product = $products[$item['product_id']];
+            $price = (float) $product->price;
+
+            if (isset($item['price']) && abs((float) $item['price'] - $price) >= 0.005) {
+                Log::warning('Checkout price mismatch: using the database price', [
+                    'product_id' => $product->id,
+                    'sent_price' => $item['price'],
+                    'db_price' => $price
+                ]);
+            }
+
+            return [
+                'product_id' => $product->id,
+                'name' => $product->product_name,
+                'price' => $price,
+                'quantity' => (int) $item['quantity'],
+                'qty_unit' => (int) ($product->qty_unit ?: 1),
+            ];
+        })->values()->all();
     }
 
     private function createPayPalOrder($order, $items, $amount, $currency): array
