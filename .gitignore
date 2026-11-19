@@ -17,3 +17,6 @@ database/database.sqlite
 public/manifest.json
 /tests/performance/results
 /storage/app/cache
+
+# Local-only test login (never commit)
+/.claude/local-test-owner.txt

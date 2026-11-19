@@ -165,7 +165,6 @@
         <!-- Main Content -->
         <div class="terms-content">
             <h1>Terms & Conditions</h1>
-            <p class="subtitle">Last Updated: {{ date('F d, Y') }}</p>
 
             <section id="introduction">
                 <h2>1. Introduction</h2>

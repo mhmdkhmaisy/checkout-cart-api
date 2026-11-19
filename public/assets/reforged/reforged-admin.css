@@ -1,0 +1,160 @@
+/* Aragon Reforged admin panel (resources/views/reforged/admin/layout.blade.php).
+   Pages are Tailwind; the dragon-* colour names are remapped in the layout's tailwind.config.
+   This file styles the layout chrome and the shared helper classes the pages use
+   (glass-effect, gradient-red, dragon-text-glow, dragon-logo, nav-link, sortable-ghost). */
+
+:root {
+    --rfa-bg: #0b0b0f;
+    --rfa-ink: #07070a;
+    --rfa-surface: #15151b;
+    --rfa-surface-2: #1e1f27;
+    --rfa-border: #2b2d36;
+    --rfa-steel: #4a4e5a;
+    --rfa-text: #e6e8ee;
+    --rfa-dim: #a3a7b3;
+    --rfa-faint: #6f7380;
+    --rfa-crimson: #c0142f;
+    --rfa-crimson-bright: #ff3d57;
+    --rfa-gold: #e2b65c;
+    --rfa-sidebar: 248px;
+    --rfa-fill: linear-gradient(180deg, rgba(28, 28, 36, 0.96) 0%, rgba(16, 16, 21, 0.97) 100%);
+    --rfa-crimson-fill: linear-gradient(180deg, #e3243f 0%, #b0122b 55%, #7d0b1d 100%);
+}
+
+body.rfa {
+    font-family: 'Inter', system-ui, sans-serif;
+    background:
+        radial-gradient(ellipse 60% 40% at 100% 0%, rgba(192, 20, 47, 0.07), transparent 70%),
+        var(--rfa-bg);
+    scrollbar-color: var(--rfa-steel) var(--rfa-ink);
+}
+
+/* ---------- Shell ---------- */
+.rfa-shell { display: flex; min-height: 100vh; }
+.rfa-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.rfa-content { flex: 1; padding: 1.75rem; }
+
+/* ---------- Sidebar ---------- */
+.rfa-sidebar {
+    position: sticky; top: 0;
+    flex-shrink: 0;
+    width: var(--rfa-sidebar); height: 100vh;
+    display: flex; flex-direction: column;
+    background: linear-gradient(180deg, #121217 0%, #0d0d12 100%);
+    border-right: 1px solid var(--rfa-border);
+    box-shadow: inset -1px 0 0 rgba(255, 255, 255, 0.02);
+}
+.rfa-brand { display: flex; align-items: center; gap: 0.7rem; padding: 1.25rem 1.25rem 1.1rem; text-decoration: none; border-bottom: 1px solid var(--rfa-border); }
+.rfa-brand img { filter: drop-shadow(0 0 10px rgba(192, 20, 47, 0.45)); }
+.rfa-brand > span { display: flex; flex-direction: column; line-height: 1.05; }
+.rfa-brand-word { font-family: 'Cinzel', serif; font-weight: 900; font-size: 1.2rem; letter-spacing: 0.08em; background: linear-gradient(180deg, #fff 0%, #d4d8e0 45%, #8a8f9b 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rfa-brand-sub { margin-top: 0.15rem; font-family: 'Cinzel', serif; font-weight: 800; font-size: 0.68rem; letter-spacing: 0.32em; text-transform: uppercase; color: var(--rfa-crimson-bright); }
+
+.rfa-nav { flex: 1; overflow-y: auto; padding: 0.9rem 0.75rem 1rem; scrollbar-width: thin; }
+.rfa-group { margin-top: 1rem; }
+.rfa-group-head {
+    width: 100%; display: flex; align-items: center; justify-content: space-between;
+    padding: 0.2rem 0.65rem 0.4rem; background: none; border: 0; cursor: pointer;
+    font-family: 'Cinzel', serif; font-weight: 800; font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--rfa-faint);
+}
+.rfa-group-head:hover { color: var(--rfa-text); }
+.rfa-group-head i { font-size: 0.6rem; }
+.sidebar-section { overflow: hidden; transition: max-height 0.3s ease; }
+.sidebar-section.collapsed { max-height: 0; }
+.sidebar-section-arrow { transition: transform 0.3s ease; }
+.sidebar-section-arrow.rotated { transform: rotate(-90deg); }
+
+.rfa-link {
+    position: relative;
+    display: flex; align-items: center; gap: 0.7rem;
+    margin: 1px 0; padding: 0.5rem 0.65rem;
+    font-size: 0.87rem; font-weight: 500; color: var(--rfa-dim); text-decoration: none;
+    border-radius: 3px;
+    transition: background 0.15s, color 0.15s;
+}
+.rfa-link i { width: 18px; text-align: center; font-size: 0.85rem; color: var(--rfa-faint); transition: color 0.15s; }
+.rfa-link:hover { color: var(--rfa-text); background: rgba(255, 255, 255, 0.04); }
+.rfa-link:hover i { color: var(--rfa-text); }
+.rfa-link.active { color: #fff; background: linear-gradient(90deg, rgba(192, 20, 47, 0.28), rgba(192, 20, 47, 0.06)); }
+.rfa-link.active::before { content: ''; position: absolute; left: -0.75rem; top: 6px; bottom: 6px; width: 3px; background: var(--rfa-crimson-bright); border-radius: 0 2px 2px 0; box-shadow: 0 0 10px rgba(255, 61, 87, 0.6); }
+.rfa-link.active i { color: var(--rfa-crimson-bright); }
+
+.rfa-user { display: flex; align-items: center; gap: 0.65rem; padding: 0.9rem 1rem; border-top: 1px solid var(--rfa-border); background: rgba(0, 0, 0, 0.25); }
+.rfa-avatar { display: grid; place-items: center; flex-shrink: 0; width: 34px; height: 34px; font-size: 0.8rem; color: #fff; background: var(--rfa-crimson-fill); clip-path: polygon(7px 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%, 0 7px); }
+.rfa-user-main { flex: 1; min-width: 0; line-height: 1.2; }
+.rfa-user-main b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.86rem; color: var(--rfa-text); }
+.rfa-user-main small { font-size: 0.72rem; color: var(--rfa-gold); }
+
+.rfa-icon-btn { display: grid; place-items: center; width: 34px; height: 34px; color: var(--rfa-dim); background: var(--rfa-surface-2); border: 1px solid var(--rfa-border); border-radius: 3px; cursor: pointer; transition: color 0.15s, border-color 0.15s, background 0.15s; }
+.rfa-icon-btn:hover { color: #fff; border-color: var(--rfa-crimson); background: rgba(192, 20, 47, 0.2); }
+
+/* ---------- Header ---------- */
+.rfa-header {
+    position: sticky; top: 0; z-index: 30;
+    display: flex; align-items: center; gap: 1rem;
+    padding: 0.9rem 1.75rem;
+    background: rgba(13, 13, 18, 0.88);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--rfa-border);
+    box-shadow: 0 1px 0 rgba(192, 20, 47, 0.25);
+}
+.rfa-burger { display: none; }
+.rfa-title { flex: 1; min-width: 0; }
+.rfa-title h1 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: 'Cinzel', serif; font-weight: 900; font-size: 1.35rem; letter-spacing: 0.03em; color: #fff; }
+.rfa-title p { margin-top: 0.1rem; font-size: 0.8rem; color: var(--rfa-dim); }
+.rfa-actions { display: flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
+.rfa-action { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 0.8rem; font-size: 0.82rem; font-weight: 600; color: var(--rfa-dim); text-decoration: none; background: var(--rfa-surface-2); border: 1px solid var(--rfa-border); border-radius: 3px; transition: color 0.15s, border-color 0.15s; }
+.rfa-action:hover { color: #fff; border-color: var(--rfa-steel); }
+.rfa-clock { padding-left: 0.4rem; font-size: 0.78rem; color: var(--rfa-faint); white-space: nowrap; }
+/* The shared toggle component uses Tailwind classes; square it off to match. */
+.rfa-actions form button { border-radius: 3px !important; padding-top: 0.45rem !important; padding-bottom: 0.45rem !important; font-size: 0.82rem !important; }
+
+/* ---------- Flash messages ---------- */
+.rfa-flash { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1.25rem; padding: 0.8rem 1rem; font-size: 0.9rem; background: var(--rfa-surface); border: 1px solid var(--rfa-border); border-left-width: 3px; border-radius: 3px; }
+.rfa-flash-success { border-left-color: #3ddc84; color: #c6f6da; }
+.rfa-flash-error { border-left-color: var(--rfa-crimson-bright); color: #ffd3d9; }
+.rfa-flash-info { border-left-color: var(--rfa-gold); color: #f7e2b3; }
+
+/* ---------- Shared helper classes used by the admin pages ---------- */
+.glass-effect {
+    position: relative;
+    background: var(--rfa-fill) !important;
+    border: 1px solid var(--rfa-border) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 10px 28px rgba(0, 0, 0, 0.35);
+    backdrop-filter: none;
+}
+.gradient-red { background: var(--rfa-crimson-fill); color: #fff; }
+.dragon-text-glow { text-shadow: none; }
+h1.dragon-text-glow, h2.dragon-text-glow, h3.dragon-text-glow { font-family: 'Cinzel', serif; letter-spacing: 0.02em; }
+.dragon-logo { filter: drop-shadow(0 0 10px rgba(192, 20, 47, 0.5)); }
+.cursor-move { cursor: move; }
+.sortable-ghost { opacity: 0.4; background: rgba(192, 20, 47, 0.12) !important; }
+
+/* Page headings and form controls inside the content area. */
+.rfa-content h1, .rfa-content h2, .rfa-content h3 { letter-spacing: 0.01em; }
+.rfa-content input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):focus,
+.rfa-content select:focus, .rfa-content textarea:focus { outline: none; border-color: var(--rfa-crimson) !important; box-shadow: 0 0 0 3px rgba(192, 20, 47, 0.2) !important; }
+.rfa-content input[type=checkbox], .rfa-content input[type=radio] { accent-color: var(--rfa-crimson); }
+.rfa-content table thead th { font-size: 0.72rem; letter-spacing: 0.06em; }
+
+/* ---------- Mobile: off-canvas sidebar ---------- */
+.rfa-scrim { position: fixed; inset: 0; z-index: 2050; background: rgba(0, 0, 0, 0.6); }
+@media (max-width: 1024px) {
+    .rfa-sidebar { position: fixed; left: 0; top: 0; z-index: 2100; transform: translateX(-100%); transition: transform 0.25s ease; box-shadow: 20px 0 40px rgba(0, 0, 0, 0.5); }
+    .rfa-sidebar.is-open { transform: none; }
+    .rfa-burger { display: grid; flex-shrink: 0; }
+    .rfa-clock { display: none; }
+}
+@media (max-width: 720px) {
+    .rfa-header { flex-wrap: wrap; padding: 0.75rem 1rem; gap: 0.6rem; }
+    .rfa-title { flex-basis: calc(100% - 50px); }
+    .rfa-title h1 { font-size: 1.1rem; }
+    .rfa-actions { width: 100%; overflow-x: auto; }
+    .rfa-action span { display: none; }
+    .rfa-content { padding: 1rem; }
+}
+
+/* Red text (headings, table labels) needs more contrast than the button crimson. Higher specificity than Tailwind's utilities. */
+body.rfa .text-dragon-red { color: #f0435b; }
+body.rfa .hover\:text-dragon-red:hover { color: #ff6b7e; }

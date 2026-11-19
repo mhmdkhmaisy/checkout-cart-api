@@ -37,6 +37,7 @@ class Kernel extends HttpKernel
             \App\Http\Middleware\VerifyCsrfToken::class,
             \Illuminate\Routing\Middleware\SubstituteBindings::class,
             \App\Http\Middleware\PerformanceMonitor::class,
+            \App\Http\Middleware\ReforgedPreview::class,
         ],
 
         'api' => [
@@ -68,5 +69,6 @@ class Kernel extends HttpKernel
         'server.auth' => \App\Http\Middleware\ServerApiAuth::class,
         'owner' => \App\Http\Middleware\EnsureUserIsOwner::class,
         'claim.auth' => \App\Http\Middleware\SecureClaimMiddleware::class,
+        'reforged.only' => \App\Http\Middleware\ReforgedOnly::class,
     ];
 }

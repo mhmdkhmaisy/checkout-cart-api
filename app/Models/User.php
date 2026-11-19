@@ -23,6 +23,7 @@ class User extends Authenticatable
 
     protected $casts = [
         'rights' => 'integer',
+        'reforged_preview' => 'boolean',
         'created_at' => 'datetime',
         'updated_at' => 'datetime',
     ];

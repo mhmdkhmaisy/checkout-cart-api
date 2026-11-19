@@ -277,5 +277,14 @@
             </a>
         </div>
     </div>
+
+    <!-- Aragon Reforged preview -->
+    <div class="glass-effect rounded-lg p-6 border border-dragon-border flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+            <h3 class="text-xl font-bold text-dragon-red">Aragon Reforged preview</h3>
+            <p class="text-sm text-dragon-silver-dark mt-1">Shows the redesigned site and admin to your account only. Everyone else keeps the current design.</p>
+        </div>
+        @include('components.reforged-toggle')
+    </div>
 </div>
 @endsection

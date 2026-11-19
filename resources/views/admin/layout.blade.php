@@ -324,7 +324,7 @@
                         @yield('header', 'Admin Dashboard')
                     </h1>
                     <div class="flex items-center space-x-4">
-                        <a href="{{ route('vote.index') }}" 
+                        <a href="{{ route('vote.index') }}"
                            class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-colors">
                             <i class="fas fa-external-link-alt mr-2"></i>
                             View Vote Page

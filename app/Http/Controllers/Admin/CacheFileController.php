@@ -264,14 +264,6 @@ class CacheFileController extends Controller
     }
 
     /**
-     * Show upload form
-     */
-    public function create()
-    {
-        return view('admin.cache.upload');
-    }
-
-    /**
      * Handle enhanced multi-file and folder upload with structure preservation
      */
     public function store(Request $request)

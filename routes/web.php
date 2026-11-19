@@ -19,6 +19,7 @@ use App\Http\Controllers\Admin\PromotionController;
 use App\Http\Controllers\Admin\TeamMemberController;
 use App\Http\Controllers\PromotionUserController;
 use App\Http\Controllers\Auth\LoginController;
+use App\Http\Controllers\Admin\ReforgedPreviewController;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -31,9 +32,24 @@ Route::get('/login', [LoginController::class, 'showLoginForm'])->name('login')->
 Route::post('/login', [LoginController::class, 'login'])->middleware('guest');
 Route::post('/logout', [LoginController::class, 'logout'])->name('logout')->middleware('auth');
 
+// Aragon Reforged: pages that only exist in the redesign. 404 for everyone except owners with the preview on.
+Route::prefix('reforged')->name('reforged.')->middleware('reforged.only')->group(function () {
+    Route::view('/', 'reforged.pages.preview')->name('preview');
+    // /login is guest-only, so the owner can't open it while previewing. This shows the Reforged login view
+    // (auth.login resolves to reforged/auth/login) for review; ?error=1 shows the error state.
+    Route::get('/login', function (\Illuminate\Http\Request $request) {
+        $errors = new \Illuminate\Support\ViewErrorBag();
+        if ($request->boolean('error')) {
+            $errors->put('default', new \Illuminate\Support\MessageBag(['username' => 'The provided credentials do not match our records.']));
+        }
+        return view('auth.login', ['previewOnly' => true])->with('errors', $errors);
+    })->name('login');
+});
+
 Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(function () {
     Route::get('/', [DashboardController::class, 'index'])->name('dashboard');
-    
+    Route::post('reforged-preview', [ReforgedPreviewController::class, 'toggle'])->name('reforged-preview.toggle');
+
     Route::post('products/update-order', [ProductController::class, 'updateOrder'])->name('products.update-order');
     Route::resource('products', ProductController::class);
     Route::resource('categories', CategoryController::class)->except(['show', 'create']);
@@ -91,7 +107,6 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
         // Cache management routes
     Route::prefix('cache')->name('cache.')->group(function () {
         Route::get('/', [CacheFileController::class, 'index'])->name('index');
-        Route::get('/create', [CacheFileController::class, 'create'])->name('create');
         Route::post('/', [CacheFileController::class, 'store'])->name('store');
         Route::post('/finalize-upload', [CacheFileController::class, 'finalizeUpload'])->name('finalize-upload');
         Route::post('/check-duplicates', [CacheFileController::class, 'checkDuplicates'])->name('check-duplicates');
@@ -109,7 +124,6 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
         Route::post('/delete-all', [CacheFileController::class, 'deleteAll'])->name('delete-all');
         Route::post('/regenerate-manifest', [CacheFileController::class, 'regenerateManifest'])->name('regenerate-manifest');
         Route::get('/download-manifest', [CacheFileController::class, 'downloadManifest'])->name('download-manifest');
-        Route::get('/upload-progress', [CacheFileController::class, 'uploadProgress'])->name('upload-progress');
         
         // Patch management routes (integrated with file manager)
         Route::prefix('patches')->name('patches.')->group(function () {
@@ -136,11 +150,11 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
     });
 
     // Event management
-    Route::resource('events', EventController::class);
+    Route::resource('events', EventController::class)->except(['show']);
 
     // Update management
     Route::post('updates/import', [UpdateController::class, 'import'])->name('updates.import');
-    Route::resource('updates', UpdateController::class);
+    Route::resource('updates', UpdateController::class)->except(['show']);
     Route::patch('updates/{update}/toggle-publish', [UpdateController::class, 'togglePublish'])->name('updates.toggle-publish');
     Route::patch('updates/{update}/toggle-featured', [UpdateController::class, 'toggleFeatured'])->name('updates.toggle-featured');
     Route::patch('updates/{update}/toggle-pinned', [UpdateController::class, 'togglePinned'])->name('updates.toggle-pinned');
@@ -167,20 +181,20 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
     Route::patch('promotions/{promotion}/toggle-active', [PromotionController::class, 'toggleActive'])->name('promotions.toggle-active');
 
     // Webhook management
-    Route::resource('webhooks', App\Http\Controllers\Admin\WebhookController::class);
+    Route::resource('webhooks', App\Http\Controllers\Admin\WebhookController::class)->except(['show']);
     Route::patch('webhooks/{webhook}/toggle-active', [App\Http\Controllers\Admin\WebhookController::class, 'toggleActive'])->name('webhooks.toggle-active');
 
     // Store alerts management
     Route::post('store-alerts/update-order', [\App\Http\Controllers\Admin\StoreAlertController::class, 'updateOrder'])->name('store-alerts.update-order');
-    Route::resource('store-alerts', \App\Http\Controllers\Admin\StoreAlertController::class);
+    Route::resource('store-alerts', \App\Http\Controllers\Admin\StoreAlertController::class)->only(['index', 'store', 'update', 'destroy']);
 
     // Team members & payouts management
-    Route::resource('team-members', TeamMemberController::class);
+    Route::resource('team-members', TeamMemberController::class)->except(['show']);
     Route::patch('team-members/{team_member}/toggle-active', [TeamMemberController::class, 'toggleActive'])->name('team-members.toggle-active');
     Route::get('payouts', [TeamMemberController::class, 'payouts'])->name('team-members.payouts');
 
     // Referral system management
-    Route::resource('referrals', \App\Http\Controllers\Admin\ReferralController::class);
+    Route::resource('referrals', \App\Http\Controllers\Admin\ReferralController::class)->only(['index', 'store', 'show', 'destroy']);
 });
 
 // Referral tracking route
@@ -225,7 +239,6 @@ Route::get('/updates/{slug}', [HomeController::class, 'showUpdate'])->name('upda
 Route::prefix('vote')->name('vote.')->group(function () {
     Route::get('/', [VoteController::class, 'index'])->name('index');
     Route::post('/set-username', [VoteController::class, 'setUsername'])->name('set-username');
-    Route::get('/status', [VoteController::class, 'getStatus'])->name('status');
     Route::get('/stats', [VoteController::class, 'stats'])->name('stats');
 });
 
