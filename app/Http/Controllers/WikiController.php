@@ -2,9 +2,14 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\User;
+use App\Models\WikiCategory;
 use App\Models\WikiItem;
 use App\Models\WikiNpc;
+use App\Models\WikiPage;
+use App\Models\WikiSlug;
 use App\Services\Wiki\WikiData;
+use App\Services\Wiki\WikiMarkup;
 use Illuminate\Http\Request;
 
 /**
@@ -38,10 +43,20 @@ class WikiController extends Controller
                 ->sortBy(fn ($list, $key) => array_search($key, array_keys(self::CATEGORIES), true) === false ? 99 : array_search($key, array_keys(self::CATEGORIES), true));
         }
 
+        $pages = $this->visiblePages();
+
         return view('wiki.index', [
             'import' => $import,
             'groups' => $groups,
             'categoryLabels' => self::CATEGORIES + ['OTHER' => 'Other NPCs'],
+            'categories' => WikiCategory::ordered()->get()->map(function ($c) use ($pages) {
+                $c->setRelation('listed', (clone $pages)->where('category_id', $c->id)->orderBy('title')->limit(12)->get());
+                $c->total = (clone $pages)->where('category_id', $c->id)->count();
+
+                return $c;
+            })->filter(fn ($c) => $c->total > 0),
+            'recent' => (clone $pages)->orderByDesc('updated_at')->limit(8)->get(),
+            'pageCount' => (clone $pages)->count(),
         ]);
     }
 
@@ -50,6 +65,14 @@ class WikiController extends Controller
         $q = trim((string) $request->query('q', ''));
         $npcs = collect();
         $items = collect();
+        $pages = collect();
+
+        if (mb_strlen($q) >= 2) {
+            $like = '%' . addcslashes($q, '%_\\') . '%';
+            $pages = $this->visiblePages()
+                ->where(fn ($w) => $w->where('title', 'like', $like)->orWhere('summary', 'like', $like))
+                ->orderByRaw('title = ? desc', [$q])->orderBy('title')->limit(30)->get();
+        }
 
         if ($this->data->importId() && mb_strlen($q) >= 2) {
             $like = '%' . addcslashes($q, '%_\\') . '%';
@@ -61,11 +84,17 @@ class WikiController extends Controller
                 ->orderByRaw('name = ? desc', [$q])->orderBy('name')->limit(50)->get();
         }
 
-        // One exact hit goes straight to its page.
-        if ($npcs->count() + $items->count() === 1) {
-            return $npcs->count()
-                ? redirect()->route('wiki.npc', $npcs->first()->npc_id)
-                : redirect()->route('wiki.item', $items->first()->item_id);
+        // A page titled exactly as typed, or a single hit, opens directly.
+        $exact = $pages->first(fn ($p) => mb_strtolower($p->title) === mb_strtolower($q));
+        if ($exact) {
+            return redirect($exact->url());
+        }
+        if ($npcs->count() + $items->count() + $pages->count() === 1) {
+            return match (true) {
+                $pages->count() === 1 => redirect($pages->first()->url()),
+                $npcs->count() === 1 => redirect()->route('wiki.npc', $npcs->first()->npc_id),
+                default => redirect()->route('wiki.item', $items->first()->item_id),
+            };
         }
 
         return view('wiki.search', [
@@ -73,11 +102,16 @@ class WikiController extends Controller
             'q' => $q,
             'npcs' => $npcs,
             'items' => $items,
+            'pages' => $pages,
         ]);
     }
 
     public function npc(int $id)
     {
+        if ($page = $this->pageFor('npc', $id)) {
+            return redirect($page->url());
+        }
+
         $npc = $this->data->npc($id);
         if (!$npc) {
             return $this->missing('NPC', $id);
@@ -98,6 +132,10 @@ class WikiController extends Controller
 
     public function item(int $id)
     {
+        if ($page = $this->pageFor('item', $id)) {
+            return redirect($page->url());
+        }
+
         $item = $this->data->item($id);
         if (!$item) {
             return $this->missing('item', $id);
@@ -108,6 +146,98 @@ class WikiController extends Controller
             'item' => $item,
             'droppedBy' => $this->data->droppedBy($id),
         ]);
+    }
+
+    /** /wiki/{slug}: a written page. NPC and item pages also get their infobox and table unless placed by hand. */
+    public function page(Request $request, string $slug, WikiMarkup $markup)
+    {
+        $page = WikiPage::with(['category', 'editor'])->where('slug', $slug)->first();
+        if (!$page) {
+            $old = WikiSlug::where('slug', $slug)->first();
+            $moved = $old ? WikiPage::find($old->page_id) : null;
+            abort_unless($moved, 404);
+
+            return redirect($moved->url(), 301);
+        }
+        abort_unless($page->isPublished() || $this->canEdit($request->user()), 404);
+
+        $rendered = $markup->render($page->content);
+        $placed = $rendered['placed'];
+        $subject = null;
+        $defaults = ['side' => null, 'main' => []];
+
+        if ($page->type === 'npc') {
+            $subject = $this->data->npc((int) $page->subject_id);
+            if ($subject) {
+                $key = 'npc:' . $subject->npc_id;
+                $drops = $this->data->dropsFor($subject);
+                $vars = [
+                    'npc' => $subject,
+                    'categoryLabel' => self::CATEGORIES[$subject->category] ?? null,
+                    'table' => $subject->drop_table_key ? $this->data->dropTable($subject->drop_table_key) : null,
+                    'drops' => $drops,
+                    'items' => $this->data->items($drops->pluck('item_id')->all()),
+                ];
+                $defaults['side'] = isset($placed["infobox:$key"]) ? null : view('wiki.blocks.npc-infobox', $vars)->render();
+                if (!isset($placed["drops:$key"])) {
+                    $defaults['main'][] = view('wiki.blocks.drops', $vars)->render();
+                }
+            }
+        } elseif ($page->type === 'item') {
+            $subject = $this->data->item((int) $page->subject_id);
+            if ($subject) {
+                $key = 'item:' . $subject->item_id;
+                $defaults['side'] = isset($placed["infobox:$key"]) ? null : view('wiki.blocks.item-infobox', ['item' => $subject])->render();
+                if (!isset($placed["stats:$key"])) {
+                    $defaults['main'][] = view('wiki.blocks.stats', ['item' => $subject])->render();
+                }
+                if (!isset($placed["droppedby:$key"])) {
+                    $defaults['main'][] = view('wiki.blocks.dropped-by', ['item' => $subject, 'droppedBy' => $this->data->droppedBy($subject->item_id)])->render();
+                }
+            }
+        }
+
+        return view('wiki.page', [
+            'import' => $this->data->import(),
+            'page' => $page,
+            'title' => $page->title_from_data && $subject ? $subject->name : $page->title,
+            'subject' => $subject,
+            'subjectGone' => $page->type !== 'article' && !$subject && $this->data->importId(),
+            'rendered' => $rendered,
+            'defaults' => $defaults,
+            'canEdit' => $this->canEdit($request->user()),
+        ]);
+    }
+
+    public function category(string $slug)
+    {
+        $category = WikiCategory::where('slug', $slug)->firstOrFail();
+        $pages = $this->visiblePages()->where('category_id', $category->id)->orderBy('title')->get();
+
+        return view('wiki.category', [
+            'import' => $this->data->import(),
+            'category' => $category,
+            'pages' => $pages,
+        ]);
+    }
+
+    /** Pages the current visitor may see: everything for editors, published pages for everyone else. */
+    private function visiblePages()
+    {
+        return WikiPage::query()->when(!$this->canEdit(request()->user()), fn ($q) => $q->published());
+    }
+
+    /** The page written about an NPC or item, if the visitor may see it. */
+    private function pageFor(string $type, int $id): ?WikiPage
+    {
+        $page = WikiPage::forSubject($type, $id);
+
+        return $page && ($page->isPublished() || $this->canEdit(request()->user())) ? $page : null;
+    }
+
+    private function canEdit(?User $user): bool
+    {
+        return $user instanceof User && $user->canEditWiki();
     }
 
     /** 404 with a wiki page: "not in the published data" (or nothing published yet). */

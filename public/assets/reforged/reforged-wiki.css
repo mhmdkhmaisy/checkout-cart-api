@@ -97,3 +97,36 @@
 .wk-reforged .wk-special { border-top-color: var(--rf-steel-dark); }
 
 .wk-reforged .wk-side { top: 1.5rem; }
+
+/* Written pages and the editing area (phase 3) */
+.wk-reforged .wk-btn {
+    font-family: var(--rf-font-display); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.78rem;
+    background: var(--rf-crimson-fill); border-radius: 2px;
+    clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+.wk-reforged .wk-btn-ghost { background: rgba(255, 255, 255, 0.04); box-shadow: inset 0 0 0 1px var(--rf-steel); border: 0; }
+.wk-reforged .wk-btn-danger { background: linear-gradient(180deg, #7d0b1d, #4a0611); }
+.wk-reforged .wk-btn-sm { font-size: 0.7rem; }
+.wk-reforged .wk-pagebar { border-radius: 2px; background: rgba(255, 255, 255, 0.03); border-color: var(--rf-steel-dark); }
+.wk-reforged .wk-input, .wk-reforged .wk-input-prefix > span, .wk-reforged .wk-toolbar, .wk-reforged .wk-preview-pane, .wk-reforged .wk-help {
+    border-radius: 2px; border-color: var(--rf-steel-dark); }
+.wk-reforged .wk-input { background: #07070a; color: var(--rf-white); }
+.wk-reforged .wk-input:focus { border-color: var(--rf-crimson-bright); }
+.wk-reforged .wk-preview-pane, .wk-reforged .wk-help { background: var(--rf-panel-fill); }
+.wk-reforged .wk-tabs { border-bottom-color: var(--rf-steel-dark); }
+.wk-reforged .wk-tabs a { font-family: var(--rf-font-display); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.78rem; }
+.wk-reforged .wk-tabs a.is-active { border-bottom-color: var(--rf-crimson-bright); }
+.wk-reforged .wk-prose h2 { font-family: var(--rf-font-display); letter-spacing: 0.06em; border-bottom-color: var(--rf-steel-dark); }
+.wk-reforged .wk-prose h3 { font-family: var(--rf-font-display); color: var(--rf-gold); }
+.wk-reforged .wk-prose code { color: var(--rf-gold); background: rgba(226, 182, 92, 0.1); border-radius: 2px; }
+.wk-reforged .wk-toc { border-radius: 2px; border-color: var(--rf-steel-dark); }
+.wk-reforged .wk-toc-title { font-family: var(--rf-font-display); letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8rem; color: var(--rf-gold); }
+.wk-reforged .wk-callout { border-radius: 0 2px 2px 0; border-left-color: var(--rf-gold); }
+.wk-reforged .wk-callout-tip { border-left-color: var(--rf-green); }
+.wk-reforged .wk-callout-warning { border-left-color: var(--rf-crimson-bright); }
+.wk-reforged .wk-link-missing { color: var(--rf-crimson-bright) !important; }
+.wk-reforged .wk-dialog { background: #0e0e13; border-color: var(--rf-steel-dark); border-radius: 3px; }
+.wk-reforged .wk-article-foot { border-top-color: var(--rf-steel-dark); }
+.wk-reforged .wk-section-title { font-family: var(--rf-font-display); letter-spacing: 0.1em; text-transform: uppercase; font-size: 1.2rem; }
+.wk-reforged.wk-manage { padding-top: 1.5rem; }
+.wk-reforged .wk-head h1 { font-family: var(--rf-font-display); letter-spacing: 0.06em; }

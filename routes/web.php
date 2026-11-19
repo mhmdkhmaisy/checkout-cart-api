@@ -251,6 +251,34 @@ Route::prefix('wiki')->name('wiki.')->middleware('wiki.access')->group(function 
     Route::get('/search', [\App\Http\Controllers\WikiController::class, 'search'])->name('search');
     Route::get('/npc/{id}', [\App\Http\Controllers\WikiController::class, 'npc'])->whereNumber('id')->name('npc');
     Route::get('/item/{id}', [\App\Http\Controllers\WikiController::class, 'item'])->whereNumber('id')->name('item');
+    Route::get('/category/{slug}', [\App\Http\Controllers\WikiController::class, 'category'])->where('slug', '[a-z0-9-]+')->name('category');
+
+    // Writing the wiki: owners and wiki editors (wiki.edit), also after launch
+    Route::prefix('manage')->name('manage.')->middleware('wiki.edit')->group(function () {
+        $m = \App\Http\Controllers\WikiManageController::class;
+        Route::get('/', [$m, 'index'])->name('index');
+        Route::get('/changes', [$m, 'changes'])->name('changes');
+        Route::get('/pages/create', [$m, 'create'])->name('pages.create');
+        Route::post('/pages', [$m, 'store'])->name('pages.store');
+        Route::get('/pages/{page}/edit', [$m, 'edit'])->name('pages.edit');
+        Route::put('/pages/{page}', [$m, 'update'])->name('pages.update');
+        Route::delete('/pages/{page}', [$m, 'destroy'])->name('pages.destroy');
+        Route::get('/pages/{page}/history', [$m, 'history'])->name('pages.history');
+        Route::get('/pages/{page}/revisions/{revision}', [$m, 'revision'])->name('pages.revision');
+        Route::post('/pages/{page}/revisions/{revision}/restore', [$m, 'restore'])->name('pages.restore');
+        Route::post('/preview', [$m, 'preview'])->name('preview');
+        Route::get('/lookup', [$m, 'lookup'])->name('lookup');
+        Route::post('/upload', [$m, 'upload'])->name('upload');
+
+        $c = \App\Http\Controllers\WikiCategoryController::class;
+        Route::get('/categories', [$c, 'index'])->name('categories.index');
+        Route::post('/categories', [$c, 'store'])->name('categories.store');
+        Route::put('/categories/{category}', [$c, 'update'])->name('categories.update');
+        Route::delete('/categories/{category}', [$c, 'destroy'])->name('categories.destroy');
+    });
+
+    // A written page, by slug. Keep last: earlier segments (search, npc, item, category, manage) win.
+    Route::get('/{slug}', [\App\Http\Controllers\WikiController::class, 'page'])->where('slug', '[a-z0-9]+(?:-[a-z0-9]+)*')->name('page');
 });
 
 Route::get('/updates', [HomeController::class, 'updates'])->name('updates');

@@ -1,6 +1,6 @@
 # Aragon Wiki: plan
 
-Status: phases 1 (data import and admin review) and 2 (read side in both designs, wiki editors) built 2026-11-19; phases 3-5 not started.
+Status: phases 1 (data import and admin review), 2 (read side in both designs, wiki editors) and 3 (written pages) built 2026-11-19; phases 4-5 not started.
 Goal: a wiki at `/wiki` on this site that replaces the fan wiki (`WIKI_URL`, `https://aragon-wiki.pages.dev/`) at the Reforged launch in 2027.
 Until then only admins can open it. It exists in both designs, current and Reforged.
 
@@ -131,11 +131,11 @@ Found in the remaster server code; both are additive, so `schemaVersion` stays 1
 
 ## 5. Editor and blocks
 
-- **Editor:**
-  - Reuse the Editor.js setup from `admin/updates/create.blade.php` (same tools, same image upload route pattern, under its own `wiki` folder).
-  - Add one custom tool, **Wiki block**, with a picker: block type, then NPC or item searched by name or id, against `GET /wiki/manage/lookup?q=`. It stores `{type:"wiki_block", data:{block:"drops", npc:3224}}`.
-- **The spec's text form** (`{{drops npc=3224}}`) is also accepted. A paragraph that holds only that is rendered as the block, so pages written or pasted as plain text work too.
-- **`WikiRenderer`** wraps `UpdateRenderer`. The news article block types keep working, and `wiki_block` and the `{{...}}` form are handled first.
+- **Changed while building phase 3 (2026-11-19): pages are wiki markup, not Editor.js JSON.** The news editor turned out to be ~750 lines of custom inline JavaScript (not Editor.js), and `UpdateRenderer` is built for owner-written news. Markup gives readable revisions and line diffs, makes the spec's `{{drops npc=3224}}` blocks native, and lets fan-wiki text be pasted in.
+  - Syntax (`App\Services\Wiki\WikiMarkup`, also shown in the editor's help): `## Heading`, `**bold**`, `*italic*`, `` `code` ``, lists (`-`, `1.`, nested by 2 spaces), `> [!tip]` / `> [!warning]` notes, `| tables |`, `---`, `![caption](url)` (uploads or https only), `[text](https://...)`, `[[Page title]]`, `[[npc:3224]]`, `[[item:16629|text]]`, and `{{infobox|drops|stats|droppedby npc=/item=}}` on their own line.
+  - Everything typed is escaped; only those constructs make HTML (checked against script, `javascript:` links and image injection).
+  - The editor (`/wiki/manage/pages/...`, `public/assets/wiki/editor.js`): toolbar, live server preview with a red-link count, link and data-block pickers (search NPCs, items and pages through `GET /wiki/manage/lookup`), image upload to `public/assets/wiki-uploads/Y/m/` (gitignored, 4 MB, jpg/png/gif/webp), unsaved-changes warning, Ctrl+S.
+  - Saving on top of a newer revision is refused (`WikiEditConflict`); the editor keeps their text.
 - **Internal links:**
   - `[[Page title]]` or `[[npc:3224]]` / `[[item:16629]]` inside paragraphs become links.
   - Unknown targets are shown as red links, and those pages are listed in the review queue.

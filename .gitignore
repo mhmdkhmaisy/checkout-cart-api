@@ -22,3 +22,4 @@ public/manifest.json
 /.claude/local-test-owner.txt
 
 .phpunit.result.cache
+/public/assets/wiki-uploads/

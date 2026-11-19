@@ -3,13 +3,27 @@
 
 @if (mb_strlen($q) < 2)
     <p class="wk-empty">Type at least 2 characters, or an id.</p>
-@elseif ($npcs->isEmpty() && $items->isEmpty())
+@elseif ($pages->isEmpty() && $npcs->isEmpty() && $items->isEmpty())
     <div class="wk-block wk-empty-state">
         <i class="fas fa-search" aria-hidden="true"></i>
         <p>Nothing matches &ldquo;{{ $q }}&rdquo;.</p>
     </div>
 @else
     <div class="wk-results">
+        @if ($pages->isNotEmpty())
+            <section class="wk-block" aria-label="Pages">
+                <div class="wk-block-head"><h2>Pages</h2><span class="wk-count">{{ $pages->count() }}{{ $pages->count() === 30 ? '+' : '' }}</span></div>
+                <ul class="wk-pagelist">
+                    @foreach ($pages as $p)
+                        <li>
+                            <a href="{{ $p->url() }}">{{ $p->title }}</a>
+                            @unless ($p->isPublished()) <span class="wk-tag wk-tag-draft">Draft</span> @endunless
+                            @if ($p->summary) <small>{{ $p->summary }}</small> @endif
+                        </li>
+                    @endforeach
+                </ul>
+            </section>
+        @endif
         @if ($npcs->isNotEmpty())
             <section class="wk-block" aria-label="Monsters">
                 <div class="wk-block-head"><h2>Monsters</h2><span class="wk-count">{{ $npcs->count() }}{{ $npcs->count() === 50 ? '+' : '' }}</span></div>
