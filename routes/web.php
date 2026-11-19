@@ -252,12 +252,16 @@ Route::prefix('wiki')->name('wiki.')->middleware('wiki.access')->group(function 
     Route::get('/npc/{id}', [\App\Http\Controllers\WikiController::class, 'npc'])->whereNumber('id')->name('npc');
     Route::get('/item/{id}', [\App\Http\Controllers\WikiController::class, 'item'])->whereNumber('id')->name('item');
     Route::get('/category/{slug}', [\App\Http\Controllers\WikiController::class, 'category'])->where('slug', '[a-z0-9-]+')->name('category');
+    Route::get('/list', [\App\Http\Controllers\WikiListController::class, 'index'])->name('lists');
+    Route::get('/list/slot/{slot}', [\App\Http\Controllers\WikiListController::class, 'slot'])->where('slot', '[a-z-]+')->name('list.slot');
+    Route::get('/list/{list}', [\App\Http\Controllers\WikiListController::class, 'show'])->where('list', '[a-z-]+')->name('list');
 
     // Writing the wiki: owners and wiki editors (wiki.edit), also after launch
     Route::prefix('manage')->name('manage.')->middleware('wiki.edit')->group(function () {
         $m = \App\Http\Controllers\WikiManageController::class;
         Route::get('/', [$m, 'index'])->name('index');
         Route::get('/changes', [$m, 'changes'])->name('changes');
+        Route::get('/review', [$m, 'review'])->name('review');
         Route::get('/pages/create', [$m, 'create'])->name('pages.create');
         Route::post('/pages', [$m, 'store'])->name('pages.store');
         Route::get('/pages/{page}/edit', [$m, 'edit'])->name('pages.edit');

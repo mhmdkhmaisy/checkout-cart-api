@@ -20,6 +20,7 @@ class WikiImporter
     public function __construct(
         private WikiBundleValidator $validator,
         private WikiDiff $diff,
+        private WikiUpkeep $upkeep,
     ) {
     }
 
@@ -88,9 +89,17 @@ class WikiImporter
         return ['status' => 'draft', 'import' => $import, 'changes' => $changes];
     }
 
-    /** Makes $import the one the wiki shows; the previously published import becomes "superseded". */
-    public function publish(WikiImport $import, ?User $by): void
+    /**
+     * Makes $import the one the wiki shows; the previously published import becomes "superseded". Afterwards pages
+     * whose title follows the game data take the new names and, when asked, NPCs and items new since the previous
+     * import get draft stub pages.
+     *
+     * @return array{renamed: int, stubs: int}
+     */
+    public function publish(WikiImport $import, ?User $by, bool $stubs = false): array
     {
+        $previousId = WikiImport::published()?->id;
+
         DB::transaction(function () use ($import, $by) {
             WikiImport::where('status', WikiImport::PUBLISHED)
                 ->where('id', '!=', $import->id)
@@ -103,7 +112,14 @@ class WikiImporter
             ]);
         });
 
-        Log::info('Wiki data import published', ['import_id' => $import->id, 'by' => $by?->username]);
+        $report = [
+            'renamed' => $this->upkeep->followRenames($import, $by),
+            'stubs' => $stubs ? $this->upkeep->createStubs($import, $previousId, $by) : 0,
+        ];
+
+        Log::info('Wiki data import published', ['import_id' => $import->id, 'by' => $by?->username] + $report);
+
+        return $report;
     }
 
     private function insertRows(int $importId, array $bundle): void

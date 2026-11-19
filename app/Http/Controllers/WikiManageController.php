@@ -12,6 +12,7 @@ use App\Services\Wiki\WikiData;
 use App\Services\Wiki\WikiEditConflict;
 use App\Services\Wiki\WikiMarkup;
 use App\Services\Wiki\WikiPages;
+use App\Services\Wiki\WikiUpkeep;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
@@ -179,6 +180,15 @@ class WikiManageController extends Controller
         $revisions = WikiPageRevision::with(['user', 'page'])->orderByDesc('id')->paginate(50);
 
         return view('wiki.manage.changes', compact('revisions'));
+    }
+
+    /** Pages to look at: ids no longer in the game data, red links, renamed subjects, drafts and stubs. */
+    public function review(WikiUpkeep $upkeep)
+    {
+        return view('wiki.manage.review', [
+            'import' => $this->data->import(),
+            'queue' => $upkeep->queue($this->data->importId()),
+        ]);
     }
 
     public function preview(Request $request, WikiMarkup $markup): JsonResponse

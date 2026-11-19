@@ -14,7 +14,8 @@ class WikiImportCommand extends Command
 {
     protected $signature = 'wiki:import
         {file : Path to the bundle (.json, or .json.gz)}
-        {--publish : Publish the import straight away instead of leaving it as a draft}';
+        {--publish : Publish the import straight away instead of leaving it as a draft}
+        {--stubs : With --publish: create draft stub pages for new NPCs and items that have no page}';
 
     protected $description = 'Import a wiki data bundle (game NPCs, drop tables and items) from a file';
 
@@ -65,8 +66,8 @@ class WikiImportCommand extends Command
         }
 
         if ($this->option('publish') && $import->status !== WikiImport::PUBLISHED) {
-            $importer->publish($import, null);
-            $this->info("Published import #{$import->id}.");
+            $report = $importer->publish($import, null, (bool) $this->option('stubs'));
+            $this->info("Published import #{$import->id}: {$report['renamed']} page titles followed the game's names, {$report['stubs']} stub pages created.");
         }
 
         return self::SUCCESS;

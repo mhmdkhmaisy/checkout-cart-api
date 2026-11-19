@@ -3,6 +3,7 @@
 namespace App\Services\Wiki;
 
 use App\Http\Controllers\WikiController;
+use App\Models\WikiItem;
 
 /**
  * Draws the data blocks a page places with {{name key=value}} (spec: "Blocks in the page text"), from the
@@ -16,9 +17,13 @@ class WikiBlocks
         'drops' => ['npc', 'Drop table of an NPC'],
         'stats' => ['item', 'Equipment stats of an item'],
         'droppedby' => ['item', 'Every NPC that drops an item'],
+        'list' => ['name|slot', 'A list from the game data: name=pets, bonds, bosses, slayer, rare-drops... or slot=RING'],
     ];
 
-    public function __construct(private WikiData $data)
+    // Rows an embedded list shows before its "All N" link.
+    private const LIST_ROWS = 50;
+
+    public function __construct(private WikiData $data, private WikiLists $lists)
     {
     }
 
@@ -38,6 +43,10 @@ class WikiBlocks
 
         if (!$this->data->importId()) {
             return ['html' => $this->problem('No game data is published yet.'), 'key' => null];
+        }
+
+        if ($name === 'list') {
+            return ['html' => $this->listBlock($args), 'key' => null];
         }
 
         if (in_array($name, ['infobox', 'drops'], true) && $npcId !== null) {
@@ -82,6 +91,21 @@ class WikiBlocks
         $example = '{{' . $name . ' ' . explode('|', $needs)[0] . '=3224}}';
 
         return ['html' => $this->problem('{{' . $name . '}} needs ' . str_replace('|', ' or ', $needs) . "=<id>, e.g. {$example}."), 'key' => null];
+    }
+
+    private function listBlock(array $args): string
+    {
+        $slot = isset($args['slot']) ? WikiLists::slotFromParam($args['slot']) : null;
+        $name = isset($args['name']) ? strtolower($args['name']) : null;
+        if (isset($args['slot']) && !$slot) {
+            return $this->problem('Unknown slot "' . $args['slot'] . '". Slots: ' . implode(', ', array_map([WikiLists::class, 'slotParam'], WikiItem::SLOTS)) . '.');
+        }
+        $list = $this->lists->get($slot ? null : $name, $slot, $args['sort'] ?? null, $args['dir'] ?? null, 1, self::LIST_ROWS);
+        if (!$list) {
+            return $this->problem('{{list}} needs name=' . implode('|', array_keys(WikiLists::LISTS)) . ' or slot=<slot>, e.g. {{list name=pets}}.');
+        }
+
+        return view('wiki.blocks.list', ['list' => $list, 'embedded' => true])->render();
     }
 
     private function gone(string $what): string

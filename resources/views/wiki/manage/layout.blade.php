@@ -29,6 +29,7 @@
     <nav class="wk-tabs" aria-label="Wiki editing">
         <a href="{{ route('wiki.manage.index') }}" class="{{ request()->routeIs('wiki.manage.index') ? 'is-active' : '' }}"><i class="fas fa-file-lines" aria-hidden="true"></i> Pages</a>
         <a href="{{ route('wiki.manage.changes') }}" class="{{ request()->routeIs('wiki.manage.changes') ? 'is-active' : '' }}"><i class="fas fa-clock-rotate-left" aria-hidden="true"></i> Recent changes</a>
+        <a href="{{ route('wiki.manage.review') }}" class="{{ request()->routeIs('wiki.manage.review') ? 'is-active' : '' }}"><i class="fas fa-list-check" aria-hidden="true"></i> Review</a>
         <a href="{{ route('wiki.manage.categories.index') }}" class="{{ request()->routeIs('wiki.manage.categories.*') ? 'is-active' : '' }}"><i class="fas fa-folder" aria-hidden="true"></i> Categories</a>
         <a href="{{ route('wiki.manage.pages.create') }}" class="wk-tabs-cta"><i class="fas fa-plus" aria-hidden="true"></i> New page</a>
     </nav>

@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\WikiImport;
 use App\Services\Wiki\WikiDiff;
 use App\Services\Wiki\WikiImporter;
+use App\Services\Wiki\WikiUpkeep;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
 
@@ -26,11 +27,14 @@ class WikiImportController extends Controller
         return view('admin.wiki.imports.index', compact('imports', 'published'));
     }
 
-    public function show(WikiImport $import, WikiDiff $diff)
+    public function show(WikiImport $import, WikiDiff $diff, WikiUpkeep $upkeep)
     {
         $published = WikiImport::published();
         $isPublished = $published && $published->id === $import->id;
         $changes = $isPublished ? null : $diff->compare($published?->id, $import->id);
+        // Pages that would show "no longer in the game", and the stub pages publishing could create.
+        $affected = $changes ? $upkeep->pagesUsing(array_keys($changes['npcs']['removed']), array_keys($changes['items']['removed'])) : collect();
+        $stubs = $isPublished ? null : $upkeep->stubCandidates($import, $published?->id);
 
         return view('admin.wiki.imports.show', [
             'import' => $import,
@@ -39,6 +43,8 @@ class WikiImportController extends Controller
             'changes' => $changes,
             'summary' => $changes ? WikiDiff::summary($changes) : null,
             'show' => self::SHOW,
+            'affected' => $affected,
+            'stubs' => $stubs,
         ]);
     }
 
@@ -49,12 +55,17 @@ class WikiImportController extends Controller
         }
 
         $rollback = $import->status === WikiImport::SUPERSEDED;
-        $importer->publish($import, $request->user());
+        $report = $importer->publish($import, $request->user(), $request->boolean('stubs'));
 
-        return redirect()->route('admin.wiki.imports.index')->with(
-            'success',
-            $rollback ? "Rolled back: import #{$import->id} is published again." : "Import #{$import->id} is published.",
-        );
+        $message = $rollback ? "Rolled back: import #{$import->id} is published again." : "Import #{$import->id} is published.";
+        if ($report['renamed']) {
+            $message .= " {$report['renamed']} page " . ($report['renamed'] === 1 ? 'title' : 'titles') . " followed the game's new names.";
+        }
+        if ($report['stubs']) {
+            $message .= " {$report['stubs']} draft stub " . ($report['stubs'] === 1 ? 'page' : 'pages') . ' created.';
+        }
+
+        return redirect()->route('admin.wiki.imports.index')->with('success', $message);
     }
 
     public function destroy(Request $request, WikiImport $import)

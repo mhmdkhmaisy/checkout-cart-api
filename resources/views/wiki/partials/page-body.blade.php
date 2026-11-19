@@ -29,9 +29,13 @@
                     </ol>
                 </nav>
             @endif
-            <div class="wk-prose">
-                {!! $rendered['html'] !!}
-            </div>
+            @if (trim((string) $page->content) === '')
+                <p class="wk-empty">No article written yet.@if ($canEdit) <a href="{{ route('wiki.manage.pages.edit', $page) }}">Write it</a>.@endif</p>
+            @else
+                <div class="wk-prose">
+                    {!! $rendered['html'] !!}
+                </div>
+            @endif
             <footer class="wk-article-foot">
                 @if ($page->category)
                     <a href="{{ route('wiki.category', $page->category->slug) }}" class="wk-tag"><i class="fas fa-folder" aria-hidden="true"></i> {{ $page->category->name }}</a>

@@ -20,7 +20,7 @@ class WikiPages
      *              summary?: ?string, content: string, category_id?: ?int, status: string, note?: ?string} $data
      * @param int|null $baseRevisionId the revision the editor started from (null for a new page)
      */
-    public function save(?WikiPage $page, array $data, User $user, ?int $baseRevisionId = null): WikiPage
+    public function save(?WikiPage $page, array $data, ?User $user, ?int $baseRevisionId = null): WikiPage
     {
         return DB::transaction(function () use ($page, $data, $user, $baseRevisionId) {
             if ($page) {
@@ -35,7 +35,7 @@ class WikiPages
                 $page = new WikiPage([
                     'type' => $data['type'] ?? 'article',
                     'subject_id' => $data['subject_id'] ?? null,
-                    'created_by' => $user->id,
+                    'created_by' => $user?->id,
                 ]);
             }
 
@@ -59,7 +59,7 @@ class WikiPages
                 'content' => $data['content'],
                 'category_id' => $data['category_id'] ?? null,
                 'status' => $data['status'],
-                'updated_by' => $user->id,
+                'updated_by' => $user?->id,
             ]);
             if ($page->status === 'published' && !$page->published_at) {
                 $page->published_at = now();
@@ -79,7 +79,7 @@ class WikiPages
                 'content' => $page->content,
                 'category_id' => $page->category_id,
                 'status' => $page->status,
-                'user_id' => $user->id,
+                'user_id' => $user?->id,
                 'note' => $data['note'] ?? null,
             ]);
 

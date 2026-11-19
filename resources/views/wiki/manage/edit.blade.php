@@ -101,6 +101,7 @@
                 <tr><td><code>[[npc:3224]]</code> <code>[[item:16629|text]]</code></td><td>Link to a monster or item by game id</td></tr>
                 <tr><td><code>[text](https://...)</code></td><td>Link to another website</td></tr>
                 <tr><td><code>{{ '{{' }}drops npc=3224}}</code></td><td>Data block on its own line: <code>infobox npc=</code>/<code>item=</code>, <code>drops npc=</code>, <code>stats item=</code>, <code>droppedby item=</code></td></tr>
+                <tr><td><code>{{ '{{' }}list name=pets}}</code></td><td>A list from the game data (first 50 rows): <code>name=</code> {{ implode(', ', array_keys(\App\Services\Wiki\WikiLists::LISTS)) }}, or <code>slot=ring</code>, <code>slot=weapon</code>... (<a href="{{ route('wiki.lists') }}" target="_blank" rel="noopener">all lists</a>)</td></tr>
                 <tr><td><code>&gt; [!tip] text</code></td><td>Note box (<code>[!warning]</code> for a warning)</td></tr>
                 <tr><td><code>| a | b |</code></td><td>Table; a <code>|---|---|</code> line under the first row makes it the header</td></tr>
                 <tr><td><code>![caption](url)</code></td><td>Image (use the Image button to upload)</td></tr>

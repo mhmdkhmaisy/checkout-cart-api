@@ -294,3 +294,15 @@
     .wk-toc, .wk-embed-infobox { float: none; width: auto; margin: 0 0 1rem; }
     .wk-article { padding: 1.1rem; }
 }
+
+/* Phase 4: review queue, lists */
+.wk-hint { margin: 0 0 0.8rem; font-size: 0.85rem; color: var(--wk-dim); }
+.wk-flash-info { color: var(--wk-text); background: rgba(212, 165, 116, 0.1); border: 1px solid rgba(212, 165, 116, 0.4); }
+.wk-sort { color: inherit !important; white-space: nowrap; }
+.wk-sort::after { content: ' \2195'; opacity: 0.35; }
+.wk-sort.is-asc::after { content: ' \2191'; opacity: 1; color: var(--wk-gold); }
+.wk-sort.is-desc::after { content: ' \2193'; opacity: 1; color: var(--wk-gold); }
+.wk-list .wk-table td.wk-col-item + td.wk-col-item { color: var(--wk-dim); }
+.wk-quicklinks { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: -0.4rem 0 1.2rem; }
+.wk-quicklinks a { padding: 0.3rem 0.8rem; font-size: 0.85rem; background: var(--wk-bg); border: 1px solid var(--wk-border); border-radius: 999px; }
+.wk-quicklinks a:hover { border-color: var(--wk-gold); }

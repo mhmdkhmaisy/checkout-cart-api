@@ -1,6 +1,6 @@
 # Aragon Wiki: plan
 
-Status: phases 1 (data import and admin review), 2 (read side in both designs, wiki editors) and 3 (written pages) built 2026-11-19; phases 4-5 not started.
+Status: phases 1 (data import and admin review), 2 (read side in both designs, wiki editors) and 3 (written pages) built 2026-11-19; phase 4 (upkeep: review queue, renames and stubs on publish, derived lists, pruning) built 2026-11-20; phase 5 (launch) not started.
 Goal: a wiki at `/wiki` on this site that replaces the fan wiki (`WIKI_URL`, `https://aragon-wiki.pages.dev/`) at the Reforged launch in 2027.
 Until then only admins can open it. It exists in both designs, current and Reforged.
 
@@ -70,7 +70,7 @@ Every data row carries `import_id`. Each import is a full snapshot, and rollback
 - The bonuses get real columns, not json: the spec guarantees all 18 keys, and sorting and filtering ("best strength amulet") needs columns.
 - `odds` is not stored. It is derived from `chance`, with one formula in PHP.
 - `WikiData` (service) answers every read for the **published** import: `npc($id)`, `item($id)`, `dropsFor($npcId)`, `droppedBy($itemId)`, lists. Pages never query by `import_id` themselves.
-- Keep the last 10 imports and prune older superseded or discarded ones (artisan command `wiki:prune-imports`). A full export is a few MB, a few thousand rows per import.
+- Keep the last 10 imports and prune older superseded or discarded ones (artisan command `wiki:prune-imports [--keep=10] [--dry-run]`, scheduled weekly). A full export is a few MB, a few thousand rows per import.
 
 ### `POST /api/wiki/import`
 
@@ -104,6 +104,8 @@ Found in the remaster server code; both are additive, so `schemaVersion` stays 1
 - **Publish** marks the draft published and the old one superseded, in one transaction. Options when publishing:
   - "Create stub pages for new NPCs/items with no page", unchecked by default because a full export has many minor items.
   - Show the pages that use ids this import removes. They are listed afterwards in the review queue (section 5).
+  - Built 2026-11-20: stubs are draft pages with no text, `title_from_data` on, for NPCs and items in the import but not in the previously published one, that have no page (deleted pages count, so a deleted page never comes back). Items only when they have a slot or are dropped by an NPC. The checkbox shows the counts. `wiki:import --publish --stubs` does the same.
+  - Every publish (and roll back) renames `title_from_data` pages to the game's current name, as a revision with a note and no user. The slug follows only when it was made from the old title, so hand-picked slugs stay; the old slug redirects.
 - **Roll back:** publish any older import again.
 - **Discard** a draft.
 
@@ -111,7 +113,7 @@ Found in the remaster server code; both are additive, so `schemaVersion` stays 1
 
 | Table | Columns |
 |---|---|
-| `wiki_pages` | `slug` unique, `title`, `type` (article, npc, item), `subject_id` int nullable (NPC or item id; unique per type), `title_from_data` bool (title follows the game name), `content` (Editor.js JSON), `summary` (one line, for search and lists), `category_id` nullable, `status` (draft, published), `created_by`, `updated_by`, soft deletes |
+| `wiki_pages` | `slug` unique, `title`, `type` (article, npc, item), `subject_id` int nullable (NPC or item id; unique per type), `title_from_data` bool (title follows the game name), `content` (wiki markup, section 5), `summary` (one line, for search and lists), `category_id` nullable, `status` (draft, published), `created_by`, `updated_by`, soft deletes |
 | `wiki_page_revisions` | `page_id`, `title`, `content`, `user_id`, `note`, `created_at`: every save, for history and restore |
 | `wiki_slugs` | old slug → `page_id`, so renames 301 to the new URL |
 | `wiki_categories` | `name`, `slug`, `sort` (Bosses, Zones, Slayer, Equipment, Pets...) |
@@ -144,8 +146,9 @@ Found in the remaster server code; both are additive, so `schemaVersion` stays 1
   - `drops npc=`: always / main / extra groups in the server's order, with quantity, odds, a rare badge, the item icon and a link to the item.
   - `stats item=`: the bonus table, requirements and the special numbers (crit, drop rate, double drop, AoE, hits).
   - `droppedby item=`: every NPC and odds.
-  - `list ...` (section 6).
+  - `list name=... | slot=...` (section 7).
 - **Removed ids:** a block whose id is not in the published import shows "No longer in the game". Its page goes into the review queue, along with red links and pages whose subject was renamed. The review queue is `/wiki/manage/review`, open to editors.
+  - Built 2026-11-20 (`WikiUpkeep::queue`): sections "No longer in the game" (page subject or any `[[npc:]]` / `[[item:]]` / `{{block npc= item=}}` id missing from the published import), "Wanted pages" (red-link titles, most linked first, with a Create link), "Renamed in the game" (NPC/item pages with their own title that differs from the game name; `title_from_data` pages are renamed automatically) and "Drafts" (stubs marked). It is worked out on each visit from the page texts, so there is nothing to keep in sync.
 - **Icons:**
   - `public/assets/items/<id>.png` currently has 394 icons; others get a placeholder slot.
   - The full icon export ("not in version 1" in the spec) is a separate job. Plan for icons at `public/assets/wiki/items/<id>.png`, so it never collides with the store's sprite folder.
@@ -170,6 +173,7 @@ Built from the published import: `/wiki/list/pets` (slot `PET`), `/wiki/list/slo
 
 - Sortable columns: client-side for lists under about 500 rows, otherwise paginated server-side.
 - Each list is also a block (`{{list slot=RING}}`), so authors can embed one in a page.
+- Built 2026-11-20 (`WikiLists`): `/wiki/list` (index), `/wiki/list/{name}` for `bosses`, `group-bosses`, `global-bosses`, `elite`, `zones`, `monsters`, `slayer`, `pets`, `bonds`, `rare-drops`, `elite-drops`, and `/wiki/list/slot/{slot}` (`ring`, `full-helmet`...). Sorting and paging are **always server-side** (`?sort=&dir=`, 200 rows a page): one code path, no script, and it works the same for 20 or 2,000 rows. Item lists show the main bonuses and how many monsters drop the item; drop lists show the odds with the drop-rate calculator. The block form is `{{list name=pets}}` or `{{list slot=ring}}` and shows the first 50 rows with an "All N" link.
 
 ## 8. Performance
 
@@ -181,8 +185,8 @@ Built from the published import: `/wiki/list/pets` (slot `PET`), `/wiki/list/slo
 
 1. **Data:** migrations, models, `WikiData`, importer (shared by `POST /api/wiki/import` and `wiki:import`), validation, diff, admin imports list, review, publish and rollback. Load `sample-bundle.json` locally. API docs entry and `.env.example`.
 2. **Read side, both designs:** `wiki.access` (owners and wiki editors), the `wiki_editor` flag and `/admin/wiki/editors`, routes, data-only `/wiki/npc/{id}` and `/wiki/item/{id}`, the blocks as partials, `DropOdds` with tests and the calculator. Current and `reforged/` views. Owner nav links.
-3. **Pages:** page tables, the `/wiki/manage` page editor (Editor.js plus the Wiki block tool), `WikiRenderer`, revisions and restore, slugs and redirects, categories, `/wiki` main page and search.
-4. **Upkeep:** review queue (removed ids, red links, renames), stub creation on publish, derived lists, `wiki:prune-imports`.
+3. **Pages (built 2026-11-19):** page tables, the `/wiki/manage` page editor (wiki markup, see section 5), revisions and restore, slugs and redirects, categories, `/wiki` main page and search.
+4. **Upkeep (built 2026-11-20):** review queue (removed ids, red links, renames), stub creation on publish, derived lists, `wiki:prune-imports`.
 5. **Launch (2027):** fix `config/cache.php`, write the guide pages, set `WIKI_PUBLIC=true` and `WIKI_URL=/wiki`, drop the "(preview)" link, add public caching and a sitemap, and redirect popular fan-wiki URLs if their paths are known.
 
 Each phase is usable on its own. After phase 2, owners and editors can already browse every monster's drops in both designs.

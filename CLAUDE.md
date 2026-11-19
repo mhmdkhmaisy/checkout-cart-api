@@ -14,7 +14,7 @@ Laravel 10 (PHP 8.1+, MySQL) backend for the **Aragon RSPS** game server: donati
 - `app/Console/Commands/GenerateCacheManifest.php` (`cache:generate-manifest`): rebuilds the cache manifest and generates a new patch when files changed. Run after uploads/deletes and daily at 03:00 (`app/Console/Kernel.php`).
 - Other services: `PromotionManager`, `PayoutService` (PayPal revenue-share payouts), `DiscordWebhookService`, `WebhookService`.
 - Root `*.md` files other than README/this file are one-off fix notes from past sessions; root `*.php`/`*.sql` scripts are ad-hoc DB diagnostics. Neither is part of the app.
-- `tests/Unit` holds the only PHPUnit tests (wiki drop odds; `vendor/bin/phpunit`); `tests/performance` holds k6 load tests.
+- `tests/Unit` holds the only PHPUnit tests (wiki drop odds and page references; `vendor/bin/phpunit`); `tests/performance` holds k6 load tests.
 
 ## Local development
 
@@ -71,7 +71,10 @@ Replaces the fan wiki (`WIKI_URL`) at launch. Plan, phases and decisions: `docs/
 - Phase 3 (done 2026-11-19): written pages. Tables `wiki_pages` (slug, type article/npc/item + `subject_id`, `title_from_data`, markup `content`, category, draft/published, soft deletes), `wiki_page_revisions` (every save), `wiki_slugs` (old addresses, 301), `wiki_categories`. Save only through `App\Services\Wiki\WikiPages` (revisions, slug redirects, edit-conflict check). Text is wiki markup rendered by `WikiMarkup` (escapes everything; `[[links]]`, `{{data blocks}}` via `WikiBlocks`); see the plan, section 5, for the syntax.
 - Public: `/wiki/{slug}` (catch-all, keep it the last wiki route; reserved first segments in `WikiPage::RESERVED_SLUGS`), `/wiki/category/{slug}`; `/wiki/npc/{id}` and `/wiki/item/{id}` redirect to the written page when one exists. NPC/item pages get their infobox and table automatically unless the text places them. Drafts are visible to editors only.
 - Editing: `/wiki/manage` (`WikiManageController`, `WikiCategoryController`, middleware `wiki.edit` = owners and editors, also after launch): pages list, editor with live preview, history with line diffs (`LineDiff`), restore, recent changes, categories, image upload. Only owners can delete pages.
-- Next: phase 4 (review queue for removed ids and red links, stub pages on publish, derived lists, `wiki:prune-imports`), see the plan.
+- Phase 4 (done 2026-11-20): upkeep, in `App\Services\Wiki\WikiUpkeep`. `/wiki/manage/review` lists pages using ids missing from the published import, red links (wanted pages), NPC/item pages whose own title differs from the game name, and drafts. Publishing an import (`WikiImporter::publish`, admin and `wiki:import --publish [--stubs]`) renames `title_from_data` pages to the game's name (slug follows only if it was made from the old title) and, with the "stub pages" box, creates draft pages with no text for NPCs and items new since the previous import (items only if equipment or dropped). The import review page lists pages that use ids the import removes. Revisions made by an import have no user.
+- Lists (`WikiLists`, `WikiListController`): `/wiki/list`, `/wiki/list/{name}` (`WikiLists::LISTS`: teleport groups, slayer, pets, bonds, rare-drops, elite-drops), `/wiki/list/slot/{slot}`; sorted and paged server-side (`?sort=&dir=`, 200 a page). Pages embed one with `{{list name=pets}}` / `{{list slot=ring}}` (first 50 rows).
+- `wiki:prune-imports [--keep=10] [--dry-run]` deletes superseded imports beyond the newest 10 (never the published one or drafts); scheduled weekly, Sunday 04:00.
+- Next: phase 5 (launch, 2027): `config/cache.php`, guide pages, `WIKI_PUBLIC=true`, `WIKI_URL=/wiki`, public caching, sitemap; see the plan.
 
 ## Production host
 

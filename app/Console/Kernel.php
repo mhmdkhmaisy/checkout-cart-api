@@ -29,6 +29,9 @@ class Kernel extends ConsoleKernel
         
         // Expire old promotions every hour
         $schedule->command('promotions:expire')->hourly();
+
+        // Delete old wiki data imports (keeps the newest 10, the published one and drafts)
+        $schedule->command('wiki:prune-imports')->weeklyOn(0, '04:00');
     }
 
     /**

@@ -34,6 +34,13 @@
                 <form method="POST" action="{{ route('admin.wiki.imports.publish', $import) }}"
                       onsubmit="return confirm('{{ $import->status === 'superseded' ? 'Roll back to' : 'Publish' }} import #{{ $import->id }}? The wiki shows it straight away.')">
                     @csrf
+                    @php $stubCount = count($stubs['npc'] ?? []) + count($stubs['item'] ?? []); @endphp
+                    @if($stubCount > 0)
+                        <label class="flex items-center gap-2 text-sm text-dragon-silver mb-2" title="Draft pages with no text, listed under Wiki editing; they show the data blocks only">
+                            <input type="checkbox" name="stubs" value="1" class="rounded">
+                            Create draft stub pages for {{ number_format(count($stubs['npc'])) }} new {{ Str::plural('NPC', count($stubs['npc'])) }} and {{ number_format(count($stubs['item'])) }} new {{ Str::plural('item', count($stubs['item'])) }}
+                        </label>
+                    @endif
                     <button class="px-4 py-2 bg-dragon-red text-dragon-silver rounded-lg hover:bg-dragon-red-bright">
                         {{ $import->status === 'superseded' ? 'Roll back to this import' : 'Publish' }}
                     </button>
@@ -77,6 +84,24 @@
                 <p class="text-dragon-silver-dark mt-3">No differences in the data (only the source commit or time differs).</p>
             @endif
         </div>
+
+        @if($affected->isNotEmpty())
+            <div class="glass-effect rounded-xl border border-amber-500/40 p-5">
+                <div class="text-amber-300 font-semibold mb-1">
+                    <i class="fas fa-triangle-exclamation mr-1"></i>
+                    {{ $affected->count() }} {{ $affected->count() === 1 ? 'page uses' : 'pages use' }} ids this import removes
+                </div>
+                <p class="text-dragon-silver-dark text-xs mb-2">After publishing they show "no longer in the game" where those ids are used, and they are listed in the wiki's review queue. Nothing is deleted.</p>
+                <ul class="text-sm text-dragon-silver space-y-1">
+                    @foreach($affected->take($show) as $row)
+                        <li>
+                            <a href="{{ $row['page']->url() }}" class="text-dragon-red hover:underline" target="_blank" rel="noopener">{{ $row['page']->title }}</a>
+                            <span class="text-dragon-silver-dark">{{ implode(', ', $row['ids']) }}</span>
+                        </li>
+                    @endforeach
+                </ul>
+            </div>
+        @endif
 
         @foreach($kinds as $key => $label)
             @php $part = $changes[$key]; @endphp

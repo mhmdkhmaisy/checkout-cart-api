@@ -12,6 +12,14 @@
 
 @include('wiki.partials.search-form')
 
+<nav class="wk-quicklinks" aria-label="Lists">
+    <a href="{{ route('wiki.lists') }}"><i class="fas fa-list" aria-hidden="true"></i> All lists</a>
+    <a href="{{ route('wiki.list', 'bosses') }}">Bosses</a>
+    <a href="{{ route('wiki.list', 'slayer') }}">Slayer</a>
+    <a href="{{ route('wiki.list', 'pets') }}">Pets</a>
+    <a href="{{ route('wiki.list', 'rare-drops') }}">Rare drops</a>
+</nav>
+
 @if ($categories->isNotEmpty() || $recent->isNotEmpty())
     <div class="wk-home-pages">
         @foreach ($categories as $category)
