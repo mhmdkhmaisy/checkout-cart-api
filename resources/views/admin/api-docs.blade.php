@@ -82,7 +82,7 @@
                                 <tr><td class="text-dragon-silver">Game server</td><td><code>/api/claim/*</code>, <code>/api/claimVote/*</code></td><td class="text-dragon-silver-dark">Header <code>ARAGON-AUTH: &lt;RSPS_SERVER_KEY&gt;</code>. Missing or wrong: 401 <code>{"success":false,"error":"Unauthorized"}</code>; key not set on the site: 500 <code>"Server key not configured"</code>.</td></tr>
                                 <tr><td class="text-dragon-silver">Coinbase</td><td><code>/api/webhooks/coinbase</code></td><td class="text-dragon-silver-dark"><code>X-CC-Webhook-Signature</code>, HMAC-SHA256 of the body with <code>COINBASE_WEBHOOK_SECRET</code>.</td></tr>
                                 <tr><td class="text-dragon-silver">Browser</td><td>Vote <code>POST</code> routes</td><td class="text-dragon-silver-dark">Session cookie and CSRF token (<code>_token</code> or <code>X-CSRF-TOKEN</code>).</td></tr>
-                                <tr><td class="text-dragon-silver">Everyone</td><td>Everything else</td><td class="text-dragon-silver-dark">Public: products, checkout, patches, cache files, news, client downloads, the PayPal webhook and the <code>/api/admin</code> order routes.</td></tr>
+                                <tr><td class="text-dragon-silver">Everyone</td><td>Everything else</td><td class="text-dragon-silver-dark">Public: products, checkout, patches, cache files, news, client downloads and the PayPal webhook.</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -102,11 +102,6 @@
                             <i class="fas {{ $section['icon'] }} mr-3"></i>{{ $section['title'] }}
                         </h2>
                         <p class="text-dragon-silver-dark mb-6">{{ $section['intro'] }}</p>
-                        @if (!empty($section['warning']))
-                            <div class="bg-red-500/10 border-l-4 border-red-500 p-4 rounded mb-6">
-                                <p class="text-dragon-silver text-sm"><i class="fas fa-triangle-exclamation mr-2 text-red-400"></i><strong>No authentication.</strong> Anyone who knows these URLs can read every order and change any order's status, including to <code>paid</code>, which makes it claimable in game.</p>
-                            </div>
-                        @endif
 
                         @foreach ($section['endpoints'] as $ep)
                             <div class="endpoint-card bg-dragon-surface rounded-lg p-5 md:p-6 mb-6 border border-dragon-border">
@@ -203,9 +198,8 @@
                 <!-- Known issues -->
                 <section id="known-issues" class="mb-4">
                     <h2 class="text-3xl font-bold text-dragon-red mb-3 flex items-center"><i class="fas fa-shield-halved mr-3"></i>Known issues</h2>
-                    <p class="text-dragon-silver-dark mb-4">Found while checking this page against the code (2026-11-19). Not fixed yet. (Checkout trusting the browser's prices was fixed the same day.)</p>
+                    <p class="text-dragon-silver-dark mb-4">Found while checking this page against the code (2026-11-19). Not fixed yet. (Fixed the same day: checkout trusting the browser's prices, and the unauthenticated <code>/api/admin/orders</code> routes, which were removed.)</p>
                     <ul class="space-y-3 text-sm">
-                        <li class="bg-red-500/10 border-l-4 border-red-500 p-3 rounded text-dragon-silver"><strong><code>/api/admin/orders/*</code> has no authentication.</strong> Anyone can read all orders and set any order to paid. The admin panel does not use these routes.</li>
                         <li class="bg-red-500/10 border-l-4 border-red-500 p-3 rounded text-dragon-silver"><strong>Votes can be completed without voting.</strong> The vote uid is in the URL given to the player, and <code>/vote/callback?uid=…</code> accepts it without a secret (the secret is checked only when sent, and <code>TEST</code> always passes) and without any IP check.</li>
                         <li class="bg-yellow-500/10 border-l-4 border-yellow-500 p-3 rounded text-dragon-silver"><strong>PayPal webhook signatures are not verified.</strong> A forged refund or denial event can mark an order refunded or failed. Paid status is safe because captures are re-checked with PayPal.</li>
                         <li class="bg-yellow-500/10 border-l-4 border-yellow-500 p-3 rounded text-dragon-silver"><strong>No rate limiting or server caching</strong>, because <code>config/cache.php</code> is missing.</li>

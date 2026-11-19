@@ -3,7 +3,6 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Api\WebhookController;
-use App\Http\Controllers\AdminController;
 use App\Http\Controllers\Api\CheckoutController;
 use App\Http\Controllers\Api\ProductController;
 use App\Http\Controllers\Api\ClaimController;
@@ -46,13 +45,6 @@ Route::middleware('claim.auth')->group(function () {
 // Product routes (for testing)
 Route::get('/products', [ProductController::class, 'index']);
 
-// Admin routes (add auth middleware as needed)
-Route::prefix('admin')->group(function () {
-    Route::get('/orders/logs', [AdminController::class, 'orderLogs']);
-    Route::get('/orders/{orderId}/events', [AdminController::class, 'orderEvents']);
-    Route::get('/orders/stats', [AdminController::class, 'orderStats']);
-    Route::patch('/orders/{orderId}/status', [AdminController::class, 'updateOrderStatus']);
-});
 
 // Enhanced Cache API routes (public access for launcher/client)
 Route::prefix('cache')->name('api.cache.')->group(function () {

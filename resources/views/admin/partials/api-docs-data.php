@@ -549,49 +549,4 @@ JSON],
         ],
     ],
 
-    [
-        'id' => 'admin-api',
-        'icon' => 'fa-user-shield',
-        'title' => 'Admin Order API',
-        'intro' => 'Not used by the admin panel (its Orders and Payment Logs pages read the database directly). These routes have no authentication at all; see Known issues.',
-        'warning' => true,
-        'endpoints' => [
-            [
-                'method' => 'GET', 'path' => '/api/admin/orders/logs', 'auth' => 'None',
-                'summary' => 'Order logs, newest first, 50 per page, with the order and its items.',
-                'params' => [
-                    ['status, username, order_id, event_type, date_from, date_to, page', false, 'query', 'All optional filters.'],
-                ],
-                'responses' => [
-                    ['200 OK', <<<'JSON'
-{
-  "success": true,
-  "data": {"current_page": 1, "data": [{"id": 1, "order_id": 812, "username": "DragonWarrior", "status": "paid", "last_event": "PAYMENT.CAPTURE.COMPLETED", "items": [], "amount": "9.99", "currency": "USD", "order": {}}], "per_page": 50, "total": 1, "...": "..."},
-  "filters": {"statuses": ["pending", "paid", "failed", "refunded", "claimed", "reserved"], "current_filters": {}}
-}
-JSON],
-                ],
-            ],
-            [
-                'method' => 'GET', 'path' => '/api/admin/orders/{orderId}/events', 'auth' => 'None',
-                'summary' => '{"success": true, "data": {"order": {...}, "events": [{id, order_id, event_type, status, payload, created_at}]}}, newest event first.',
-            ],
-            [
-                'method' => 'GET', 'path' => '/api/admin/orders/stats', 'auth' => 'None',
-                'summary' => '{"success": true, "data": {total_orders, by_status: {status: count}, recent_activity: [{date, count}] (30 days), top_events: [{event_type, count}] (7 days)}}.',
-            ],
-            [
-                'method' => 'PATCH', 'path' => '/api/admin/orders/{orderId}/status', 'auth' => 'None',
-                'summary' => 'Changes an order\'s status and logs an admin.status_update event (updated_by is always "system"). No refund or payout is made.',
-                'params' => [
-                    ['status', true, 'pending | paid | failed | refunded | claimed | reserved', ''],
-                    ['reason', true, 'string, max 255', ''],
-                ],
-                'responses' => [
-                    ['200 OK', '{"success": true, "message": "Order status updated successfully", "data": {"order_id": 812, "old_status": "pending", "new_status": "paid"}}'],
-                    ['400', '{"success": false, "error": "Order is already in the requested status"}'],
-                ],
-            ],
-        ],
-    ],
 ];
