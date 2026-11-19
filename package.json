@@ -1,0 +1,24 @@
+{
+  "private": true,
+  "description": "Build tooling for the wiki's visual editor only. The built bundle (public/assets/wiki/visual-editor.js) is committed, so production needs no Node.",
+  "scripts": {
+    "build:wiki-editor": "esbuild resources/js/wiki-editor/index.js --bundle --minify --format=iife --target=es2019 --legal-comments=none --outfile=public/assets/wiki/visual-editor.js",
+    "watch:wiki-editor": "esbuild resources/js/wiki-editor/index.js --bundle --sourcemap --format=iife --target=es2019 --outfile=public/assets/wiki/visual-editor.js --watch",
+    "test:wiki-editor": "node tests/Unit/wiki-markup-roundtrip.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prosemirror-commands": "^1.7.2",
+    "prosemirror-dropcursor": "^1.8.4",
+    "prosemirror-gapcursor": "^1.4.1",
+    "prosemirror-history": "^1.5.2",
+    "prosemirror-inputrules": "^1.7.0",
+    "prosemirror-keymap": "^1.2.3",
+    "prosemirror-model": "^1.25.13",
+    "prosemirror-schema-list": "^1.6.1",
+    "prosemirror-state": "^1.4.4",
+    "prosemirror-tables": "^1.8.5",
+    "prosemirror-transform": "^1.12.7",
+    "prosemirror-view": "^1.43.0"
+  }
+}

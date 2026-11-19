@@ -273,6 +273,7 @@ Route::prefix('wiki')->name('wiki.')->middleware('wiki.access')->group(function 
         Route::post('/pages/{page}/revisions/{revision}/restore', [$m, 'restore'])->name('pages.restore');
         Route::post('/preview', [$m, 'preview'])->name('preview');
         Route::get('/lookup', [$m, 'lookup'])->name('lookup');
+        Route::post('/resolve', [$m, 'resolve'])->name('resolve');
         Route::post('/upload', [$m, 'upload'])->name('upload');
 
         $c = \App\Http\Controllers\WikiCategoryController::class;

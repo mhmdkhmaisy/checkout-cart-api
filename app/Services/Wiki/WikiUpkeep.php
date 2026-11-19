@@ -32,7 +32,7 @@ class WikiUpkeep
     {
         $refs = ['npc' => [], 'item' => [], 'titles' => []];
 
-        preg_match_all('/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/', $content, $m);
+        preg_match_all('/\[\[([^\]|]+)(?:\|(?:\\\\.|[^\]\\\\])+)?\]\]/', $content, $m);
         foreach ($m[1] as $target) {
             $target = trim($target);
             if (preg_match('/^(npc|item)\s*:\s*(\d+)$/i', $target, $s)) {

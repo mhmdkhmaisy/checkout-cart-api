@@ -1,6 +1,8 @@
 /*
- * Aragon wiki page editor (resources/views/wiki/manage/edit.blade.php): toolbar, live preview, link and data block
- * pickers, image upload, unsaved-changes warning, Ctrl+S to save. Settings come from window.WikiEditor.
+ * Aragon wiki page editor, text mode (resources/views/wiki/manage/edit.blade.php): toolbar, live preview, link and
+ * data block pickers, image upload, unsaved-changes warning, Ctrl+S to save. Settings come from window.WikiEditor.
+ * The visual editor (public/assets/wiki/visual-editor.js) uses the same picker, upload and unsaved-changes logic
+ * through window.WikiEditorText (defined at the end).
  */
 (function () {
     'use strict';
@@ -59,6 +61,7 @@
     var seq = 0;
 
     function refreshPreview() {
+        if (api.visual) return; // the visual editor is its own preview
         var mine = ++seq;
         previewState.textContent = 'updating…';
         fetch(cfg.previewUrl, {
@@ -112,17 +115,29 @@
     // ---- image upload -----------------------------------------------------------------------------------
     var upload = document.getElementById('wkUpload');
     document.querySelector('.wk-toolbar [data-upload]').addEventListener('click', function () { upload.click(); });
-    upload.addEventListener('change', function () {
-        if (!upload.files.length) return;
+    /** Uploads an image; resolves to {url, markup, caption}. */
+    function uploadFile(file) {
         var data = new FormData();
-        data.append('image', upload.files[0]);
-        previewState.textContent = 'uploading image…';
-        fetch(cfg.uploadUrl, {
+        data.append('image', file);
+        return fetch(cfg.uploadUrl, {
             method: 'POST', body: data, credentials: 'same-origin',
             headers: { 'Accept': 'application/json', 'X-CSRF-TOKEN': cfg.csrf }
         }).then(function (r) {
-            return r.json().then(function (j) { if (!r.ok) throw new Error(j.message || 'Upload failed'); return j; });
-        }).then(function (j) {
+            return r.json().catch(function () { return {}; }).then(function (j) {
+                if (!r.ok) {
+                    var first = j.errors && Object.values(j.errors)[0];
+                    throw new Error((first && first[0]) || j.message || 'Upload failed');
+                }
+                j.caption = (/^!\[([^\]]*)\]/.exec(j.markup || '') || [])[1] || '';
+                return j;
+            });
+        });
+    }
+
+    upload.addEventListener('change', function () {
+        if (!upload.files.length) return;
+        previewState.textContent = 'uploading image…';
+        uploadFile(upload.files[0]).then(function (j) {
             insertBlock(j.markup);
         }).catch(function (err) {
             previewState.textContent = err.message;
@@ -135,6 +150,20 @@
     var results = document.getElementById('wkPickerResults');
     var blockTypes = document.getElementById('wkBlockTypes');
     var mode = 'link';
+    var pickCallback = null; // set by the visual editor: receives what was picked instead of inserting text
+    dialog.addEventListener('close', function () { pickCallback = null; });
+
+    /** What was picked: {kind: 'page', title} | {kind: 'npc'|'item', id, name}, plus blockType in block mode. */
+    function picked(what, text, block) {
+        if (pickCallback) {
+            var cb = pickCallback;
+            pickCallback = null;
+            what.blockType = mode === 'block' ? blockType() : null;
+            cb(what);
+            return;
+        }
+        mode === 'link' ? insertAt(text) : insertBlock(block);
+    }
 
     function blockType() {
         return (blockTypes.querySelector('input:checked') || {}).value || 'drops';
@@ -183,14 +212,14 @@
                 if (mode === 'link' && data.pages.length) {
                     heading('Pages');
                     data.pages.forEach(function (p) {
-                        option(p.title, p.draft ? 'draft' : '', function () { insertAt('[[' + p.title + ']]'); });
+                        option(p.title, p.draft ? 'draft' : '', function () { picked({ kind: 'page', title: p.title }, '[[' + p.title + ']]'); });
                     });
                 }
                 if (wantNpc && data.npcs.length) {
                     heading('Monsters');
                     data.npcs.forEach(function (n) {
                         option(n.name, n.detail + ' · id ' + n.id, function () {
-                            mode === 'link' ? insertAt('[[npc:' + n.id + ']]') : insertBlock('{{' + type + ' npc=' + n.id + '}}');
+                            picked({ kind: 'npc', id: n.id, name: n.name }, '[[npc:' + n.id + ']]', '{{' + type + ' npc=' + n.id + '}}');
                         });
                     });
                 }
@@ -198,7 +227,7 @@
                     heading('Items');
                     data.items.forEach(function (i) {
                         option(i.name, (i.detail ? i.detail + ' · ' : '') + 'id ' + i.id, function () {
-                            mode === 'link' ? insertAt('[[item:' + i.id + ']]') : insertBlock('{{' + type + ' item=' + i.id + '}}');
+                            picked({ kind: 'item', id: i.id, name: i.name }, '[[item:' + i.id + ']]', '{{' + type + ' item=' + i.id + '}}');
                         });
                     });
                 }
@@ -216,17 +245,39 @@
     search.addEventListener('input', function () { clearTimeout(lookupTimer); lookupTimer = setTimeout(lookup, 250); });
     blockTypes.addEventListener('change', lookup);
 
+    function openPicker(which, initial, callback, type) {
+        mode = which;
+        document.getElementById('wkPickerTitle').textContent = mode === 'link' ? 'Insert a link' : 'Insert a game data block';
+        blockTypes.hidden = mode !== 'block';
+        if (type) {
+            var radio = blockTypes.querySelector('input[value="' + type + '"]');
+            if (radio) radio.checked = true;
+        }
+        search.value = initial || '';
+        dialog.showModal();
+        pickCallback = callback || null; // after showModal: closing an already open dialog would clear it
+        search.focus();
+        lookup();
+    }
+
     document.querySelectorAll('.wk-toolbar [data-picker]').forEach(function (b) {
         b.addEventListener('click', function () {
-            mode = b.dataset.picker;
-            document.getElementById('wkPickerTitle').textContent = mode === 'link' ? 'Insert a link' : 'Insert a game data block';
-            blockTypes.hidden = mode !== 'block';
-            search.value = area.value.slice(area.selectionStart, area.selectionEnd).trim();
-            dialog.showModal();
-            search.focus();
-            lookup();
+            openPicker(b.dataset.picker, area.value.slice(area.selectionStart, area.selectionEnd).trim(), null);
         });
     });
 
-    refreshPreview();
+    var api = window.WikiEditorText = {
+        visual: false,
+        markDirty: function () { dirty = true; },
+        openPicker: openPicker,
+        upload: uploadFile,
+        refreshPreview: refreshPreview,
+        save: function () { form.requestSubmit(); }
+    };
+
+    // The visual editor (the default) has no use for the preview; run it only if text mode is shown.
+    var savedMode = null;
+    try { savedMode = localStorage.getItem('aragon-wiki-editor-mode'); } catch (e) { /* private mode */ }
+    if (!cfg.visualEditor || savedMode === 'text') refreshPreview();
+    else setTimeout(function () { if (!window.WikiVisualEditor) refreshPreview(); }, 2000); // visual editor failed to load
 })();

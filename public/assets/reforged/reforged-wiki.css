@@ -184,3 +184,22 @@
     .wk-reforged .wk-sidebar { background: #111117; border-color: var(--rf-steel-dark); border-radius: 2px; }
 }
 @media (max-width: 1000px) { .wk-reforged .wk-sidebar { background: #111117; border-right-color: var(--rf-steel-dark); } }
+
+/* Visual editor */
+.wk-reforged .wk-visual, .wk-reforged .wk-vmode.is-active { border-color: var(--rf-steel-dark); }
+.wk-reforged .wk-visual { border-radius: 0 2px 2px 2px; background: rgba(0, 0, 0, 0.25); }
+.wk-reforged .wk-vmode { border-radius: 2px 2px 0 0; font-family: var(--rf-font-display); letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.74rem; }
+.wk-reforged .wk-vmode.is-active, .wk-reforged .wk-vtoolbar { background: #0e0e13; }
+.wk-reforged .wk-vtoolbar { border-bottom-color: var(--rf-steel-dark); border-radius: 0; }
+.wk-reforged .wk-vbtn, .wk-reforged .wk-vstyle, .wk-reforged .wk-vbtn-mini { border-radius: 2px; }
+.wk-reforged .wk-vstyle { background: #07070a; border-color: var(--rf-steel-dark); }
+.wk-reforged .wk-vbtn.is-active, .wk-reforged .wk-vbtn-insert, .wk-reforged .wk-vresult.is-active, .wk-reforged .wk-vslash-item.is-active,
+.wk-reforged .wk-vmenu-item.is-active { background: rgba(200, 30, 50, 0.25); border-color: var(--rf-crimson); }
+.wk-reforged .wk-vstatus, .wk-reforged .wk-vtablebar, .wk-reforged .wk-vhelp { border-color: var(--rf-steel-dark); }
+.wk-reforged .wk-vsep { background: var(--rf-steel-dark); }
+.wk-reforged .wk-vpop, .wk-reforged .wk-vbubble, .wk-reforged .wk-vmenu { background: #0e0e13; border-color: var(--rf-steel); border-radius: 3px; }
+.wk-reforged .wk-vpop-title, .wk-reforged .wk-vtablebar-title { font-family: var(--rf-font-display); color: var(--rf-gold); }
+.wk-reforged .wk-vresult i, .wk-reforged .wk-vslash-item i, .wk-reforged .wk-vmenu-item i, .wk-reforged .wk-vblock-head { color: var(--rf-gold); }
+.wk-reforged .wk-vblock { border-color: rgba(226, 182, 92, 0.35); border-radius: 2px; }
+.wk-reforged .wk-vdoc table, .wk-reforged .wk-vdoc th, .wk-reforged .wk-vdoc td { border-color: var(--rf-steel-dark); }
+.wk-reforged .wk-vcallout-style { border-radius: 2px; }

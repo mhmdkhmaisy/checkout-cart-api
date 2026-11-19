@@ -7,6 +7,7 @@ use App\Models\WikiItem;
 use App\Models\WikiNpc;
 use App\Models\WikiPage;
 use App\Models\WikiPageRevision;
+use App\Models\WikiSlug;
 use App\Services\Wiki\LineDiff;
 use App\Services\Wiki\WikiData;
 use App\Services\Wiki\WikiEditConflict;
@@ -197,6 +198,59 @@ class WikiManageController extends Controller
         $result = $markup->render((string) $request->input('content', ''));
 
         return response()->json(['html' => $result['html'], 'missing' => $result['missing']]);
+    }
+
+    /**
+     * For the visual editor: which [[link]] targets have a page (else they show red) and the game names of
+     * npc:/item: targets. Same lookup rules as WikiMarkup (title in any case, slug, old slug).
+     */
+    public function resolve(Request $request): JsonResponse
+    {
+        $request->validate(['targets' => 'array|max:300', 'targets.*' => 'string|max:200']);
+        $titles = [];
+        $ids = ['npc' => [], 'item' => []];
+        foreach (array_unique((array) $request->input('targets', [])) as $target) {
+            $t = trim((string) $target);
+            if ($t === '') {
+                continue;
+            }
+            if (preg_match('/^(npc|item)\s*:\s*(\d+)$/i', $t, $m)) {
+                $ids[strtolower($m[1])][$target] = (int) $m[2];
+            } else {
+                $titles[$target] = $t;
+            }
+        }
+
+        $pages = [];
+        if ($titles) {
+            $slugs = array_map(fn ($t) => Str::slug($t), $titles);
+            $byKey = [];
+            foreach (WikiPage::whereIn('title', array_values($titles))->orWhereIn('slug', array_values($slugs))->get(['title', 'slug', 'status']) as $p) {
+                $byKey[mb_strtolower($p->title)] = $p;
+                $byKey[$p->slug] = $p;
+            }
+            $old = WikiSlug::whereIn('slug', array_values($slugs))->pluck('slug')->flip();
+            foreach ($titles as $target => $t) {
+                $p = $byKey[mb_strtolower($t)] ?? $byKey[$slugs[$target]] ?? null;
+                $pages[$target] = ['exists' => $p !== null || isset($old[$slugs[$target]]), 'draft' => $p !== null && $p->status !== 'published'];
+            }
+        }
+
+        $names = [];
+        $importId = $this->data->importId();
+        foreach ($ids as $type => $map) {
+            if (!$map) {
+                continue;
+            }
+            $rows = !$importId ? collect() : ($type === 'npc'
+                ? WikiNpc::where('import_id', $importId)->whereIn('npc_id', array_values($map))->pluck('name', 'npc_id')
+                : WikiItem::where('import_id', $importId)->whereIn('item_id', array_values($map))->pluck('name', 'item_id'));
+            foreach ($map as $target => $id) {
+                $names[$target] = $rows[$id] ?? null;
+            }
+        }
+
+        return response()->json(['pages' => (object) $pages, 'names' => (object) $names]);
     }
 
     /** Search for the editor's pickers: NPCs, items and pages. */

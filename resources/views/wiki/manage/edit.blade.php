@@ -105,6 +105,7 @@
                 <tr><td><code>&gt; [!tip] text</code></td><td>Note box (<code>[!warning]</code> for a warning)</td></tr>
                 <tr><td><code>| a | b |</code></td><td>Table; a <code>|---|---|</code> line under the first row makes it the header</td></tr>
                 <tr><td><code>![caption](url)</code></td><td>Image (use the Image button to upload)</td></tr>
+                <tr><td><code>\*</code> <code>\[</code> <code>\{</code> <code>\|</code></td><td>A backslash before a symbol shows it as text instead of formatting; <code>***text***</code> is bold italic</td></tr>
             </tbody>
         </table>
     </div>
@@ -163,9 +164,16 @@
             previewUrl: @json(route('wiki.manage.preview')),
             lookupUrl: @json(route('wiki.manage.lookup')),
             uploadUrl: @json(route('wiki.manage.upload')),
+            resolveUrl: @json(route('wiki.manage.resolve')),
             csrf: @json(csrf_token()),
+            assetBase: @json(asset('')),
+            wikiBase: @json(url('/wiki')),
+            lists: @json(collect(\App\Services\Wiki\WikiLists::LISTS)->map(fn ($l) => $l[0])),
+            slots: @json(\App\Models\WikiItem::SLOTS),
+            visualEditor: true,
         };
     </script>
     <script src="{{ asset('assets/wiki/editor.js') }}?v={{ @filemtime(public_path('assets/wiki/editor.js')) }}"></script>
+    <script src="{{ asset('assets/wiki/visual-editor.js') }}?v={{ @filemtime(public_path('assets/wiki/visual-editor.js')) }}"></script>
     <script src="{{ asset('assets/wiki/drop-odds.js') }}?v={{ @filemtime(public_path('assets/wiki/drop-odds.js')) }}"></script>
 @endpush

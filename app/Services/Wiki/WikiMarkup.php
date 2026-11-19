@@ -18,8 +18,10 @@ use Illuminate\Support\Str;
  *   ![caption](url)  (image: an uploaded /assets/wiki-uploads/... file or an https URL)
  *   {{drops npc=3224}}  (a data block, see WikiBlocks; alone on its line)
  * Inline:
- *   **bold**  *italic*  `code`  [[Page title]]  [[Page title|text]]  [[npc:3224]]  [[item:16629|text]]
+ *   **bold**  *italic*  ***both***  `code`  [[Page title]]  [[Page title|text]]  [[npc:3224]]  [[item:16629|text]]
  *   [text](https://example.com)
+ *   \* \[ \# ... : a backslash before any ASCII punctuation shows that character as plain text (so the visual editor
+ *   can save text such as "**" or a line starting with "#" exactly). In tables, \| is a "|" inside a cell.
  * Lines of a paragraph keep their line breaks; a blank line starts a new paragraph.
  */
 class WikiMarkup
@@ -173,16 +175,23 @@ class WikiMarkup
         };
 
         $text = preg_replace_callback('/`([^`]+)`/', fn ($m) => $token('<code>' . e($m[1]) . '</code>'), $text);
+        $text = preg_replace_callback('/\\\\([!-\/:-@\[-`{-~])/', fn ($m) => $token(e($m[1])), $text);
         $text = preg_replace_callback('/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/', fn ($m) => $token($this->wikiLink(trim($m[1]), isset($m[2]) ? trim($m[2]) : null)), $text);
         $text = preg_replace_callback('/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/i', fn ($m) => $token(
             '<a href="' . e($m[2]) . '" class="wk-extlink" target="_blank" rel="nofollow noopener noreferrer">' . e($m[1]) . ' <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>'
         ), $text);
 
         $text = e($text);
-        $text = preg_replace('/\*\*(.+?)\*\*/', '<strong>$1</strong>', $text);
+        $text = preg_replace('/\*\*\*(.+?)\*\*\*(?!\*)/', '<strong><em>$1</em></strong>', $text);
+        $text = preg_replace('/\*\*(.+?)\*\*(?!\*)/', '<strong>$1</strong>', $text);
         $text = preg_replace('/(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?![*\w])/', '<em>$1</em>', $text);
 
-        return preg_replace_callback("/\x01(\d+)\x02/", fn ($m) => $parts[(int) $m[1]], $text);
+        // Tokens can hold tokens (an escaped character inside a link text), so restore until none are left.
+        for ($guard = 0; $guard < 4 && str_contains($text, "\x01"); $guard++) {
+            $text = preg_replace_callback("/\x01(\d+)\x02/", fn ($m) => $parts[(int) $m[1]], $text);
+        }
+
+        return $text;
     }
 
     private function wikiLink(string $target, ?string $label): string
@@ -219,7 +228,7 @@ class WikiMarkup
     private function resolveLinks(string $markup): void
     {
         $this->pagesByKey = $this->subjectPages = $this->names = [];
-        preg_match_all('/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/', $markup, $m);
+        preg_match_all('/\[\[([^\]|]+)(?:\|(?:\\\\.|[^\]\\\\])+)?\]\]/', $markup, $m);
         $titles = [];
         $ids = ['npc' => [], 'item' => []];
         foreach (array_unique(array_map('trim', $m[1])) as $target) {
@@ -295,7 +304,8 @@ class WikiMarkup
 
     private function table(array $rows): string
     {
-        $cells = fn (string $row) => array_map('trim', explode('|', trim(trim($row), '|')));
+        // Split on "|" but not on an escaped "\|" (a pipe inside a cell).
+        $cells = fn (string $row) => array_map('trim', preg_split('/(?<!\\\\)\|/', trim(trim($row), '|')));
         $head = null;
         if (count($rows) >= 2 && preg_match('/^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?$/', $rows[1])) {
             $head = $cells($rows[0]);
