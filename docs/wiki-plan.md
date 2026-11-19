@@ -1,0 +1,193 @@
+# Aragon Wiki: plan
+
+Status: phase 1 (data import and admin review) built 2026-11-19; phases 2-5 not started.
+Goal: a wiki at `/wiki` on this site that replaces the fan wiki (`WIKI_URL`, `https://aragon-wiki.pages.dev/`) at the Reforged launch in 2027.
+Until then only admins can open it. It exists in both designs, current and Reforged.
+
+Data source: the game's export bundle, specified in the remaster repo at `docs/wiki/api/wiki-data-export.md` (schema version 1, with `sample-bundle.json` and `make_sample.py`).
+This plan is the Laravel side of that spec. The export script stays in the remaster repo. Guide pages (`docs/wiki/guide`) are out of scope for now.
+
+## 1. Access until launch
+
+- "Admins" means owners (`rights = 4`), the only admin level that exists (`User::isOwner`), plus the wiki editors below.
+- New middleware `wiki.access`:
+  - While `WIKI_PUBLIC=false` (config `wiki.public`, default false), anyone who isn't an owner or a wiki editor gets a **404**, not a 403. Nobody learns the wiki exists, which matches `reforged.only`.
+  - At launch, set `WIKI_PUBLIC=true` and run `config:cache`; no code change.
+- While private, every `/wiki` response is sent with `Cache-Control: private, no-store` and `X-Robots-Tag: noindex, nofollow`, the same as the Reforged preview. This keeps LiteSpeed from caching an owner's page and serving it to everyone.
+- Nav:
+  - The public "Wiki" button keeps pointing at the fan wiki.
+  - Owners and wiki editors get an extra "Wiki (preview)" link in both layouts (owners also in the admin sidebar).
+  - At launch, `WIKI_URL` becomes `/wiki` and the extra link goes.
+### Wiki editors
+
+Decided 2026-11-19: trusted staff or players can edit before launch, without admin access.
+
+- **The flag:** new column `users.wiki_editor` (bool, default false), separate from `rights`. Being an editor gives no other access, and `/admin` stays owner-only.
+- **Granting it:** owners grant and remove it on a small `/admin/wiki/editors` page (look up an account by username, toggle), and every change is logged.
+- **Who passes `wiki.access`:** owners and wiki editors. Everyone else gets 404 until launch.
+- **Editing area:** `/wiki/manage/*`, outside `/admin`, with middleware `wiki.edit` (owner or editor). It holds:
+  - pages (create, edit, publish, revisions),
+  - categories,
+  - image uploads,
+  - the review queue.
+- **Owner only**, under `/admin/wiki/*`:
+  - data imports (review, publish, roll back),
+  - the editor list,
+  - deleting pages for good.
+  - The import token never reaches editors.
+- **Publishing pages:** editors can publish pages, as on a normal wiki. Every save is a revision, and `/wiki/manage/changes` lists recent edits, so you can see and restore anything. Pre-publish approval can be switched on later with a per-page `needs_review` state if editors misuse this.
+- **Design:** the Reforged preview is owner-only, so **editors see the wiki in the current design**. Both designs get the same blocks and data, so what they write shows the same way in Reforged.
+  - If you later want editors to preview Reforged too, `ReforgedPreview::shouldPreview` would allow `wiki_editor` on `/wiki` routes only.
+- **Unreleased content:** editors see Reforged data before players do. Anything that must stay secret, even from them, goes on the exporter's hide list.
+
+## 2. Both layouts
+
+Reforged view resolution already does this. `ReforgedPreview` prepends `resources/views/reforged/`, so:
+
+- `resources/views/wiki/*.blade.php` extend `layouts.public` (current design).
+- `resources/views/reforged/wiki/*.blade.php` extend the Reforged layout and use `rf-*` components, with an `rf-pagehead` hero.
+- The blocks (infobox, drops table, stats, dropped-by) are partials in `wiki/blocks/`. Each gets a Reforged override in `reforged/wiki/blocks/`, so both designs show the same data.
+- Controllers stay design-agnostic and pass the same variables to both. `?classic=1` works as everywhere else.
+- `/wiki` is **not** inside the `reforged` route group: it must work in the current design too.
+
+## 3. Data: imports
+
+The import never writes page text (spec). Data and pages are separate.
+
+### Tables
+
+Every data row carries `import_id`. Each import is a full snapshot, and rollback only moves the "published" pointer.
+
+| Table | Columns (beyond `id`, timestamps) |
+|---|---|
+| `wiki_imports` | `status` (draft, published, superseded, discarded), `schema_version`, `source_branch`, `source_commit`, `generated_at`, `sha256` (unique), `counts` json, `changes` json (diff against the published import at upload time), `published_at`, `published_by` |
+| `wiki_npcs` | `import_id`, `npc_id`, `name`, `examine`, `combat`, `hitpoints`, `armor`, `max_hit`, `size`, `attack_speed`, `aggressive`, `attackable`, `respawn_ticks`, `slayer_level`, `drop_table_key`; unique (`import_id`, `npc_id`) |
+| `wiki_drop_tables` | `import_id`, `key`, `drop_rate_rule`, `npc_ids` json; unique (`import_id`, `key`) |
+| `wiki_drops` | `import_id`, `table_key`, `sort`, `item_id`, `min`, `max`, `chance`, `kind`, `rare`; index (`import_id`, `item_id`) for "dropped by" |
+| `wiki_items` | `import_id`, `item_id`, `name`, `description`, `stackable`, `tradeable`, `slot`, `is_weapon`, `two_handed`, `attack_speed`, 18 bonus columns, `crit_chance`, `crit_damage`, `drop_rate`, `double_drop`, `aoe`, `hit_count`, `requirements` json; unique (`import_id`, `item_id`) |
+
+- The bonuses get real columns, not json: the spec guarantees all 18 keys, and sorting and filtering ("best strength amulet") needs columns.
+- `odds` is not stored. It is derived from `chance`, with one formula in PHP.
+- `WikiData` (service) answers every read for the **published** import: `npc($id)`, `item($id)`, `dropsFor($npcId)`, `droppedBy($itemId)`, lists. Pages never query by `import_id` themselves.
+- Keep the last 10 imports and prune older superseded or discarded ones (artisan command `wiki:prune-imports`). A full export is a few MB, a few thousand rows per import.
+
+### `POST /api/wiki/import`
+
+- **Auth:**
+  - `Authorization: Bearer <WIKI_IMPORT_TOKEN>`, compared with `hash_equals`. Empty token in `.env` means the endpoint is off (401).
+  - Throttling won't help: `config/cache.php` is missing, so the limiter keeps nothing (see CLAUDE.md). The token is the only protection, so it must be long and random.
+- **Body:**
+  - Read `php://input` and `gzdecode` it when `Content-Encoding: gzip`, since Laravel doesn't decompress request bodies.
+  - Refuse over 20 MB decompressed.
+  - Check production limits first: FastComet `post_max_size`, and whether LiteSpeed or the host's security rules let a multi-MB authenticated POST through. That host security check is the same one suspected in the `/latest` incident.
+- **Replies:**
+  - SHA-256 of the decompressed body equals an existing import → `200 {importId, status:"unchanged"}`.
+  - Otherwise validate every rule in the spec (references, unique ids and keys, counts, `schemaVersion === 1`, known `dropRateRule` / `kind` / `slot` values) → `422 {errors:[...]}`, capped at 100 messages.
+  - Then insert in one transaction with chunked inserts (500 rows), compute `changes` against the published import, and return `201 {importId, status:"draft", changes}`.
+- **Docs:** add the endpoint to `resources/views/admin/partials/api-docs-data.php` (new "Wiki" section), add `WIKI_IMPORT_TOKEN` and `WIKI_PUBLIC` to `.env.example`, and update CLAUDE.md.
+- **Local test:** `php artisan wiki:import <file>` runs the same importer from a file, so the remaster `sample-bundle.json` can be loaded without HTTP. The command is also the fallback if the host blocks large POSTs.
+
+### 3a. Two additions to the export spec (schema version 1, optional fields)
+
+Found in the remaster server code; both are additive, so `schemaVersion` stays 1 and the website treats a missing field as `false` / `null`. They need adding to `wiki-data-export.md` and the export script in the remaster repo.
+
+- `items[].isBond` (bool): `NPCDrops.isBond(id)`. Needed for the `bondsOnly` odds and for a "bonds" list.
+- `npcs[].category` (string or null): the NPC's teleport group from `TeleportRegistry.forNpcId(id).getCategory()` (`MONSTERS`, `ZONES`, `BOSSES`, `GROUP_BOSSES`, `ELITE`, `GLOBAL`), with `GLOBAL` also for `GlobalBossRegistry.isGlobalBoss(id)`; `null` when it has no teleport. This is the same grouping the server uses for drop broadcasts, so "Bosses" on the wiki means what it means in game. Version 1 lists "where each monster lives" as later work; this is only the group, not the location.
+
+### Admin review (`/admin/wiki/imports`)
+
+- List: status, branch, commit (short), generated time, counts, change summary.
+- Draft view, the diff against what is published:
+  - Added, changed and removed NPCs, drop tables and items.
+  - For changed rows, a field-by-field before/after, for example `maxHit 330 → 350`, or drop `16465` `1/2501 → 1/2001`.
+- **Publish** marks the draft published and the old one superseded, in one transaction. Options when publishing:
+  - "Create stub pages for new NPCs/items with no page", unchecked by default because a full export has many minor items.
+  - Show the pages that use ids this import removes. They are listed afterwards in the review queue (section 5).
+- **Roll back:** publish any older import again.
+- **Discard** a draft.
+
+## 4. Pages
+
+| Table | Columns |
+|---|---|
+| `wiki_pages` | `slug` unique, `title`, `type` (article, npc, item), `subject_id` int nullable (NPC or item id; unique per type), `title_from_data` bool (title follows the game name), `content` (Editor.js JSON), `summary` (one line, for search and lists), `category_id` nullable, `status` (draft, published), `created_by`, `updated_by`, soft deletes |
+| `wiki_page_revisions` | `page_id`, `title`, `content`, `user_id`, `note`, `created_at`: every save, for history and restore |
+| `wiki_slugs` | old slug → `page_id`, so renames 301 to the new URL |
+| `wiki_categories` | `name`, `slug`, `sort` (Bosses, Zones, Slayer, Equipment, Pets...) |
+
+- **Linked by id, not name:**
+  - An NPC or item page stores `subject_id`. When the game renames something, a page with `title_from_data` takes the new name on the next publish, and the old slug goes to `wiki_slugs`.
+- **URLs:**
+  - `/wiki` (main page: categories, recent changes, search).
+  - `/wiki/{slug}`.
+  - `/wiki/search?q=` searches page titles and summaries plus published NPC and item names.
+  - `/wiki/npc/{id}` and `/wiki/item/{id}` redirect to the linked page. With no page, they show a data-only page: infobox and table, "no article yet". So every exported NPC and item is reachable even without an author.
+  - `/wiki/list/{list}` for derived lists (section 6).
+- **Default layout:** an NPC or item page shows its infobox and main table (drops for an NPC, stats for an item) unless the author placed those blocks, as the spec requires.
+- **Drafts:**
+  - Draft pages and the stub pages from publishing are visible only to owners and editors (`/wiki/manage`).
+  - Once the wiki is public, a draft page shows 404 to players.
+
+## 5. Editor and blocks
+
+- **Editor:**
+  - Reuse the Editor.js setup from `admin/updates/create.blade.php` (same tools, same image upload route pattern, under its own `wiki` folder).
+  - Add one custom tool, **Wiki block**, with a picker: block type, then NPC or item searched by name or id, against `GET /wiki/manage/lookup?q=`. It stores `{type:"wiki_block", data:{block:"drops", npc:3224}}`.
+- **The spec's text form** (`{{drops npc=3224}}`) is also accepted. A paragraph that holds only that is rendered as the block, so pages written or pasted as plain text work too.
+- **`WikiRenderer`** wraps `UpdateRenderer`. The news article block types keep working, and `wiki_block` and the `{{...}}` form are handled first.
+- **Internal links:**
+  - `[[Page title]]` or `[[npc:3224]]` / `[[item:16629]]` inside paragraphs become links.
+  - Unknown targets are shown as red links, and those pages are listed in the review queue.
+- **Blocks for version 1:**
+  - `infobox npc=` / `infobox item=`.
+  - `drops npc=`: always / main / extra groups in the server's order, with quantity, odds, a rare badge, the item icon and a link to the item.
+  - `stats item=`: the bonus table, requirements and the special numbers (crit, drop rate, double drop, AoE, hits).
+  - `droppedby item=`: every NPC and odds.
+  - `list ...` (section 6).
+- **Removed ids:** a block whose id is not in the published import shows "No longer in the game". Its page goes into the review queue, along with red links and pages whose subject was renamed. The review queue is `/wiki/manage/review`, open to editors.
+- **Icons:**
+  - `public/assets/items/<id>.png` currently has 394 icons; others get a placeholder slot.
+  - The full icon export ("not in version 1" in the spec) is a separate job. Plan for icons at `public/assets/wiki/items/<id>.png`, so it never collides with the store's sprite folder.
+
+## 6. Odds and drop-rate calculator
+
+- **One PHP class, `DropOdds`**, implements the spec table:
+  - `normal`, `none`, `bondsOnly` and `elite`. Bonds are the server's fixed `NPCDrops.BOND_IDS` list (1464, 19935, 16453, 17743, 19936, 16454, 17840, 16455, 19938, 5020); the website reads them from an `isBond` item field (section 3a), never a copy of the list.
+  - Thanksgiving global bosses (Turkey Tyrant, Pilgrim Tyrant) ignore drop rate even on bonds; the exporter already gives them `none`.
+  - `extra` entries are never boosted, and `always` drops every kill.
+- **The same formula in a small JS module.** The drops table has a "Drop rate %" input that recalculates the odds column in place (0 by default, saved in localStorage).
+- **Unit tests for `DropOdds`.** The repo has no PHPUnit suite, so this adds a minimal `phpunit.xml` and `tests/Unit`.
+  - Cases: chance 2500 at D 0/50/100 for each rule, and the "floor(...) = 0 → every kill" edge.
+  - This is the one place where a wrong number would quietly mislead players.
+- **Wording:** "Odds shown are the table's base odds; pets, perks, double drops and other effects aren't included", as the spec asks.
+
+## 7. Derived lists (no author)
+
+Built from the published import: `/wiki/list/pets` (slot `PET`), `/wiki/list/slot/{slot}` (all rings, all capes...), `/wiki/list/rare-drops`, `/wiki/list/slayer` (NPCs with `slayerLevel` > 0), `/wiki/list/bosses` and the other teleport groups (from the NPC `category` field, section 3a).
+
+- Sortable columns: client-side for lists under about 500 rows, otherwise paginated server-side.
+- Each list is also a block (`{{list slot=RING}}`), so authors can embed one in a page.
+
+## 8. Performance
+
+- Rendering is a few indexed queries per page. Caching rendered blocks under `wiki:<importId>:<block>` would help once the wiki is public, **but** caching does nothing on production until `config/cache.php` exists (CLAUDE.md, rate-limit note).
+  - Fix that before launch, or add no cache layer at all. It's not needed while the wiki is owner-only.
+- After launch, public wiki pages can send `Cache-Control: public, max-age=300` like `/latest`. Publishing a page or an import changes the content within 5 minutes.
+
+## 9. Build order
+
+1. **Data:** migrations, models, `WikiData`, importer (shared by `POST /api/wiki/import` and `wiki:import`), validation, diff, admin imports list, review, publish and rollback. Load `sample-bundle.json` locally. API docs entry and `.env.example`.
+2. **Read side, both designs:** `wiki.access` (owners and wiki editors), the `wiki_editor` flag and `/admin/wiki/editors`, routes, data-only `/wiki/npc/{id}` and `/wiki/item/{id}`, the blocks as partials, `DropOdds` with tests and the calculator. Current and `reforged/` views. Owner nav links.
+3. **Pages:** page tables, the `/wiki/manage` page editor (Editor.js plus the Wiki block tool), `WikiRenderer`, revisions and restore, slugs and redirects, categories, `/wiki` main page and search.
+4. **Upkeep:** review queue (removed ids, red links, renames), stub creation on publish, derived lists, `wiki:prune-imports`.
+5. **Launch (2027):** fix `config/cache.php`, write the guide pages, set `WIKI_PUBLIC=true` and `WIKI_URL=/wiki`, drop the "(preview)" link, add public caching and a sitemap, and redirect popular fan-wiki URLs if their paths are known.
+
+Each phase is usable on its own. After phase 2, owners and editors can already browse every monster's drops in both designs.
+
+## 10. Decisions (2026-11-19)
+
+1. **Editors:** wiki editors exist before launch (`users.wiki_editor`, section 1).
+2. **Data:** the wiki is fed from the `remaster` branch, so it shows Reforged numbers, not the live game's, and is ready on launch day.
+3. **Bonds:** from the server's `BOND_IDS`, sent as `items[].isBond` (section 3a).
+4. **Bosses and groups:** from the NPC's teleport category, sent as `npcs[].category` (section 3a).
+5. **Fan wiki content:** undecided. Import or rewrite is chosen before phase 5; nothing earlier depends on it.

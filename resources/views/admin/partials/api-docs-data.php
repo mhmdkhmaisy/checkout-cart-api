@@ -508,6 +508,35 @@ JSON],
     ],
 
     [
+        'id' => 'wiki',
+        'icon' => 'fa-book-open',
+        'title' => 'Wiki Data Import',
+        'intro' => 'The game\'s wiki export script sends its data here (NPCs, drop tables, items). Each upload is a full snapshot, stored as a draft; an owner reviews and publishes it in Wiki Data. The bundle format is specified in the remaster repo, docs/wiki/api/wiki-data-export.md; the site plan is docs/wiki-plan.md.',
+        'endpoints' => [
+            [
+                'method' => 'POST', 'path' => '/api/wiki/import', 'auth' => 'Authorization: Bearer WIKI_IMPORT_TOKEN',
+                'summary' => 'Stores a wiki data bundle (schemaVersion 1) as a draft import.',
+                'params' => [
+                    ['body', true, 'JSON', 'The bundle: schemaVersion, source {branch, commit}, generatedAt, counts, npcs, dropTables, items. Optional fields read: npcs[].category, items[].isBond.'],
+                    ['Content-Encoding', false, 'header', 'gzip, optional. At most 20 MB after decompression.'],
+                ],
+                'responses' => [
+                    ['201 Draft stored', '{"importId": 4, "status": "draft", "changes": {"npcs": {"added": 0, "changed": 2, "removed": 1}, "dropTables": {...}, "items": {...}}}'],
+                    ['200 Same bundle', '{"importId": 4, "status": "unchanged"}'],
+                    ['401', '{"error": "Unauthorized"}'],
+                    ['422', '{"errors": ["dropTables[0].drops[0].itemId 99999 is not in items.", ...]}'],
+                ],
+                'notes' => [
+                    '"unchanged" means the decompressed body has the same SHA-256 as the newest import.',
+                    '"changes" compares with the import published at upload time. Validation errors are capped at 100.',
+                    'An empty WIKI_IMPORT_TOKEN in .env turns the endpoint off (401). Rate limiting does not apply in practice (see Known issues), so the token must be long and random.',
+                    'Same import from a file on the server: php artisan wiki:import bundle.json [--publish].',
+                ],
+            ],
+        ],
+    ],
+
+    [
         'id' => 'webhooks',
         'icon' => 'fa-bolt',
         'title' => 'Payment Webhooks',

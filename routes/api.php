@@ -27,6 +27,10 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 Route::post('/webhooks/paypal', [WebhookController::class, 'paypal']);
 Route::post('/webhooks/coinbase', [WebhookController::class, 'coinbase']);
 
+// Wiki data import from the game's export script (Bearer WIKI_IMPORT_TOKEN). Stored as a draft; published in
+// /admin/wiki/imports. See docs/wiki-plan.md.
+Route::post('/wiki/import', [\App\Http\Controllers\Api\WikiImportController::class, 'store'])->name('api.wiki.import');
+
 // Checkout routes
 // Throttle checkout to 1 request per second per user to prevent spam clicking
 Route::post('/checkout', [CheckoutController::class, 'checkout']);

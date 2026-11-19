@@ -43,6 +43,7 @@ Patch zips are served from the Bunny CDN pull zone at `https://cdn.aragonrsps.co
 - A Bunny edge rule blocks every CDN request whose URL does not match `*/patches/*.zip`, so pages, `/admin`, `/api` and `manifest.json` return 403 on the CDN. New CDN-served file types need that rule widened.
 - The launcher needed no change; only redirect targets moved. `/api/cache/patches/latest` is still answered by the host.
 - If a zip is replaced under the **same file name** (e.g. a patch version deleted and recreated), purge it in Bunny or players get the old cached copy.
+- If Bunny is down: players already on the latest version are unaffected (`/latest` is on the host). Players needing a patch get a failed download (launcher timeouts 10 s connect, 30 s read), then a Retry / Continue prompt (`Client.waitForCacheUpdate`); Continue plays on the old cache, and the local version is only written after all patches apply, so nothing is corrupted. Fresh installs have no usable cache. Fallback for a long outage: empty `PATCH_CDN_URL` in production `.env` and run `php artisan config:cache`; downloads go back to the host (slower, 6 MB/s I/O limit) with no launcher change.
 
 ## Aragon Reforged preview (rebrand, launching 2027)
 
@@ -59,6 +60,13 @@ Owner-only preview of the redesigned site, added 2026-11-19. Everyone else alway
 - The preview uses live data: store purchases, votes and claims are real.
 - Routes and config are cached locally (`bootstrap/cache`), probably on production too: after route changes run `php artisan route:cache`.
 
+## Wiki (in progress, private until the Reforged launch)
+
+Replaces the fan wiki (`WIKI_URL`) at launch. Plan, phases and decisions: `docs/wiki-plan.md`. Game data comes from the remaster repo's export script (spec: `Aragon-remaster/docs/wiki/api/wiki-data-export.md`, sample `sample-bundle.json`).
+- Phase 1 (done 2026-11-19): `POST /api/wiki/import` (Bearer `WIKI_IMPORT_TOKEN`, optional gzip) and `php artisan wiki:import <file> [--publish]` both go through `App\Services\Wiki\WikiImporter` (validation in `WikiBundleValidator`, diff in `WikiDiff`). Each import is a full snapshot in `wiki_imports` + `wiki_npcs` / `wiki_drop_tables` / `wiki_drops` / `wiki_items` (rows carry `import_id`); one import is `published`, older ones `superseded`. Owners review, publish, roll back and discard at `/admin/wiki/imports` ("Wiki Data" in the sidebar).
+- Wiki pages read data only through `App\Services\Wiki\WikiData` (singleton, published import only).
+- Next: phase 2 (`/wiki` read side in both designs, `wiki.access` for owners and wiki editors, `users.wiki_editor`), see the plan.
+
 ## Production host
 
 FastComet shared hosting (LiteSpeed, cPanel, DNS on FastComet nameservers, no Cloudflare). The account has a ~6 MB/s disk I/O limit, which is why large downloads go through the CDN. In November 2026 some players got a non-JSON 200 from `/latest`; the suspected cause is a host security/bot check, but that was never confirmed. Production also returned `X-RateLimit-Remaining: 60` on every request, because the repo has no `config/cache.php`: cache and rate limiter fall back to a store that keeps nothing, so `CACHE_DRIVER` is ignored, no throttle ever returns 429 and `Cache::remember` never caches (confirmed locally 2026-11-19).
@@ -66,5 +74,6 @@ FastComet shared hosting (LiteSpeed, cPanel, DNS on FastComet nameservers, no Cl
 ## Conventions
 
 - Don't commit `.env`; document new settings in `.env.example`.
+- `Model::create()` ids: `PerformanceServiceProvider` used to log a metric row after every query, which replaced the id of the row just inserted (hence the old "cached auto-increment" workaround in `CheckoutController`). Fixed 2026-11-19 by skipping metrics for `INSERT` queries; keep it that way.
 - Cache endpoints are consumed by already-installed launchers: keep response shapes and status codes backward compatible.
 - The admin API docs page content is in `resources/views/admin/partials/api-docs-data.php` (checked against the code 2026-11-19, including a Known issues list); update it when an endpoint changes.

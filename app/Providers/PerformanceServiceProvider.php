@@ -28,6 +28,13 @@ class PerformanceServiceProvider extends ServiceProvider
     protected function registerDatabaseQueryListener(): void
     {
         DB::listen(function ($query) {
+            // Never write a metric row right after an INSERT: this listener runs before Laravel reads the new row's
+            // id, and our own insert on the same connection would replace it, so Model::create() returned the
+            // performance_logs id instead (the "cached auto-increment" workaround in CheckoutController).
+            if (stripos(ltrim($query->sql), 'insert') === 0) {
+                return;
+            }
+
             try {
                 $time = $query->time;
                 

@@ -195,6 +195,14 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
 
     // Referral system management
     Route::resource('referrals', \App\Http\Controllers\Admin\ReferralController::class)->only(['index', 'store', 'show', 'destroy']);
+
+    // Wiki game data imports (docs/wiki-plan.md): review, publish / roll back, discard drafts
+    Route::prefix('wiki/imports')->name('wiki.imports.')->group(function () {
+        Route::get('/', [\App\Http\Controllers\Admin\WikiImportController::class, 'index'])->name('index');
+        Route::get('/{import}', [\App\Http\Controllers\Admin\WikiImportController::class, 'show'])->name('show');
+        Route::post('/{import}/publish', [\App\Http\Controllers\Admin\WikiImportController::class, 'publish'])->name('publish');
+        Route::delete('/{import}', [\App\Http\Controllers\Admin\WikiImportController::class, 'destroy'])->name('destroy');
+    });
 });
 
 // Referral tracking route

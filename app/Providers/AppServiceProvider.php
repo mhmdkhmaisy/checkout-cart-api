@@ -13,7 +13,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        //
+        // One lookup of the published wiki import per request (docs/wiki-plan.md).
+        $this->app->singleton(\App\Services\Wiki\WikiData::class);
     }
 
     /**
