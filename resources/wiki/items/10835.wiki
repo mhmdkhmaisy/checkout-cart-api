@@ -1,14 +1,29 @@
 type: item
 subject: 10835
 category: Items
-summary: Item, dropped by 111 monsters and found in the Mystery Easter Egg and Poke Raid Box.
+summary: Aragon Taxbags, the everyday currency: Diamond Taxbags, the pouch, where you earn them and what they pay for.
 status: published
+generated: no
 ===
-**Aragon Taxbags** is an item.
+**Aragon Taxbags** are Aragon's everyday money. Every monster drops them, and most upgrades, unlocks and Taxbag shops are paid in them. They usually go straight into your [[Currency Pouch]] (`::pouch`), so they don't take up inventory or bank space.
+
+## Denominations
+
+| Item | Worth |
+|---|---|
+| [[item:10835|Aragon Taxbag]] | 1 |
+| [[item:14818|Diamond Taxbag]] | 1,000,000,000 (1B) Taxbags |
+
+A Diamond Taxbag is a billion Taxbags as one item. Use its first option to pay it into your pouch at 1B each. In the pouch, you can withdraw your balance as either. Some upgrade recipes ask for Diamond Taxbags themselves, so withdraw them as Diamond Taxbags for those.
+
+> [!note] An item stack can't go over 2,147,483,647, so you can never hold more than about 2.1B plain Taxbags in one inventory stack. For more, use Diamond Taxbags or keep them in the pouch.
 
 ## How to get it
 
-- Sold in the **Starters store** for 2 [[item:19864]].
+- **Every monster drops them**, always or at 1 in 21.
+- **Dissolve** (Ctrl+D) turns unwanted gear into Taxbags, paid into your pouch.
+- The [[Daily Login Streak]] (100M to 500M on many days) and [[Chests]].
+- Sold in the **Starters store** for 2 [[item:19864|Starter Tickets]] each, if you're short early.
 - Can be found in the [[item:9115]] (50,000,000 at a time).
 - Can be found in the [[item:4556]] (50,000 at a time).
 - Part of the [[Getting Started|starting kit]] every new account gets (100 of them).
@@ -16,8 +31,26 @@ status: published
 - Can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].
 - Reward for the Adventure task *Claim a vote scroll* (250 of them).
 - Reward for the Adventure task *Open boxes of any kind* (500 of them).
+- Every 10th Slayer task in a row pays 3,000 (see [[Slayer Points]]).
+
+[[item:14818|Diamond Taxbags]] are sold in the MOB Ticket Store for 3,000,000 [[item:7629|Mob tickets]] each.
 
 {{droppedby item=10835}}
+
+## What they pay for
+
+| Use | Cost | Paid from |
+|---|---|---|
+| upgrade recipes ([[Item Upgrader]]) | most need millions | inventory only |
+| [[Well of Goodwill]] donations | 100M a boost, 500M a Happy Hour perk | inventory only |
+| the [[npc:9994|Jinni]] unlock | 50M, once | inventory or pouch |
+| the [[npc:12846|Enchantra]] unlock | 100M, once | inventory or pouch |
+| Elite Cursed Barrows | 250M with 500 [[item:21029|Barrows Point Tokens]], once | inventory only |
+| shops priced in Taxbags | varies | pouch or inventory |
+
+> [!warning] **Withdraw from your pouch before upgrading or donating to the well.** Recipes and the well only look in your inventory.
+
+The Well of Goodwill's **Cash More Cash!** boost gives +25% Taxbag drops, and the **Wealth Magnet** account perk +15% (see [[Account Perks]]).
 
 ## Used to make
 

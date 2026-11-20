@@ -1,0 +1,51 @@
+title: Voting Points
+slug: voting-points
+category: Guides
+summary: Voting points: one per Vote scroll you click, spent in King Lathas's Voting Rewards Store at home.
+status: published
+===
+**Voting points** come from [[item:19670|Vote scrolls]], which you get by voting for the server. You spend them in the **Voting Rewards Store**, run by **King Lathas** at home. Your balance is shown in the Points section of the info tab, and in your chat when you open the store. For how to vote, see [[Voting]].
+
+## Earning points
+
+1. Vote with `::vote`, then type `::claim` in game. Each vote gives you **2 [[item:19670|Vote scrolls]]** (and 2 [[item:9389|Vote Vouchers]]).
+2. **Click a Vote scroll to claim it.** Each scroll gives:
+   - **1 voting point**;
+   - **15 minutes** of the vote boost (+50% drop rate and x1.5 damage). Using several adds the time together.
+
+The claim-all option on the scrolls claims your whole stack at once: one point and 15 minutes per scroll.
+
+> [!tip] Each scroll is both a point and 15 minutes of boost. Claim them when you're about to farm, so the boost isn't wasted.
+
+[[item:20979|Borudum Jr. (2xVote)]] adds 1 extra Vote scroll to each `::claim` while it follows you.
+
+## The Voting Rewards Store
+
+Talk to **King Lathas** at home.
+
+| Item | Points |
+|---|---|
+| [[item:14025|Silver Casket]] | 5 |
+| [[item:14024|Gold Casket]] | 10 |
+| [[item:21101|Unlimited Prayer Scroll]] | 10 |
+| [[item:14023|Diamond Casket]] | 15 |
+| [[item:13996|Mythical Casket]] | 20 |
+| [[item:298|Keepsake Key]] | 20 |
+| [[item:3961|Eternal Potion]] | 20 |
+| [[item:12446|Venomous Spider Pet (2x KC)]] | 25 |
+| [[item:17878|Eternal Casket]] | 50 |
+| [[item:9217|Wandering Task Page]] | 50 |
+| [[item:20979|Borudum Jr. (2xVote)]] | 300 |
+
+The store doesn't buy items back.
+
+## What to buy first
+
+- [[item:3961|Eternal Potions]] (20) work in the Elite zones, where the Aggressive potion doesn't. See [[Potions]].
+- Several things here also sell in the Donation Store for far more [[Donation Points]]: the Eternal Potion is 100 there, the [[item:12446|Venomous Spider Pet]] 300 and the [[item:17878|Eternal Casket]] 4,000.
+- [[item:20979|Borudum Jr.]] (300) gives 1 more scroll per `::claim`, so it's only worth it if you vote often.
+
+## See also
+
+- [[Voting]] and [[Vote Streak]], the daily voting rewards.
+- [[Currencies]], the overview of every currency.

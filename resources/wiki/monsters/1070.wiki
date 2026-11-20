@@ -27,4 +27,4 @@ Every kill also gives a **boss point**.
 {{drops npc=1070}}
 
 ## Collection log
-Its log holds every item of its table except the bones. Completing it pays a [[item:19935|$5 Bond]] straight to your bank. Three completed logs of the chain finish a Beginner Adventure task (see [[Adventure Tasks]]).
+Its log holds every item of its table except the bones. Completing it pays a [[item:19935|$5 Bond]] (into your inventory, or your bank if it is full). Three completed logs of the chain finish a Beginner Adventure task (see [[Adventure Tasks]]).

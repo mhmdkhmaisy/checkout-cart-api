@@ -1,0 +1,48 @@
+title: Donator Ranks
+slug: donator-ranks
+category: Guides
+summary: The 15 donator ranks from Donator ($10) to Omni ($10M): how your rank is set, and the damage, drop rate, zones and bosses each gives.
+status: published
+===
+Your **donator rank** is set by your **donated total**: the dollar value of every bond you have claimed. There are 15 ranks, from Donator at $10 to Omni at $10,000,000. Each one adds damage and drop rate and opens zones, bosses and commands. Type **`::benefits`** to open the **Rank Benefits** window: it lists every rank, what it needs and what it gives, and starts on your own rank.
+
+![The Rank Benefits window](/assets/wiki/images/shots/donator-benefits.png)
+
+## How you rank up
+
+- Click a bond to claim it. Its value is added to your donated total, and you get the same value in donation points. The bond's other option claims the whole stack at once. See [[Bonds]] and [[Donation Points]].
+- Bonds come from the store (type `::claimdonation` after buying) and from playing: the [[Vote Streak]], the [[Daily Login Streak]], collection logs and [[Chests]].
+- Your rank changes as soon as your total reaches the next step, and the whole server sees an announcement.
+- Each rank includes the benefits of the ranks below it, except damage and drop rate: those are replaced by the new rank's numbers.
+
+## The ranks
+
+| Rank | Donated | Damage | Drop rate | Also unlocks |
+|---|---|---|---|---|
+| Donator | $10 | +5% | +1% | `::yell` |
+| Super | $100 | +10% | +5% | `::bank` (Ctrl+B), `::szone`, 2x kill count on your Slayer task in the zone |
+| Ultra | $250 | +15% | +10% | `::uzone`, Mutated Dread |
+| Elite | $1,000 | +25% | +25% | `::ezone` |
+| Legendary | $2,500 | +35% | +50% | `::lzone`, Shadow Emperor |
+| Epic | $5,000 | +40% | +50% | `::epiczone`, Necrolord |
+| Uber | $10,000 | +70% | +100% | `::uberzone`, Gladiator |
+| Mythical | $25,000 | +100% | +150% | 15 kills a day on donator bosses |
+| Eternal | $50,000 | +125% | +175% | AOE radius +1 (5%), 20 kills a day |
+| Godly | $150,000 | +150% | +200% | AOE radius +1 (7%), `::godlyzone`, Icefiend |
+| Emperor | $500,000 | +175% | +225% | AOE radius +1 (10%), 25 kills a day |
+| Apex | $1,000,000 | +200% | +250% | AOE radius +1 (15%) |
+| Hydrix | $2,000,000 | +250% | +300% | AOE radius +1 (20%) |
+| Solaris | $5,000,000 | +300% | +400% | AOE radius +1 (25%), the Solaris Donator Boss (Apex Zone, east room) |
+| Omni | $10,000,000 | +350% | +500% | AOE radius +1 (30%), the Omni Donator Boss (Apex Zone, north room) |
+
+Damage, AOE and the bosses each rank opens are as the Rank Benefits window lists them. The drop rate shows in your Drop Rate tab as "Donation Boost"; see [[Drop Rate]].
+
+## Donator bosses
+
+The bosses in the table are daily donator bosses. You can kill each one **10 times a day**, or 15 as a Mythical Donator, 20 as Eternal or Godly and 25 from Emperor up. The counts reset each day. Your drop rate doesn't work on them. The quest tab's boss list shows each boss, the rank it needs and your kills today. See [[Global Bosses]].
+
+## Worth knowing
+
+- **Super Donator ($100)** is the first big step: opening your bank anywhere saves a lot of walking. One day of the vote streak (day 2) gives a $100 bond on its own.
+- Over a full 30 days the vote streak gives $2,100 in bonds, enough for Elite Donator.
+- Every $200 donated server-wide spawns the global boss Oxcus. See [[Global Bosses]].

@@ -1,0 +1,60 @@
+title: Donation Points
+slug: donation-points
+category: Guides
+summary: Donation points: one per dollar of bonds you claim, spent in the Donation Store at home.
+status: published
+===
+**Donation points** come from claiming [[Bonds]]. You spend them in the **Donation Store**, run by the **Fallen Man** at home. Your balance is shown in the Points section of the info tab, and in your chat when you open the store.
+
+## Earning points
+
+**Every dollar of bonds you claim gives 1 donation point.** A [[item:5020|$100 Bond]] gives 100 points, a [[item:19935|$5 Bond]] gives 5.
+
+The same claim also adds to your donated total, which sets your donator rank (see [[Donator Ranks]]). Spending donation points never lowers your total or your rank: the two are counted separately.
+
+Bonds don't have to be bought. Collection logs, the vote streak, the daily login streak, chests and several point stores all give them; see [[Bonds]] for the list.
+
+## The Donation Store
+
+Talk to the **Fallen Man** at home.
+
+| Item | Points |
+|---|---|
+| [[item:21101|Unlimited Prayer Scroll]] | 20 |
+| [[item:14025|Silver Casket]] | 50 |
+| [[item:11809|Aggressive potion (4)]] | 50 |
+| [[item:3961|Eternal Potion]] | 100 |
+| [[item:14024|Gold Casket]] | 100 |
+| [[item:298|Keepsake Key]] | 200 |
+| [[item:12446|Venomous Spider Pet (2x KC)]] | 300 |
+| [[item:14023|Diamond Casket]] | 500 |
+| [[item:13996|Mythical Casket]] | 750 |
+| [[item:18810|Goodiebag Island]] | 2,000 |
+| [[item:9217|Wandering Task Page]] | 3,000 |
+| [[item:17878|Eternal Casket]] | 4,000 |
+| [[item:7036|Charitable Aragonite]] | 5,000 |
+| [[item:17880|Apex Casket]] | 10,000 |
+| [[item:18475|Wanderer Tasks Reset Scroll]] | 10,000 |
+
+The store doesn't buy items back.
+
+## Compare before you buy
+
+Some of these items also sell for other points, often far cheaper:
+
+| Item | Donation Store | Elsewhere |
+|---|---|---|
+| [[item:3961|Eternal Potion]] | 100 | 20 [[Voting Points]] |
+| [[item:12446|Venomous Spider Pet (2x KC)]] | 300 | 25 [[Voting Points]] |
+| [[item:17878|Eternal Casket]] | 4,000 | 50 [[Voting Points]] |
+| [[item:9217|Wandering Task Page]] | 3,000 | 50 [[Voting Points]] |
+| [[item:11809|Aggressive potion (4)]] | 50 | 250 [[Slayer Points]] |
+| [[item:18810|Goodiebag Island]] | 2,000 | 2,000 [[Slayer Points]] |
+
+> [!tip] Points from the Voting Rewards Store and the Slayer Points store are much easier to earn. Save donation points for what only this store sells, like the [[item:17880|Apex Casket]] and the [[item:7036|Charitable Aragonite]].
+
+## See also
+
+- [[Bonds]], where the points come from.
+- [[Donator Ranks]], what your donated total gives.
+- [[Currencies]], the overview of every currency.

@@ -1,0 +1,48 @@
+title: Item Upgrader
+slug: item-upgrader
+category: Guides
+summary: The Upgrade window (Ctrl+U): tabs, success rates, what you lose on a fail, the +2% bad luck bonus and the buttons.
+status: published
+===
+The **Upgrade window** (the Upgrade Handler) makes almost every gear upgrade in the game. Open it with `::upgrade` or **Ctrl+U**. Pick a tab, pick a recipe, and press the button.
+
+![The Upgrade Handler on the Weapons tab](/assets/wiki/images/shots/upgrade-handler.png)
+
+## Tabs and recipes
+
+The tabs are **Weapons, Armour, Armour II, Pets, Slayer and Extras**. Each recipe in the list shows its success rate, and "Ready" when you have everything for it. **Search** finds any recipe by name, in this tab or every tab ("All types").
+
+The right side shows the chosen recipe:
+- how many you've made and failed;
+- the chance this try, with the base rate and your bad luck bonus;
+- the **cost per attempt**, with the items you keep on a fail marked.
+
+![A recipe on the Extras tab with a 100% success chance](/assets/wiki/images/shots/upgrade-divine-scroll.png)
+
+For example, the [[item:2542|Verdant Scythe]] takes [[item:18925|Cursed swords]], 2 [[item:12159|Verdant Attachments]] and 50M [[item:10835|Taxbags]], with a 45% success rate. On a fail you keep the Cursed swords and lose the attachments and Taxbags.
+
+Not every recipe is gear. The Extras tab also turns 500 [[item:5606|Instance vouchers]] into a [[item:3816|Golden Instance Voucher]] (100%), and makes the stronger combat potions (see [[Potions]]).
+
+## Ingredients
+
+- **Ingredients must be in your inventory**, [[item:10835|Taxbags]] and [[item:7629|Mob tickets]] included: withdraw them from your [[Currency Pouch]] first.
+- The whole cost is taken when you press the button. What you made goes to your inventory, or your bank if your inventory is full.
+
+## Success and failure
+
+- Each recipe has a **success rate**, from 5% to 100%.
+- **On a fail you lose some ingredients and keep the rest**; which ones depends on the recipe, and the window marks them. Often you keep the base item and lose the attachments and Taxbags; a few recipes lose everything.
+- **Bad luck:** each fail adds **+2%** to the success rate of that item's recipe. It's saved on your account and goes back to 0 when you succeed.
+
+## Buttons
+
+| Button | What it does |
+|---|---|
+| **Upgrade** | one attempt |
+| **Until success** | tries again after every fail, until it works or you run out of materials |
+| **Use all** | keeps trying until you run out of materials, and tells you how many you made |
+| **Quick** (tick box) | skips the animation and does every attempt at once |
+
+Most successful upgrades are announced in chat.
+
+> [!tip] Bad luck is counted per item, so failing one recipe doesn't help another.

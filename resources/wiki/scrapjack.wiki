@@ -1,0 +1,36 @@
+title: Scrapjack
+slug: scrapjack
+category: Guides
+summary: Scrapjack, the scavenger at home who buys your spare items for Mob tickets, up to 5B Mob tickets a week.
+status: published
+===
+**Scrapjack** is a scavenger at home who buys items you don't need and pays in [[item:7629|Mob tickets]]. He stands beside the Useful Items Store. Right-click him and choose **Trade** to open his buy-back window. He buys from your inventory and your bank, so you don't have to withdraw anything first.
+
+![Scrapjack's buy-back window](/assets/wiki/images/shots/scrapjack-buy-back.png)
+
+## What he pays
+
+- He buys **any item that has a price check value**, for **half the low end of its price range**.
+- He pays at once. The Mob tickets go into your [[Currency Pouch]]; if the pouch is full, they go to your inventory.
+- He doesn't buy Mob tickets themselves, [[item:19935|$5]] and [[item:19936|$10]] bonds, runite bolts or Cursed boots.
+- He only buys unnoted items.
+
+## The weekly limit
+
+You can sell Scrapjack up to **5,000,000,000 (5B) Mob tickets' worth** of items a week. The week starts again every **Saturday at 00:00**, server time.
+
+- A sale that would go past your limit is **refused, not cut down**. Sell fewer at a time when you are close to it.
+- The week card at the top of the window shows how much you have sold this week, how much is left and the time until the reset.
+
+## The window
+
+- **Search** finds an item by name.
+- **Filters:** Every item he buys, What I have (items in your inventory or bank) and What I can sell. If you own anything he buys, the window opens on What I have.
+- **Sort** by price or by name. Items you own are listed first.
+- Click an item to see what he pays and how many you have, including how many are banked. Then press **Sell 1** or **Sell all**. When selling all would pass your limit, the button offers the largest amount that still fits, or is greyed out.
+- When you sell, he takes the items from your inventory first, then from your bank tabs in order. The chat line says how many came from the bank.
+
+## Tips
+
+- Check Scrapjack before you drop or dissolve old gear. Dissolve (Ctrl+D) pays [[item:10835|Taxbags]], Scrapjack pays Mob tickets, so pick the currency you need.
+- For what Mob tickets buy, see [[item:7629|Mob Tickets]] and [[Currencies]].

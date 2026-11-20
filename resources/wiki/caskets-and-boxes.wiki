@@ -1,0 +1,43 @@
+title: Caskets and Boxes
+slug: caskets-and-boxes
+category: Guides
+summary: How to open caskets and mystery boxes in the box window, what the window shows, and where caskets come from.
+status: published
+===
+**Caskets** and **mystery boxes** are items that turn into one random reward each when you open them. Click one in your inventory to open the **box window**. It lists every reward the box can give, coloured by rarity, and shows how likely each rarity group is. Then press **Open** to open one, or **Open All** to open every box of that kind in your inventory.
+
+![The box window: the rewards grid, the rarity chances and the Open buttons](/assets/wiki/images/shots/open-box-window.png)
+
+## The box window
+
+- **Rewards grid:** every possible reward with its amount, from the most common to the rarest. Each reward's colour is its rarity group.
+- **Rarity chances:** the chance of getting a reward from each rarity group (Common, Uncommon, Rare and so on). The window doesn't show the chance of a single item.
+- **Open:** opens one box. The grid spins and stops on your reward, which you get when the spin ends. Wait for it to finish before opening the next.
+- **Open All:** opens every box of that kind in your inventory at once. Rewards of the same item are added together.
+- **Skip animation:** turns the spin off, so rewards are given straight away.
+
+Rewards go to your inventory, or to your bank if your inventory is full. [[item:10835|Taxbags]] and [[item:7629|Mob tickets]] go straight to your [[Currency Pouch]]. Rare rewards and better are announced in chat.
+
+Most boxes have their own collection log, filled as you open them. See [[Collection Logs]].
+
+## Boxes opened in the box window
+
+| Kind | Items |
+|---|---|
+| Caskets | [[item:14025|Silver Casket]], [[item:14024|Gold Casket]], [[item:14023|Diamond Casket]], [[item:13996|Mythical Casket]], [[item:17878|Eternal Casket]], [[item:17880|Apex Casket]], [[item:9265|Hydrix Casket]], [[item:9402|Solaris Casket]], [[item:11585|Omni Casket]], [[item:16595|Celestial Casket]] |
+| Seasonal | [[item:9403|Summer Casket]], [[item:9115|Mystery Easter Egg]], [[item:9119|Legendary Easter Egg]] |
+| PvM and raids | [[item:16465|PvM Box]], [[item:16461|OP PvM Box]], [[item:4556|Poke Raid Box]] |
+| Pets | [[item:9323|Legendary Pet Mystery Box]], **Mythical Pet Box** |
+| New players | [[item:14926|Starter Box]] |
+
+A few boxes use the **Chest Opener** window instead: the [[item:11543|Aragon Cake]], the [[item:8773|Thanksgiving box]] and the [[item:6503|Halloween box]]. See [[Chests]].
+
+## Where caskets come from
+
+- **Streaks:** the [[Daily Login Streak]] gives Silver, Gold and Eternal Caskets; the [[Vote Streak]] gives Mythical, Eternal, Apex, Hydrix, Solaris and Omni Caskets.
+- **Chests:** the Vote Chest and the Godly Chest both give caskets. See [[Chests]].
+- **Shops:** the Voting Rewards Store sells Silver (5 points), Gold (10), Diamond (15), Mythical (20) and Eternal (50) Caskets; see [[Voting Points]]. The Donation Store sells caskets up to the Apex Casket; see [[Donation Points]].
+- **Collection log milestones** give Diamond, Mythical, Apex, Hydrix and Solaris Caskets. See [[Collection Logs]].
+- **Monsters and bosses:** many drop caskets. Each casket's page lists who drops it.
+
+> [!tip] To open a big stack quickly, press Open All: every box in the stack is opened in one go.

@@ -6,6 +6,9 @@ status: published
 ===
 The **Turkey Tyrant** is a Thanksgiving global boss: one spawns for the whole server, and everyone fights the same one in its hilltop arena in **Harvest Hollow**, the Thanksgiving map.
 
+![The Turkey Tyrant](/assets/wiki/images/shots/turkey-tyrant.jpg)
+![Leaf Tornado](/assets/wiki/images/shots/turkey-tyrant-tornado.jpg)
+
 ## Requirements
 - None to fight it. It only has to be alive.
 

@@ -1,0 +1,51 @@
+title: Vote Streak
+slug: vote-streak
+category: Guides
+summary: The 30-day voting calendar: a big reward for every day you vote and claim, with bonuses on days 7, 14, 21 and 30.
+status: published
+===
+The **vote streak** rewards you for voting every day. Vote on a new day and claim with `::claim`, and your streak moves one day along and gives that day's reward. Type **`::votestreak`** to open the **Vote Streak Rewards** window: a 30-day calendar with the days you have claimed, your streak and the time until the next day starts.
+
+![The Vote Streak Rewards window](/assets/wiki/images/shots/vote-streak.png)
+
+## How the streak works
+
+- The day's reward is given with your first `::claim` of the day that finds votes. See [[Voting]].
+- A day is a calendar day on the server's clock. You can claim each day only once.
+- **Missing a day of voting starts the streak again at day 1.** After day 30 it also starts again.
+- Rewards go to your inventory, or to your bank if your inventory is full. [[item:7629|Mob tickets]] go straight to your [[Currency Pouch]].
+- When you log in, a chat line tells you whether today's vote reward is still waiting.
+
+## Rewards
+
+| Day | Reward | Day | Reward | Day | Reward |
+|---|---|---|---|---|---|
+| 1 | [[item:13996|Mythical Casket]] | 11 | 3 x [[item:5020|$100 bond]] | 21 | 100M [[item:7629|Mob tickets]] |
+| 2 | [[item:5020|$100 bond]] | 12 | [[item:17880|Apex Casket]] | 22 | [[item:13441|Diamond Goodiebag Island]] |
+| 3 | 10 [[item:9159|Godly Keys]] | 13 | 20 [[item:9159|Godly Keys]] | 23 | [[item:9265|Hydrix Casket]] |
+| 4 | [[item:17878|Eternal Casket]] | 14 | 10 [[item:18810|Goodiebag Island]] | 24 | 10 [[item:18810|Goodiebag Island]] |
+| 5 | 50M [[item:7629|Mob tickets]] | 15 | 75M [[item:7629|Mob tickets]] | 25 | 100M [[item:7629|Mob tickets]] |
+| 6 | 2 x [[item:5020|$100 bond]] | 16 | [[item:17878|Eternal Casket]] | 26 | 10 x [[item:5020|$100 bond]] |
+| 7 | [[item:17880|Apex Casket]] | 17 | 25 [[item:9159|Godly Keys]] | 27 | [[item:13441|Diamond Goodiebag Island]] |
+| 8 | 15 [[item:9159|Godly Keys]] | 18 | [[item:13441|Diamond Goodiebag Island]] | 28 | [[item:9402|Solaris Casket]] |
+| 9 | [[item:17878|Eternal Casket]] | 19 | [[item:9265|Hydrix Casket]] | 29 | [[item:10600|Legendary Card Pack]] |
+| 10 | 50M [[item:7629|Mob tickets]] | 20 | 5 x [[item:5020|$100 bond]] | 30 | [[item:11585|Omni Casket]] |
+
+## Milestone bonuses
+
+On four days you get a bonus on top of that day's reward:
+
+| Day | Bonus |
+|---|---|
+| 7 | [[item:17880|Apex Casket]] + 100 [[item:9159|Godly Keys]] |
+| 14 | [[item:9265|Hydrix Casket]] + 10 [[item:18810|Goodiebag Island]] |
+| 21 | [[item:9265|Hydrix Casket]] + 10 [[item:18810|Goodiebag Island]] |
+| 30 | [[item:9402|Solaris Casket]] + [[item:13441|Diamond Goodiebag Island]] |
+
+## Why it matters
+
+**The vote streak is the best reward in the game for its effort.** The [[item:5020|$100 bonds]] alone are $2,100 over a full 30 days. Claiming them raises your donated total, which sets your donator rank, and gives the same value in donation points. See [[Bonds]] and [[Donator Ranks]].
+
+It is also the main source of [[item:9159|Godly Keys]] (170 over 30 days, counting the day 7 bonus), which open the Godly Chest. Voting itself doesn't give Godly Keys. Goodiebag Islands and caskets are covered on [[Chests]] and [[Caskets and Boxes]].
+
+> [!warning] One missed day sends you back to day 1, and the best rewards are in the last two weeks. Vote every day.

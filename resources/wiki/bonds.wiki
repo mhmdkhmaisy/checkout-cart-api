@@ -1,0 +1,57 @@
+title: Bonds
+slug: bonds
+category: Guides
+summary: Bonds: what claiming one does, the dollar value of each bond, and where to get them by playing.
+status: published
+===
+**Bonds** are items worth a dollar value. Click a bond to **claim** it: the bond is used up, and its value is added to your account. You don't have to pay real money to get them. Many come from playing (see below).
+
+## The bonds
+
+| Bond | Value |
+|---|---|
+| [[item:1464|$1 Bond]] | $1 |
+| [[item:19935|$5 Bond]] | $5 |
+| [[item:19936|$10 bond]] | $10 |
+| [[item:17840|$10 Bond (untradeable)]] | $10 |
+| [[item:16455|$25 Bond]] | $25 |
+| [[item:19938|$50 Bond]] | $50 |
+| [[item:5020|$100 Bond]] | $100 |
+
+Clicking a bond claims one. The claim-all option claims the whole stack at once. After a claim, the chat tells you your new total.
+
+## What claiming does
+
+Each claimed dollar does three things:
+- **adds to your donated total**, which sets your donator rank (see [[Donator Ranks]]);
+- **gives you 1 donation point**, spent in the Donation Store (see [[Donation Points]]);
+- **adds to the server's bond counter.** Every $10,000 of bonds claimed by everyone together summons the global boss [[npc:3|Pig the Wizard]] (see [[Global Bosses]]).
+
+When your total reaches a new rank, you get that rank straight away, and the whole server sees a message.
+
+## Why bonds matter early
+
+- Each donator rank adds drop rate.
+- **Super Donator** ($100 claimed) lets you open your bank from anywhere (`::bank`, Ctrl+B).
+
+## Where bonds come from without paying
+
+| Source | Bonds |
+|---|---|
+| [[Collection Logs]] | most early logs pay bonds: $1 to $5 in the Monsters chain, $5 to $300 in the Zones; the 50-entry milestone pays a $100 bond |
+| [[Vote Streak]] | 21 x $100 over 30 days |
+| [[Daily Login Streak]] | $10, $25 and $50 bonds on some days |
+| [[Chests]] | the Vote Chest and the Godly Chest |
+| the MOB Ticket Store | $5 for 50,000 and $10 for 100,000 [[item:7629|Mob tickets]] |
+| the Slayer Points store | $5 for 100 and $10 for 175 [[Slayer Points]] |
+| the Loyalty Points store | $10 for 25,000 [[Loyalty Points]] |
+
+> [!tip] Buying bonds in the MOB Ticket Store is a steady way to raise your donator rank by playing.
+
+Bonds are stackable, so keep them together and claim them all at once when you're ready.
+
+## See also
+
+- [[Donator Ranks]], what each rank gives.
+- [[Donation Points]], the points a claim gives.
+- [[Currencies]], the overview of every currency.

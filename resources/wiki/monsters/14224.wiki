@@ -6,6 +6,9 @@ status: published
 ===
 The **Revenant Demon** is the bigger of the two revenants of **the Revenant Caves**, Elite Zone II: violet caverns over glowing chasms, crossed by rope and plank bridges. It haunts the ruins with the [[npc:14223|Revenant Horror]].
 
+![A bridge over the chasms of the Revenant Caves](/assets/wiki/images/shots/revenant-caves-bridge.jpg)
+![The rune circle of the sanctum](/assets/wiki/images/shots/revenant-caves-sanctum.jpg)
+
 ## Requirements
 - The **Orc Stronghold** collection log (from the [[npc:14217|Orc Warrior]] and the other orcs of Elite Zone I).
 - The [[item:14628|Rune Trophy]].

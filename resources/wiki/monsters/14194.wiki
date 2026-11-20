@@ -19,4 +19,4 @@ Besides his overhead slam he casts, summons and curses, in an ember arena of his
 {{drops npc=14194}}
 
 ## Collection log
-Completing it pays an [[item:17880|Apex Casket]] straight to your bank.
+Completing it pays an [[item:17880|Apex Casket]] (into your inventory, or your bank if it is full).

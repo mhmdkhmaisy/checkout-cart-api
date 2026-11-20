@@ -1,0 +1,58 @@
+title: Chests
+slug: chests
+category: Guides
+summary: Every key chest, the Chest Opener window, the Vote Chest and the Godly Chest, and where the keys come from.
+status: published
+===
+A **chest** gives one reward for each key you use on it. Click a chest to open the **Chest Opener** window. It shows the chest's key, its common rewards and its rare rewards. Press **Open** to use one key, or **Open All** to use every key in your inventory at once. Keys must be in your inventory, not your bank or pouch. Most chests stand in the chest area at home: type **`::chests`** to go there.
+
+![The Chest Opener window, with common rewards on one side and rare rewards on the other](/assets/wiki/images/shots/chest-opener.png)
+
+![Chests in the chest area at home](/assets/wiki/images/shots/vorthar-chest.jpg)
+
+## How opening works
+
+- Rewards go to your inventory, or to your bank if your inventory is full. [[item:10835|Taxbags]] and [[item:7629|Mob tickets]] go to your [[Currency Pouch]].
+- Rare rewards are announced in chat. Everything from the two Goodiebag Island chests is announced.
+- Most chests have a collection log, filled as you open them. See [[Collection Logs]].
+
+## The chests
+
+| Chest | Key |
+|---|---|
+| Starter Chest | [[item:13073|Starter Key]] |
+| Vote Chest | [[item:9389|Vote Voucher]] |
+| Godly Chest | [[item:9159|Godly Key]] |
+| Goodiebag Island | [[item:18810|Goodiebag Island]] or [[item:13441|Diamond Goodiebag Island]] |
+| Bloodslayer Chest | [[item:5205|Bloodslayer Key]] |
+| Boss Slayer Chest | [[item:18375|Boss Slayer Key]] |
+| Chamber Chest | [[item:4080|Chamber Keys]] |
+| Elite Cursed Chest | [[item:18473|Cursed Key]] |
+| Forsaken Chest | [[item:11209|Forsaken Key]] |
+| Vorthar Chest | [[item:11304|Vorthar Key]] |
+| Rift of the Titans | [[item:5232|Titan Key]] |
+
+The Goodiebag Island chest asks which of the two you want to open. Each key's page lists where it drops.
+
+The Rift of the Titans chest has a luck meter: sacrificing 15,000 [[item:18403|Titanforged Crystals]] raises it by 50, up to 400, which makes its rare rewards more likely.
+
+## The Vote Chest
+
+Each [[item:9389|Vote Voucher]] (2 per vote, see [[Voting]]) gives one reward.
+
+- **Common:** 20M Taxbags, 500K Mob tickets, 50 [[item:5606|Instance vouchers]], $1 / $5 / $10 / $25 bonds, caskets, PvM boxes, a [[item:19670|Vote scroll]], a [[item:298|Keepsake Key]], a [[item:13233|Pet Token]] and more.
+- **Rarer rewards:** [[item:19938|$50]] and [[item:5020|$100 bonds]], [[item:14023|Diamond]], [[item:13996|Mythical]], [[item:17878|Eternal]], [[item:17880|Apex]] and [[item:9265|Hydrix Caskets]], a pet, the [[item:13691|Gold]] and [[item:10946|Platinum Battlepass]] and the [[item:9323|Legendary Pet Mystery Box]].
+
+## The Godly Chest
+
+[[item:9159|Godly Keys]] open the **Godly Chest** ("Ragads Dream"). Each key gives one reward:
+
+- **Everyday rewards:** 10M Taxbags, 100K Mob tickets, [[item:19935|$5]], [[item:19936|$10]] and [[item:16455|$25 bonds]], and [[item:14025|Silver]], [[item:14024|Gold]] and [[item:14023|Diamond Caskets]].
+- **Less often:** the [[item:18339|Owner Cape]], [[item:21080|Owner Jewelry]] and [[item:18338|Owner Weapon goodiebags]], a [[item:17745|Global Donation Boss Token]], [[item:19938|$50]] and [[item:5020|$100 bonds]], the [[item:13996|Mythical Casket]], 5 [[item:11809|Aggressive potions]], the [[item:16521|1.5x Damage]] and [[item:16538|1.5x Drop Rate Boosters]], [[item:18810|Goodiebag Island]], a [[npc:12805|Cult Falcon]] spawn, and the [[item:17878|Eternal]] and [[item:17880|Apex Caskets]].
+- **The rarest:** the [[item:18992|Demacia]], [[item:18993|Elvaria]] and [[item:9128|Arcania]] crowns, the [[item:13691|Gold Battlepass]], the 10 Godly armour pieces and the Godly weapons ([[item:3299|Bow]], [[item:21079|Blade]], [[item:21131|Staff]]).
+
+**Where Godly Keys come from:** the [[Vote Streak]] (170 over 30 days), collection log milestones, the [[Break Anvil]] (every Godly piece can break into Godly Keys), and some chest and box rewards. Voting itself doesn't give Godly Keys.
+
+## Boxes opened in the Chest Opener
+
+A few boxes open in this same window when you click them in your inventory: the [[item:11543|Aragon Cake]], the [[item:8773|Thanksgiving box]] and the [[item:6503|Halloween box]]. Caskets and other boxes use the box window instead; see [[Caskets and Boxes]].

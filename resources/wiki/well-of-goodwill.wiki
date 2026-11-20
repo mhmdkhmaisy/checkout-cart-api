@@ -1,0 +1,43 @@
+title: Well of Goodwill
+slug: well-of-goodwill
+category: Guides
+summary: Donate Taxbags to the Well of Goodwill for one-hour server-wide boosts and Happy Hour perks.
+status: published
+===
+The Well of Goodwill takes **Taxbag** donations from every player and turns them into boosts for the whole server. Open it with `::wog`, or click the well at home. Donations come **from your inventory**, not your pouch, so withdraw your [[item:10835|Aragon Taxbags]] from the [[Currency Pouch]] first.
+
+![The Well of Goodwill: three boosts on the left, the Happy Hour perk and the active perks on the right](/assets/wiki/images/shots/well-of-goodwill.png)
+
+## Boosts
+
+Each boost fills up separately. When one reaches **200M Taxbags** it turns on for every player for **1 hour**, and its bar starts again from 0 once that hour is over.
+
+| Boost | Effect |
+|---|---|
+| Cash More Cash! | +25% Taxbags from monster drops |
+| 50% Drop Rate | +50 drop rate (shows as "Well of Goodwill" in the [[Drop Rate]] tab) |
+| 25% Damage Boost | +25% damage |
+
+Use the 10M, 50M, 100M or Max buttons under a boost, or X to type an amount. If you give more than the boost still needs, only the exact amount needed is taken. You can't donate to a boost while it is running.
+
+## Happy Hour perks
+
+The top right of the window shows the **Happy Hour** perk that is up for donation. It changes every hour, in this order:
+
+| Perk | Cost | Effect |
+|---|---|---|
+| Double Drops | 500M | Doubles NPC drops, and doubles the Slayer and Blood Slayer tokens from task kills |
+| Double Raid Loot | 500M | Doubles raid rewards |
+| Doubles Kill Count | 500M | Each kill counts twice |
+
+A perk only turns on once its full 500M is donated. It then runs for **60 minutes**, even after the offer has moved on to the next perk. The **Active perks** list shows every perk running and how long it has left. A perk that is already running can't be donated to again until it ends.
+
+> [!tip] Doubles Kill Count is the one to watch for: it halves the time to your next zone in [[The Zones Chain]] and speeds up kill-count gates everywhere.
+
+## Perks Raffle
+
+Every donation, to a boost or a Happy Hour perk, also enters you in the weekly **Perks Raffle**: one entry per Taxbag donated. The game tells you how many entries you received. One winner is drawn at the end of the week and gets the raffle's rewards; if the winner is offline, the rewards are given at their next login.
+
+## Server messages
+
+Everyone online sees a message when a boost or Happy Hour perk turns on, and when a new Happy Hour perk becomes available for donation. See [[Interfaces and Systems]] for the other server-wide systems, such as [[Global Bosses]].

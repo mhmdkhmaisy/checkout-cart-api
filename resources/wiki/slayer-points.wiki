@@ -1,0 +1,73 @@
+title: Slayer Points
+slug: slayer-points
+category: Guides
+summary: Slayer Points: how many each task pays, the 10-task streak bonus, and what you spend them on.
+status: published
+===
+**Slayer Points** are paid each time you finish a Slayer task. You spend them in the **Slayer Points store**, on task resets and blocks, and on the Blood and Galactic Slayer unlocks. Your balance is shown in the Points section of the info tab and in the Slayer window. For tasks and masters, see [[Slayer]].
+
+## Earning points
+
+| Task | Points |
+|---|---|
+| Easy | 24 |
+| Medium | 30 |
+| Hard | 36 |
+| Boss | 48-58 |
+| Galactic | 54-64 |
+
+Blood tasks pay [[Blood Slayer Points]] instead.
+
+- **Task streak:** your streak counts tasks finished in a row. Every **10th task** in a row pays **1.5 times the points plus 3,000 [[item:10835|Taxbags]]**, then the streak starts again. Resetting a task also resets your streak.
+- The **General Graador** pet makes a task pay 1.5 times the points while it follows you.
+- A Boss task also gives a [[item:18375|Boss Slayer Key]] (a 1 in 3 chance inside a Slayer instance).
+
+## Spending points
+
+### Task resets and blocks
+
+Open the Slayer window from the info tab.
+
+| Action | Cost |
+|---|---|
+| Reset (skip) your task | 25 points |
+| Block your current task so you never get it again | 100 points (at most 8 blocked) |
+
+Removing a task from your block list doesn't give the points back.
+
+### Unlocks
+
+| Unlock | Cost |
+|---|---|
+| Blood Slayer | 200 Slayer Points, from the Slayer window or the **Blood Imp** at home |
+| Galactic Slayer | 3,000 Slayer Points, once you meet the [[item:14588|Mithril Trophy]] requirements |
+
+Boss Slayer is unlocked with 2,000 [[Blood Slayer Points]], not Slayer Points.
+
+### The Slayer Points store
+
+Right-click **Vannaka**, the Slayer master at home, to open the store.
+
+| Item | Points |
+|---|---|
+| [[item:19106|Collectors Necklace(I)]] | 10 |
+| [[item:13263|Slayer helmet]] | 100 |
+| [[item:19935|$5 Bond]] | 100 |
+| [[item:13233|Pet Token]] | 100 |
+| [[item:19936|$10 bond]] | 175 |
+| [[item:11809|Aggressive potion (4)]] | 250 |
+| [[item:14025|Silver Casket]] | 50 |
+| [[item:14024|Gold Casket]] | 100 |
+| [[item:14023|Diamond Casket]] | 500 |
+| [[item:13996|Mythical Casket]] | 1,000 |
+| [[item:18810|Goodiebag Island]] | 2,000 |
+| [[item:6803|Slayer Imbue Scroll]] | 3,000 |
+
+The store doesn't buy items back.
+
+## Tips
+
+- **Unlock Blood Slayer first.** 200 points is about seven Easy tasks, and the Blood Tree perks are worth having.
+- The [[item:13263|Slayer helmet]] (100) gives +5% damage against your task, and leads to the [[item:15376|Full Blood Slayer helm]].
+- The [[item:6803|Slayer Imbue Scroll]] (3,000) is needed for the [[item:6932|Full Blood Slayer helm (i)]].
+- Bonds from the store raise your donator rank; see [[Bonds]].

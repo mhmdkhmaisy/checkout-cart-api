@@ -26,4 +26,4 @@ It fights in melee, doesn't attack first and has 1,500 HP with a max hit of 300.
 {{drops npc=12832}}
 
 ## Collection log
-The Aura Hunter log holds the seven auras. Completing it pays 2 [[item:5020|$100 Bond]]s straight to your bank.
+The Aura Hunter log holds the seven auras. Completing it pays 2 [[item:5020|$100 Bond]]s (into your inventory, or your bank if it is full).

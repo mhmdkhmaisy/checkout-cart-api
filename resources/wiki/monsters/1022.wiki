@@ -25,4 +25,4 @@ It fights in melee, doesn't attack first and has 3,700 HP with a max hit of 50.
 {{drops npc=1022}}
 
 ## Collection log
-Its log holds every item of its table except the bones. Completing it pays a [[item:1464|$1 Bond]] straight to your bank. Three completed logs of the chain finish a Beginner Adventure task (see [[Adventure Tasks]]).
+Its log holds every item of its table except the bones. Completing it pays a [[item:1464|$1 Bond]] (into your inventory, or your bank if it is full). Three completed logs of the chain finish a Beginner Adventure task (see [[Adventure Tasks]]).

@@ -1,0 +1,56 @@
+title: Collection Logs
+slug: collection-logs
+category: Guides
+summary: Collection logs (Ctrl+C): the six tabs, completing a log and its reward, and the Milestones reward every 50 entries.
+status: published
+===
+Every monster, boss, chest and box has a **collection log**: the list of its unique items. Open your logs with `::clog`, `::collectionlog` or **Ctrl+C**. A log is **complete** when you've had every item on it at least once.
+
+![The Collection Log, Bosses tab](/assets/wiki/images/shots/collection-log.png)
+
+## How logs fill
+
+- The first time you get an item that's on a log, it's added and a popup says "A unique item has been added to your collection log". Getting it again only raises its count.
+- Logs are sorted into six tabs: **Monsters, Zones, Bosses, Minigames, Boxes and Seasonal**.
+- Each log in the list shows how many of its items you have. The [[Drop Rate|Drop Table window]] shows a monster's log progress too, and which items you've logged.
+
+## Completing a log
+
+**A completed log pays its reward at once**, with no claiming. Most early logs pay bonds: $1 to $5 in the Monsters chain, $5 to $300 in the Zones. See [[The Monsters Chain]] and [[The Zones Chain]].
+
+Completed logs also count toward:
+- the Collector [[Achievements]] (1, 5, 10, 25 and 50 logs) and one achievement per early monster and zone log;
+- every [[Trophies|trophy]] from Iron upwards, which needs a number of logs and sometimes a named one;
+- the Adventure Book (see [[Adventure Tasks]]).
+
+## Milestones
+
+Every **50 entries** (different items found across all logs) earns a reward. Open the **Milestones** tab in the Collection Log, or `::milestone`. A card in the log's left panel shows the next reward and pulses when one is ready.
+
+![The Milestones button in the Collection Log](/assets/wiki/images/shots/collection-log-milestones-a.png)
+![The Milestones rewards](/assets/wiki/images/shots/collection-log-milestones-b.png)
+
+Claim rewards one at a time, or all at once with **Claim all**.
+
+| Entries | Reward | Entries | Reward |
+|---|---|---|---|
+| 50 | [[item:5020|$100 bond]] | 650 | 125 [[item:9159|Godly Keys]] |
+| 100 | [[item:14023|Diamond Casket]] | 700 | [[item:17880|Apex Casket]] |
+| 150 | [[item:13996|Mythical Casket]] | 750 | [[item:9323|Legendary Pet Box]] |
+| 200 | 50 [[item:9159|Godly Keys]] | 800 | 150 [[item:9159|Godly Keys]] |
+| 250 | [[item:18810|Goodiebag Island]] | 850 | [[item:17880|Apex Casket]] |
+| 300 | 75 [[item:9159|Godly Keys]] | 900 | 2 [[item:9323|Legendary Pet Boxes]] |
+| 350 | [[item:18810|Goodiebag Island]] | 950 | 200 [[item:9159|Godly Keys]] |
+| 400 | 100 [[item:9159|Godly Keys]] | 1,000 | [[item:9265|Hydrix Casket]] |
+| 450 | [[item:18810|Goodiebag Island]] | 1,050 | 5 [[item:9323|Legendary Pet Boxes]] |
+| 500 | [[item:17880|Apex Casket]] | 1,100 | 250 [[item:9159|Godly Keys]] |
+| 550 | 125 [[item:9159|Godly Keys]] | 1,150 | [[item:9402|Solaris Casket]] |
+| 600 | 2 [[item:18810|Goodiebag Island]] | 1,200 | [[item:13441|Diamond Goodiebag Island]] |
+
+After 1,200, every further 50 entries gives a [[item:13441|Diamond Goodiebag Island]].
+
+## Where rewards go
+
+Log and milestone rewards go to your inventory, or to your bank when your inventory is full. Taxbags and Mob tickets go to your [[Currency Pouch]].
+
+> [!tip] Early on, the 50-entry milestone ([[item:5020|$100 bond]]) comes quickly. Every new gear piece from the Starter Zone, the Monsters chain and the Zones is an entry.

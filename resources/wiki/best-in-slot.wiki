@@ -1,0 +1,37 @@
+title: Best in Slot
+slug: best-in-slot
+category: Guides
+summary: The Best in Slot window (::bis) ranks the gear for each equipment slot by any bonus and compares it with what you wear.
+status: published
+===
+The **Best in Slot** window ranks the gear for one equipment slot by the bonus you choose, and shows how it compares with what you're wearing. Open it with `::bis` or `::bestinslot`.
+
+![Best in Slot: gloves ranked by ranged attack, with a pinned pair compared to the worn pair](/assets/wiki/images/shots/best-in-slot.png)
+
+## Using the window
+
+1. **Pick a slot** on the left: helmet, cape, amulet, weapon, body, shield, legs, gloves, boots, ring, ammunition or aura. The pet slot isn't listed.
+2. **Pick a bonus** along the top: **Attack** (Stab, Slash, Crush, Magic, Range), **Defence** (the same five) or **Other** (Strength, Ranged Str, Magic Dmg). The list re-sorts at once.
+3. **Read the list.** Each row shows its rank, the item and its value for that bonus, with a bar. The heading shows the slot and how many items it holds, for example "Gloves (38)".
+
+Below the slot buttons, **Worn** shows the item you have in that slot and its value for the chosen bonus. If it's the top item, the window says "Best in slot!". In the list, your worn item is marked **Worn**.
+
+## Pinning and comparing
+
+Click an item in the list to **pin** it. The right-hand panel then shows its rank and all 13 bonuses: five attack, five defence, strength, ranged strength and magic damage. Next to each value is the difference from the item you're wearing, so you can see at a glance what you'd gain or lose.
+
+## What it lists
+
+The window shows a fixed list of the game's main gear, not every item: only pieces with at least one bonus above 0 in the slot. For each bonus it keeps the top 100 items.
+
+## What it doesn't show
+
+Best in Slot ranks each piece **by its own stats only**. It doesn't count:
+
+- [[Set Effects]]: a full set can beat stronger single pieces once its bonus is counted.
+- Drop rate on gear (see [[Drop Rate]]).
+- Special effects such as area damage, crit chance or extra hits.
+
+So use it to compare raw stats, then check the Set Effect window (`::seteffects`) and your Drop Rate tab before you buy or upgrade. Most upgrades happen in the [[Item Upgrader]].
+
+> [!tip] Look at the worn line first. If it says "Best in slot!" for the bonus you care about, spend your resources on another slot.

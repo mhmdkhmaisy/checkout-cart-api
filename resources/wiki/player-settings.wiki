@@ -1,0 +1,52 @@
+title: Player Settings
+slug: player-settings
+category: Guides
+summary: The Settings window (Ctrl+S, ::filters): players and pets, cosmetic overrides, the collector, overlays, chat and drop broadcasts.
+status: published
+===
+The **Settings** window controls what you see and which messages you get. Open it with **Ctrl+S**, `::filters`, or the **All settings** button in the Settings tab. The Settings tab itself keeps only the quick controls: window mode, brightness, view distance and sound.
+
+
+Settings marked *(account)* below are saved on your account on the server, so they follow you to any computer. The rest are saved by your game client.
+
+## Gameplay
+
+- **Render players** *(account)*: Show All Players, Show Friends Only or Hide All Players.
+- **Render pets** *(account)*: hides or shows every pet in the world, including your own.
+- **Cosmetic overrides** *(account)*: turn off to see real gear instead of cosmetic overrides. Stats and effects still apply when it is off, including cosmetic [[Set Effects]].
+- **Collector sends drops to bank** *(account)*: when off, drops collected by your amulet go to your inventory instead.
+- **Slayer task counter** and **Blood slayer task counter** *(account)*: the task overlays. See [[Slayer]].
+- **Top damage dealers** *(account)*: the damage list shown at [[Global Bosses]].
+- **Global spawn pop-ups** *(account)*: the card with a teleport button when a global boss spawns.
+
+## Broadcasts
+
+Turn off drop broadcasts you don't want *(account)*: **Regular monsters, Zone monsters, Bosses, Global bosses, Upgrades** and **Box & chest rares**. These filters only stop new messages; ones already in your chat stay.
+
+## Chat
+
+- **Critical strike messages** *(account)*.
+- **Smilies**: shows emoticons such as :) as icons.
+- **Censor chat**.
+- **Remember amounts**: amount prompts start with the last value you typed.
+
+## Interface
+
+- **Classic side panel**: rounded stone tabs, seven to a row.
+- **Classic hitsplats**.
+- **Hitpoints x10**: hitpoints and damage at ten times scale.
+- **Absorbed damage**: shows the part of a hit that was soaked.
+- **Rank icons above heads**, **Ground item names**, **Progression overlay** and **Custom cursors**.
+
+## Display
+
+- **Distance fog**, with **Fog distance** (a slider from 2,000 to 3,000, 2,500 by default) and **Fog colour**.
+- **Moving textures**: water, lava and animated surfaces, with an **Animation speed** slider (1 to 7, 3 by default).
+- **Particles**, **Ground decorations** (grass, flowers and other small details) and **HD ground textures**.
+
+> [!note] When the HD plugin is on, it uses its own fog, so the fog settings here only apply while HD is off.
+
+## Tips
+
+- If busy areas are slow, set Render players to Show Friends Only and hide pets.
+- If chat moves too fast during a [[Well of Goodwill]] hour, turn off the Regular monsters and Zone monsters broadcasts.

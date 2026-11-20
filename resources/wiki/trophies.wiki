@@ -6,6 +6,8 @@ status: published
 ===
 Trophies are long-term milestones of your account. Each one has requirements, and each gives permanent bonuses: drop rate, stats, and from Black onwards crit and damage.
 
+![The Trophy Milestones window](/assets/wiki/images/shots/trophy-milestones.png)
+
 ## How trophies work
 
 - Open **`::trophy`** to see the track, each trophy's requirements and your progress.

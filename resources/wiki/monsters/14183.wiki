@@ -27,4 +27,4 @@ Kills give 50 Battle Pass XP.
 {{drops npc=14183}}
 
 ## Collection log
-Completing it pays an [[item:17880|Apex Casket]] straight to your bank.
+Completing it pays an [[item:17880|Apex Casket]] (into your inventory, or your bank if it is full).

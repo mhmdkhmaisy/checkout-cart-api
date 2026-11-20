@@ -1,0 +1,49 @@
+title: Break Anvil
+slug: break-anvil
+category: Guides
+summary: The Break Anvil at home turns gear you no longer need into keys, tickets and tokens. Also covers Dissolve, which pays Taxbags.
+status: published
+===
+**The Break Anvil** at home turns some items into something fixed: for example, every Godly piece breaks into [[item:9159|Godly Keys]]. Click the anvil to open its window, or use an item on it to break that item straight away. Breaking can't be undone.
+
+![The Break Anvil window, on the High-tier Tickets category](/assets/wiki/images/shots/break-anvil.png)
+
+## The window
+
+- The left side lists **what you get**: High-tier Tickets, Godly Keys, Pet Tokens and so on, with how many of those items you own.
+- The grid shows every item that breaks into it. Items you have in your inventory are lit, with their amount.
+- **Owned only** hides the items you don't have, and the search box finds an item by name.
+- Pick an item to see what one gives and what all of yours give, then press **Break**.
+
+The item must be in your **inventory**. Breaking asks whether to break one or all of them.
+
+## Some items give a choice
+
+When an item breaks into two different things, you choose which one you want:
+
+| Item | Breaks into (pick one) |
+|---|---|
+| [[item:3298|Godly Helm]], body, legs, gloves, boots and the (i) wings, necklace, ring, aura and shield | 200 [[item:9159|Godly Keys]] or 100 [[item:6532|High-tier Tickets]] |
+| [[item:3299|Godly Bow]], [[item:21079|Godly Blade]] and [[item:21131|Godly Staff]] | 200 Godly Keys or 125 High-tier Tickets |
+| [[item:21050|Godly Necklace]], Ring, Aura, Shield and Wings (not imbued) | 100 Godly Keys or 20 High-tier Tickets |
+| [[item:4761|Elite Cursed Helm]], body, legs, gloves, boots and cape | 3 [[item:17889|Hardened Barrows Blood]] or 10 [[item:18473|Cursed Keys]] |
+| [[item:12185|Elite Cursed Scythe]], Staff and Bow | 5 Hardened Barrows Blood or 15 Cursed Keys |
+| [[item:9128|Crown of Arcania]], [[item:18992|Crown of Demacia]] and [[item:18993|Crown of Elvaria]] | 100 High-tier Tickets or 1 [[item:9125|Royal Shard]] |
+
+## Other examples
+
+| Item | Gives |
+|---|---|
+| [[item:18991|Crown of the Kings]] | 400 High-tier Tickets |
+| [[item:9260|Crown of the Gods]] | 800 High-tier Tickets |
+| Each Galactic Slayer armour piece and weapon | 150 High-tier Tickets |
+| [[item:8826|Galactic Crest]] | 1,500 [[item:8822|Galactic Slayer Tokens]] |
+| Each Verdant weapon | 2 [[item:12159|Verdant Attachments]] |
+
+Many pets break into [[item:13233|Pet Tokens]]. Some pets can't be broken: the window says to sell them to **Thok, the Collector** instead, by using the pet on him.
+
+## Dissolve
+
+**Dissolve** (`::dissolve` or Ctrl+D) is the other way to get rid of gear: it turns unwanted items into [[item:10835|Taxbags]], paid into your [[Currency Pouch]]. Choose to dissolve from your inventory or your bank, then click an item to dissolve one or all of it. The window shows what each item is worth.
+
+> [!tip] Before you break or dissolve a piece, check whether it's an ingredient in the [[Item Upgrader]] or still missing from a [[Collection Logs|collection log]].

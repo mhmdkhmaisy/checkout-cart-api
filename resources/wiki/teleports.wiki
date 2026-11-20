@@ -1,0 +1,62 @@
+title: Teleports
+slug: teleports
+category: Guides
+summary: The teleport menu (Ctrl+T), favourites, requirements, the Zones window (Ctrl+Z), Elite zones and teleport commands.
+status: published
+===
+The teleport menu takes you almost anywhere: monsters, zones, bosses, global bosses, minigames, raids and the Elite areas. Open it with `::teleport` or **Ctrl+T**. Teleporting is free. Use `::home` (**Ctrl+H**) to go back home.
+
+## The teleport menu
+
+![The teleport menu on the Bosses tab, with a boss's stats in the Preview tab](/assets/wiki/images/shots/teleports-preview.png)
+
+The tabs along the top are **Favourites, Monsters, Zones, Bosses, Global, Minigames** and **Elite**. Inside a tab, teleports are grouped under headings: the Bosses tab has Bosses and Group Bosses; Minigames has Minigames, Seasonal, Dungeons and Raids; Elite has Elite Zones and Elite Bosses. Each tab shows how many of its teleports you have unlocked.
+
+Click a teleport to see its details on the right:
+
+- **Overview**: what it is, and for global bosses the live server-wide progress (see [[Global Bosses]]).
+- **Reqs**: every requirement, with your progress.
+- **Drops**: up to 18 items it can give.
+- **Preview**: the monster with its hitpoints, max hit, attack bonus and melee, magic and ranged defence.
+
+Then press **Teleport**. A locked teleport shows a padlock and the button reads "Teleport (locked)". For zones, **View in Zones** opens the same place in the Zones window.
+
+## Requirements
+
+![The Reqs tab: each requirement with a progress bar](/assets/wiki/images/shots/teleports-requirements.png)
+
+The Reqs tab lists exactly what the game checks, so it never disagrees with the server:
+
+- **Kill counts** for monsters and bosses. For zones, kills are checked when you attack, not when you teleport.
+- **One-time sacrifices**, such as items you give up once to open a boss. You're asked when you teleport; after that it stays unlocked.
+- **Other rows** for instances, raids and dungeons, checked when you teleport.
+
+## Favourites
+
+![The Favourites tab](/assets/wiki/images/shots/teleports-favourites.png)
+
+Click the star on any teleport to add it to **Favourites**. You can keep up to **10**. Click the star again to remove it.
+
+## The Zones window
+
+![The Aragon Zones window](/assets/wiki/images/shots/teleports-zones.png)
+
+`::zones` or **Ctrl+Z** opens the Zones window. Its **Zones** tab lists the zone progression in order, each with the kills it needs, and marks and selects your next zone. Its **Elite Zones** tab lists the three Elite zones. See [[The Zones Chain]] for the zones themselves.
+
+## Elite zones
+
+![The Elite tab with an Elite zone's requirements](/assets/wiki/images/shots/teleports-elite.png)
+
+The three Elite zones unlock in order. Meet every requirement, then press **Unlock zone** to sacrifice the Mob tickets once. The zone stays unlocked for good.
+
+| Zone | Requirements | Mob tickets |
+|---|---|---|
+| Orc Stronghold (Elite I) | Adamant Trophy; the Ignarok and Exodia collection logs | 1B |
+| Revenant Caves (Elite II) | Rune Trophy; the Orc Stronghold collection log | 2B |
+| Araxxi Lair (Elite III) | Dragon Trophy; the Revenant Caves collection log | 3B |
+
+The tickets can come from your [[Currency Pouch]] and your inventory, and each [[item:9258|Platinum Mob ticket]] counts as 1,000 [[item:7629|Mob Tickets]]. See [[Trophies]] and [[Collection Logs]].
+
+## Commands
+
+Many places also have a command, for example `::vboss`, `::pig`, `::malef`, `::atlas` and `::oxcus` for [[Global Bosses]]. See [[Commands]] for the full list.

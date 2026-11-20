@@ -26,4 +26,4 @@ It fights in **melee**, doesn't attack first and has 1,600 HP and **can't hurt y
 {{drops npc=518}}
 
 ## Collection log
-Its log holds its whole table except the bones. Completing it pays a [[item:19936|$10 bond]] straight to your bank.
+Its log holds its whole table except the bones. Completing it pays a [[item:19936|$10 bond]] (into your inventory, or your bank if it is full).

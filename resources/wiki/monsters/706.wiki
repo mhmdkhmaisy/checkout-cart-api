@@ -26,4 +26,4 @@ It fights in **magic**, doesn't attack first and has 7,500 HP with a max hit of 
 {{drops npc=706}}
 
 ## Collection log
-Its log holds its whole table except the bones. Completing it pays a [[item:16455|$25 Bond]] straight to your bank.
+Its log holds its whole table except the bones. Completing it pays a [[item:16455|$25 Bond]] (into your inventory, or your bank if it is full).

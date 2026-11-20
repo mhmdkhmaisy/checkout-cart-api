@@ -1,0 +1,44 @@
+title: Barrows Points
+slug: barrows-points
+category: Guides
+summary: Barrows Points: one per Cursed Brothers run, spent in the crypt keeper's Cursed Barrows shop on Cursed gear and Barrows Point Tokens.
+status: published
+===
+**Barrows Points** come from the **Cursed Brothers** minigame in the Cursed Crypt. You spend them in the **Cursed Barrows shop**, which the **crypt keeper** runs inside the crypt. Type `::barrowspts` to see how many you have. For the minigame itself, see [[Early Bosses]].
+
+## Earning points
+
+**Every completed run gives 1 Barrows Point.** A run is complete when you open the chest in the middle of the hall and take your reward. You get the point whether the chest gives you an item or not.
+
+A run in short:
+1. Teleport in. Each player gets their own copy of the crypt, with the crypt keeper by the arrival.
+2. Click the sarcophagi to raise the brothers, and kill at least five.
+3. Open the chest. If that run's guardian brother is still alive, he rises first: kill him, then open the chest again with **4 free inventory slots**.
+
+## The Cursed Barrows shop
+
+Talk to the **crypt keeper** to open it.
+
+| Item | Points |
+|---|---|
+| Cursed [[item:16558|Helmet]], [[item:16551|Platebody]], [[item:16549|Platelegs]], [[item:16553|Boots]] or [[item:16556|Gloves]] | 50 each |
+| [[item:19327|Cursed staff]], [[item:20571|Cursed Bow]] or [[item:18925|Cursed swords]] | 125 each |
+| [[item:21029|Barrows Point Token]] | 1 |
+
+### Selling back
+
+The shop buys **Cursed gear** back for **10 Barrows Points** a piece. It doesn't buy [[item:21029|Barrows Point Tokens]] back.
+
+> [!tip] Spare Cursed pieces from the chest are worth 10 points each here, once you have what you need for your collection log and upgrades.
+
+## Barrows Point Tokens
+
+A [[item:21029|Barrows Point Token]] is a Barrows Point as an item. Unlike points, tokens can be traded to other players.
+
+**Elite Cursed Barrows** is unlocked once with **500 Barrows Point Tokens and 250M [[item:10835|Taxbags]]**, both from your inventory. Buy the tokens here at 1 point each, so the unlock takes 500 runs' worth of points.
+
+## Tips
+
+- Five Cursed Brothers runs finish a Beginner Adventure task (see [[Adventure Tasks]]).
+- The Cursed Brothers log is needed for the [[item:14454|Iron Trophy]] (see [[Trophies]]).
+- Cursed gear is the base of later upgrades (see [[Item Upgrader]]), so decide what to keep before you sell.

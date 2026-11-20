@@ -1,11 +1,53 @@
 type: item
 subject: 19864
 category: Items
-summary: Item, dropped by 6 monsters.
+summary: Starter Tickets, the Starter Zone currency: which monsters drop how many, and what the Starters store sells for them.
 status: published
+generated: no
 ===
-**Starter Ticket** is an item.
+**Starter Tickets** are the currency of the Starter Zone, Shadowfall Vale. Every Vale monster drops them, and you spend them in the **Starters store**. **Click the tickets to open the store**, or talk to the **Starter Shop** NPC at home. They're a normal stackable item: they don't go into the [[Currency Pouch]], and the store takes them from your inventory. See [[Getting Started]] for the Vale itself.
 
 ## How to get it
 
+Every Vale monster drops a stack of tickets at **1 in 11** (at 0% drop rate; your drop rate makes it better). Later islands drop bigger stacks.
+
+| Monster | Tickets per drop |
+|---|---|
+| [[npc:12815|Sirenic Predator]] | 8 |
+| [[npc:9231|Hellfire Wizard]] | 13 |
+| [[npc:5957|Noxious Troll]] | 20 |
+| [[npc:11307|Killing Machine]] | 40 |
+| [[npc:11|Shadow Eye]] | 65 |
+| [[npc:11380|ShadowLord]] | 90 |
+
+They also come from impling jars: 25 from a [[item:11238|Baby impling jar]] and 45 from a [[item:11240|Young impling jar]].
+
 {{droppedby item=19864}}
+
+## The Starters store
+
+| Item | Tickets |
+|---|---|
+| [[item:10835|Aragon Taxbags]] | 2 each |
+| [[item:10852|Starter bones]] | 10 |
+| Crimson Pernix [[item:4772|Cowl]], [[item:4771|Body]], [[item:4770|Chaps]] (ranged) | 200 each |
+| Infernal virtus [[item:5085|mask]], [[item:5086|body]], [[item:5087|legs]] (magic) | 200 each |
+| Oreo Torva [[item:14561|full helm]], [[item:14562|platebody]], [[item:14560|platelegs]] (melee) | 200 each |
+| [[item:13073|Starter Key]] | 300 |
+| [[item:14926|Starter Box]] | 300 |
+| [[item:19829|ShadowLord Pet]] | 2,000 |
+
+You can't sell items to this store.
+
+## What to buy
+
+- **Fill your set first.** The nine Pernix, Virtus and Torva pieces also drop in the Vale (1 in 26 each), so buy only the pieces you're missing for your style.
+- **The [[item:19829|ShadowLord Pet]]** (2,000) is the first pet most players get: +5% drop rate and +5% damage while it follows you.
+- **[[item:13073|Starter Keys]]** open the **Starter Chest** at home, near the other chests (`::chests`). [[item:14926|Starter Boxes]] give a random starter item when opened.
+- **Taxbags** at 2 tickets each are a fallback if you're short early.
+- Every Vale gear piece is a new collection log entry; see [[Collection Logs]].
+
+## See also
+
+- [[Getting Started]], the Starter Zone guide.
+- [[Currencies]], the overview of every currency.

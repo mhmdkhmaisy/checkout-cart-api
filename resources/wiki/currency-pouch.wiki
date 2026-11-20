@@ -1,0 +1,49 @@
+title: Currency Pouch
+slug: currency-pouch
+category: Guides
+summary: The currency pouch (::pouch): what it holds, how to add and withdraw, and when you need the currency in your inventory.
+status: published
+===
+Your **currency pouch** holds [[item:10835|Aragon Taxbags]], [[item:7629|Mob tickets]] and a few tokens without using any inventory or bank space. Open it with `::pouch`. It stores each balance as one very large number, so there is no practical limit on how much you can keep in it.
+
+## What it holds
+
+The pouch window lists every currency it can hold, in three groups, with your balance of each.
+
+| Group | Currencies |
+|---|---|
+| Main | [[item:10835|Aragon Taxbags]] (also counted in [[item:14818|Diamond Taxbags]] of 1,000,000,000), [[item:7629|Mob tickets]] (also counted in [[item:9258|Platinum Mob tickets]] of 1,000) |
+| Seasonal | **Spring Tokens**, [[item:9504|Summer Tokens]], **Easter Eggs**, [[item:8851|Halloween tokens]] |
+| Miscellaneous | **Event Tokens**, [[item:13233|Pet Tokens]] |
+
+## Putting currency in
+
+- **Taxbags and Mob tickets from drops and rewards go straight into the pouch.** You'll see "Added to money pouch" or "Added to currency pouch" in your chat.
+- **Dissolve** (Ctrl+D) pays its Taxbags into the pouch.
+- To add a stack by hand, use the item's first option (Add to pouch). It puts your whole inventory stack in at once. This works for Taxbags, Diamond Taxbags, Mob tickets, Platinum Mob tickets, Pet Tokens, Event Tokens and the seasonal tokens.
+- If a Taxbag stack in your inventory would go over 2,147,483,647 (the largest stack an item can have), the extra is put in your pouch for you.
+
+## Taking currency out
+
+Open `::pouch` and right-click the currency: **Withdraw-1**, **Withdraw-5**, **Withdraw-10**, **Withdraw-X** or **Withdraw-All**.
+
+- You can withdraw a Main currency as its base item or as its large denomination. Withdrawing Diamond Taxbags takes 1,000,000,000 Taxbags from your balance for each one.
+- One withdrawal can't take your inventory stack past 2,147,483,647. For more than that, withdraw Diamond Taxbags or Platinum Mob tickets instead.
+
+## When the pouch counts and when it doesn't
+
+> [!warning] **Many things want the currency in your inventory, not your pouch.** Withdraw first.
+
+| Needs it in your inventory | Takes it from the pouch |
+|---|---|
+| upgrade recipes ([[Item Upgrader]]) | shops priced in Taxbags |
+| [[Well of Goodwill]] donations | the [[npc:9994|Jinni]] unlock (50M Taxbags) |
+| the [[npc:254|Mystery Man]] sacrifice (50M Mob tickets) | the [[npc:12846|Enchantra]] unlock (100M Taxbags) |
+| the MOB Ticket Store | the Elite zone unlocks (pouch and inventory together; see [[item:7629|Mob Tickets]]) |
+
+Your bank never counts for any of them.
+
+## See also
+
+- [[item:10835|Aragon Taxbags]] and [[item:7629|Mob Tickets]], the two main currencies.
+- [[Currencies]], the overview of every currency.

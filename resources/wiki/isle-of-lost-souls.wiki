@@ -1,0 +1,46 @@
+title: Isle of Lost Souls
+slug: isle-of-lost-souls
+category: Guides
+summary: The battle pass graveyard: kill Unholy Soldiers for Prophet's Souls, attune an Isle season and exchange souls for Prophet gear.
+status: published
+===
+The **Isle of Lost Souls** is a graveyard arena for battle pass owners. You kill [[npc:12830|Unholy Soldiers]] for [[item:21155|Prophet's Souls]], then trade the souls for Prophet armour, accessories, weapons and upgrades, one **Isle season** at a time. Type **`::isle`** to open the Isle window, where you pick a season, attune it and make exchanges.
+
+![The Isle of Lost Souls window with its seasons](/assets/wiki/images/shots/isle-of-lost-souls.png)
+
+## Getting in
+
+- You need the **Platinum Battlepass** and **battle pass level 50** in the current battle pass season. Type `::battlepass` to see your pass and level; each claimed vote gives 50 battle pass experience (see [[Voting]]).
+- Teleport there from the teleport menu: Minigames, Seasonal, **Isle of the Lost Souls**. See [[Teleports]].
+- The arena is shared: you see other players, but you fight your own 36 Unholy Soldiers. It is single-combat.
+- To leave, click the **Soul gate** behind the north rim. It takes you home.
+- With the same pass and level, `::isleinstance` makes a private instance of Unholy Soldiers for 5 [[item:5606|Instance vouchers]]. See [[Instances]].
+
+The passes are items: click a [[item:13691|Gold Battlepass]] to unlock it, then a [[item:10946|Platinum Battlepass]], then a [[item:11322|Diamond Battlepass]]. Each needs the one before it.
+
+## Seasons and exchanges
+
+1. In `::isle`, pick a season and press **Attune**. You can have one season attuned at a time, and attune at most 2 seasons per battle pass season.
+2. Each **exchange** costs **7,500 [[item:21155|Prophet's Souls]]** from your inventory and gives one reward of that season. The armour and accessory seasons always give a piece you don't have yet.
+3. When you have every reward of the season, it is completed and your attunement clears, so you can attune the next one.
+
+Seasons 1 to 6 need the Platinum Battlepass, seasons 7 to 9 the **Diamond Battlepass**. Later seasons upgrade items from earlier ones. You can attune a season before finishing the ones it builds on, but the window warns you and asks you to confirm.
+
+| Season | Gives | Exchanges |
+|---|---|---|
+| 1 | Prophet armour: [[item:19948|helmet]], [[item:19933|platebody]], [[item:19934|platelegs]], [[item:19940|boots]], [[item:19942|gloves]] | 5 |
+| 2 | Prophet accessories: [[item:7023|amulet]], [[item:6933|wings]], [[item:7012|shield]], [[item:6944|ring]], [[item:6943|aura]] | 5 |
+| 3 | [[item:9204|Prophet Stamps]]: turn each Season 1 piece into its (i) version | 5 |
+| 4 | Prophet Stamps for the Season 2 accessories | 5 |
+| 5 | [[item:11690|Prophet's Hilt]], [[item:6038|String]] and [[item:9222|Stick]] plus 3 [[item:9221|Empowered Gems]]: a gem on a part makes the Blade, Bow or sceptre | 6 |
+| 6 | 3 Prophet Stamps and 3 Empowered Gems, for a [[item:9318|Prophet Weaponary Stamp]] that makes each Season 5 weapon (i) | 6 |
+| 7, 8 | 20 [[item:17857|Divine Tabs]] per exchange | 5 each |
+| 9 | 20 Divine Tabs per exchange, for the Divine Prophet armour | 5 |
+
+Click a Divine Tab to fight [[npc:13823|The Divine Overlord]], which drops [[item:15204|Wolf pelts]]. In the Upgrade window (Extras tab), a Wolf pelt with 1B Mob tickets and 200 Diamond Taxbags turns a Season 4 accessory into a Divine Prophet accessory, or a Season 3 armour piece into Divine Prophet armour. See [[Item Upgrader]].
+
+Seasons 1 to 7 each have a collection log. Completing one pays: 2 $100 bonds for seasons 1 and 2, a Goodiebag Island for seasons 3 and 4, 3 Goodiebag Islands for seasons 5 and 6, and an Apex Casket for the Season 7 log (The Divine Overlord).
+
+## Prophet's Souls
+
+Unholy Soldiers often drop Prophet's Souls, sometimes in stacks of 5, 25 or 250, plus Taxbags, Mob tickets, bonds and OP PvM Boxes. The souls are an item, so keep them in your inventory for the exchange.

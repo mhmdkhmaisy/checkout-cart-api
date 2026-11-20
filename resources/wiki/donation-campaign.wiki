@@ -1,0 +1,46 @@
+title: Donation Campaign
+slug: donation-campaign
+category: Guides
+summary: The monthly donation campaign: reward milestones for store purchases claimed during the month, and bonus Diamond Goodiebag Islands.
+status: published
+===
+The **donation campaign** is a monthly reward track for store purchases. Each campaign runs for one calendar month. The dollar value of every purchase you claim in game during that month counts toward the campaign's milestones, and each milestone you reach gives a reward. Type **`::campaign`** to open the **Donation Campaign** window: it shows the campaign's name, the time left, your total this month and every milestone with its reward.
+
+![The Donation Campaign window with its milestone track](/assets/wiki/images/shots/donation-campaign.png)
+
+## How it works
+
+- Buy from the store on the website, then type **`::claimdonation`** in game. When the claim goes through, its value is added to your campaign total.
+- **Only purchases claimed while a campaign is running count.** Claiming bonds you got from playing doesn't add to the campaign.
+- Milestones add up over the month: a $50 purchase and a $150 purchase reach the $200 milestone.
+- Milestones are given in order, as soon as you reach them: at the claim, or when you open `::campaign`. Rewards go to your inventory, or to your bank if it's full.
+- Each month starts a new campaign with its own milestones and rewards, and your total starts again at $0. When no campaign is running, `::campaign` says so.
+
+## Bonus Diamond Goodiebag Islands
+
+Every claimed purchase also gives [[item:13441|Diamond Goodiebag Islands]], on top of the milestones:
+
+- **3 for every full $100** of the purchase;
+- **1 more** if what is left after the hundreds is $50 or more.
+
+A purchase under $50 gives none. For example, a $250 purchase gives 7 (6 for the $200, 1 for the $50). The bonus counts each claim on its own, so one $100 purchase gives more than two $50 ones. Open them at the Goodiebag Island chest; see [[Chests]].
+
+## Example: the November 2026 campaign
+
+| Total this month | Reward |
+|---|---|
+| $50 | [[item:11585|Omni Casket]] |
+| $100 | [[item:16595|Celestial Casket]] |
+| $200 | [[item:9931|Solaris Goodiebag]] |
+| $500 | [[item:11600|Omni Goodiebag]] |
+| $1,000 | 2 [[item:11600|Omni Goodiebags]] |
+| $1,500 | 5 [[item:11606|Unholy Goodiebags]] |
+| $2,000 | 10 [[item:16595|Celestial Caskets]] |
+
+Earlier campaigns had seven milestones from $50 to $1,000, with rewards such as [[item:9405|Apex Goodiebags]], [[item:9931|Solaris Goodiebags]] and [[item:10600|Legendary Card Packs]]. Check `::campaign` for the current month.
+
+## Related
+
+- Bonds from the store raise your donated total and donator rank when you claim them. See [[Bonds]] and [[Donator Ranks]].
+- Claimed purchases also count toward the global boss Oxcus. See [[Global Bosses]].
+- Caskets open in the box window; see [[Caskets and Boxes]].

@@ -1,0 +1,52 @@
+title: Voting
+slug: voting
+category: Guides
+summary: How to vote and claim, what every vote gives, Vote scrolls and the vote boost, the 12-hour bonus and the weekly voting raffle.
+status: published
+===
+Voting for Aragon on the toplist sites is the cheapest way to get ahead: a few clicks a day give you drop rate, damage, keys and points. Type **`::vote`** to open the voting page, vote on each site, then go back into the game and type **`::claim`** to collect your rewards.
+
+## Claiming
+
+- `::claim` asks the website for the votes you haven't claimed yet. Wait a few seconds for the reply.
+- You can use `::claim` once every 5 seconds.
+- If nothing was found you see "No votes were found". Check that you voted with your exact in-game name.
+
+## What each vote gives
+
+- 2 [[item:19670|Vote scrolls]] and 2 [[item:9389|Vote Vouchers]]. With the [[item:20979|Borudum Jr. (2xVote)]] pet out, each claim gives one more of each.
+- 50 battle pass experience.
+- One entry in the weekly voting raffle (see below).
+- Progress toward the **Vote Boss**: [[npc:842|Borudum the Voteboss]] spawns every 5 votes server-wide. Type `::vboss` to go there. See [[Global Bosses]].
+- Your first claim of the day also moves your [[Vote Streak]] one day along and gives that day's reward.
+
+## The 12-hour bonus
+
+Every 12 hours, your first claim that finds votes also gives **5 [[item:8773|Thanksgiving boxes]]** (the current seasonal box), and sometimes a [[item:10600|Legendary Card Pack]]. The timer is saved on your account.
+
+## Vote scrolls and the vote boost
+
+Click a [[item:19670|Vote scroll]] to use it. Each scroll gives:
+
+- **1 voting point**, spent in the Voting Rewards Store (see [[Voting Points]]);
+- **15 minutes** of the vote boost: **+50% drop rate and x1.5 damage** while it runs.
+
+The boost time adds up when you use several scrolls, and it shows as a potion timer on your screen (see [[Potions]]). The item's other option uses every scroll in your inventory at once.
+
+Your first Vote scroll also completes the first Beginner task in the Adventure Book. See [[Adventure Tasks]].
+
+> [!tip] Save your scrolls for a long farming session and use them together, so the boost covers the whole session.
+
+## Vote Vouchers
+
+A [[item:9389|Vote Voucher]] is the key to the **Vote Chest** at home. Each voucher gives one reward: Taxbags, Mob tickets, Instance vouchers, bonds, caskets and a small chance of rarer items. See [[Chests]].
+
+## The weekly voting raffle
+
+Each vote you claim adds one raffle entry, up to **56 entries a week** per player. The raffle is drawn every Friday: one winner is picked, with more entries meaning a better chance. The prize goes to the winner straight away, or at their next login. Type `::raffle` and open the Voting tab to see the prize, the total entries and the time left until the draw.
+
+## Related pages
+
+- [[Vote Streak]]: the 30-day reward calendar for voting every day.
+- [[Voting Points]]: what the points buy.
+- [[Daily Routine]]: the full daily checklist.

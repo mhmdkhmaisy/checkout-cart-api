@@ -1,0 +1,54 @@
+title: Potions
+slug: potions
+category: Guides
+summary: Timed potions: the Aggressive potion, the combat stat potions from Eternal to Godly, the Vote scroll and event boosters, and the timer tiles.
+status: published
+===
+Some potions run on a **timer** instead of lasting until you take damage. Click one in your inventory to drink it. Every active one shows as a tile at the edge of the game screen with the time left.
+
+![Potion timer tiles on the right of the game screen](/assets/wiki/images/shots/potion-timers.jpg)
+
+## Timer tiles
+
+- Each tile shows the potion and its time left. It turns amber in the last minute and red in the last 15 seconds.
+- **Hover** a tile to read what the potion does.
+- **Right-click** a tile to drink another, if you have one in your inventory, or to fold the tiles away.
+- Drinking a potion that's already active **tops its timer back up** to full; it doesn't add time. You can top up the same potion once every 10 seconds.
+
+## Aggressive potion
+
+| Potion | Effect | Duration |
+|---|---|---|
+| [[item:11809|Aggressive potion]] | Monsters near you attack you without being clicked, so you can stand still and fight | 5 minutes per dose (4 doses) |
+| [[item:9126|Agression potion]] | The same | 5 minutes, and it isn't used up |
+
+The Aggressive potion doesn't work in the Elite zones. Buy it in the Slayer Points Store (250 [[Slayer Points]]) or the Donation Shop (50 [[Donation Points]]); the [[npc:12802|Aquatic Frost Beast]] and [[npc:12838|Maleficent Dragon]] drop it too. The Agression potion is made in the [[Item Upgrader]] from 50 Aggressive potions, 15M [[item:7629|Mob tickets]], 5 [[item:14818|Diamond Taxbags]] and a [[item:9198|Booster Shards (i)]], at 20%.
+
+## Combat stat potions
+
+These hold your Attack, Strength, Defence, Ranged and Magic at a fixed level while they run. **None of them is used up**: drink the same one again when it runs out.
+
+| Potion | Holds stats at | Duration |
+|---|---|---|
+| [[item:3961|Eternal Potion]] | 160 | 5 minutes |
+| [[item:18483|Owner Potion]] | 240 | 5 minutes |
+| [[item:17744|Owner Potion (i)]] | 240 | 15 minutes |
+| [[item:9197|Godly Potion]] | 300 | 5 minutes |
+| [[item:9131|Godly Potion (i)]] | 300 | 15 minutes |
+
+A stronger one replaces a weaker one, and the Eternal Potion can't be drunk while an Owner Potion runs. Buy Eternal Potions from the Voting Rewards Store (20 [[Voting Points]]) or the Donation Store (100 [[Donation Points]]). The others are made from it, step by step, in the [[Item Upgrader]] (Extras tab).
+
+## Drop rate and damage boosts
+
+| Item | Effect | Duration |
+|---|---|---|
+| [[item:19670|Vote scroll]] | +50% drop rate, x1.5 damage | 15 minutes; each scroll adds 15 minutes |
+| [[item:9905|Halloween Potion]], Love Potion | +100% drop rate, x1.5 damage | 10 minutes |
+| [[item:10480|Halloween DR Booster]] | +100% drop rate | 10 minutes |
+| [[item:10481|Halloween DMG Booster]] | x1.5 damage | 10 minutes |
+| [[item:9149|Wanderer DR Booster]] | +100% drop rate; other potion drop rate bonuses don't count while it runs | 30 minutes |
+| [[item:9150|Wanderer DMG Booster]] | x1.5 damage; other potion damage bonuses don't count while it runs | 30 minutes |
+| [[item:10482|Halloween Superior Booster]] | superior monsters appear more often | 30 minutes |
+| [[item:10477|Halloween Activity Booster]] | removes your hourly gain cap | 60 minutes |
+
+These are used up. Most of them come from events. A Vote scroll also gives a [[Voting Points|voting point]]. See [[Drop Rate]] for how drop rate works.

@@ -1,0 +1,48 @@
+title: Instances
+slug: instances
+category: Guides
+summary: Slayer instances: a private room of 16 monsters (or 9 bosses) for 5 minutes, paid with Instance vouchers. Costs, monsters and Replay.
+status: published
+===
+A **Slayer instance** is a private room filled with the monster of your choice for **5 minutes**. Talk to the **Instance Fairy** at home, type `::instance`, or click an [[item:5606|Instance voucher]] or [[item:3816|Golden Instance Voucher]] to open the **Slayer Instance** window.
+
+![The Slayer Instance window with the Jinni selected](/assets/wiki/images/shots/slayer-instance-window.png)
+
+## How it works
+
+- Pick a monster from the list and press **Start instance**. The cost is taken from your **inventory** and you're teleported in.
+- Normal monsters fill a 4x4 grid: **16 at once**. A monster you kill respawns in its place.
+- The room lasts **5 minutes**. In the last minute the game counts down every 10 seconds.
+- Leaving, dying or logging out ends the run.
+- You need the same kill counts as outside. A monster you haven't unlocked shows **Locked**, and the window shows what it needs.
+- **View drops** opens the monster's drop table (see [[Drop Rate]]).
+- Click the star next to a monster to make it a favourite (up to 5).
+
+## Cost
+
+| Monsters | Cost per run |
+|---|---|
+| Monsters chain, zones, Heroes Guild warriors | 1 [[item:5606|Instance voucher]] |
+| [[npc:9994|Jinni]] | 1 [[item:3816|Golden Instance Voucher]] (16 Jinnis) |
+| [[npc:4972|Verdant Dragon]], [[npc:12801|Hellfire Demon]] | 2 Golden Instance Vouchers |
+| [[npc:12836|Dark Angel]], [[npc:12846|Enchantra]] | 3 Golden Instance Vouchers |
+
+The Verdant Dragon, Hellfire Demon, Dark Angel and Enchantra get a 3x3 grid: 9 at once.
+
+## Monsters offered
+
+- **Monsters:** every Monsters chain monster, from [[npc:3224|Yippie]] to [[npc:366|Ultra Pummeler]]. See [[The Monsters Chain]].
+- **Zones:** every zone, from [[npc:511|Silent Whisperer]] to [[npc:510|Exodia]], plus [[npc:254|Mystery Man]]. See [[The Zones Chain]].
+- **Minigame:** the four Heroes Guild warriors: [[npc:12821|Deadly Warrior]], [[npc:9944|Ocean Warriors]], [[npc:9277|Lord Valor]] and [[npc:185|Luminitous Warrior]].
+- **Bosses:** the five bosses in the table above.
+
+## Run it again
+
+When a run ends, a small panel offers **Start again** with the same monster, if you can pay. After you leave, it offers **Replay** for 2 minutes. `::replay` does the same.
+
+## Getting vouchers
+
+- [[item:5606|Instance vouchers]] come from the [[Daily Login Streak]] (500 to 1,500 a day), the Vote Chest, and the MOB Ticket Store (10,000 [[item:7629|Mob tickets]] each). See [[Daily Routine]] and [[Currencies]].
+- [[item:3816|Golden Instance Vouchers]] are made in the [[Item Upgrader]] (Extras tab) from 500 Instance vouchers, at 100%. The [[npc:54|Relinquished]] also drops them.
+
+> [!tip] An instance doesn't give area damage: that comes from your weapon, and it works in any multi-combat area.

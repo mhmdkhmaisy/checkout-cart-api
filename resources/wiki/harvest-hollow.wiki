@@ -1,0 +1,60 @@
+title: Harvest Hollow
+slug: harvest-hollow
+category: Guides
+summary: The Thanksgiving valley: the turkey hunt with Turkey Slayers, the AFK harvest stations, Thanksgiving boxes and two world bosses.
+status: published
+===
+**Harvest Hollow** is the Thanksgiving area: an autumn valley with a harvest square, a fenced turkey field, AFK skilling stations and two world bosses. Type **`::harvest`** (or `::hollow`) to go there. You arrive on the old road at the south end; the signpost beside it takes you home.
+
+![Harvest Hollow from above](/assets/wiki/images/shots/harvest-hollow.jpg)
+
+![The harvest square](/assets/wiki/images/shots/harvest-hollow-square.jpg)
+
+## The turkey hunt
+
+![The fenced turkey field](/assets/wiki/images/shots/harvest-hollow-field.jpg)
+
+Every player gets their own 60 [[npc:14238|Turkeys]] in the field. They never attack you and come back a few seconds after they fall.
+
+- **Only a Turkey Slayer can hurt a turkey**, and it can't be hit with spells. Every shot that lands kills it.
+- The **Pilgrim Elder** at the field's south gate gives you a free [[item:8753|Turkey Slayer]] and upgrades it. Bring the slayer and the materials with you.
+- Each kill always gives 2,500 Mob tickets, 10 Turkey feathers and 1 Thanksgiving essence, with a chance of bonds, caskets, Taxbags and Thanksgiving boxes.
+- Your drop rate and perks don't work on turkeys. Only the Well of Goodwill's Double Drops and your slayer's double loot do.
+- You can kill **10,000 turkeys an hour**, counted per account and per IP address. The count resets at the top of each hour.
+
+| Slayer | Turkeys per shot | Double loot | Upgrade cost |
+|---|---|---|---|
+| [[item:8753|I]] | 1 | none | free |
+| [[item:8761|II]] | 3x3 | none | 100,000 feathers, 10,000 essence |
+| [[item:8763|III]] | 3x3 | 5% | 250,000 feathers, 25,000 essence |
+| [[item:8765|IV]] | 5x5 | 10% | 500,000 feathers, 50,000 essence |
+| [[item:8767|V]] | 7x7 | 25% | 1,000,000 feathers, 100,000 essence |
+
+## Harvest stations
+
+![The harvest stations](/assets/wiki/images/shots/harvest-hollow-stations.jpg)
+
+Five AFK stations, tiers 1 to 5: the **Harvest maple** (Woodcutting), **Pumpkin patch** (Farming), **Cranberry bog** (Fishing), **Roasting hearth** (Cooking) and **Cider press** (Herblore). Click one and you keep working until you move, fight or fill your inventory. Every 1.8 seconds you get 500 experience in its skill, Taxbags, AFK tickets (one per tier), Turkey feathers and Thanksgiving essence, with a small chance of bonds or a Silver Casket. The **Party Pete** pet improves that chance.
+
+| Station | Taxbags | Feathers | Unlocks after |
+|---|---|---|---|
+| Harvest maple | 5-20 | 2-3 | always open |
+| Pumpkin patch | 10-50 | 4-6 | 20,000 maple uses |
+| Cranberry bog | 20-60 | 6-9 | 50,000 pumpkin uses |
+| Roasting hearth | 40-80 | 8-12 | 50,000 bog uses |
+| Cider press | 60-100 | 10-15 | 75,000 hearth uses |
+
+Essence is 1 per cycle, with a better chance of a second at higher tiers. At most two accounts per IP address can use the stations at once.
+
+## Thanksgiving boxes
+
+[[item:8773|Thanksgiving boxes]] come from turkeys, both bosses, the 12-hour voting bonus ([[Voting]]) and the Golden Turkey. You can also make one in the Upgrade window (Extras tab) from 50,000 feathers, 5,000 essence and 10M Mob tickets. Click a box to open it in the Chest Opener ([[Chests]]). Rewards include Mob tickets, Godly Keys, $100 bonds, the Pilgrim set, caskets up to the Celestial Casket and the [[item:8747|Leaf Aura]].
+
+The **Golden Turkey** appears at `::home` every 20 minutes, with warnings 5 minutes and 1 minute before. The first player to Spot it gets 3 Thanksgiving boxes.
+
+## World bosses
+
+Your drop rate doesn't work on these bosses, except on bonds. See [[Global Bosses]].
+
+- [[npc:14241|Pilgrim Tyrant]]: spawns **every hour, on the hour**, in the corn field on the terrace east of the valley. Type `::pilgrim`. Its Sky Volley rains fire: every player gets a burning ring on their tile, plus more at random. Keep moving.
+- [[npc:14239|Turkey Tyrant]]: spawns every **50,000 turkeys** killed server-wide, on the hilltop arena. Type `::tyrant`. Step out of its Leaf Tornado (it takes half damage while the tornado stands) and off the red rings of its Cranberry Barrage.

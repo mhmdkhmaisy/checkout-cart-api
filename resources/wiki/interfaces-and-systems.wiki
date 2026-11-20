@@ -1,206 +1,71 @@
 title: Interfaces and Systems
 slug: interfaces-and-systems
 category: Guides
-summary: Commands, drop rate, upgrades, collection logs, achievements, instances, potions, the Well of Goodwill, perks and global bosses.
+summary: An overview of every window and system in the game, with one line and a link for each.
 status: published
 ===
-The windows and rules you'll use every day: drop rate, upgrades, collection logs, achievements, instances, potions, the Well of Goodwill, account perks and the global bosses.
+This page lists every window and system in the game, one line each; follow a link for the full page. Most windows open with a command or a hotkey: [[Commands]] lists them all, and the most used are `::teleport` (Ctrl+T), `::upgrade` (Ctrl+U), `::clog` (Ctrl+C) and `::filters` (Ctrl+S).
 
-## Commands
+## Getting around
 
-| Command | Hotkey | Opens |
-|---|---|---|
-| `::teleport` | Ctrl+T | the teleport menu |
-| `::home` | Ctrl+H | teleports home |
-| `::zones` | Ctrl+Z | the Zones window |
-| `::upgrade` | Ctrl+U | the Upgrade window |
-| `::clog` / `::collectionlog` | Ctrl+C | collection logs |
-| `::dissolve` | Ctrl+D | Dissolve |
-| `::leaderboard` | Ctrl+L | leaderboards |
-| `::filters` | Ctrl+S | Settings |
-| `::bank` | Ctrl+B | your bank (Super Donator and above) |
-| `::adventure` | | the Adventure Book |
-| `::achievements` | | achievements |
-| `::trophy` | | trophies |
-| `::daily` / `::votestreak` | | the login and vote streaks |
-| `::vote` / `::claim` | | voting, and claiming your votes |
-| `::pouch` | | the currency pouch |
-| `::instance` | | the Slayer Instance window |
-| `::wog` | | the Well of Goodwill |
-| `::perks` / `::contracts` | | account perks and Perk Contracts |
-| `::chests` | | the chest area |
-
-## Drop rate
-
-Drop rate (DR) makes table drops more likely. Open the **Drop Rate tab** (the green circle at the bottom of the side panel) to see your total and where every point comes from.
-
-### How it changes the odds
-
-Each drop has a chance number: "1 in (chance + 1)" with no drop rate. With D% drop rate it becomes:
-
-> 1 in ( (chance / (1 + D/100)), rounded down, + 2 )
-
-| A drop listed as | at 0% | at 100% | at 200% | at 500% |
-|---|---|---|---|---|
-| 1 in 701 | 1 in 701 | 1 in 352 | 1 in 235 | 1 in 118 |
-| 1 in 3,001 | 1 in 3,001 | 1 in 1,502 | 1 in 1,002 | 1 in 502 |
-| 1 in 15,001 | 1 in 15,001 | 1 in 7,502 | 1 in 5,002 | 1 in 2,502 |
-
-When the rounded-down number is 1 or less, that item drops **every kill**. [[item:7629|Mob tickets]] (1 in 6) do so above 150% DR, [[item:10835|Taxbags]] (1 in 21) above 900%.
-
-Drop rate doesn't change always-drops, and **each kill still gives at most one item from the table**: the rarest item that hits wins.
-
-### Where drop rate comes from
-
-| Source | Drop rate |
+| Page | What it is |
 |---|---|
-| Beginner kit | +5 per piece, +20 for the set (+65 in all) |
-| Adventure armour | +10 per piece, +20 for the set (+70) |
-| Cursed armour | +15 per piece, +20 for the set (+95) |
-| [[item:18905|Dark blue dreadful shield]] | +10 |
-| Your total kill count | +1 at 1,000 kills, +3 at 5,000, +5 at 30,000, +7 at 80,000, +10 at 200,000 |
-| New Player Boost | +10 for your first 8 hours |
-| Vote scroll boost | +50 while it runs |
-| [[item:19|Holy Grail]] / [[item:11604|Unholy Grail]] (in your inventory) | +100 / +250 |
-| Event potions (Wanderer, Lover, Spring, [[item:9905|Halloween]]) | +100 |
-| Donator rank | from +1 (Donator) to +500 (Omni) |
-| Trophy | +10 ([[item:14434|Bronze]]) to +100 ([[item:16593|Torva]]); see [[Trophies]] |
-| Well of Goodwill drop rate boost | +50 |
-| Account perks Gilded Touch I / II / III | +50 / +100 / +200 |
-| Blood Tree: Bloody Dice | +25 |
-| Pets and cosmetics | varies |
+| [[Commands]] | Every player command and hotkey in one list. |
+| [[Teleports]] | The teleport menu (Ctrl+T), favourites, requirements, the Zones window (Ctrl+Z) and the Elite zones. |
+| [[Instances]] | Private 5-minute rooms with 16 monsters of your choice, paid with Instance vouchers. |
+| [[Player Settings]] | The Settings window (Ctrl+S): players and pets, overlays, chat and drop broadcasts. |
 
-The Beginner kit is described in [[Getting Started]], the Adventure armour in [[Adventure Tasks]] and the Cursed armour in [[Early Bosses]].
+## Gear and combat
 
-**Where drop rate doesn't work:**
-- **Global bosses**: your drop rate is ignored while fighting one (except on bonds).
-- The daily donator bosses and some other bosses ignore it too.
-
-## Upgrades
-
-The **Upgrade window** (Ctrl+U) makes almost every gear upgrade in the game. Pick a tab (Weapons, Armour, Slayer, Extras and so on), pick a recipe, and press the button.
-
-- **Ingredients must be in your inventory**, [[item:10835|Taxbags]] included: withdraw them from your pouch first.
-- Each recipe has a **success rate**. On a fail you lose some ingredients and keep the rest; which ones depends on the recipe (the window shows it). Often you keep the base item and lose the attachments and Taxbags; a few recipes lose everything.
-- **Bad luck:** each fail adds **+2%** to the success rate of that item's recipe. It's saved on your account and goes back to 0 when you succeed.
-- **Buttons:** try once, try until it succeeds, or use all your materials. Tick **Quick** to skip the animation and do every attempt at once.
-- **Search** finds any recipe by name, in this tab or every tab.
-
-## Dissolve and the Break Anvil
-
-- **Dissolve** (Ctrl+D) turns unwanted gear into [[item:10835|Taxbags]], paid into your pouch. Choose to dissolve from your inventory or your bank.
-- **The Break Anvil** at home turns some items into something fixed: for example, every Godly piece breaks into 200 [[item:9159|Godly Keys]]. Use an item on the anvil, or open its window to see everything it takes.
-
-## Collection logs
-
-Every monster, boss, chest and box has a collection log (Ctrl+C). A log is **complete** when you've had every item on it at least once.
-
-- **A completed log's reward goes straight to your bank.** Most early logs pay bonds: $1 to $5 in the Monsters chain, $5 to $300 in the Zones. See [[The Monsters Chain]] and [[The Zones Chain]].
-- **Milestones:** every 50 different items found across all logs earns a reward. Open the **Milestones** tab to claim them.
-
-| Entries | Reward | Entries | Reward |
-|---|---|---|---|
-| 50 | [[item:5020|$100 bond]] | 650 | 125 [[item:9159|Godly Keys]] |
-| 100 | [[item:14023|Diamond Casket]] | 700 | [[item:17880|Apex Casket]] |
-| 150 | [[item:13996|Mythical Casket]] | 750 | [[item:9323|Legendary Pet Box]] |
-| 200 | 50 [[item:9159|Godly Keys]] | 800 | 150 [[item:9159|Godly Keys]] |
-| 250 | [[item:18810|Goodiebag Island]] | 850 | [[item:17880|Apex Casket]] |
-| 300 | 75 [[item:9159|Godly Keys]] | 900 | 2 [[item:9323|Legendary Pet Boxes]] |
-| 350 | [[item:18810|Goodiebag Island]] | 950 | 200 [[item:9159|Godly Keys]] |
-| 400 | 100 [[item:9159|Godly Keys]] | 1,000 | [[item:9265|Hydrix Casket]] |
-| 450 | [[item:18810|Goodiebag Island]] | 1,050 | 5 [[item:9323|Legendary Pet Boxes]] |
-| 500 | [[item:17880|Apex Casket]] | 1,100 | 250 [[item:9159|Godly Keys]] |
-| 550 | 125 [[item:9159|Godly Keys]] | 1,150 | [[item:9402|Solaris Casket]] |
-| 600 | 2 [[item:18810|Goodiebag Island]] | 1,200 | [[item:13441|Diamond Goodiebag Island]] |
-
-After 1,200, every further 50 entries gives a [[item:13441|Diamond Goodiebag Island]].
-
-> [!tip] Early on, the 50-entry milestone ([[item:5020|$100 bond]]) comes quickly. Every new gear piece from the Starter Zone, the Monsters chain and the Zones is an entry.
-
-## Achievements
-
-There are **130 achievements** (`::achievements`) in five difficulties, from Easy to Master, across Combat, Minigames, Collection, Unlocks, Misc and Special. Rewards are given automatically when you finish one. For example, PvMer I (1,000 kills) gives 2 [[item:16465|PvM Boxes]].
-
-Achievements count toward the Adventure Book (10 achievements, see [[Adventure Tasks]]) and every trophy (see [[Trophies]]).
-
-## Instances
-
-The **Instance Fairy** at home (or `::instance`) opens the **Slayer Instance** window: a private room with 16 monsters of your choice for **5 minutes**.
-
-- **Cost:** 1 [[item:5606|Instance voucher]] per run for normal monsters. Bosses cost [[item:3816|Golden Instance Vouchers]]: 1 for the [[npc:9994|Jinni]], 2 for the [[npc:4972|Verdant Dragon]] and [[npc:12801|Hellfire Demon]], 3 for the [[npc:12836|Dark Angel]] and [[npc:12846|Enchantra]] (these get a 3x3 grid).
-- **Monsters offered:** every Monsters chain monster, every zone, the four Heroes Guild warriors, and the bosses above.
-- You need the same kill counts as outside.
-- [[item:5606|Instance vouchers]] come from the daily login streak (500 to 1,500 a day), the Vote Chest, and the MOB Ticket Store (10,000 [[item:7629|Mob tickets]] each). See [[Daily Routine]] and [[Currencies]].
-
-## Potions
-
-| Potion | Effect | Duration |
-|---|---|---|
-| [[item:11809|Aggressive potion]] | Monsters near you attack you without being clicked, so you can stand still and fight | 5 minutes per dose |
-| [[item:3961|Eternal Potion]] | Holds your combat stats at 160 | 5 minutes |
-
-The Aggressive potion doesn't work in the Elite zones. Buy Eternal Potions from the Voting Rewards Store (20 voting points) or the Donation Store.
-
-Active potions show as tiles at the edge of the game screen; hover a tile for its effect, right-click to drink another.
-
-## Well of Goodwill
-
-The Well of Goodwill (`::wog`) takes **[[item:10835|Taxbag]] donations** from everyone and turns them into server-wide boosts. Donations come **from your inventory**.
-
-**Boosts**, 100M Taxbags each, last 1 hour, then rest for 1 hour:
-
-| Boost | Effect |
+| Page | What it is |
 |---|---|
-| Cash More Cash! | +25% Taxbag drops |
-| 50% Drop Rate | +50 drop rate |
-| 25% Damage Boost | +25% damage |
+| [[Drop Rate]] | How drop rate changes the odds, and every source of it. |
+| [[Item Upgrader]] | The Upgrade window (Ctrl+U), where almost every gear upgrade is made. |
+| [[Break Anvil]] | Breaks some items into fixed rewards, such as Godly pieces into Godly Keys. |
+| [[Best in Slot]] | Ranks the gear for each slot by any bonus and compares it with what you wear. |
+| [[Set Effects]] | Extra bonuses for wearing a full armour, weapon or cosmetic set. |
+| [[Prayers]] | The Aragon prayer book, and the scrolls that unlock its higher tiers. |
+| [[Potions]] | Aggressive and Eternal potions, and the potion timers. |
 
-**Happy Hour perks**, 500M Taxbags each, last 1 hour:
+## Progress and rewards
 
-| Perk | Effect |
+| Page | What it is |
 |---|---|
-| Double Drops | double NPC drops; also doubles Slayer Tokens |
-| Double Raid Loot | double raid rewards |
-| Doubles Kill Count | each kill counts twice |
+| [[Collection Logs]] | A log per monster, boss, chest and box; completed logs and milestones pay rewards. |
+| [[Achievements]] | 130 achievements in five difficulties, rewarded automatically. |
+| [[Account Perks]] | Permanent perks bought with points from Perk Contracts. |
+| [[Chests]] | The chests at home and the keys that open them. |
+| [[Caskets and Boxes]] | What caskets and boxes give, and how to open them. |
 
-One Happy Hour perk is "up for donation" at a time, and that perk changes every hour. It only turns on once its 500M is donated, and then it runs its full hour even after the offer moves on. The window lists every perk running.
+## Server-wide and donating
 
-> [!tip] **Doubles Kill Count is the one to watch for:** it halves the time to the next zone.
+| Page | What it is |
+|---|---|
+| [[Well of Goodwill]] | Donate Taxbags for one-hour boosts and Happy Hour perks for everyone. |
+| [[Global Bosses]] | Bosses that spawn for the whole server when a shared counter fills up. |
+| [[Donation Campaign]] | The monthly donation campaign and its milestone rewards. |
+| [[Donator Ranks]] | The donator ranks and their benefits, such as drop rate and `::bank`. |
 
-## Account perks
+## Daily
 
-`::perks` opens the account perk shop. Perks are bought with **account perk points**, which come from **Perk Contracts** (`::contracts`; one at a time; Easy 5-10, Medium 10-20, Hard 20-35 points) and [[item:9284|Perk Point Tokens]].
+These are covered together in [[Daily Routine]]:
 
-> [!note] Perk Contracts unlock once you meet the [[item:14456|Steel Trophy]] requirements.
+| Page | What it is |
+|---|---|
+| [[Daily Login Streak]] | Rewards for logging in every day (`::daily`). |
+| [[Voting]] | Vote for the server, then claim with `::claim`. |
+| [[Vote Streak]] | Extra rewards for voting several days in a row (`::votestreak`). |
 
-A few perks worth knowing early:
+## Events and side activities
 
-| Perk | Cost | Effect |
-|---|---|---|
-| Gilded Touch I / II / III | 250 / 500 / 1,000 | +50 / +100 / +200 drop rate |
-| Wealth Magnet | 500 | +15% Taxbags |
-| Wealth Magnet II | 500 | +15% Mob tickets (needs I) |
-| Lucky Hit | 250 | 2% chance of a double-damage hit |
-| Eagle Eye I / II / III | 250 / 500 / 1,000 | +1 / +2 / +5% crit chance |
-| Heavy Handed I / II / III | 250 / 500 / 1,000 | +1 / +2 / +5% crit damage |
-| Total Annihilation I / II / III | 250 / 500 / 1,000 | +1 / +2 / +5% damage |
-| Superior Sabotage | 300 | +10% superior Slayer monsters |
-| Cursed Grinder | 250 | a chance of double Cursed Brothers rewards |
+| Page | What it is |
+|---|---|
+| [[Isle of Lost Souls]] | Exchange Prophet's Souls for season rewards. |
+| [[Scrapjack]] | Scrapjack's Buy-back: sell him items, up to a weekly cap. |
+| [[Harvest Hollow]] | The Thanksgiving event area, with the Turkey Tyrant and Pilgrim Tyrant. |
 
-## Global bosses
+## How they fit together
 
-Global bosses spawn for the whole server when a server-wide counter fills up. A card pops up with a teleport button; click it to go, or use the command. **Your drop rate doesn't work on global bosses** except on bonds.
-
-| Boss | Spawns when | Command |
-|---|---|---|
-| [[npc:842|Borudum]] (Vote Boss) | every 5 votes server-wide | `::vboss` |
-| [[npc:3|Pig the Wizard]] | $10,000 of bonds claimed server-wide, or its altar token | `::pig` |
-| [[npc:12838|Maleficent Dragon]] | every 20,000 NPC kills server-wide | `::malef` |
-| [[npc:7005|Death]] | every 25 Boss Slayer tasks | `::death` |
-| [[npc:12802|Frost Beast]] | every 40,000 AFK stall steals | `::frost` |
-| [[npc:15|Atlas]] | every 10 global boss deaths | `::atlas` |
-| [[npc:14210|Oxcus]] | $200 donated server-wide, or its token | `::oxcus` |
-| [[npc:12805|Cult Falcon]] | its spawn token | `::cult` |
-| [[npc:13477|Elder Zarathos]] | its spawn token | `::zarathos` |
-
-The Quest tab's **World Events** page shows each counter and which boss is due next.
+- **Drop rate** comes from many of these pages at once: [[Set Effects]], [[Account Perks]], [[Donator Ranks]], [[Trophies]], the [[Well of Goodwill]] and more. The [[Drop Rate]] tab adds them up.
+- **Taxbags** pay for upgrades and Well of Goodwill donations, and both need them **in your inventory**, not your pouch. See [[Currencies]].
+- **Global bosses** ignore your drop rate, except on bonds.

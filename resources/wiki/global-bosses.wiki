@@ -1,0 +1,45 @@
+title: Global Bosses
+slug: global-bosses
+category: Guides
+summary: Server-wide bosses that spawn when a shared counter fills up or a token is offered, and how to reach them.
+status: published
+===
+Global bosses are big bosses the whole server fights together. Most spawn when a **server-wide counter** fills up: votes, kills, bonds claimed and so on. When one spawns, everyone gets a message and a pop-up card with a teleport button. Click it to go, use the boss's command, or pick it from the **Global** tab of the [[Teleports]] menu.
+
+> [!warning] **Your drop rate doesn't work on global bosses.** While you fight one, your [[Drop Rate]] is ignored, except on bonds.
+
+## The bosses
+
+| Boss | Spawns when | Command |
+|---|---|---|
+| [[npc:842|Borudum the Voteboss]] | every 5 votes claimed server-wide | `::vboss` |
+| [[npc:3|Pig the Wizard]] | every $10,000 of bonds claimed server-wide, or its token | `::pig` |
+| [[npc:12838|Maleficent Dragon]] | every 20,000 NPC kills server-wide | `::malef` |
+| [[npc:7005|Death]] | every 25 Boss Slayer tasks server-wide | `::death` |
+| [[npc:12802|Aquatic Frost Beast]] | every 40,000 AFK stall steals server-wide | `::frost` |
+| [[npc:15|Atlas the Globe]] | every 10 global boss deaths | `::atlas` |
+| [[npc:14210|Oxcus, The King]] | every $200 donated server-wide, or its token | `::oxcus` |
+| [[npc:12805|Cult Falcon]] | its spawn token | `::cult` |
+| [[npc:13477|Elder Zarathos]] | its spawn token | `::zarathos` |
+
+**Atlas** counts the deaths of Borudum, Pig the Wizard, the Maleficent Dragon, Death, the Frost Beast, the Cult Falcon and Oxcus. Elder Zarathos and Atlas himself don't count.
+
+Only one copy of each boss is alive at a time. If a counter fills while its boss is still alive, Borudum, Pig the Wizard, Death, the Frost Beast and Oxcus spawn again as soon as the current one dies. For the Maleficent Dragon, a fill while it is alive is lost.
+
+## Spawn tokens and altars
+
+Four bosses have spawn tokens: [[item:17745|Global Donation Boss Token]] (Pig the Wizard), [[item:9282|Aragon Falcon Boss]] (Cult Falcon), [[item:16431|Elder Zarathos Spawn]] and **Oxcus Spawn**.
+
+Each of these bosses has an **altar** beside its arena. Click the altar to offer tokens (you choose how many; you must be within a few tiles), or use its second option to see the queue. The altar keeps the tokens and summons the boss **once per token**, 3 seconds after the previous one dies. Everyone near the altar sees the countdown on a bar. Offered tokens are saved, so they survive a server restart.
+
+For Pig the Wizard and Oxcus, a filled server-wide counter goes first; the altar's tokens wait until that boss has died.
+
+## Seasonal bosses
+
+Some global bosses only appear during events. During Thanksgiving, [[Harvest Hollow]] has the [[npc:14239|Turkey Tyrant]] (every 50,000 turkeys killed server-wide, `::tyrant`) and the [[npc:14241|Pilgrim Tyrant]] (every hour, on the hour, `::pilgrim`).
+
+## Tips
+
+- The **World Events** page of the Quest tab shows each counter and which boss is due next.
+- The [[Player Settings]] window can turn off the global spawn pop-ups, the global boss drop broadcasts, and the top damage dealers overlay shown at global bosses.
+- Voting feeds Borudum: see [[Voting]] and [[Daily Routine]].

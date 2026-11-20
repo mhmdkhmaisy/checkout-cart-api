@@ -1,0 +1,45 @@
+title: Loyalty Points
+slug: loyalty-points
+category: Guides
+summary: Loyalty points: earned just by being logged in, about 1,000 an hour, and spent in Jiminua's Loyalty Points store at home.
+status: published
+===
+**Loyalty points** build up on their own while you play. You don't have to do anything for them: being logged in is enough. You spend them in the **Loyalty Points store**, run by **Jiminua** at home. Your balance is shown in the Points section of the info tab.
+
+## Earning points
+
+You get **1 loyalty point every 6 game ticks (3.6 seconds)** while you're logged in. That's **about 1,000 points an hour**, whatever you're doing.
+
+| Time logged in | Loyalty points |
+|---|---|
+| 1 hour | about 1,000 |
+| 10 hours | about 10,000 |
+| 25 hours | about 25,000 |
+| 100 hours | about 100,000 |
+
+Your donator rank doesn't change the rate.
+
+## The Loyalty Points store
+
+Talk to **Jiminua** at home.
+
+| Item | Points |
+|---|---|
+| [[item:16465|PvM Box]] | 10,000 |
+| [[item:19936|$10 bond]] | 25,000 |
+| [[item:15039|Lord marshal cap]], [[item:15040|top]], [[item:15041|trousers]], [[item:15042|skirt]] or [[item:15043|boots]] | 50,000 each |
+| [[item:13101|Top hat]] | 100,000 |
+| [[item:14025|Silver Casket]] | 250,000 |
+| [[item:13272|Goku Hair]], [[item:13274|Body]], [[item:13273|Legs]], [[item:13271|Gloves]] or [[item:13275|Boots]] | 200,000 each |
+
+The store doesn't buy items back.
+
+## What to buy
+
+- The [[item:19936|$10 bond]] (25,000, about 25 hours online) adds $10 to your donated total and 10 [[Donation Points]] when you claim it. See [[Bonds]].
+- The [[item:16465|PvM Box]] (10,000) is the cheapest item here. See [[Caskets and Boxes]].
+- The [[item:14025|Silver Casket]] costs ten times as much here as a $10 bond; the Voting Rewards Store sells it for 5 [[Voting Points]].
+
+## See also
+
+- [[Currencies]], the overview of every currency.

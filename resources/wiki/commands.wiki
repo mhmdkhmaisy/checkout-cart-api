@@ -1,0 +1,75 @@
+title: Commands
+slug: commands
+category: Guides
+summary: Player commands and Ctrl hotkeys: windows, teleports, information, account tools and global boss teleports.
+status: published
+===
+Commands are typed in the chat box with two colons in front, for example `::home`. Many windows also have a hotkey: hold **Ctrl** and press the letter. This page lists the commands every player can use.
+
+## Windows
+
+| Command | Hotkey | Opens |
+|---|---|---|
+| `::teleport` / `::tele` | Ctrl+T | the teleport menu (see [[Teleports]]) |
+| `::zones` | Ctrl+Z | the Zones window (see [[The Zones Chain]]) |
+| `::upgrade` | Ctrl+U | the [[Item Upgrader]] |
+| `::clog` / `::collectionlog` | Ctrl+C | the [[Collection Logs]] |
+| `::milestone` | | collection log Milestones |
+| `::dissolve` | Ctrl+D | Dissolve (see [[Break Anvil]]) |
+| `::leaderboard` / `::lb` | Ctrl+L | leaderboards |
+| `::filters` | Ctrl+S | Settings (see [[Player Settings]]) |
+| `::bank` | Ctrl+B | your bank (Super Donator and above) |
+| `::drops` | | the Drop Table window (see [[Drop Rate]]) |
+| `::adventure` | | the Adventure Book (see [[Adventure Tasks]]) |
+| `::achievements` | | [[Achievements]] |
+| `::trophy` | | [[Trophies]] |
+| `::pouch` | | the [[Currency Pouch]] |
+| `::instance` | | the Slayer Instance window (see [[Instances]]) |
+| `::replay` | | repeats your last instance |
+| `::wog` | | the [[Well of Goodwill]] |
+| `::perks` / `::contracts` | | [[Account Perks]] and Perk Contracts |
+| `::daily` | | the [[Daily Login Streak]] |
+| `::votestreak` | | the [[Vote Streak]] |
+| `::bis` | | [[Best in Slot]] |
+| `::seteffects` | | [[Set Effects]] |
+| `::benefits` | | donator rank benefits (see [[Donator Ranks]]) |
+| `::campaign` | | the [[Donation Campaign]] |
+| `::isle` | | the [[Isle of Lost Souls]] |
+| `::giftcode` | | the gift code window |
+
+## Teleports
+
+- `::home` (Ctrl+H): home.
+- `::chests`: the chest area at home (see [[Chests]]).
+- `::afk`: the AFK area.
+- `::altars`: the altars.
+
+Each global boss has its own teleport command, for example `::vboss` and `::pig`. See [[Global Bosses]] for the full list.
+
+## Information
+
+| Command | Shows |
+|---|---|
+| `::dr` | your total drop rate |
+| `::npckills` | your total NPC kills |
+| `::totalbosskills` | your total boss kills |
+| `::maxhit` | your melee, ranged and magic max hits |
+| `::networth` | the value of your bank |
+| `::whatdrops <item>` | which monsters drop an item |
+
+## Voting, store and help
+
+- `::vote` opens the voting page; `::claim` claims your votes in game (once every 5 seconds). See [[Voting]].
+- `::donate` / `::store` opens the store; `::claimdonation` claims a purchase.
+- `::discord` opens the Discord invite.
+- `::help` asks staff for help. You can use it once every 3 minutes.
+
+## Account tools
+
+- `::setpin` sets a login pin.
+- `::empty` empties your inventory. It asks first, and the items are gone.
+- `::depositbags <amount>` moves [[item:10835|Aragon Taxbags]] from your inventory into your pouch.
+- `::hidepets` hides or shows pets.
+- `::dpsoverlay` turns the damage-per-second overlay on or off.
+
+> [!tip] The hotkeys only work while you hold Ctrl, and the game ignores a second key press within 1.5 seconds.

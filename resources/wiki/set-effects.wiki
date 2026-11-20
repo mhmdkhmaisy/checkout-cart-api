@@ -1,0 +1,65 @@
+title: Set Effects
+slug: set-effects
+category: Guides
+summary: Bonuses for wearing a full armour, weapon or cosmetic set: drop rate, crit damage, extra hits and damage.
+status: published
+===
+Wearing a full set of matching gear gives a **set effect** on top of each piece's own stats. Type `::seteffects` to open the **Set Effect** window: it lists every set, the pieces it needs, the substitutes it allows and the effects it gives.
+
+![The Set Effect window: the Beginner set's pieces and its +20% drop rate](/assets/wiki/images/shots/set-effects.png)
+
+## How sets work
+
+- Each set says how many pieces you need, for example "Wear all 5 pieces" or "Wear any 9 listed pieces".
+- **Combination Allowed** lists substitutes that count as a piece. Most high-tier armour sets accept a crown (such as [[item:9128|Crown of Arcania]] or [[item:9260|Crown of the Gods]]) in place of the helmet.
+- A set's drop rate is added to your total and shows in the [[Drop Rate]] tab as "[SET]" plus the set's name. Crit damage, crit chance and extra-hit chance add to your other sources, such as [[Account Perks]] and [[Prayers]].
+- **Cosmetic sets** count from your cosmetic override slots, not from your worn gear. Their damage is multiplied in, so "x1.3 damage" means 30% more.
+
+## Armour sets
+
+| Set | Effect |
+|---|---|
+| Beginner, Adventure, Cursed Barrows, Jinni | +20% drop rate |
+| Voltstrike, Hellborn, Forgotten, Vanquisher | +20% drop rate |
+| Elite Cursed | +20% drop rate, +5% crit damage |
+| Hermes, Emperor, Voidweaver, Godly (i) | +35% drop rate, +7% crit damage |
+| Apex | +40% drop rate, +8% crit damage |
+| Solaris | +55% drop rate, +9% crit damage |
+
+The Beginner, Adventure and Cursed sets also give drop rate per piece; the set bonus comes on top (see [[Drop Rate]]). Hermes, Emperor and Voidweaver are each completed with [[item:9278|Prismatic Boots]] and [[item:9279|Prismatic Gloves]].
+
+## Weapon sets
+
+A weapon set is a weapon and its off-hand, some with a choice of either.
+
+| Set | Crit damage | Extra hit chance |
+|---|---|---|
+| Verdant | +5% | +5% |
+| Hellfire | +6% | +6% |
+| Elite Barrows | +7% | +7% |
+| Dark Angel | +8% | +8% |
+| Titanforged | +9% | +9% |
+| Dark Nexus | +10% | +10% |
+| Voidweaver, Emperor, Hermes, Godly | +11% | +11% |
+| Apex | +12% | +12% |
+| Solaris | +13% | +13% |
+
+## Cosmetic sets
+
+| Set | Effect |
+|---|---|
+| Prophet set, Prophet accessory set | x1.3 damage each |
+| Prophet set (i), Prophet accessory set (i) | x1.4 damage each |
+| Divine Prophet set, Divine Prophet accessory set | x1.5 damage and +2% crit damage each |
+| Prophet weapons | +4% crit damage, +4% extra hit chance |
+| Prophet weapons (i) | +6% crit damage, +6% extra hit chance |
+| Halloween set | x1.25 damage |
+| Halloween weapons | +3% crit damage, +3% extra hit chance |
+
+Several Prophet parts come from the [[Isle of Lost Souls]].
+
+## Slayer armour
+
+The window's Slayer section lists the Slayer, Blood Slayer, Boss Slayer and Galactic Slayer armour sets. See [[Slayer]] for that gear.
+
+> [!tip] Check [[Best in Slot]] before you buy or upgrade a piece: a full set with a weaker piece can beat a mixed set of stronger pieces once the set effect is counted.

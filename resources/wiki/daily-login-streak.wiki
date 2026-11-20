@@ -1,0 +1,50 @@
+title: Daily Login Streak
+slug: daily-login-streak
+category: Guides
+summary: The 30-day login calendar: a free reward every day you log in, plus milestone bonuses on days 7, 14, 21 and 30.
+status: published
+===
+The **daily login streak** gives you a reward every day you log in. You don't have to do anything: the day's reward is given automatically when you log in. Type `::daily` to open the **Login Streak Rewards** window, a 30-day calendar that shows which days you have claimed, your current streak and the time until the next day starts.
+
+![The Login Streak Rewards window with its 30-day calendar](/assets/wiki/images/shots/login-streak.png)
+
+## How the streak works
+
+- **Log in on a new day** to move one day along. The reward is given at login, so if you stay logged in past midnight, log out and back in to claim the next day.
+- A day is a calendar day on the server's clock. You can claim each day only once.
+- **Miss a day and the streak starts again at day 1.** You get a chat message saying it was reset.
+- After day 30 the streak also starts again at day 1.
+- Rewards go to your inventory, or to your bank if your inventory is full. [[item:10835|Taxbags]] and [[item:7629|Mob tickets]] go straight to your [[Currency Pouch]].
+
+## Rewards
+
+| Day | Reward | Day | Reward | Day | Reward |
+|---|---|---|---|---|---|
+| 1 | 500 [[item:5606|Instance vouchers]] | 11 | 15 [[item:16461|OP PvM Box]] | 21 | 25 [[item:16461|OP PvM Box]] |
+| 2 | 100M [[item:10835|Taxbags]] | 12 | 500M [[item:10835|Taxbags]] | 22 | 500M [[item:10835|Taxbags]] |
+| 3 | [[item:14025|Silver Casket]] | 13 | 1,500 [[item:5606|Instance vouchers]] | 23 | 1,500 [[item:5606|Instance vouchers]] |
+| 4 | 250K [[item:7629|Mob tickets]] | 14 | 500K [[item:7629|Mob tickets]] | 24 | 2M [[item:7629|Mob tickets]] |
+| 5 | [[item:19936|$10 bond]] | 15 | 2 [[item:14024|Gold Caskets]] | 25 | [[item:19938|$50 bond]] |
+| 6 | 10 [[item:16461|OP PvM Box]] | 16 | 25 [[item:16461|OP PvM Box]] | 26 | 25 [[item:16461|OP PvM Box]] |
+| 7 | 250M [[item:10835|Taxbags]] | 17 | 500M [[item:10835|Taxbags]] | 27 | 500M [[item:10835|Taxbags]] |
+| 8 | 1,000 [[item:5606|Instance vouchers]] | 18 | 1,500 [[item:5606|Instance vouchers]] | 28 | 1,500 [[item:5606|Instance vouchers]] |
+| 9 | 250K [[item:7629|Mob tickets]] | 19 | 1M [[item:7629|Mob tickets]] | 29 | 2.5M [[item:7629|Mob tickets]] |
+| 10 | [[item:14024|Gold Casket]] | 20 | [[item:16455|$25 bond]] | 30 | [[item:17878|Eternal Casket]] |
+
+## Milestone bonuses
+
+On four days you get a bonus on top of that day's reward:
+
+| Day | Bonus |
+|---|---|
+| 7 | 5 [[item:16461|OP PvM Box]] + [[item:14025|Silver Casket]] |
+| 14 | [[item:14024|Gold Casket]] + 1,000 [[item:5606|Instance vouchers]] |
+| 21 | 2 [[item:14024|Gold Caskets]] + 10 [[item:16461|OP PvM Box]] |
+| 30 | [[item:17878|Eternal Casket]] + 1M [[item:7629|Mob tickets]] |
+
+## Tips
+
+- The bonds ($10, $25 and $50) add $85 to your donated total over a full cycle once you claim them. See [[Bonds]] and [[Donator Ranks]].
+- The Instance vouchers pay for [[Instances]]: a full cycle gives 8,500 of them, counting the day 14 bonus.
+- Open the caskets and boxes in the box window. See [[Caskets and Boxes]].
+- The login streak is separate from the [[Vote Streak]], which moves along only when you vote. Do both every day; see [[Daily Routine]].

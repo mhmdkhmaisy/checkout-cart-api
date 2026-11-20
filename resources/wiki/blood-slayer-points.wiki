@@ -1,0 +1,68 @@
+title: Blood Slayer Points
+slug: blood-slayer-points
+category: Guides
+summary: Blood Slayer Points: how Blood tasks pay them, and the Blood Tree, Boss Slayer unlock and Blood Point Store they buy.
+status: published
+===
+**Blood Slayer Points** are paid each time you finish a **Blood Slayer task** from the **Blood Imp** at home. They are a separate balance from [[Slayer Points]]. You spend them on the **Blood Tree** perks, the **Boss Slayer** unlock and the **Blood Point Store**. Your balance is shown in the Points section of the info tab ("Bloodslayer"), and in the Slayer window while you have a Blood task. For Blood Slayer itself, see [[Slayer]].
+
+## Earning points
+
+You need the Blood Slayer unlock first (200 Slayer Points, once). Then every Blood task you finish pays:
+
+**half the task's kill count, plus 4.** A Blood task is 50-70 kills, so it pays **29-39 points**.
+
+| Bonus | Effect |
+|---|---|
+| Blood Treasurer I (Blood Tree) | +10% Blood Slayer Points |
+| Blood Treasurer II (Blood Tree) | +25% Blood Slayer Points (instead of the 10%) |
+
+## Spending points
+
+### The Blood Tree
+
+Each perk needs the one before it. All ten cost **4,400 points** in total.
+
+| Perk | Cost | Effect |
+|---|---|---|
+| Blood Hero I | 50 | +10% [[item:17750|Bloodbags]] |
+| Blood Hero II | 100 | +25% Bloodbags |
+| Blood Treasurer I | 100 | +10% Blood Slayer Points |
+| Blood Treasurer II | 250 | +25% Blood Slayer Points |
+| Blood Assault | 300 | +10% melee max hit on your Blood task monster |
+| Blood Carnage | 300 | +10% magic max hit on your Blood task monster |
+| Blood Frenzy | 300 | +10% ranged max hit on your Blood task monster |
+| Blood Hound | 1,000 | +5% crit chance, everywhere |
+| Bloodthirsty | 1,000 | +5% crit damage, everywhere |
+| Bloody Dice | 1,000 | +25% drop rate, everywhere |
+
+The last three work in every fight in the game. See [[Slayer]] for the full order.
+
+### Boss Slayer
+
+**2,000 Blood Slayer Points**, once, from the Slayer window. After that, pick **Boss** when **Vannaka** asks for a task type.
+
+### The Blood Point Store
+
+Right-click the **Blood Imp** to open it.
+
+| Item | Points |
+|---|---|
+| [[item:5205|Bloodslayer Key]] | 30 |
+| [[item:18439|Bloody Attachment]] | 100 |
+
+The key opens the **Bloodslayer chest** at the chest area (`::chests`). Bloody Attachments go into the [[item:15376|Full Blood Slayer helm]] (1) and the [[item:6932|Full Blood Slayer helm (i)]] (23).
+
+### Resets and blocks on a Blood task
+
+While you have a Blood task, the Slayer window's reset and block buttons cost Blood Slayer Points:
+
+| Action | Cost |
+|---|---|
+| Reset your Blood task | 25 points |
+| Block your Blood task | 100 points |
+
+## Tips
+
+- **Buy Blood Treasurer early.** It raises every Blood task's points from then on, so the rest of the tree comes faster.
+- Bloody Dice adds +25% drop rate everywhere. It is the main reason to finish the tree.

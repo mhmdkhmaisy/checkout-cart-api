@@ -1,0 +1,48 @@
+title: Account Perks
+slug: account-perks
+category: Guides
+summary: Permanent account perks bought with perk points from Perk Contracts and Perk Point Tokens.
+status: published
+===
+Account perks are permanent upgrades for your account: more drop rate, crits, damage and better loot from minigames and raids. Open the perk shop with `::perks`. Perks cost **account perk points**; the shop's title shows how many you have. Each perk is bought once and lasts forever.
+
+## Getting perk points
+
+- **Perk Contracts.** Talk to the **Perk Master**, use a [[item:3710|Perk's Contract]], or type `::contracts`. Contracts unlock once you've claimed the **Steel Trophy** (see [[Trophies]]).
+- **Perk Point Tokens.** Each [[item:9284|Perk Point Token]] is worth 1 point. Using one converts every token in your inventory at once.
+
+## Perk Contracts
+
+You can hold **one contract at a time**. Pick a difficulty and you get a random task from that pool. The amount to do and the points paid are rolled when the contract is given.
+
+| Difficulty | Contracts | Points |
+|---|---|---|
+| Easy | Normal Slayer tasks, Cursed Brothers, Aura Hunters kills, Poke Raids, Blood Slayer tasks | 5 to 10 |
+| Medium | Elite Cursed Brothers, Heroes Guild kills, Chamber of Aragon, Boss Slayer tasks | 10 to 20 |
+| Hard | Galactic Slayer tasks, [[npc:14149|Anubis]] kills, [[npc:14150|Grand Priest Kharos]] kills | 20 to 30 |
+| Hard | Sanctum of the Lost Kings | 20 to 35 |
+
+The Perk Master's menu lets you open the perk shop, check or get a contract, cancel it, or take a free contract scroll. **Cancelling is free until you've completed your first contract**; after that it costs 5 perk points.
+
+## The perk shop
+
+Perks are grouped into PvM, Minigames, Raids and Elite PvM. Many come in chains: you must own the earlier perk before you can buy the next one.
+
+| Perk | Cost | Effect |
+|---|---|---|
+| Gilded Touch I / II / III | 250 / 500 / 1,000 | +50 / +100 / +200 drop rate |
+| Wealth Magnet | 500 | +15% Taxbags from monsters |
+| Wealth Magnet II | 500 | +15% Mob tickets (needs Wealth Magnet) |
+| Lucky Hit | 250 | 2% chance of a double-damage hit |
+| Eagle Eye I / II / III | 250 / 500 / 1,000 | +1 / +2 / +5% crit chance |
+| Heavy Handed I / II / III | 250 / 500 / 1,000 | +1 / +2 / +5% crit damage |
+| Total Annihilation I / II / III | 250 / 500 / 1,000 | +1 / +2 / +5% damage |
+| Superior Sabotage | 300 | +10% chance of superior Slayer monsters |
+| Cursed Grinder | 250 | 5% chance of double Cursed Brothers loot |
+| Aura Tilter | 250 | 5% chance of double loot from Aura monsters |
+| Guild Grinder | 350 | +10% to Guild monster drop tables |
+| Galactic Slayer | 750 | 5% chance of double loot from Galactic Slayer monsters |
+
+The **Raids** chain starts with Poke Lover (150) and runs through Chamber Grinder, Lucky Chamber, Lost Kings Grinder and SOLK Chest Lover (750): double keys, boxes and better chest odds. The **Elite PvM** perks (250 to 1,000 each) do the same for Kerberos, Rift of the Titans, Supreme Nex, Umbra, Tombs of Osiris, Forsaken Trinity, Vorthar and Cerberax.
+
+> [!tip] Gilded Touch I is the cheapest big upgrade: 250 points for +50 [[Drop Rate]], for good.

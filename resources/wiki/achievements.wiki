@@ -1,0 +1,52 @@
+title: Achievements
+slug: achievements
+category: Guides
+summary: The 130 achievements: difficulties, categories, automatic rewards, good early ones, and what they count toward.
+status: published
+===
+There are **130 achievements**. Open the window with `::achievements`, or from the Quest tab. Each one tracks its own progress, and its **reward is given automatically** the moment you finish it: a chat message, a popup, and the items.
+
+## Difficulties and categories
+
+| Difficulty | Achievements |
+|---|---|
+| Easy | 28 |
+| Medium | 24 |
+| Hard | 54 |
+| Elite | 11 |
+| Master | 13 |
+
+They are split into six categories: **Combat** (48), **Collection** (32), **Minigames** (29), **Special** (8), **Unlocks** (8) and **Misc** (5). The window filters by category, by difficulty, and by completed or not.
+
+## Easy ones to start with
+
+| Achievement | Task | Reward |
+|---|---|---|
+| PvMer I | Kill 1,000 NPCs | 2 [[item:16465|PvM Boxes]] |
+| Grind Begins... NOW! | Complete the Starter Zone | 2 [[item:16461|OP PvM Boxes]] |
+| Voter I | Vote once | 5 [[item:16461|OP PvM Boxes]] |
+| Voter II / III | Vote 5 / 10 times | [[item:14024|Gold Casket]] / [[item:14023|Diamond Casket]] |
+| Zone Farmer I | Complete 1 zone | 5 [[item:16461|OP PvM Boxes]] |
+| Global Killer I | Kill 1 global boss | 2 [[item:16465|PvM Boxes]] |
+| Collector I | Complete a collection log | [[item:1464|$1 Bond]] |
+| Yippee Collector | Complete the [[npc:3224|Yippie]] log | [[item:1464|$1 Bond]] |
+| Trophy Hunter I | Get the Bronze Trophy | [[item:14024|Gold Casket]] |
+| Cursed Farmer I | Complete 5 Cursed Brothers runs | 5 [[item:16461|OP PvM Boxes]] |
+
+## What the categories hold
+
+- **Combat:** total kills (PvMer I to VIII, 1,000 to 1,500,000 kills), global boss kills, completing zones, and kill counts on bosses such as the [[npc:9994|Jinni]], [[npc:4972|Verdant Dragon]] and [[npc:12801|Hellfire Demon]].
+- **Collection:** completing logs, both by count (Collector I to V: 1, 5, 10, 25 and 50 logs) and one by one for the Monsters chain monsters and every zone. See [[Collection Logs]].
+- **Minigames:** the Starter Zone, Cursed Brothers runs, the Heroes Guild warriors, and raids.
+- **Special:** hoarding attachments, and the Heavy Hitter tiers for one big hit (1M to 1B damage).
+- **Unlocks:** unlocking the Ancient Precision, Malevolence, Desolation and Affliction prayers (see [[Prayers]]), and claiming the Bronze, Steel, Mithril and Dragon trophies.
+- **Misc:** voting, 1 to 50 times (see [[Voting]]).
+
+Rewards grow with the difficulty: PvM Boxes and OP PvM Boxes early, then bonds, caskets and Goodiebag Islands. They go to your inventory, or your bank when your inventory is full.
+
+## What achievements count toward
+
+- **The Adventure Book:** one task asks for 10 achievements. See [[Adventure Tasks]].
+- **Trophies:** Bronze to Dragon each need a number of finished achievements, from 5 for Bronze to 90 for Dragon. See [[Trophies]].
+
+> [!tip] The kill achievements count every kill you make, so PvMer I and II come on their own while you train in the [[The Monsters Chain|Monsters chain]].

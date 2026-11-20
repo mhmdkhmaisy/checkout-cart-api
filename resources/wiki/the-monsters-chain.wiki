@@ -152,7 +152,7 @@ Other places to get PvM Boxes: the Loyalty Points store (10,000 points each), ac
 
 ## Collection logs
 
-Every monster except the [[npc:8281|Balance elemental]] has a collection log. It holds every item on that monster's table except the bones. Complete a log and its reward goes straight to your bank:
+Every monster except the [[npc:8281|Balance elemental]] has a collection log. It holds every item on that monster's table except the bones. Complete a log and its reward goes into your inventory (or your bank if it is full):
 
 | Logs | Reward |
 |---|---|

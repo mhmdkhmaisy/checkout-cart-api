@@ -1,0 +1,59 @@
+title: Prayers
+slug: prayers
+category: Guides
+summary: The Aragon prayer book: protection and stat prayers, Precision, and the Eternal and Divine tiers unlocked with scrolls.
+status: published
+===
+Every account starts on the **Aragon prayer book**, in the prayer tab. Its first prayers unlock with your Prayer level, up to Ancient Will at level 63. Everything after that also needs an **unlock scroll**: use the scroll from your inventory once and the prayer is yours for good.
+
+## Prayers by level
+
+| Prayer | Level | Effect |
+|---|---|---|
+| Dampen Melee | 43 | 50% less damage from melee attacks |
+| Dampen Magic | 45 | 50% less damage from magic attacks |
+| Dampen Range | 47 | 50% less damage from ranged attacks |
+| Metabolise | 52 | Damage you deal heals you |
+| Ancient Strength | 55 | +10% melee attack, strength and defence |
+| Ancient Sight | 59 | +10% ranged attack, strength and defence |
+| Ancient Will | 63 | +10% magic attack, strength and defence |
+
+Metabolise can't be used in the Sanctum of the Lost Kings or the Tombs of Osiris raids.
+
+## Prayers with unlock scrolls
+
+| Prayer | Level | Effect | Scroll |
+|---|---|---|---|
+| Ancient Precision | 65 | +5% crit damage, +5% crit chance | [[item:9330|Ancient Precision Prayer Scroll]] |
+| Malevolence | 92 | +21% melee | [[item:15223|Malevolent Prayer Scroll]] |
+| Desolation | 95 | +21% ranged | [[item:18835|Desolation Prayer Scroll]] |
+| Affliction | 95 | +21% magic | [[item:18802|Affliction Prayer Scroll]] |
+| Eternal Precision | 65 | +10% crit damage, +10% crit chance | [[item:9146|Eternal Precision Scroll]] |
+| Eternal Malevolence | 92 | +30% melee | [[item:9138|Eternal Malevolence Scroll]] |
+| Eternal Desolation | 95 | +30% ranged | [[item:9137|Eternal Desolation Scroll]] |
+| Eternal Affliction | 95 | +30% magic | [[item:9109|Eternal Affliction Scroll]] |
+| Divine Precision | 65 | +15% crit damage, +12% crit chance | [[item:11295|Divine Precision Scroll]] |
+| Divine Malevolence | 92 | +40% melee | [[item:11296|Divine Malevolence Scroll]] |
+| Divine Desolation | 95 | +40% ranged | [[item:11297|Divine Desolation Scroll]] |
+| Divine Affliction | 95 | +40% magic | [[item:11298|Divine Affliction Scroll]] |
+| Infinite Supremacy | 99 | +42% melee, ranged and magic | [[item:11299|Infinite Supremacy Scroll]] |
+
+"+21% melee" means melee attack, strength and defence; the same for ranged and magic. **Infinite Supremacy** also needs Divine Malevolence, Divine Desolation and Divine Affliction unlocked first.
+
+![The Divine prayers in the prayer tab](/assets/wiki/images/shots/divine-prayers.png)
+
+## Where the scrolls come from
+
+- **First tier:** the four Heroes Guild warriors, each 1 in 25,001 at 0% drop rate: Ancient Precision from [[npc:9277|Lord Valor]], Malevolence from [[npc:12821|Deadly Warrior]], Desolation from [[npc:9944|Ocean Warriors]], Affliction from [[npc:185|Luminitous Warrior]].
+- **Eternal tier:** made in the [[Item Upgrader]] (Extras tab) at a 100% success rate, each from its Eternal shard (dropped by [[npc:14150|Grand Priest Kharos]], 1 in 76), 25,000 [[item:21097|Anubis Soul]], 25M [[item:7629|Mob Tickets]] and 15 [[item:14818|Diamond Taxbag]].
+- **Divine tier:** also in the Item Upgrader (Extras), from its Divine shard, 1,000 [[item:11303|Holy Dust]], 1,000,000 [[item:9258|Platinum Mob ticket]] and 500 Diamond Taxbags. Infinite Supremacy takes its shard, 2,500 Holy Dust, 10,000,000 Platinum Mob tickets and 2,500 Diamond Taxbags.
+
+## Which prayers stack
+
+You can run one prayer from each group at a time. Turning one on turns off the others in its group:
+
+- **Protection:** Dampen Melee, Dampen Magic, Dampen Range, Metabolise.
+- **Stats:** the Ancient, Malevolence, Desolation, Affliction (all tiers) and Infinite Supremacy prayers.
+- **Precision:** Ancient, Eternal and Divine Precision.
+
+So a full setup is one Dampen prayer, your best stat prayer for your combat style, and your best Precision. Precision adds crits on top of [[Account Perks]] and [[Set Effects]].

@@ -1,0 +1,75 @@
+title: Drop Rate
+slug: drop-rate
+category: Guides
+summary: How drop rate changes your odds, where every point comes from, where it doesn't work, and the Drop Rate tab and Drop Table window.
+status: published
+===
+Drop rate (DR) makes table drops more likely. Open the **Drop Rate tab** (the green circle at the bottom of the side panel) to see your total and where every point comes from. `::dr` prints your total in chat.
+
+![The Drop Rate tab, with the total and the breakdown by source](/assets/wiki/images/shots/drop-rate-tab.png)
+
+## How it changes the odds
+
+Each drop has a chance number: "1 in (chance + 1)" with no drop rate. With D% drop rate it becomes:
+
+> 1 in ( (chance / (1 + D/100)), rounded down, + 2 )
+
+| A drop listed as | at 0% | at 100% | at 200% | at 500% |
+|---|---|---|---|---|
+| 1 in 701 | 1 in 701 | 1 in 352 | 1 in 235 | 1 in 118 |
+| 1 in 3,001 | 1 in 3,001 | 1 in 1,502 | 1 in 1,002 | 1 in 502 |
+| 1 in 15,001 | 1 in 15,001 | 1 in 7,502 | 1 in 5,002 | 1 in 2,502 |
+
+When the rounded-down number is 1 or less, that item drops **every kill**. [[item:7629|Mob tickets]] (1 in 6) do so above 150% DR, [[item:10835|Taxbags]] (1 in 21) above 900%.
+
+Drop rate doesn't change always-drops, and **each kill still gives at most one item from the table**: the rarest item that hits wins.
+
+## Where drop rate comes from
+
+| Source | Drop rate |
+|---|---|
+| Beginner kit | +5 per piece, +20 for the set (+65 in all) |
+| Adventure armour | +10 per piece, +20 for the set (+70) |
+| Cursed armour | +15 per piece, +20 for the set (+95) |
+| [[item:18905|Dark blue dreadful shield]] | +10 |
+| Your total kill count | +1 at 1,000 kills, +3 at 5,000, +5 at 30,000, +7 at 80,000, +10 at 200,000 |
+| New Player Boost | +10 for your first 8 hours |
+| [[item:19670|Vote scroll]] boost | +50 while it runs |
+| [[item:19|Holy Grail]] / [[item:11604|Unholy Grail]] (in your inventory) | +100 / +250 (they don't stack) |
+| Event potions (Wanderer, Lover, Spring, [[item:9905|Halloween]]) | +100 each; with the Wanderer one active, the others don't count |
+| Donator rank | from +1 (Donator) to +500 (Omni); see [[Donator Ranks]] |
+| Trophy | +10 ([[item:14434|Bronze]]) to +100 ([[item:16593|Torva]]); see [[Trophies]] |
+| [[Well of Goodwill]] drop rate boost | +50 |
+| [[Account Perks]] Gilded Touch I / II / III | +50 / +100 / +200 |
+| Blood Tree: Bloody Dice | +25 |
+| Pets | varies by pet |
+| Cosmetics | a tenth of the item's drop rate |
+
+The Beginner kit is described in [[Getting Started]], the Adventure armour in [[Adventure Tasks]] and the Cursed armour in [[Early Bosses]].
+
+### Crowns and boosters multiply your gear
+
+A crown on your head, or a booster in your inventory, multiplies the drop rate **from your worn equipment only**. Only the best crown and the best booster count.
+
+| Item | Equipment drop rate |
+|---|---|
+| [[item:9128|Crown of Arcania]] | x1.25 |
+| [[item:18991|Crown of the Kings]] | x1.75 |
+| [[item:9260|Crown of the Gods]] | x2 |
+| [[item:17888|Crown of the Titans]] | x2.25 |
+| [[item:16598|Crown of Emperors]] | x2.5 |
+| [[item:16538|1.5 DR Booster]] / [[item:3817|1.75 Booster]] / [[item:9254|2x Booster]] | x1.5 / x1.75 / x2 on their own; with a crown, add 0.5 / 0.75 / 1 to its multiplier |
+
+## Where drop rate doesn't work
+
+- **[[Global Bosses]]**: your drop rate is ignored while fighting one (except on bonds). The daily donator bosses and some other bosses ignore it too.
+- **Extra rolls** (drops rolled on their own, outside the main table) ignore it.
+- **Elite zones:** only the rare drops use it, and a rare never gets better than 1 in 2. Nothing there becomes an every-kill drop.
+
+## The Drop Table window
+
+`::drops`, or **View drops** on a monster, opens the Drop Table window: every monster with a table, by teleport category, with a search box.
+
+![The Drop Table window](/assets/wiki/images/shots/drop-table-window.png)
+
+It shows your kill count and log progress, and for each item its base chance and **your rate** with your drop rate applied. Marks show rares, extra rolls, items drop rate doesn't affect, and items you've already logged.

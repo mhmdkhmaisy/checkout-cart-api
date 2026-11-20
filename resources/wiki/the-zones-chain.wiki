@@ -147,7 +147,7 @@ The [[npc:14194|Ignarok]] collection log is one of the three things Elite Zone I
 
 ## Collection logs
 
-Each zone has a log holding its whole table except the bones: the Taxbags, Mob tickets, boxes, gear and (for [[npc:254|Mystery Man]]) the contract. A completed log pays its reward straight to your bank:
+Each zone has a log holding its whole table except the bones: the Taxbags, Mob tickets, boxes, gear and (for [[npc:254|Mystery Man]]) the contract. A completed log pays its reward into your inventory (or your bank if it is full):
 
 | Logs | Reward |
 |---|---|
