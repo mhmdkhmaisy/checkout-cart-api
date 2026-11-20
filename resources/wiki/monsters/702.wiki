@@ -1,0 +1,29 @@
+type: npc
+subject: 702
+category: Monsters
+summary: Zone 6 of 16 of the Zones chain, in The Asphodel Court.
+status: published
+===
+**Hades** is zone 6 of 16 of [[The Zones Chain]]. It lives in its own arena, **The Asphodel Court**.
+
+## Requirements
+- **1,500 [[npc:557|Diablo]] kills**.
+- Or have it as your **Slayer task** (Medium): a task skips the kill requirement.
+- The requirement is checked when you attack, not when you teleport: you can always go and look.
+
+## Unlocks
+- **2,000 kills** unlock [[npc:703|Thor]], the next zone.
+
+## Where to find it
+- Ctrl+T, then **Zones > Hades**. Or press **Ctrl+Z** (`::zones`): the Zones window marks your next zone and shows what it needs.
+- You get **41 monsters of your own** in the arena; other players can't see, attack or steal them. They wander 2 tiles and come back about 5 seconds after they die.
+- The arena is multi-combat, so an AOE weapon clears a group at once.
+- To leave, use the **town board** at the landing.
+
+## Combat
+It fights in **ranged**, doesn't attack first and has 3,500 HP with a max hit of 150.
+
+{{drops npc=702}}
+
+## Collection log
+Its log holds its whole table except the bones. Completing it pays a [[item:16455|$25 Bond]] straight to your bank.

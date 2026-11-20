@@ -1,0 +1,270 @@
+title: Getting Started
+slug: getting-started
+category: Guides
+summary: Your first hours on Aragon Reforged: game modes, the starting kit and the six islands of the Starter Zone.
+status: published
+===
+Everything you need for your first hours on Aragon Reforged: choosing a game mode, the starting kit, and the six islands of the Starter Zone. By the end of this page you will have 130 kills, a full set of Dormant gear and the first monster of the Monsters chain unlocked.
+
+> [!tip] **In a hurry?** Pick a mode, **wear all of the Beginner gear**, vote and type `::claim`, then clear the six islands of Shadowfall Vale. The rest of this page explains each step.
+
+## Choosing a game mode
+
+Your first login puts you on the camp island of the Starter Zone and opens the **game mode** window. You can't move until you confirm a mode.
+
+| Mode | What it means |
+|---|---|
+| **Normal** | The standard game. Trade, use player shops and the Grand Exchange freely. |
+| **Ironman** | No trading with other players, no player-owned shops, no Grand Exchange. Everything you have, you earned yourself. |
+| **Group Ironman** | Ironman, but you can trade with the members of your own group (up to four players). |
+
+> [!warning] **Choose carefully.** Changing your mode later wipes your equipment, inventory, bank, Slayer progress and points.
+
+When you confirm a mode you also get:
+- your starting kit (below);
+- a seat in the **help** clan chat (ask anything there);
+- a **New Player Boost: +10% drop rate for 8 hours**.
+
+> Starting items are given to the first two accounts from the same connection. A third account still works but gets no starting items.
+
+## Your starting kit
+
+Every game mode gets the same kit in its inventory.
+
+### Weapons
+
+| Item | Style |
+|---|---|
+| [[item:16588|Beginner Whip]] | Melee |
+| [[item:8001|Beginner Crossbow]] | Ranged |
+| [[item:15656|Beginner Staff]] | Magic |
+
+### Armour and accessories
+
+[[item:927|Beginner Helm]], [[item:928|Beginner Platebody]], [[item:929|Beginner Platelegs]], [[item:15662|Beginner Gloves]], [[item:15661|Beginner Boots]], [[item:21083|Beginner Shield]], [[item:18928|Beginner wings]], [[item:8496|Beginner Necklace]] and [[item:1639|Beginner ring]].
+
+**Put the Beginner gear on straight away.** Each of these nine pieces gives **+5% drop rate**, and wearing all nine adds a **+20% set bonus**: **+65% drop rate** before you've killed anything.
+
+### Supplies
+
+| Item | Amount | What it's for |
+|---|---|---|
+| [[item:392|Manta ray]] | 200 | Food |
+| [[item:2437|Super attack (4)]], [[item:2441|Super strength (4)]], [[item:2443|Super defence (4)]], [[item:3025|Super restore (4)]] | 25 each | Combat boosts |
+| [[item:10835|Aragon Taxbags]] | 100 | The main currency |
+| [[item:14926|Starter Box]] | 2 | Open for a random starter item |
+| [[item:13073|Starter Key]] | 1 | Use on the Starter Chest at home |
+| [[item:4767|Beginner Progression Book]] | 1 | Your Adventure Book (`::adventure`) |
+
+## Loot straight to your inventory or bank
+
+With **any amulet** in your neck slot (the [[item:8496|Beginner Necklace]] counts), monster drops go straight into your inventory, and into your bank when your inventory is full.
+
+Right-click the amulet you're wearing and pick **Operate** to choose:
+- **Collect items to inventory directly** (the default), or
+- **Collect items to bank directly**.
+
+The same switch is in the Settings window (`::filters`, or Ctrl+S).
+
+## Before your first kill
+
+1. **Equip the Beginner gear** and pick the weapon for the style you want to train.
+2. **Open your Adventure Book** (`::adventure`). Your first task is to claim a vote scroll. See [[Adventure Tasks]].
+3. **Vote** with `::vote`, then type `::claim` in game to collect the rewards. See [[Daily Routine]].
+4. **Open your two [[item:14926|Starter Boxes]].** Keep the [[item:13073|Starter Key]] for the Starter Chest at home.
+5. Walk north from the camp and up the first stairs.
+
+---
+
+## The Starter Zone: Shadowfall Vale
+
+Shadowfall Vale is a chain of floating islands joined by stairs. Each island holds one monster of the starter kill path, and you climb from one island to the next as you finish each stage.
+
+- **Getting back here:** `::teleport` (or Ctrl+T), then **Minigames > Starter Zone**. `::starter` and `::train` work too.
+- **Leaving:** touch the **Waystone** at the south edge of the camp island. It takes you home.
+- **Your monsters are yours alone.** You get your own 12 monsters for your current stage. You can see other players on the islands, but not their monsters, and nobody can take your kills. Monsters come back about 5 seconds after they die.
+- **Only your current stage counts.** Killing a monster from another stage tells you which one you should be killing.
+- **A small panel** shows your stage and kill count while you're in the Vale.
+- **None of the starter monsters attack first.** Take your time.
+
+### The six stages
+
+![1. Sirenic Predator, Tidepool Shallows](/assets/wiki/images/npcs/12815.png)
+![2. Hellfire Wizard, Cinder Chapel](/assets/wiki/images/npcs/9231.png)
+![3. Noxious Troll, Blight Mire](/assets/wiki/images/npcs/5957.png)
+
+![4. Killing Machine, Scrap Foundry](/assets/wiki/images/npcs/11307.png)
+![5. Shadow Eye, Gloom Hollow](/assets/wiki/images/npcs/11.png)
+![6. ShadowLord, Shadowlord's Court](/assets/wiki/images/npcs/11380.png)
+
+| # | Monster | Island | Kills | HP | Max hit |
+|---|---|---|---|---|---|
+| 1 | [[npc:12815|Sirenic Predator]] | Tidepool Shallows | 5 | 125 | 50 or less |
+| 2 | [[npc:9231|Hellfire Wizard]] | Cinder Chapel | 10 | 150 | 50 or less |
+| 3 | [[npc:5957|Noxious Troll]] | Blight Mire | 15 | 200 | **up to 400** |
+| 4 | [[npc:11307|Killing Machine]] | Scrap Foundry | 20 | 250 | 50 or less |
+| 5 | [[npc:11|Shadow Eye]] | Gloom Hollow | 30 | 300 | 50 or less |
+| 6 | [[npc:11380|ShadowLord]] | Shadowlord's Court | 50 | 400 | 50 or less |
+
+> [!warning] The [[npc:5957|Noxious Troll]] is the only one that hits hard. Keep some [[item:392|Manta rays]] in your inventory for stage 3.
+
+### Stage rewards
+
+Each stage pays out when you finish it, then your monsters move to the next island ("The next island wakes above you. Climb the stairs.").
+
+#### Stage 1: Sirenic Predator
+
+2 [[item:14926|Starter Box]], 3 [[item:13073|Starter Key]] and 50 [[item:10852|Starter bones]] for 5 [[npc:12815|Sirenic Predator]] kills.
+
+#### Stage 2: Hellfire Wizard
+
+5 [[item:14926|Starter Box]], 10 [[item:13073|Starter Key]] and 500 [[item:10835|Aragon Taxbags]] for 10 [[npc:9231|Hellfire Wizard]] kills.
+
+#### Stage 3: Noxious Troll, the Shadow weapons
+
+The [[item:10858|Shadow sword]], [[item:3077|Shadow bow]] and [[item:11609|Shadow staff]] for 15 [[npc:5957|Noxious Troll]] kills.
+
+#### Stage 4: Killing Machine
+
+The [[item:5159|Great Ring]], [[item:18905|Dark blue dreadful shield]], [[item:18742|Dormant Wings]] and 250 [[item:10852|Starter bones]] for 20 [[npc:11307|Killing Machine]] kills.
+
+#### Stage 5: Shadow Eye, the Dormant armour
+
+The [[item:17901|Dormant helm]], [[item:17899|Dormant body]], [[item:17902|Dormant legs]] and [[item:14598|Dormant Gloves]] for 30 [[npc:11|Shadow Eye]] kills.
+
+#### Stage 6: ShadowLord
+
+The [[item:19886|Collectors Necklace]], [[item:19156|Sharingan Aura]] and [[item:14599|Dormant Boots]] for 50 [[npc:11380|ShadowLord]] kills.
+
+**Finishing stage 6 also gives you:**
+- the Beginner Adventure task "Complete Starter zone" (claim it in your Adventure Book for an [[item:16463|Adventure Staff]], 50 [[item:10852|Starter bones]] and 5 [[item:14926|Starter Box]]);
+- the achievement **"Grind Begins... NOW!"** (2 [[item:16461|OP PvM Box]]).
+
+### What the monsters drop
+
+Every kill always gives a few [[item:10835|Aragon Taxbags]] (2 to 7, more on later islands) and 1 [[item:10852|Starter bones]]. Each kill also rolls the monster's table once, rarest first, and gives **at most one** item from it.
+
+| Monster | Always | Table (chance per kill) |
+|---|---|---|
+| [[npc:12815|Sirenic Predator]] | 2 [[item:10835|Taxbags]], 1 [[item:10852|Starter bones]] | each of the 9 Pernix / Virtus / Torva pieces 1 in 26, [[item:14926|Starter Box]] 1 in 11, 8 [[item:19864|Starter Tickets]] 1 in 11 |
+| [[npc:9231|Hellfire Wizard]] | 3 [[item:10835|Taxbags]], 1 [[item:10852|Starter bones]] | the same 9 pieces 1 in 26, [[item:14926|Starter Box]] 1 in 11, 13 [[item:19864|Starter Tickets]] 1 in 11 |
+| [[npc:5957|Noxious Troll]] | 5 [[item:10835|Taxbags]], 1 [[item:10852|Starter bones]] | the same 9 pieces 1 in 26, [[item:14926|Starter Box]] 1 in 11, 20 [[item:19864|Starter Tickets]] 1 in 11 |
+| [[npc:11307|Killing Machine]] | 5 [[item:10835|Taxbags]], 1 [[item:10852|Starter bones]] | [[item:14599|Dormant Boots]], [[item:14598|Gloves]] and [[item:18742|Wings]] 1 in 26 each, 2 [[item:14926|Starter Box]] 1 in 11, 40 [[item:19864|Starter Tickets]] 1 in 11 |
+| [[npc:11|Shadow Eye]] | 6 [[item:10835|Taxbags]], 1 [[item:10852|Starter bones]] | [[item:14599|Dormant Boots]], [[item:14598|Gloves]], [[item:18742|Wings]], 3 [[item:14926|Starter Box]] and 2 [[item:13073|Starter Key]] 1 in 26 each, 65 [[item:19864|Starter Tickets]] 1 in 11 |
+| [[npc:11380|ShadowLord]] | 7 [[item:10835|Taxbags]], 1 [[item:10852|Starter bones]] | 3 [[item:13073|Starter Key]], [[item:18742|Dormant Wings]], [[item:14598|Gloves]] and [[item:14599|Boots]] 1 in 26 each, 3 [[item:14926|Starter Box]] 1 in 11, 90 [[item:19864|Starter Tickets]] 1 in 11 |
+
+The 9 pieces are [[item:4772|Crimson Pernix Cowl]], [[item:4771|Crimson Pernix Body]] and [[item:4770|Crimson Pernix Chaps]] (ranged), [[item:5085|Infernal virtus mask]], [[item:5086|Infernal virtus body]] and [[item:5087|Infernal virtus legs]] (magic), and [[item:14561|Oreo Torva full helm]], [[item:14562|Oreo Torva platebody]] and [[item:14560|Oreo Torva platelegs]] (melee).
+
+These are the odds at 0% drop rate. Your drop rate bonus makes them better (see [[Interfaces and Systems]]). The Shadow weapons ([[item:10858|sword]], [[item:3077|bow]], [[item:11609|staff]]) and the Dormant [[item:17901|helm]], [[item:17899|body]] and [[item:17902|legs]] come only from stage rewards and the Starter Chest; no monster drops them.
+
+---
+
+## Starter Tickets, boxes and keys
+
+### Starter Tickets and the Starters store
+
+[[item:19864|Starter Tickets]] drop from every Vale monster, and from [[item:11238|Baby impling jars]] (25) and [[item:11240|Young impling jars]] (45). Click the tickets to open the **Starters store**, or talk to the **Starter Shop** NPC at home.
+
+| Starters store item | Price (tickets) |
+|---|---|
+| [[item:13073|Starter Key]] | 300 |
+| [[item:14926|Starter Box]] | 300 |
+| [[item:10835|Aragon Taxbags]] | 2 each |
+| [[item:10852|Starter bones]] | 10 |
+| Any Crimson Pernix, Infernal Virtus or Oreo Torva piece | 200 each |
+| **[[item:19829|ShadowLord Pet]]** | 2,000 |
+
+You can't sell items to this store.
+
+### The ShadowLord Pet
+
+![The ShadowLord Pet following you](/assets/wiki/images/npcs/9940.png)
+
+The first pet most players get: the [[item:19829|ShadowLord Pet]] costs **2,000 Starter Tickets** in the Starters store. Summon it from your inventory: while it follows you it gives **+5% drop rate** and **+5% damage**.
+
+### Starter Box
+
+Open a [[item:14926|Starter Box]] from your inventory. Each box gives one item:
+
+| Reward | Chance |
+|---|---|
+| [[item:13073|Starter Key]] | 17.6% |
+| [[item:14598|Dormant Gloves]], [[item:14599|Dormant Boots]], [[item:18742|Dormant Wings]] | 11.8% each |
+| Any one of the 9 Pernix / Virtus / Torva pieces | 5.2% each |
+
+Opening boxes also counts toward the Adventure task "Open boxes of any kind".
+
+### Starter Key and the Starter Chest
+
+Use [[item:13073|Starter Keys]] on the **Starter Chest** at home, near the other chests (`::chests`). Each key gives one item:
+
+- **Common** (about 2.5% each): any Pernix / Virtus / Torva piece, [[item:18742|Dormant Wings]] / [[item:14598|Gloves]] / [[item:14599|Boots]], a Shadow weapon ([[item:10858|sword]], [[item:3077|bow]], [[item:11609|staff]]), a [[item:14926|Starter Box]], a [[item:13073|Starter Key]], or [[item:10835|Taxbags]].
+- **Uncommon** (about 2.5% each): [[item:19156|Sharingan Aura]], [[item:19886|Collectors Necklace]], [[item:18905|Dark blue dreadful shield]], [[item:5159|Great Ring]], Bonereaper [[item:7151|helm]] / [[item:7152|body]] / [[item:7153|legs]] / [[item:7154|staff]], Corrupt [[item:14436|spear]] / [[item:3313|platebody]] / [[item:3314|platelegs]] / [[item:3315|boots]] / [[item:3318|gloves]] / [[item:3322|helmet]], Animal [[item:18963|helm]] / [[item:18964|body]] / [[item:18965|bow]] / [[item:18972|legs]].
+- **Rare** (about 1 in 136 each): [[item:6577|Onyx necklace]], [[item:6575|Onyx ring]], Abyssal [[item:17912|platebody]] / [[item:17913|platelegs]] / [[item:17914|helm]], Goolops [[item:3886|helm]] / [[item:3887|platebody]] / [[item:3888|platelegs]] / [[item:3889|gloves]] / [[item:3890|boots]], Infernal Mage [[item:5142|boots]] / [[item:5143|gloves]] / [[item:5144|hat]] / [[item:5145|body]] / [[item:5146|legs]], [[item:15652|Purplefire Cape]].
+
+Everything from the chest goes into the **Starter Chest** collection log.
+
+---
+
+## What your starter gear is worth
+
+| Gear | Stats | Drop rate |
+|---|---|---|
+| **Beginner kit** (9 armour pieces) | starter stats | **+5% each, +20% for all nine** |
+| Crimson Pernix (ranged), Infernal Virtus (magic), Oreo Torva (melee) | 75 to that style's attack and strength, per piece | none |
+| Dormant [[item:17901|helm]], [[item:17899|body]], [[item:17902|legs]], [[item:14598|gloves]], [[item:14599|boots]], [[item:18742|wings]] | 500 to every attack and strength bonus, per piece | none |
+| Shadow [[item:10858|sword]] / [[item:3077|bow]] / [[item:11609|staff]] | 500 to its style's attack and strength | none |
+| [[item:5159|Great Ring]] | 500 to every attack and strength bonus | none |
+| [[item:18905|Dark blue dreadful shield]] | 500 to every attack and strength bonus | +10% |
+| [[item:19156|Sharingan Aura]] | 300 to every attack and strength bonus | none |
+| [[item:19886|Collectors Necklace]] | 300 to every attack and strength bonus | none |
+
+**Keep the Beginner kit on while you work through the Vale.** Its drop rate is worth more than the Dormant stats at this point; swap a Dormant piece in only if you need the damage. After the Vale, the Adventure Book gives you the Adventure set, which is far stronger (see [[Adventure Tasks]]).
+
+None of the Vale gear can be upgraded, broken down or sacrificed. It's for wearing early and for filling your collection logs.
+
+---
+
+## Getting around: home and hotkeys
+
+`::home` (or Ctrl+H) takes you home. People you'll use early:
+
+| NPC | What they do |
+|---|---|
+| **Vannaka** | The Slayer master. See [[Slayer]]. |
+| **Starter Shop** | Spend your [[item:19864|Starter Tickets]]. |
+| **Instance Fairy** | Private monster rooms, paid with [[item:5606|Instance vouchers]]. |
+| **Perk Master** | Account perks. |
+| **Make-over mage** | Change your look. |
+
+| Key | Opens |
+|---|---|
+| Ctrl+T | Teleports |
+| Ctrl+H | Teleport home |
+| Ctrl+Z | Zones (what you need for the next zone) |
+| Ctrl+U | Upgrade window |
+| Ctrl+C | Collection log |
+| Ctrl+S | Settings |
+| Esc | Close the open window |
+
+## Prayer for beginners
+
+Aragon uses its own prayer book. Train Prayer by using bones on the **altar** (`::altars`, or the altar at home): bones on an altar give **1.5 times** the XP of burying them. [[item:10852|Starter bones]] are worth 5,250 XP each when buried, and you'll have hundreds by the end of the Vale.
+
+| Prayer | Level | What it does |
+|---|---|---|
+| Dampen Melee / Magic / Range | 43 / 45 / 47 | Takes 50% off damage of that style |
+| Metabolise | 52 | Heals you a little for the damage you deal |
+| Ancient Strength / Sight / Will | 55 / 59 / 63 | +10% melee / ranged / magic |
+
+Higher prayers need unlock scrolls, which come much later.
+
+---
+
+## What's next
+
+- **[[The Monsters Chain]]**: the first monster, [[npc:3224|Yippie]], needs 50 [[npc:11380|ShadowLord]] kills. Finishing stage 6 already gives you those.
+- **[[The Zones Chain]]**: the first zone needs only 100 kills of anything, so start it alongside the Monsters chain.
+- **[[Daily Routine]]**: vote, claim and keep your login streak every day.
+
+*Checked against the game's code. Odds are given at 0% drop rate. Images are offline renders of the in-game models.*

@@ -2,6 +2,9 @@
 @php $F = \App\Services\Wiki\WikiFormat::class; @endphp
 <aside class="wk-infobox" aria-label="{{ $npc->name }} details">
     <div class="wk-infobox-title">{{ $npc->name }}</div>
+    @if ($render = $F::render('npc', $npc->npc_id))
+        <div class="wk-infobox-icon wk-infobox-render"><img src="{{ $render }}" alt="{{ $npc->name }}" loading="lazy" decoding="async"></div>
+    @endif
     @if ($npc->examine)
         <div class="wk-infobox-examine">&ldquo;{{ $npc->examine }}&rdquo;</div>
     @endif

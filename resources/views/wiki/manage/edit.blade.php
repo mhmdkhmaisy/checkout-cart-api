@@ -104,7 +104,7 @@
                 <tr><td><code>{{ '{{' }}list name=pets}}</code></td><td>A list from the game data (first 50 rows): <code>name=</code> {{ implode(', ', array_keys(\App\Services\Wiki\WikiLists::LISTS)) }}, or <code>slot=ring</code>, <code>slot=weapon</code>... (<a href="{{ route('wiki.lists') }}" target="_blank" rel="noopener">all lists</a>)</td></tr>
                 <tr><td><code>&gt; [!tip] text</code></td><td>Note box (<code>[!warning]</code> for a warning)</td></tr>
                 <tr><td><code>| a | b |</code></td><td>Table; a <code>|---|---|</code> line under the first row makes it the header</td></tr>
-                <tr><td><code>![caption](url)</code></td><td>Image (use the Image button to upload)</td></tr>
+                <tr><td><code>![caption](url)</code></td><td>Image (use the Image button to upload); image lines with no blank line between them show side by side</td></tr>
                 <tr><td><code>\*</code> <code>\[</code> <code>\{</code> <code>\|</code></td><td>A backslash before a symbol shows it as text instead of formatting; <code>***text***</code> is bold italic</td></tr>
             </tbody>
         </table>

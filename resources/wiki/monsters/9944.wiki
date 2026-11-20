@@ -1,0 +1,22 @@
+type: npc
+subject: 9944
+category: Monsters
+summary: One of the four warriors of the Heroes Guild; needs 30,000 Exodia kills and drops the Desolation Prayer Scroll.
+status: published
+===
+The **Ocean Warriors** is one of the four warriors of the **Heroes Guild**, with [[npc:12821|Deadly Warrior]], [[npc:9277|Lord Valor]], [[npc:185|Luminitous Warrior]].
+
+## Requirements
+- **30,000 [[npc:510|Exodia]] kills**.
+
+## Unlocks
+- Its prayer scroll, the [[item:18835|Desolation Prayer Scroll]], unlocks a prayer.
+- The **Heroes Guild log** (all four warriors) opens the **Anubis Trial** (with a sacrifice of 10 prayer scrolls) and the **Hall of the Quiver**.
+
+## Where to find it
+- Ctrl+T, then **Minigames > Heroes Guild**.
+
+{{drops npc=9944}}
+
+## Collection log
+The four warriors share the **Heroes Guild** log; completing it pays a [[item:14024|Gold Casket]].

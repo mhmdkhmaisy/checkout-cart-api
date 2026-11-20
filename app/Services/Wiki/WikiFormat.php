@@ -35,6 +35,21 @@ final class WikiFormat
             : null;
     }
 
+    private static array $renderCache = [];
+
+    /**
+     * URL of a large transparent render of an NPC or item (public/assets/wiki/images/npcs|items/<id>.png),
+     * shown in its infobox; null when none has been exported yet.
+     */
+    public static function render(string $type, int $id): ?string
+    {
+        $dir = $type === 'npc' ? 'npcs' : 'items';
+
+        return self::$renderCache["{$dir}/{$id}"] ??= is_file(public_path("assets/wiki/images/{$dir}/{$id}.png"))
+            ? asset("assets/wiki/images/{$dir}/{$id}.png")
+            : null;
+    }
+
     /** "6 ticks (3.6 s)" */
     public static function ticks(int $ticks): string
     {

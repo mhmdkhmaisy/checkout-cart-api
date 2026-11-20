@@ -63,7 +63,18 @@ export function parseToJSON(markup) {
         if (/^(-{3,}|\*{3,})$/.test(t)) { flush(); blocks.push({ type: 'horizontal_rule' }); continue; }
 
         m = /^!\[([^\]]*)\]\(([^)\s]+)\)$/.exec(t);
-        if (m) { flush(); blocks.push({ type: 'image', attrs: { src: m[2], caption: m[1] } }); continue; }
+        if (m) {
+            flush();
+            const figures = [];
+            let im;
+            while (i < lines.length && (im = /^!\[([^\]]*)\]\(([^)\s]+)\)$/.exec(trim(lines[i])))) {
+                figures.push({ type: 'image', attrs: { src: im[2], caption: im[1] } });
+                i++;
+            }
+            i--;
+            blocks.push(figures.length > 1 ? { type: 'gallery', content: figures } : figures[0]);
+            continue;
+        }
 
         if (/^([-*]|\d+\.)\s+/.test(t)) {
             flush();
@@ -156,7 +167,26 @@ function buildLists(items) {
     return roots;
 }
 
-const splitCells = (row) => trim(trim(row), '|').split(/(?<!\\)\|/).map((c) => trim(c));
+/**
+ * Table cells: split on "|", except an escaped "\|" and the "|" of a [[target|text]] link (same as
+ * WikiMarkup::splitCells). A row with an unclosed "[[" splits on every unescaped "|".
+ */
+function splitCells(row) {
+    const s = trim(trim(row), '|');
+    const cells = [];
+    let cur = '', inLink = false;
+    for (let i = 0; i < s.length; i++) {
+        const c = s[i];
+        if (c === '\\' && i + 1 < s.length) { cur += c + s[++i]; }
+        else if (!inLink && s.startsWith('[[', i)) { inLink = true; cur += '[['; i++; }
+        else if (inLink && s.startsWith(']]', i)) { inLink = false; cur += ']]'; i++; }
+        else if (c === '|' && !inLink) { cells.push(cur); cur = ''; }
+        else cur += c;
+    }
+    if (inLink) return s.split(/(?<!\\)\|/).map((x) => trim(x));
+    cells.push(cur);
+    return cells.map((x) => trim(x));
+}
 const SEPARATOR_RE = /^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?$/;
 
 function buildTable(rows) {
@@ -285,6 +315,11 @@ function serializeBlock(block, depth) {
             const caption = block.attrs.caption.replace(/[\][\r\n]/g, '').trim();
             const src = block.attrs.src.replace(/[\s)]/g, '');
             return src ? '![' + caption + '](' + src + ')' : null;
+        }
+        case 'gallery': {
+            const lines = [];
+            block.forEach((img) => { const l = serializeBlock(img, depth); if (l) lines.push(l); });
+            return lines.length ? lines.join('\n') : null;
         }
         case 'wiki_block':
             return '{{' + block.attrs.name + (block.attrs.args ? ' ' + block.attrs.args : '') + '}}';

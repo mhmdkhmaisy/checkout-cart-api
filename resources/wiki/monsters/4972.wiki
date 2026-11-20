@@ -1,0 +1,24 @@
+type: npc
+subject: 4972
+category: Monsters
+summary: A swamp dragon in the Venom Mire that drops the Verdant Attachment; needs 5,000 Dracula kills.
+status: published
+===
+The **Verdant Dragon** is one of the four early bosses (see [[Early Bosses]]). It lives in **the Venom Mire**, a dark swamp arena.
+
+## Requirements
+- **5,000 [[npc:701|Dracula]] kills**.
+- Or have it as your **Boss Slayer task**.
+
+## Unlocks
+- Its [[item:12159|Verdant Attachment]] upgrades the Cursed weapons into Verdant weapons in the Upgrade window (Weapons tab): [[item:18925|Cursed swords]] into the [[item:2542|Verdant Scythe]], [[item:20571|Cursed Bow]] into the [[item:21024|Verdant Bow]], [[item:19327|Cursed staff]] into the [[item:21025|Verdant Staff]]. Each needs 2 attachments and 50M Taxbags and works 45% of the time; a fail keeps the Cursed weapon but loses the rest.
+- A one-time sacrifice of one Verdant Scythe, Bow and Staff unlocks the **Hellfire Demon**.
+
+## Where to find it
+- Ctrl+T, then **Bosses > Verdant Dragon**.
+- You get **10 dragons of your own**.
+
+## Combat
+It fights in melee with 25,000 HP and hits up to **460**, the hardest hitter of the four early bosses. It is 5 tiles big.
+
+{{drops npc=4972}}

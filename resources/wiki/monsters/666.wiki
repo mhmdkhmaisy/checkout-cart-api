@@ -1,0 +1,29 @@
+type: npc
+subject: 666
+category: Monsters
+summary: Zone 13 of 16 of the Zones chain, in The Blade Garden.
+status: published
+===
+**Ichigo** is zone 13 of 16 of [[The Zones Chain]]. It lives in its own arena, **The Blade Garden**.
+
+## Requirements
+- **15,000 [[npc:700|Poseidon]] kills**.
+- Or have it as your **Slayer task** (Hard): a task skips the kill requirement.
+- The requirement is checked when you attack, not when you teleport: you can always go and look.
+
+## Unlocks
+- **20,000 kills** unlock [[npc:1598|Magician]], the next zone.
+
+## Where to find it
+- Ctrl+T, then **Zones > Ichigo**. Or press **Ctrl+Z** (`::zones`): the Zones window marks your next zone and shows what it needs.
+- You get **41 monsters of your own** in the arena; other players can't see, attack or steal them. They wander 2 tiles and come back about 5 seconds after they die.
+- The arena is multi-combat, so an AOE weapon clears a group at once.
+- To leave, use the **town board** at the landing.
+
+## Combat
+It fights in **melee**, doesn't attack first and has 35,000 HP with a max hit of 100.
+
+{{drops npc=666}}
+
+## Collection log
+Its log holds its whole table except the bones. Completing it pays a [[item:19938|$50 Bond]] straight to your bank.

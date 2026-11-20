@@ -15,7 +15,8 @@ use Illuminate\Support\Str;
  *   ## Heading / ### Smaller heading        - item / 1. item (indent 2 spaces to nest)
  *   > text  (a note; first line "> [!tip]" or "> [!warning]" picks the style)
  *   | a | b |  (table; a |---| row under the first makes it the header)          ---  (divider)
- *   ![caption](url)  (image: an uploaded /assets/wiki-uploads/... file or an https URL)
+ *   ![caption](url)  (image: an uploaded /assets/wiki-uploads/... file, a committed /assets/wiki/images/... file or an
+ *                     https URL; image lines with no blank line between them form one gallery row)
  *   {{drops npc=3224}}  (a data block, see WikiBlocks; alone on its line)
  * Inline:
  *   **bold**  *italic*  ***both***  `code`  [[Page title]]  [[Page title|text]]  [[npc:3224]]  [[item:16629|text]]
@@ -104,7 +105,13 @@ class WikiMarkup
 
             if (preg_match('/^!\[([^\]]*)\]\(([^)\s]+)\)$/', $trim, $m)) {
                 $flush();
-                $html .= $this->image($m[2], $m[1]);
+                $figures = [];
+                while ($i < $count && preg_match('/^!\[([^\]]*)\]\(([^)\s]+)\)$/', trim($lines[$i]), $im)) {
+                    $figures[] = $this->image($im[2], $im[1]);
+                    $i++;
+                }
+                $i--;
+                $html .= count($figures) > 1 ? '<div class="wk-gallery">' . implode('', $figures) . '</div>' : $figures[0];
                 continue;
             }
 
@@ -201,8 +208,10 @@ class WikiMarkup
             $page = $this->subjectPages[$key] ?? null;
             $name = $this->names[$key] ?? null;
             $text = $label ?? $name ?? ucfirst($key);
-            if ($page) {
-                return '<a href="' . e($page->url()) . '" class="wk-link">' . e($text) . '</a>';
+            // A draft page (e.g. a stub) is linked through /wiki/npc|item/{id}, which shows the game data to readers
+            // and redirects editors to the draft; linking the draft itself would be a 404 for readers after launch.
+            if ($page && ($page->isPublished() || !$name)) {
+                return '<a href="' . e($page->url()) . '" class="wk-link' . ($page->isPublished() ? '' : ' is-draft') . '">' . e($text) . '</a>';
             }
             if ($name) {
                 $route = $m[1] === 'npc' || strtolower($m[1]) === 'npc' ? 'wiki.npc' : 'wiki.item';
@@ -305,7 +314,7 @@ class WikiMarkup
     private function table(array $rows): string
     {
         // Split on "|" but not on an escaped "\|" (a pipe inside a cell).
-        $cells = fn (string $row) => array_map('trim', preg_split('/(?<!\\\\)\|/', trim(trim($row), '|')));
+        $cells = fn (string $row) => array_map('trim', self::splitCells(trim(trim($row), '|')));
         $head = null;
         if (count($rows) >= 2 && preg_match('/^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?$/', $rows[1])) {
             $head = $cells($rows[0]);
@@ -324,9 +333,47 @@ class WikiMarkup
         return $html . '</tbody></table></div>';
     }
 
+    /**
+     * Table cells: split on "|", except an escaped "\|" and the "|" of a [[target|text]] link. (Same as splitCells in
+     * resources/js/wiki-editor/markup.js.) A row with an unclosed "[[" splits on every unescaped "|".
+     */
+    public static function splitCells(string $row): array
+    {
+        $cells = [];
+        $cur = '';
+        $inLink = false;
+        $len = strlen($row);
+        for ($i = 0; $i < $len; $i++) {
+            $c = $row[$i];
+            if ($c === '\\' && $i + 1 < $len) {
+                $cur .= $c . $row[++$i];
+            } elseif (!$inLink && substr($row, $i, 2) === '[[') {
+                $inLink = true;
+                $cur .= '[[';
+                $i++;
+            } elseif ($inLink && substr($row, $i, 2) === ']]') {
+                $inLink = false;
+                $cur .= ']]';
+                $i++;
+            } elseif ($c === '|' && !$inLink) {
+                $cells[] = $cur;
+                $cur = '';
+            } else {
+                $cur .= $c;
+            }
+        }
+        if ($inLink) {
+            return preg_split('/(?<!\\\\)\|/', $row);
+        }
+        $cells[] = $cur;
+
+        return $cells;
+    }
+
     private function image(string $url, string $caption): string
     {
-        $ok = str_starts_with($url, '/assets/wiki-uploads/') || preg_match('#^https://[^\s"<>]+$#i', $url);
+        $ok = ((str_starts_with($url, '/assets/wiki-uploads/') || str_starts_with($url, '/assets/wiki/images/')) && !str_contains($url, '..'))
+            || preg_match('#^https://[^\s"<>]+$#i', $url);
         if (!$ok) {
             return '<div class="wk-problem"><i class="fas fa-triangle-exclamation" aria-hidden="true"></i> Images must be uploaded or use an https:// address.</div>';
         }

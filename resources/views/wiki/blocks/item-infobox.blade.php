@@ -1,7 +1,11 @@
 {{-- Item infobox. $item (WikiItem) --}}
 @php $F = \App\Services\Wiki\WikiFormat::class; @endphp
 <aside class="wk-infobox" aria-label="{{ $item->name }} details">
+    @if ($render = $F::render('item', $item->item_id))
+        <div class="wk-infobox-icon wk-infobox-render"><img src="{{ $render }}" alt="{{ $item->name }}" loading="lazy" decoding="async"></div>
+    @else
     <div class="wk-infobox-icon">@include('wiki.partials.icon', ['itemId' => $item->item_id, 'name' => $item->name])</div>
+    @endif
     <div class="wk-infobox-title">{{ $item->name }}</div>
     @if ($item->description)
         <div class="wk-infobox-examine">&ldquo;{{ $item->description }}&rdquo;</div>

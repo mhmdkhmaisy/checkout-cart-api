@@ -30,6 +30,8 @@
         "whitespace_mess": "   spaced   \n\n\n\n  after many blanks  \n\t tab start",
         "adjacent_lists_types": "- bullet\n1. number\n- bullet again",
         "private_use_chars": "weird   chars",
-        "tables_ragged": "| ragged |\n| a | b | c |"
+        "tables_ragged": "| ragged |\n| a | b | c |",
+        "gallery": "Text before.\n![Beginner Whip](/assets/wiki/images/guide/item_16588.png)\n![](/assets/wiki/images/guide/item_8001.png)\n  ![Staff](https://example.com/s.png)\n\n![Alone](/assets/wiki-uploads/2026/11/x.png)\n\n![a](/assets/wiki/images/guide/a.png)\n![bad](/assets/wiki/images/../../.env)\nAfter.",
+        "table_links": "| Item | Note |\n|---|---|\n| [[item:16588|Beginner Whip]] | [[Page title|shown \\| text]] and a\\|b |\n| [[npc:3224]] | [x](https://example.com) |\n| [[unclosed | b |"
     }
 }

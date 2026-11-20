@@ -1,0 +1,29 @@
+type: npc
+subject: 511
+category: Monsters
+summary: Zone 1 of 16 of the Zones chain, in The Rusted Yard.
+status: published
+===
+**Silent Whisperer** is zone 1 of 16 of [[The Zones Chain]]. It lives in its own arena, **The Rusted Yard**.
+
+## Requirements
+- **100 kills of anything** (any monster counts).
+- Or have it as your **Slayer task** (Easy): a task skips the kill requirement.
+- The requirement is checked when you attack, not when you teleport: you can always go and look.
+
+## Unlocks
+- **100 kills** unlock [[npc:512|Spikerz]], the next zone.
+
+## Where to find it
+- Ctrl+T, then **Zones > Silent Whisperer**. Or press **Ctrl+Z** (`::zones`): the Zones window marks your next zone and shows what it needs.
+- You get **41 monsters of your own** in the arena; other players can't see, attack or steal them. They wander 2 tiles and come back about 5 seconds after they die.
+- The arena is multi-combat, so an AOE weapon clears a group at once.
+- To leave, use the **town board** at the landing.
+
+## Combat
+It fights in **melee**, doesn't attack first and has 500 HP and **can't hurt you** (max hit 0).
+
+{{drops npc=511}}
+
+## Collection log
+Its log holds its whole table except the bones. Completing it pays a [[item:19935|$5 Bond]] straight to your bank.

@@ -85,9 +85,17 @@ export const schema = new Schema({
             toDOM: () => ['li', 0],
         },
 
-        // ![caption](src): an uploaded /assets/wiki-uploads/... file or an https address.
+        // Image lines with no blank line between them: one row of pictures.
+        gallery: {
+            content: 'image+',
+            group: 'block',
+            parseDOM: [{ tag: 'div.wk-gallery' }],
+            toDOM: () => ['div', { class: 'wk-gallery' }, 0],
+        },
+
+        // ![caption](src): an uploaded /assets/wiki-uploads/... file, a /assets/wiki/images/... file or an https address.
         image: {
-            attrs: { src: {}, caption: { default: '' } },
+            attrs: { src: { default: '' }, caption: { default: '' } },
             group: 'block',
             atom: true,
             draggable: true,
@@ -176,9 +184,10 @@ export const schema = new Schema({
     },
 });
 
-/** Same rule as WikiMarkup::image: uploads or https only. */
+/** Same rule as WikiMarkup::image: uploads, the wiki's own images, or https. */
 export function imageAllowed(src) {
-    return src.startsWith('/assets/wiki-uploads/') || /^https:\/\/[^\s"<>]+$/i.test(src)
+    return ((src.startsWith('/assets/wiki-uploads/') || src.startsWith('/assets/wiki/images/')) && !src.includes('..'))
+        || /^https:\/\/[^\s"<>]+$/i.test(src)
         || (typeof location !== 'undefined' && src.startsWith(location.origin) && src.includes('/assets/wiki-uploads/'));
 }
 

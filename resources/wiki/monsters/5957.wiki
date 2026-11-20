@@ -1,0 +1,24 @@
+type: npc
+subject: 5957
+category: Monsters
+summary: Stage 3 of the Starter Zone, on the Blight Mire island of Shadowfall Vale.
+status: published
+===
+The **Noxious Troll** is stage 3 of 6 of the Starter Zone. It lives on the **Blight Mire**, one of the floating islands of Shadowfall Vale. See [[Getting Started]] for the whole zone.
+
+## Requirements
+- Finish stage 2: 10 [[npc:9231|Hellfire Wizard]] kills. Your monsters then move to this island.
+- Only your current stage counts: killing a monster of another stage tells you which one you should be killing.
+
+## Unlocks
+- **15 kills** finish stage 3 and pay the Shadow weapons: [[item:10858|Shadow sword]], [[item:3077|Shadow bow]] and [[item:11609|Shadow staff]].
+- Your monsters then move up to the next island: the [[npc:11307|Killing Machine]].
+
+## Where to find it
+- Ctrl+T, then **Minigames > Starter Zone** (`::starter` and `::train` work too).
+- You get **12 monsters of your own** for your current stage; other players can't see or take them. They come back about 5 seconds after they die.
+- It doesn't attack first. It has 200 HP and hits **up to 400**.
+
+> [!warning] The Noxious Troll is the only Starter Zone monster that hits hard (up to 400). Keep some [[item:391|Manta rays]] in your inventory.
+
+{{drops npc=5957}}

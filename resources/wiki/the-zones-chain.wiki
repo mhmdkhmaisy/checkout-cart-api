@@ -1,0 +1,177 @@
+title: The Zones Chain
+slug: the-zones-chain
+category: Guides
+summary: Sixteen zone arenas from Silent Whisperer to Mystery Man: unlocks, drops, gear sets, boxes and logs.
+status: published
+===
+The Zones are sixteen arenas, one per monster. Each zone unlocks after a number of kills in the zone before it, and the last one, [[npc:254|Mystery Man]], is the end of the early game. Every zone has its own gear set, and every zone log pays out bonds.
+
+## How the zones work
+
+- **Each zone is its own arena**, with a landing at the south and the monsters in an open arena beyond it.
+- **Your monsters are your own.** Every player gets **41 private monsters** per arena (26 in [[npc:201|Drakkon]]'s, 35 in [[npc:254|Mystery Man]]'s, because those monsters are bigger). Other players are there with you, but nobody can see, attack or steal your monsters.
+- Monsters wander 2 tiles and come back about 5 seconds after they die.
+- **Every arena is multi-combat**, so AOE weapons hit a whole group. None of the zone monsters attacks first.
+- **Getting in:** Ctrl+T, then **Zones**. Or press **Ctrl+Z** (also `::zones`): the Zones window lists every zone, marks your **NEXT** zone, and shows what it needs and your progress.
+- **Leaving:** the **town board** at the landing ("Leave") takes you home.
+
+## Unlocking each zone
+
+The requirement is checked **when you attack**, not when you teleport. You can always go and look; attacking too early tells you how many kills you still need.
+
+| # | Zone | Arena | Needs | Monster HP | Max hit | Style |
+|---|---|---|---|---|---|---|
+| 1 | [[npc:511|Silent Whisperer]] | The Rusted Yard | 100 total kills of anything | 500 | 0 | melee |
+| 2 | [[npc:512|Spikerz]] | The Frozen Garden | 100 [[npc:511|Silent Whisperer]] | 700 | 0 | melee |
+| 3 | [[npc:556|Hollow]] | The Shadowed Square | 250 [[npc:512|Spikerz]] | 1,200 | 0 | melee |
+| 4 | [[npc:518|Mustachio]] | The Wrecked Harbour | 500 [[npc:556|Hollow]] | 1,600 | 0 | melee |
+| 5 | [[npc:557|Diablo]] | The Burning Pit | 1,000 [[npc:518|Mustachio]] | 2,200 | 0 | melee |
+| 6 | [[npc:702|Hades]] | The Asphodel Court | 1,500 [[npc:557|Diablo]] | 3,500 | 150 | ranged |
+| 7 | [[npc:703|Thor]] | The Stormbreak | 2,000 [[npc:702|Hades]] | 5,500 | 150 | melee |
+| 8 | [[npc:201|Drakkon]] | The Dragon's Roost | 3,000 [[npc:703|Thor]] | 6,500 | 380 | melee |
+| 9 | [[npc:706|Avaryss]] | The Crimson Aerie | 4,000 [[npc:201|Drakkon]] | 7,500 | 180 | magic |
+| 10 | [[npc:710|Nymora]] | The Veiled Shrine | 5,000 [[npc:706|Avaryss]] | 8,000 | 180 | melee |
+| 11 | [[npc:701|Dracula]] | The Blood Court | 7,500 [[npc:710|Nymora]] | 10,500 | 150 | melee |
+| 12 | [[npc:700|Poseidon]] | The Drowned Temple | 10,000 [[npc:701|Dracula]] | 15,000 | 150 | magic |
+| 13 | [[npc:666|Ichigo]] | The Blade Garden | 15,000 [[npc:700|Poseidon]] | 35,000 | 100 | melee |
+| 14 | [[npc:1598|Magician]] | The Arcane Sanctum | 20,000 [[npc:666|Ichigo]] | 60,000 | 100 | magic |
+| 15 | [[npc:510|Exodia]] | The Sealed Vault | 30,000 [[npc:1598|Magician]] | 85,000 | 100 | melee |
+| 16 | [[npc:254|Mystery Man]] | The Midnight Fair | 100,000 [[npc:510|Exodia]] **and** a one-time sacrifice | 170,000 | 280 | melee |
+
+The first five zones can't hurt you at all (max hit 0). **[[npc:201|Drakkon]]** is the first real danger: a 4-tile dragon that hits up to 380 and attacks quickly.
+
+From [[npc:511|Silent Whisperer]] to the [[npc:254|Mystery Man]] unlock that's **200,350 zone kills**, half of them in [[npc:510|Exodia]]'s arena. This is the long grind of the early game.
+
+### The Mystery Man sacrifice
+
+[[npc:254|Mystery Man]] needs, on top of the 100,000 [[npc:510|Exodia]] kills, a **one-time sacrifice of 50,000,000 [[item:7629|Mob tickets]]**. The sacrifice window opens the first time you try to attack or teleport to [[npc:254|Mystery Man]].
+
+> [!warning] **The 50M Mob tickets must be in your inventory.** Tickets in your currency pouch don't count. Withdraw them first (`::pouch`). A [[item:9258|Platinum Mob ticket]] is worth 1,000 tickets, but the sacrifice takes plain [[item:7629|Mob tickets]].
+
+### Slayer tasks skip the requirement
+
+If a zone monster is your current Slayer task, you can attack it whatever your kill count. Every zone except [[npc:254|Mystery Man]] is a Slayer task:
+- **Easy:** [[npc:511|Silent Whisperer]], [[npc:512|Spikerz]], [[npc:556|Hollow]], [[npc:518|Mustachio]], [[npc:557|Diablo]];
+- **Medium:** [[npc:702|Hades]], [[npc:703|Thor]], [[npc:201|Drakkon]], [[npc:706|Avaryss]];
+- **Hard:** [[npc:710|Nymora]], [[npc:701|Dracula]], [[npc:700|Poseidon]], [[npc:666|Ichigo]], [[npc:1598|Magician]], [[npc:510|Exodia]].
+
+See [[Slayer]].
+
+## What every zone drops
+
+Every zone has the same shape of table:
+
+| Drop | Chance (0% drop rate) |
+|---|---|
+| [[item:16533|Incredible Bones]] | every kill |
+| [[item:7629|Mob tickets]] | 1 in 6 |
+| [[item:10835|Aragon Taxbags]] | 1 in 21 |
+| [[item:16465|PvM Box]] | 1 in 2,501 (not [[npc:254|Mystery Man]]) |
+| Each piece of the zone's gear set | see below |
+
+Each kill gives the bones and at most one item from the rest of the table.
+
+**[[item:16533|Incredible Bones]]** give 25,400 Prayer XP when buried (38,100 on an altar).
+
+## Zone by zone
+
+| Zone | Mob tickets | Taxbags | Gear set | Odds per piece | Extras |
+|---|---|---|---|---|---|
+| [[npc:511|Silent Whisperer]] | 5 | 70 | [[item:10906|Silent Whisperer helmet]], [[item:7607|Silent Whisperer platebody]], [[item:11620|Silent Whisperer sword]], [[item:11619|Silent Whisperer shield]], [[item:7608|Silent Whisperer platelegs]], [[item:7609|Silent Whisperer boots]], [[item:7610|Silent Whisperer gloves]] | 1/401 | |
+| [[npc:512|Spikerz]] | 10 | 120 | [[item:3825|Spikerz Platebody]], [[item:3826|Spikerz main-hand sword]], [[item:3850|Spikerz off-hand sword]], [[item:3851|Spikerz Platelegs]], [[item:3955|Spikerz Helmet]], [[item:4036|Spikerz Gloves]], [[item:3248|Spikerz Boots]] | 1/501 | |
+| [[npc:556|Hollow]] | 20 | 160 | [[item:6937|Ikelis Helm]], [[item:6938|Ikelis Body]], [[item:6939|Ikelis Legs]], [[item:6940|Ikelis Gloves]], [[item:6941|Ikelis Boots]], [[item:6936|Ikelis Staff]] | 1/701 | |
+| [[npc:518|Mustachio]] | 30 | 220 | [[item:11618|Mustachio helmet]], [[item:11616|Mustachio platebody]], [[item:11625|Mustachio staff]], [[item:11611|Mustachio platelegs]], [[item:11626|Mustachio boots]], [[item:11627|Mustachio gloves]] | 1/2,201 | |
+| [[npc:557|Diablo]] | 40 | 260 | [[item:3810|Diablo Helmet]], [[item:3811|Diablo Platebody]], [[item:3812|Diablo Platelegs]], [[item:3813|Diablo Gloves]], [[item:3814|Diablo Boots]], [[item:3815|Diablo Wings]], [[item:20917|Diablo Scythe]] | 1/2,201 | |
+| [[npc:702|Hades]] | 50 | 380 | [[item:4455|Hades Helm]], [[item:4554|Hades Platebody]], [[item:4553|Hades Platelegs]], [[item:4176|Hades Gloves]], [[item:11622|Hades Boots]], [[item:11636|Hades Shield]], [[item:11634|Hades Cape]], [[item:11635|Hades Bow]], [[item:11633|Hades Scythe]] | 1/3,001 | |
+| [[npc:703|Thor]] | 60 | 480 | [[item:5088|Thor Helmet]], [[item:5117|Thor Body]], [[item:5124|Thor Platelegs]], [[item:5206|Thor Gloves]], [[item:5208|Thor Boots]], [[item:5207|Thor Cape]], [[item:4626|Thor Hammer]] | 1/3,001 | |
+| [[npc:201|Drakkon]] | 70 | 580 | [[item:17847|Vendetta Body]], [[item:17848|Vendetta Legs]], [[item:7026|Vendetta Cape]], [[item:17850|Vendetta Helmet]], [[item:17851|Vendetta Boots]], [[item:17852|Vendetta Gloves]], [[item:17854|Vendetta Offhand]], [[item:17853|Vendetta Sword]] | 1/3,001 | |
+| [[npc:706|Avaryss]] | 80 | 680 | [[item:6116|Soulbane Helm]], [[item:6189|Soulbane Platebody]], [[item:6117|Soulbane Platelegs]], [[item:6115|Soulbane Gloves]], [[item:6114|Soulbane Boots]], [[item:6190|Soulbane Bow]] | 1/3,001 | |
+| [[npc:710|Nymora]] | 80 | 780 | [[item:5235|Nymora Bow]], [[item:5218|Nymora Helmet]], [[item:5213|Nymora Chestplate]], [[item:5242|Nymora Platelegs]], [[item:5233|Nymora Gloves]], [[item:5234|Nymora Boots]] | 1/3,001 | |
+| [[npc:701|Dracula]] | 80 | 780 | [[item:3111|Dracula Boots]], [[item:3112|Dracula Cape]], [[item:3113|Dracula Gloves]], [[item:3114|Dracula Helmet]], [[item:3620|Dracula Body]], [[item:3622|Dracula Legs]], [[item:16620|Dracula Blood blade]] | 1/3,001 | |
+| [[npc:700|Poseidon]] | 100 | 1,100 | [[item:5252|Poseidon Trident]], [[item:5212|Poseidon Boots]], [[item:5236|Poseidon Gloves]], [[item:5237|Poseidon Helmet]], [[item:5240|Poseidon Platelegs]], [[item:5241|Poseidon Platebody]], [[item:5253|Poseidon Wings]] | 1/4,001 | |
+| [[npc:666|Ichigo]] | 110 | 1,400 | [[item:5254|Ichigo Helmet]], [[item:5269|Ichigo Platebody]], [[item:5270|Ichigo Platelegs]], [[item:5278|Ichigo Katana]], [[item:5277|Ichigo Boots]], [[item:5255|Ichigo Cape]] | 1/6,001 | [[item:16461|OP PvM Box]] 1/5,001 |
+| [[npc:1598|Magician]] | 200 | 3,000 | [[item:19721|Magician Hood]], [[item:19722|Magician Platebody]], [[item:19723|Magician Platelegs]], [[item:19734|Magician Boots]], [[item:19736|Magician Gloves]], [[item:14006|Crystal staff]] | 1/15,001 | [[item:16461|OP PvM Box]] 1/5,001 |
+| [[npc:510|Exodia]] | 250 | 4,000 | [[item:19131|Lightreaper mask]], [[item:19132|Lightreaper platebody]], [[item:19133|Lightreaper platelegs]], [[item:18873|Lightreaper gloves]], [[item:18872|Lightreaper boots]], [[item:18865|Lightreaper scythe]], [[item:18871|Lightreaper wings]] | 1/15,001 | |
+| [[npc:254|Mystery Man]] | 500 | 8,000 | [[item:6308|MysteryMan Helmet]], [[item:6310|MysteryMan Chestplate]], [[item:6311|MysteryMan Platelegs]], [[item:6312|MysteryMan Gloves]], [[item:6313|MysteryMan Boots]] | 1/15,001 | [[item:16461|OP PvM Box]] 1/2,501, [[item:14940|Mysterious contract]] 1/25,001; no plain PvM Box |
+
+## The gear sets
+
+Zone gear is plain stats: no drop rate, no crit, no AOE and no set effects. Each set is the strongest gear of its style at that point of the chain.
+
+"Attack / strength" below means the attack and strength (or magic damage) bonuses of the set's style; armour pieces also carry the defence shown.
+
+| Set (zone) | Style | Armour piece | Weapon |
+|---|---|---|---|
+| Silent Whisperer ([[npc:511|Silent Whisperer]]) | melee | 50 attack / strength, 50 defence | [[item:11620|Sword]] 300 / 200 |
+| Spikerz ([[npc:512|Spikerz]]) | melee | 90 / 90, 90 defence | [[item:3826|Swords]] 500 / 500 ([[item:3850|off-hand]] 450 / 450) |
+| Ikelis ([[npc:556|Hollow]]) | magic | 70 / 70 | [[item:6936|Staff]] 450 / 450 |
+| Mustachio ([[npc:518|Mustachio]]) | magic | 50 / 50 | [[item:11625|Staff]] 400 / 400 |
+| Diablo ([[npc:557|Diablo]]) | melee | 100 / 100, 100 defence | [[item:20917|Scythe]] 500 / 500 |
+| Hades ([[npc:702|Hades]]) | melee | 200 / 200, 200 defence | [[item:11633|Scythe]] 415 / 415, [[item:11635|Bow]] 350 ranged strength |
+| Thor ([[npc:703|Thor]]) | melee and magic | 200 / 200 melee, 150 / 150 magic | [[item:4626|Hammer]] 600 / 600 |
+| Vendetta ([[npc:201|Drakkon]]) | melee and ranged | 225 / 225 melee, 150 / 150 ranged | [[item:17853|Sword]] 670 / 670 |
+| Soulbane ([[npc:706|Avaryss]]) | ranged | 250 / 250 | [[item:6190|Bow]] 500 / 500 |
+| Nymora ([[npc:710|Nymora]]) | ranged | 300 / 300 | [[item:5235|Bow]] 600 / 600 |
+| Dracula ([[npc:701|Dracula]]) | all styles | 300 / 300 melee, 175 / 175 ranged and magic | [[item:16620|Blood blade]] 750 / 750 |
+| Poseidon ([[npc:700|Poseidon]]) | magic | 250 / 250 | [[item:5252|Trident]] 700 / 700 |
+| Ichigo ([[npc:666|Ichigo]]) | melee | 650 / 650, 650 defence | [[item:5278|Katana]] 800 / 800 |
+| Magician ([[npc:1598|Magician]]) | magic | 350 magic attack | [[item:14006|Crystal staff]] 800 / 800 |
+| Lightreaper ([[npc:510|Exodia]]) | melee | 750 / 750, 750 defence | [[item:18865|Scythe]] 950 / 950 |
+| MysteryMan ([[npc:254|Mystery Man]]) | everything | **5,000 in every single bonus**, prayer included | none |
+
+The MysteryMan set is far above everything before it, which is why the sacrifice and the 100,000 [[npc:510|Exodia]] kills guard it.
+
+## The two zone boxes
+
+### PvM Box
+
+A [[item:16465|PvM Box]] drops in every zone except [[npc:254|Mystery Man]]'s, at 1 in 2,501. One item: a Corrupt piece (7.8% each), an Abyssal or Morphing piece (4.4% each), or a **[[item:5201|Bluefire Chain]] or [[item:15019|Infernal ring]]** (8.8% each). See [[The Monsters Chain]].
+
+### OP PvM Box
+
+An [[item:16461|OP PvM Box]] drops from [[npc:666|Ichigo]] and [[npc:1598|Magician]] (1 in 5,001) and [[npc:254|Mystery Man]] (1 in 2,501). One item:
+
+| Rarity | Items | Chance each |
+|---|---|---|
+| Common | Abyssal [[item:17912|platebody]] / [[item:17913|platelegs]] / [[item:17914|helm]]; Morphing [[item:5191|platebody]] / [[item:5192|platelegs]] / [[item:5193|gloves]] / [[item:5194|boots]] / [[item:894|Crossbow]] | 5.9% |
+| Uncommon | [[item:5201|Bluefire Chain]], [[item:15019|Infernal ring]]; Thor [[item:5088|Helmet]] / [[item:5117|Body]] / [[item:5124|Platelegs]] / [[item:5206|Gloves]] / [[item:5208|Boots]] / [[item:4626|Hammer]] | 4.4% |
+| Rare | Magician [[item:19721|Hood]] / [[item:19722|Platebody]] / [[item:19723|Platelegs]] / [[item:19736|Gloves]] / [[item:19734|Boots]], [[item:14006|Crystal staff]]; Ichigo [[item:5254|Helmet]] / [[item:5269|Platebody]] / [[item:5270|Platelegs]] / [[item:5278|Katana]] / [[item:5277|Boots]] / [[item:5255|Cape]]; Poseidon [[item:5237|Helmet]] / [[item:5241|Platebody]] / [[item:5240|Platelegs]] / [[item:5212|Boots]] / [[item:5236|Gloves]] / [[item:5253|Wings]] / [[item:5252|Trident]] | 0.93% |
+
+That's about an 18.6% chance per box of a Magician, Ichigo or Poseidon piece, a useful way to fill those three logs.
+
+## The Mysterious contract and Ignarok
+
+[[npc:254|Mystery Man]] drops the **[[item:14940|Mysterious contract]]** at 1 in 25,001. Use it from your inventory to start a **solo run against [[npc:14194|Ignarok, the Ember Giant]]** (one contract per run). It's the only way in: there is no teleport to [[npc:14194|Ignarok]].
+
+The [[npc:14194|Ignarok]] collection log is one of the three things Elite Zone I needs (see below).
+
+## Collection logs
+
+Each zone has a log holding its whole table except the bones: the Taxbags, Mob tickets, boxes, gear and (for [[npc:254|Mystery Man]]) the contract. A completed log pays its reward straight to your bank:
+
+| Logs | Reward |
+|---|---|
+| [[npc:511|Silent Whisperer]], [[npc:512|Spikerz]], [[npc:556|Hollow]] | [[item:19935|$5 Bond]] |
+| [[npc:518|Mustachio]], [[npc:557|Diablo]] | [[item:19936|$10 bond]] |
+| [[npc:702|Hades]], [[npc:703|Thor]], [[npc:201|Drakkon]], [[npc:706|Avaryss]], [[npc:710|Nymora]] | [[item:16455|$25 Bond]] |
+| [[npc:701|Dracula]], [[npc:700|Poseidon]], [[npc:666|Ichigo]] | [[item:19938|$50 Bond]] |
+| [[npc:1598|Magician]], [[npc:510|Exodia]] | [[item:5020|$100 Bond]] |
+| [[npc:254|Mystery Man]] | 3 x [[item:5020|$100 Bond]] |
+
+That's $810 in bonds for all sixteen logs. Claiming bonds raises your donator rank (see [[Currencies]]).
+
+## Where the zones lead
+
+| Content | Needs |
+|---|---|
+| **[[npc:4972|Verdant Dragon]]** | 5,000 [[npc:701|Dracula]] kills (see [[Early Bosses]]) |
+| **Heroes Guild** ([[npc:12821|Deadly Warrior]], [[npc:9944|Ocean Warriors]], [[npc:9277|Lord Valor]], [[npc:185|Luminitous Warrior]]) | 30,000 [[npc:510|Exodia]] kills |
+| **[[npc:14194|Ignarok]]** | a [[item:14940|Mysterious contract]] from [[npc:254|Mystery Man]] |
+| **Elite Zone I** (the Orc Stronghold) | the [[npc:510|Exodia]] log, the [[npc:14194|Ignarok]] log and the [[item:14618|Adamant Trophy]], then a one-time 1,000,000,000 [[item:7629|Mob ticket]] sacrifice |
+
+## Tips
+
+- **Use an AOE weapon.** The arenas are multi-combat and your 41 monsters stand close together. The Adventure weapons (AOE 2) and Ascendant weapons (AOE 4) from the Adventure Book clear groups at once. See [[Adventure Tasks]].
+- **Stack drop rate.** The gear odds get steep from [[npc:518|Mustachio]] on (1 in 2,201 and worse). Every point of drop rate helps; see [[Interfaces and Systems]].
+- **Save up [[item:7629|Mob tickets]] early.** You'll need 50M in your inventory for [[npc:254|Mystery Man]].
+- **Use your Slayer tasks.** A Medium or Hard zone task lets you farm a zone before you've unlocked it.

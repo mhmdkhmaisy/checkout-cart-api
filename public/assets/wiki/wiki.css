@@ -186,6 +186,7 @@
 .wk-prose .wk-table-text { margin-bottom: 1rem; }
 .wk-prose .wk-block { margin: 1rem 0; }
 .wk-prose::after { content: ''; display: block; clear: both; }
+.wk-prose th, .wk-prose td { overflow-wrap: normal; } /* wrap at spaces only; .wk-tablewrap scrolls */
 
 .wk-link-missing { color: #ff6b80 !important; }
 .wk-link-missing:hover { color: #ff95a4 !important; }
@@ -200,6 +201,11 @@
 .wk-figure { margin: 0 0 1.2rem; }
 .wk-figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--wk-border); border-radius: 8px; }
 .wk-figure figcaption { margin-top: 0.35rem; font-size: 0.82rem; color: var(--wk-faint); }
+.wk-gallery { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.75rem 1rem; margin: 0 0 1.2rem; }
+.wk-gallery .wk-figure { flex: 1 1 110px; max-width: 220px; margin: 0; text-align: center; }
+.wk-gallery .wk-figure img { width: auto; max-width: 100%; margin: 0 auto; border: 0; border-radius: 0; }
+.wk-gallery .wk-figure figcaption { color: var(--wk-dim); }
+@media (max-width: 600px) { .wk-gallery { gap: 0.5rem; } .wk-gallery .wk-figure { flex-basis: 84px; max-width: 120px; } .wk-gallery .wk-figure figcaption { font-size: 0.75rem; } }
 
 .wk-embed-infobox { float: right; width: 300px; max-width: 100%; margin: 0 0 1rem 1.5rem; }
 .wk-gone, .wk-problem { margin: 0 0 1rem; padding: 0.7rem 1rem; border-radius: 8px; font-size: 0.9rem; }
@@ -471,6 +477,8 @@ a.wk-ptab:hover { color: #fff; background: var(--wk-head-bg); }
 .wk-wiki .wk-sheet .wk-home-pages .wk-block { margin-bottom: 0; }
 .wk-wiki .wk-infobox-icon .wk-slot { width: 76px; height: 76px; }
 .wk-wiki .wk-infobox-icon .wk-slot img { width: 64px; height: 64px; }
+.wk-infobox-render img { display: block; width: auto; height: auto; max-width: min(100%, 220px); max-height: 220px; border: 0; }
+.wk-wiki .wk-infobox-render { padding: 0.8rem; }
 .wk-navclose { display: none; }
 
 /* ---- Visual editor (resources/js/wiki-editor, built into visual-editor.js) ------------------------------------ */

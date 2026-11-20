@@ -1,0 +1,21 @@
+type: npc
+subject: 14217
+category: Monsters
+summary: The monsters of the Orc Stronghold, Elite Zone I: needs the Exodia and Ignarok logs, the Adamant Trophy and a 1B Mob ticket sacrifice.
+status: published
+===
+The **Orc Warrior** is the monster of **the Orc Stronghold**, Elite Zone I: the first zone after [[The Zones Chain]].
+
+## Requirements
+- The [[npc:510|Exodia]] collection log.
+- The [[npc:14194|Ignarok]] collection log.
+- The [[item:14618|Adamant Trophy]].
+- Then a one-time sacrifice of **1,000,000,000 [[item:7629|Mob tickets]]**.
+
+## Where to find it
+- Ctrl+T, then **Elite Zones > Orc Stronghold**.
+
+{{drops npc=14217}}
+
+## Collection log
+The Orc Stronghold log pays an [[item:17880|Apex Casket]].

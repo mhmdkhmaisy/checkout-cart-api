@@ -1,0 +1,27 @@
+type: npc
+subject: 11380
+category: Monsters
+summary: Stage 6 of the Starter Zone, on the Shadowlord's Court island of Shadowfall Vale.
+status: published
+===
+**ShadowLord** is stage 6 of 6 of the Starter Zone. It lives on the **Shadowlord's Court**, one of the floating islands of Shadowfall Vale. See [[Getting Started]] for the whole zone.
+
+## Requirements
+- Finish stage 5: 30 [[npc:11|Shadow Eye]] kills. Your monsters then move to this island.
+- Only your current stage counts: killing a monster of another stage tells you which one you should be killing.
+
+## Unlocks
+- **50 kills** finish the Starter Zone and pay the [[item:19886|Collectors Necklace]], [[item:19156|Sharingan Aura]] and [[item:14599|Dormant Boots]].
+- They also finish the Beginner Adventure task "Complete Starter zone" and the achievement **"Grind Begins... NOW!"** (2 [[item:16461|OP PvM Box]]).
+- 50 ShadowLord kills unlock [[npc:3224|Yippie]], the first monster of [[The Monsters Chain]]. The first zone of [[The Zones Chain]] only needs 100 kills of anything, so you are ready for that too.
+
+## Where to find it
+- Ctrl+T, then **Minigames > Starter Zone** (`::starter` and `::train` work too).
+- You get **12 monsters of your own** for your current stage; other players can't see or take them. They come back about 5 seconds after they die.
+- It doesn't attack first. It has 400 HP and hits 50 or less.
+
+### The ShadowLord Pet
+
+The [[item:19829|ShadowLord Pet]] is not a drop: it costs 2,000 [[item:19864|Starter Tickets]] in the Starters store. While it follows you it gives +5% drop rate and +5% damage.
+
+{{drops npc=11380}}

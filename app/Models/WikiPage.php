@@ -63,6 +63,28 @@ class WikiPage extends Model
         return $this->status === 'published';
     }
 
+    /**
+     * Whether the text was changed on the site since it was last loaded from or exported to a .wiki file
+     * (wiki:page / wiki:export). A page never synced counts as changed once it has text (a stub has none).
+     * Title-only changes (game renames on import) don't count.
+     */
+    public function editedSinceSync(): bool
+    {
+        if (!$this->synced_revision_id) {
+            return trim((string) $this->content) !== '';
+        }
+        $synced = WikiPageRevision::whereKey($this->synced_revision_id)->value('content');
+
+        return $synced === null || $synced !== $this->content;
+    }
+
+    /** Records the latest revision as matching its .wiki file. */
+    public function markSynced(): void
+    {
+        $this->synced_revision_id = $this->revisions()->value('id');
+        $this->saveQuietly();
+    }
+
     public function url(): string
     {
         return route('wiki.page', $this->slug);

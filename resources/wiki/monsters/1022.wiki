@@ -1,0 +1,28 @@
+type: npc
+subject: 1022
+category: Monsters
+summary: Monster 4 of 13 of the Monsters chain, in the Wildmarch.
+status: published
+===
+The **Water elemental** is monster 4 of 13 of [[The Monsters Chain]]. It lives in **the Wildmarch**, an open valley next to Shadowfall Vale, in a clearing of its own round the central camp.
+
+## Requirements
+- **75 [[npc:10702|Super angry wolf]] kills**.
+- Or have it as your **Slayer task** (Easy, 1,000 XP): a task skips the kill requirement.
+- Attacking it too early tells you how many kills you still need. You can always teleport there to look.
+
+## Unlocks
+- **100 kills** unlock the [[npc:8281|Balance elemental]].
+
+## Where to find it
+- Ctrl+T, then **Monsters > Water elemental**: the teleport drops you right by it.
+- You get **9 of your own**: other players can't see or take them. They wander 2 tiles and come back about 5 seconds after they die. The area is multi-combat, so AOE weapons hit several at once.
+- To leave, use the **trail stone** at the Wildmarch camp.
+
+## Combat
+It fights in melee, doesn't attack first and has 3,700 HP with a max hit of 50.
+
+{{drops npc=1022}}
+
+## Collection log
+Its log holds every item of its table except the bones. Completing it pays a [[item:1464|$1 Bond]] straight to your bank. Three completed logs of the chain finish a Beginner Adventure task (see [[Adventure Tasks]]).

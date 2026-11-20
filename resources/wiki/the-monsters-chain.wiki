@@ -1,0 +1,184 @@
+title: The Monsters Chain
+slug: the-monsters-chain
+category: Guides
+summary: Thirteen monsters after the Starter Zone, from Yippie to the Ultra Pummeler: unlocks, drops, gear sets and logs.
+status: published
+===
+After the Starter Zone come thirteen monsters, one after another. Each one unlocks after a number of kills of the one before. They live in two areas next to Shadowfall Vale:
+
+- **The Wildmarch**: an open valley with the first eight monsters, each in its own clearing round a central camp.
+- **The Hollow Deep**: a cavern under it with the last five, each in its own chamber joined by tunnels.
+
+You don't have to finish this chain before the Zones (see [[The Zones Chain]]). The first zone only asks for 100 kills of anything, so most players do both side by side.
+
+## How the areas work
+
+- **Your monsters are your own.** In both areas every player gets a private set of every monster in that area. Other players see you but not your monsters, and nobody can take your kills.
+- Monsters wander 2 tiles from their spot and come back about 5 seconds after they die.
+- **Both areas are multi-combat**, so weapons with AOE hit several monsters at once.
+- **No monster here attacks first.** They only fight back.
+- **Getting in:** open the teleport menu (Ctrl+T), go to **Monsters**, and pick the monster. Each teleport drops you at its clearing or chamber.
+- **Leaving:** the **trail stone** at the Wildmarch camp, or the **miner's lamp** at the Hollow Deep landing ("Leave"), takes you home.
+
+## Unlocking each monster
+
+A monster can only be attacked once you have enough kills of the one before it. Trying early tells you how many you still need. You can always teleport to it to have a look.
+
+| # | Monster | Area | Needs | Your own monsters there |
+|---|---|---|---|---|
+| 1 | [[npc:3224|Yippie]] | Wildmarch | 50 [[npc:11380|ShadowLord]] kills (the end of the Starter Zone) | 9 |
+| 2 | [[npc:1265|Emerald Crab]] | Wildmarch | 50 [[npc:3224|Yippie]] | 9 |
+| 3 | [[npc:10702|Super angry wolf]] | Wildmarch | 75 [[npc:1265|Emerald Crab]] | 6 |
+| 4 | [[npc:1022|Water elemental]] | Wildmarch | 75 [[npc:10702|Super angry wolf]] | 9 |
+| 5 | [[npc:8281|Balance elemental]] | Wildmarch | 100 [[npc:1022|Water elemental]] | 5 |
+| 6 | [[npc:1973|Infernal Hound]] | Wildmarch | 125 [[npc:8281|Balance elemental]] | 9 |
+| 7 | [[npc:12213|Shenron]] | Wildmarch | 150 [[npc:1973|Infernal Hound]] | 4 |
+| 8 | [[npc:9247|Lucid Dragon]] | Wildmarch | 200 [[npc:12213|Shenron]] | 9 |
+| 9 | [[npc:812|Darksmoke]] | Hollow Deep | 500 [[npc:9247|Lucid Dragon]] | 7 |
+| 10 | [[npc:1070|Belly Blob]] | Hollow Deep | 750 [[npc:812|Darksmoke]] | 6 |
+| 11 | [[npc:11205|Purplefire Huntress]] | Hollow Deep | 1,000 [[npc:1070|Belly Blob]] | 6 |
+| 12 | [[npc:12835|Demogorgon]] | Hollow Deep | 1,500 [[npc:11205|Purplefire Huntress]] | 7 |
+| 13 | [[npc:366|Ultra Pummeler]] | Hollow Deep | 2,500 [[npc:12835|Demogorgon]] | 6 |
+
+That is **7,025 kills** from [[npc:3224|Yippie]] to the [[npc:366|Ultra Pummeler]] unlock.
+
+> [!tip] **Slayer tasks skip the requirement.** If the monster is your current Slayer task, you can attack it whatever your kill count. Twelve of the thirteen are Slayer tasks (all but the [[npc:8281|Balance elemental]]). See [[Slayer]].
+
+## The monsters
+
+| Monster | Combat | HP | Max hit | Size | Slayer task |
+|---|---|---|---|---|---|
+| [[npc:3224|Yippie]] | 54 | 3,000 | 50 | 1 | Easy (850 XP) |
+| [[npc:1265|Emerald Crab]] | 69 | 3,200 | 50 | 1 | Easy (900 XP) |
+| [[npc:10702|Super angry wolf]] | 77 | 3,400 | 50 | 2 | Easy (950 XP) |
+| [[npc:1022|Water elemental]] | 82 | 3,700 | 50 | 1 | Easy (1,000 XP) |
+| [[npc:8281|Balance elemental]] | 87 | 4,000 | 50 | 3 | none |
+| [[npc:1973|Infernal Hound]] | 93 | 4,500 | 50 | 1 | Medium (1,200 XP) |
+| [[npc:12213|Shenron]] | 100 | 5,000 | 50 | 5 | Medium (1,300 XP) |
+| [[npc:9247|Lucid Dragon]] | 120 | 5,500 | 60 | 1 | Medium (1,400 XP) |
+| [[npc:812|Darksmoke]] | 473 | 80,000 | 330 | 1 | Medium (1,150 XP) |
+| [[npc:1070|Belly Blob]] | 584 | 30,000 | 370 | 1 | Medium (1,200 XP) |
+| [[npc:11205|Purplefire Huntress]] | 595 | 37,000 | 370 | 2 | Hard (6,000 XP) |
+| [[npc:12835|Demogorgon]] | 613 | 55,000 | 400 | 1 | Hard (6,000 XP) |
+| [[npc:366|Ultra Pummeler]] | 620 | 70,000 | 400 | 1 | Hard (6,000 XP) |
+
+The Wildmarch monsters barely hurt. **The Hollow Deep is a big step up**: its monsters hit 330-400 and have 10 to 20 times the health.
+
+> [!warning] [[npc:812|Darksmoke]] is **immune to magic**: bring melee or ranged. It also attacks a little faster than the Wildmarch monsters.
+
+All of them fight in melee, [[npc:812|Darksmoke]] included. Every kill of the five Hollow Deep monsters also gives a **boss point**.
+
+## What they drop
+
+Every monster has the same shape of table:
+- an **always-drop** of bones;
+- [[item:7629|Mob tickets]] at 1 in 6;
+- [[item:10835|Aragon Taxbags]] at 1 in 21;
+- one piece of its gear set at 1 in 701 per piece;
+- a [[item:16465|PvM Box]] (usually 1 in 2,501).
+
+Each kill gives the always-drops and at most one item from the rest of the table. The odds below are at 0% drop rate; see "How drop rate changes the odds" below.
+
+| Monster | Always | Mob tickets (1/6) | Taxbags (1/21) | Gear, 1 in 701 per piece | PvM Box |
+|---|---|---|---|---|---|
+| [[npc:3224|Yippie]] | [[item:10853|Sirenic bones]] | 50 | 850 | [[item:7151|Bonereaper Helm]], [[item:7152|Bonereaper Body]], [[item:7153|Bonereaper Legs]], [[item:7154|Bonereaper Staff]] | 1/2,501 |
+| [[npc:1265|Emerald Crab]] | [[item:10853|Sirenic bones]] | 55 | 900 | [[item:3322|Corrupt Helmet]], [[item:3313|Corrupt Platebody]], [[item:3314|Corrupt Platelegs]], [[item:3318|Corrupt Gloves]], [[item:3315|Corrupt Boots]], [[item:14436|Corrupt Spear]] | 1/2,501 |
+| [[npc:10702|Super angry wolf]] | [[item:10853|Sirenic bones]] | 60 | 875 | [[item:18963|Animal Helm]], [[item:18964|Animal body]], [[item:18972|Animal legs]], [[item:18965|Animal Bow]] | 1/2,501 |
+| [[npc:1022|Water elemental]] | [[item:10853|Sirenic bones]] | 75 | 1,000 | none | 1/2,501 |
+| [[npc:1973|Infernal Hound]] | [[item:10853|Sirenic bones]] | 75 | 1,500 | [[item:5144|Infernal Mage Hat]], [[item:5145|Infernal Mage Body]], [[item:5146|Infernal Mage Legs]], [[item:5143|Infernal Mage Gloves]], [[item:5142|Infernal Mage Boots]] | 1/2,501 |
+| [[npc:12213|Shenron]] | [[item:10853|Sirenic bones]] | 70 | 1,600 | [[item:3886|Goolops helm]], [[item:3887|Goolops platebody]], [[item:3888|Goolops platelegs]], [[item:3889|Goolops gloves]], [[item:3890|Goolops boots]] | 1/2,501 |
+| [[npc:9247|Lucid Dragon]] | [[item:10853|Sirenic bones]] | 75 | 1,750 | [[item:15652|Purplefire Cape]] | 1/2,501 |
+| [[npc:812|Darksmoke]] | [[item:19080|Supreme Bones]] | 85 | 1,900 | none | **1/101** |
+| [[npc:1070|Belly Blob]] | [[item:10853|Sirenic bones]] | 80 | 1,800 | [[item:5190|Morphing helm]], [[item:5191|Morphing platebody]], [[item:5192|Morphing platelegs]], [[item:5193|Morphing gloves]], [[item:5194|Morphing boots]], [[item:894|Morphing Crossbow]] | 1/2,501 |
+| [[npc:11205|Purplefire Huntress]] | [[item:19080|Supreme Bones]] | 100 | 2,200 | [[item:8668|Exotic Helmet]], [[item:8670|Exotic Platebody]], [[item:8669|Exotic Platelegs]], [[item:8667|Exotic Gloves]], [[item:8666|Exotic Boots]], [[item:8665|Exotic Wings]], [[item:8664|Exotic Staff]] | 1/2,501 |
+| [[npc:12835|Demogorgon]] | [[item:19080|Supreme Bones]] | 90 | 2,500 | [[item:11617|Vortex cape]] | 1/2,001 |
+| [[npc:366|Ultra Pummeler]] | [[item:19080|Supreme Bones]] | 100 | 2,000 | [[item:5201|Bluefire Chain]], [[item:15019|Infernal ring]] | 1/2,001 |
+
+**[[npc:812|Darksmoke]] is the place to farm [[item:16465|PvM Boxes]]**: about one every 101 kills, against one in 2,000-2,500 everywhere else.
+
+### The Balance elemental is different
+
+The [[npc:8281|Balance elemental]] has a small table of its own and no gear set of its own:
+
+| Item | Chance |
+|---|---|
+| 15 [[item:10835|Aragon Taxbags]] and [[item:10853|Sirenic bones]] | every kill |
+| [[item:14926|Starter Box]] | 1 in 11 |
+| [[item:13073|Starter Key]] | 1 in 26 |
+| Abyssal [[item:17914|helm]] / [[item:17912|platebody]] / [[item:17913|platelegs]] | 1 in 126 each |
+
+It is the easiest source of the **Abyssal** set (strong early melee armour), and a steady source of [[item:13073|Starter Keys]] and [[item:14926|Boxes]]. It has **no collection log** and is **not a Slayer task**.
+
+### Bones
+
+| Bones | Prayer XP when buried | x1.5 on an altar |
+|---|---|---|
+| [[item:10853|Sirenic bones]] | 7,500 | 11,250 |
+| [[item:19080|Supreme Bones]] | 19,500 | 29,250 |
+
+## The gear sets
+
+None of these pieces has drop rate, crit or AOE. They are plain stat upgrades, worn until the Zones gear or the Adventure and Ascendant sets take over.
+
+| Set | Style | Per piece |
+|---|---|---|
+| Bonereaper ([[npc:3224|Yippie]]) | magic | 200 magic attack and magic damage; the [[item:7154|staff]] 350 |
+| Corrupt ([[npc:1265|Emerald Crab]]) | melee | 200 to the three melee attacks and strength (helmet and gloves also 200 defence); the [[item:14436|spear]] 500 |
+| Animal ([[npc:10702|Super angry wolf]]) | ranged | 200 ranged attack and ranged strength; the [[item:18965|bow]] 1,000 |
+| Abyssal ([[npc:8281|Balance elemental]]) | melee | 400 to the three melee attacks and strength |
+| Infernal Mage ([[npc:1973|Infernal Hound]]) | magic | 400 magic attack and magic damage |
+| Goolops ([[npc:12213|Shenron]]) | ranged | 400 ranged attack and ranged strength |
+| [[item:15652|Purplefire Cape]] ([[npc:9247|Lucid Dragon]]) | all | 350 to every attack and strength bonus |
+| Morphing ([[npc:1070|Belly Blob]]) | ranged | 650 ranged attack and strength; the [[item:894|crossbow]] 850 |
+| Exotic ([[npc:11205|Purplefire Huntress]]) | magic | 1,500 magic attack and magic damage, wings included; the [[item:8664|staff]] 2,000 |
+| [[item:11617|Vortex cape]] ([[npc:12835|Demogorgon]]) | all | 2,500 to every attack and strength bonus |
+| [[item:5201|Bluefire Chain]], [[item:15019|Infernal ring]] ([[npc:366|Ultra Pummeler]]) | all | 3,500 to every attack and strength bonus |
+
+**The [[item:894|Morphing Crossbow]]** can be turned into a **[[item:895|Morphing Crossbow-Offhand]]** with its second option, for 500 [[item:6530|Upgrade Tokens]].
+
+**Dissolving** (Ctrl+D) turns the gear into Taxbags: from 100,000 per Bonereaper piece up to 180,000 per Ultra Pummeler piece. The Abyssal pieces give 25,000.
+
+## The PvM Box
+
+Open a [[item:16465|PvM Box]] from your inventory. It gives one item:
+
+| Rarity | Items | Chance each |
+|---|---|---|
+| Common | Corrupt [[item:3313|Platebody]] / [[item:3314|Platelegs]] / [[item:3315|Boots]] / [[item:3318|Gloves]] / [[item:3322|Helmet]] / [[item:14436|Spear]] | 7.8% |
+| Uncommon | Abyssal [[item:17912|platebody]] / [[item:17913|platelegs]] / [[item:17914|helm]]; Morphing [[item:5190|helm]] / [[item:5191|platebody]] / [[item:5193|gloves]] / [[item:5194|boots]] / [[item:894|Crossbow]] | 4.4% |
+| Rare | [[item:5201|Bluefire Chain]], [[item:15019|Infernal ring]] | 8.8% |
+
+So about one box in six gives a [[item:5201|Bluefire Chain]] or an [[item:15019|Infernal ring]], the best items of the chain. The [[item:5192|Morphing platelegs]] are not in the box.
+
+Other places to get PvM Boxes: the Loyalty Points store (10,000 points each), achievements, the battle pass, some chest commons, and Wandering Merchant tasks.
+
+## Collection logs
+
+Every monster except the [[npc:8281|Balance elemental]] has a collection log. It holds every item on that monster's table except the bones. Complete a log and its reward goes straight to your bank:
+
+| Logs | Reward |
+|---|---|
+| [[npc:3224|Yippie]], [[npc:1265|Emerald Crab]], [[npc:10702|Super angry wolf]], [[npc:1022|Water elemental]], [[npc:1973|Infernal Hound]] | [[item:1464|$1 Bond]] |
+| [[npc:12213|Shenron]], [[npc:9247|Lucid Dragon]], [[npc:812|Darksmoke]], [[npc:1070|Belly Blob]], [[npc:11205|Purplefire Huntress]], [[npc:12835|Demogorgon]], [[npc:366|Ultra Pummeler]] | [[item:19935|$5 Bond]] |
+| [[item:16465|PvM Box]] | 2 x [[item:19936|$10 bond]] |
+
+The **[[npc:1022|Water elemental]] and [[npc:812|Darksmoke]] logs are the easiest**: they have no gear, only Taxbags, Mob tickets and the PvM Box. Three completed logs is one of the Beginner Adventure tasks (see [[Adventure Tasks]]).
+
+## Slayer Crest Parts
+
+Every monster in this chain can also drop a **[[item:779|Slayer Crest Part 1]]**, about 1 in 50,000 at 0% drop rate. It is a long-term Slayer item; see [[Slayer]].
+
+## How drop rate changes the odds
+
+Each chance in these tables is "1 in (chance + 1)" at 0% drop rate. With a drop rate bonus of D%, it becomes:
+
+> 1 in ( (chance / (1 + D/100)), rounded down, + 2 )
+
+Example: a gear piece at 1 in 701, with a 65% drop rate (the full Beginner kit), becomes 1 in (700 / 1.65 = 424, + 2) = **1 in 426**.
+
+When the rounded-down number reaches 1 or less, that item drops on **every kill**. For the [[item:7629|Mob tickets]] (chance 5) that happens above 150% drop rate. See [[Interfaces and Systems]] for where drop rate comes from.
+
+## What comes next
+
+- **[[The Zones Chain]]**: start it whenever you like, it only needs 100 kills of anything.
+- **Cursed Brothers**: no requirement; needed for an Adventure task and the [[item:14454|Iron Trophy]]. See [[Early Bosses]].

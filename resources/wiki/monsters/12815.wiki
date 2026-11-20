@@ -1,0 +1,22 @@
+type: npc
+subject: 12815
+category: Monsters
+summary: Stage 1 of the Starter Zone, on the Tidepool Shallows island of Shadowfall Vale.
+status: published
+===
+The **Sirenic Predator** is stage 1 of 6 of the Starter Zone. It lives on the **Tidepool Shallows**, one of the floating islands of Shadowfall Vale. See [[Getting Started]] for the whole zone.
+
+## Requirements
+- Nothing: it is the first stage. Every new account starts here, on the camp island of Shadowfall Vale.
+- Only your current stage counts: killing a monster of another stage tells you which one you should be killing.
+
+## Unlocks
+- **5 kills** finish stage 1 and pay 2 [[item:14926|Starter Box]], 3 [[item:13073|Starter Key]] and 50 [[item:10852|Starter bones]].
+- Your monsters then move up to the next island: the [[npc:9231|Hellfire Wizard]].
+
+## Where to find it
+- Ctrl+T, then **Minigames > Starter Zone** (`::starter` and `::train` work too).
+- You get **12 monsters of your own** for your current stage; other players can't see or take them. They come back about 5 seconds after they die.
+- It doesn't attack first. It has 125 HP and hits 50 or less.
+
+{{drops npc=12815}}

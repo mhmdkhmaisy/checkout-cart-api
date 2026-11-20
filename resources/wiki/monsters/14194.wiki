@@ -1,0 +1,22 @@
+type: npc
+subject: 14194
+category: Monsters
+summary: The Ember Giant: a solo fight started with a Mysterious contract from Mystery Man; only source of the Ember stone.
+status: published
+===
+**Ignarok, the Ember Giant** is a solo boss behind the Zones chain. There is **no teleport** to him: every fight starts with a [[item:14940|Mysterious contract]].
+
+## Requirements
+- A [[item:14940|Mysterious contract]], dropped by [[npc:254|Mystery Man]] (1 in 25,001). Use it from your inventory to start a **solo run**; one contract is one run.
+
+## Unlocks
+- His collection log is one of the three things **Elite Zone I** (the Orc Stronghold, home of the [[npc:14217|Orc Warrior]]) needs, with the [[npc:510|Exodia]] log and the [[item:14618|Adamant Trophy]].
+- The [[item:15251|Ember stone]] goes into the late-game Solaris and Omnyx upgrades. He is its only source.
+
+## Combat
+Besides his overhead slam he casts, summons and curses, in an ember arena of his own.
+
+{{drops npc=14194}}
+
+## Collection log
+Completing it pays an [[item:17880|Apex Casket]] straight to your bank.

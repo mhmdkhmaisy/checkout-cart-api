@@ -1,0 +1,30 @@
+type: npc
+subject: 11205
+category: Monsters
+summary: Monster 11 of 13 of the Monsters chain, in the Hollow Deep.
+status: published
+===
+The **Purplefire Huntress** is monster 11 of 13 of [[The Monsters Chain]]. It lives in **the Hollow Deep**, the cavern under the Wildmarch, in a chamber of its own joined to the others by tunnels.
+
+## Requirements
+- **1,000 [[npc:1070|Belly Blob]] kills**.
+- Or have it as your **Slayer task** (Hard, 6,000 XP): a task skips the kill requirement.
+- Attacking it too early tells you how many kills you still need. You can always teleport there to look.
+
+## Unlocks
+- **1,500 kills** unlock the [[npc:12835|Demogorgon]].
+
+## Where to find it
+- Ctrl+T, then **Monsters > Purplefire Huntress**: the teleport drops you right by it.
+- You get **6 of your own**: other players can't see or take them. They wander 2 tiles and come back about 5 seconds after they die. The area is multi-combat, so AOE weapons hit several at once.
+- To leave, use the **miner's lamp** at the Hollow Deep landing.
+
+## Combat
+It fights in melee, doesn't attack first and has 37,000 HP with a max hit of 370.
+
+Every kill also gives a **boss point**.
+
+{{drops npc=11205}}
+
+## Collection log
+Its log holds every item of its table except the bones. Completing it pays a [[item:19935|$5 Bond]] straight to your bank. Three completed logs of the chain finish a Beginner Adventure task (see [[Adventure Tasks]]).

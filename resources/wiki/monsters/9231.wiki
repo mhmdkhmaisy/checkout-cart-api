@@ -1,0 +1,22 @@
+type: npc
+subject: 9231
+category: Monsters
+summary: Stage 2 of the Starter Zone, on the Cinder Chapel island of Shadowfall Vale.
+status: published
+===
+The **Hellfire Wizard** is stage 2 of 6 of the Starter Zone. It lives on the **Cinder Chapel**, one of the floating islands of Shadowfall Vale. See [[Getting Started]] for the whole zone.
+
+## Requirements
+- Finish stage 1: 5 [[npc:12815|Sirenic Predator]] kills. Your monsters then move to this island.
+- Only your current stage counts: killing a monster of another stage tells you which one you should be killing.
+
+## Unlocks
+- **10 kills** finish stage 2 and pay 5 [[item:14926|Starter Box]], 10 [[item:13073|Starter Key]] and 500 [[item:10835|Aragon Taxbags]].
+- Your monsters then move up to the next island: the [[npc:5957|Noxious Troll]].
+
+## Where to find it
+- Ctrl+T, then **Minigames > Starter Zone** (`::starter` and `::train` work too).
+- You get **12 monsters of your own** for your current stage; other players can't see or take them. They come back about 5 seconds after they die.
+- It doesn't attack first. It has 150 HP and hits 50 or less.
+
+{{drops npc=9231}}

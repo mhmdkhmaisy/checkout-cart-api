@@ -1,0 +1,22 @@
+type: npc
+subject: 11
+category: Monsters
+summary: Stage 5 of the Starter Zone, on the Gloom Hollow island of Shadowfall Vale.
+status: published
+===
+The **Shadow Eye** is stage 5 of 6 of the Starter Zone. It lives on the **Gloom Hollow**, one of the floating islands of Shadowfall Vale. See [[Getting Started]] for the whole zone.
+
+## Requirements
+- Finish stage 4: 20 [[npc:11307|Killing Machine]] kills. Your monsters then move to this island.
+- Only your current stage counts: killing a monster of another stage tells you which one you should be killing.
+
+## Unlocks
+- **30 kills** finish stage 5 and pay the Dormant armour: [[item:17901|Dormant helm]], [[item:17899|Dormant body]], [[item:17902|Dormant legs]] and [[item:14598|Dormant Gloves]].
+- Your monsters then move up to the next island: the [[npc:11380|ShadowLord]].
+
+## Where to find it
+- Ctrl+T, then **Minigames > Starter Zone** (`::starter` and `::train` work too).
+- You get **12 monsters of your own** for your current stage; other players can't see or take them. They come back about 5 seconds after they die.
+- It doesn't attack first. It has 300 HP and hits 50 or less.
+
+{{drops npc=11}}

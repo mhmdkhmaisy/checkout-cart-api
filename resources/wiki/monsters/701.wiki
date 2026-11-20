@@ -1,0 +1,30 @@
+type: npc
+subject: 701
+category: Monsters
+summary: Zone 11 of 16 of the Zones chain, in The Blood Court.
+status: published
+===
+**Dracula** is zone 11 of 16 of [[The Zones Chain]]. It lives in its own arena, **The Blood Court**.
+
+## Requirements
+- **7,500 [[npc:710|Nymora]] kills**.
+- Or have it as your **Slayer task** (Hard): a task skips the kill requirement.
+- The requirement is checked when you attack, not when you teleport: you can always go and look.
+
+## Unlocks
+- **10,000 kills** unlock [[npc:700|Poseidon]], the next zone.
+- **5,000 kills** unlock the [[npc:4972|Verdant Dragon]] (see [[Early Bosses]]).
+
+## Where to find it
+- Ctrl+T, then **Zones > Dracula**. Or press **Ctrl+Z** (`::zones`): the Zones window marks your next zone and shows what it needs.
+- You get **41 monsters of your own** in the arena; other players can't see, attack or steal them. They wander 2 tiles and come back about 5 seconds after they die.
+- The arena is multi-combat, so an AOE weapon clears a group at once.
+- To leave, use the **town board** at the landing.
+
+## Combat
+It fights in **melee**, doesn't attack first and has 10,500 HP with a max hit of 150.
+
+{{drops npc=701}}
+
+## Collection log
+Its log holds its whole table except the bones. Completing it pays a [[item:19938|$50 Bond]] straight to your bank.
