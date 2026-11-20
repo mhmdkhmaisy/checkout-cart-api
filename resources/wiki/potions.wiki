@@ -6,7 +6,7 @@ status: published
 ===
 Some potions run on a **timer** instead of lasting until you take damage. Click one in your inventory to drink it. Every active one shows as a tile at the edge of the game screen with the time left.
 
-![Potion timer tiles on the right of the game screen](/assets/wiki/images/shots/potion-timers.jpg)
+![Potion timer tiles](/assets/wiki/images/shots/potion-timers.png)
 
 ## Timer tiles
 

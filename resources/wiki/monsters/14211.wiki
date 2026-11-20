@@ -6,8 +6,6 @@ status: published
 ===
 **Cerberax** is an Elite boss, a three-headed hound of hellfire. Every fight is an instance for you and your party. In the teleport menu it is listed as Cerberax Elite Boss.
 
-![Cerberax](/assets/wiki/images/shots/cerberax.jpg)
-
 ## Requirements
 - The [[item:9196|Dragon Trophy]].
 - **1,000 [[npc:14154|Umbra, The Eternal Hound]] kills**.

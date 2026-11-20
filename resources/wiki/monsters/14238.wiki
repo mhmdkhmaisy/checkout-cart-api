@@ -6,9 +6,6 @@ status: published
 ===
 The **Turkey** is the event monster of the **Thanksgiving** event. Turkeys live in the fenced field of **Harvest Hollow**, an autumn valley.
 
-![Turkeys on the Harvest Hollow field](/assets/wiki/images/shots/harvest-hollow-field.jpg)
-![Hunting with a Turkey Slayer](/assets/wiki/images/shots/turkey-slayer.jpg)
-
 ## Requirements
 - A [[item:8753|Turkey Slayer]] (tiers I to V). Nothing else hurts a turkey, and spells don't work on them. The **Pilgrim Elder** at the field's south gate gives you Tier I for free.
 - You can shoot **10,000 turkeys per clock hour**, counted by account and by IP. The count resets at the top of each hour.

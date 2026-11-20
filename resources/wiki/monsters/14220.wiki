@@ -6,8 +6,6 @@ status: published
 ===
 The **Orc Brute** is the biggest of the four orcs of **the Orc Stronghold**, Elite Zone I: a war camp on a mountain plateau and the first zone after [[The Zones Chain]]. It guards the yard with the [[npc:14217|Orc Warrior]], [[npc:14218|Orc Marksman]] and [[npc:14219|Orc Shaman]].
 
-![The Orc Stronghold war camp](/assets/wiki/images/shots/orc-stronghold-camp.jpg)
-
 ## Requirements
 - The [[npc:510|Exodia]] collection log.
 - The [[npc:14194|Ignarok]] collection log.

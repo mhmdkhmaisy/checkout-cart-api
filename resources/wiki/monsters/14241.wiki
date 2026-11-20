@@ -6,9 +6,6 @@ status: published
 ===
 The **Pilgrim Tyrant** is a Thanksgiving global boss: one spawns for the whole server, and everyone fights the same one. This giant pilgrim with a blunderbuss takes the stubble field on the corn terrace of **Harvest Hollow**, the Thanksgiving map.
 
-![The Pilgrim Tyrant](/assets/wiki/images/shots/pilgrim-tyrant.jpg)
-![Sky Volley: fire rains on the field](/assets/wiki/images/shots/pilgrim-tyrant-volley.jpg)
-
 ## Requirements
 - None to fight it. It only has to be alive.
 

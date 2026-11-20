@@ -6,8 +6,6 @@ status: published
 ===
 The **Bloodfang Spider** is one of the four spiders of the brood in **the Araxxi Lair**, Elite Zone III: a web-strung plaza of acid pools beneath the spider gate. It swarms the lobby with the [[npc:14213|Venomfang]], [[npc:14215|Frostfang]] and [[npc:14216|Voidfang]] spiders.
 
-![Spider broods in the Araxxi Lair lobby](/assets/wiki/images/shots/araxxi-lair-lobby.jpg)
-
 ## Requirements
 - The **Revenant Caves** collection log (from the [[npc:14223|Revenant Horror]] and [[npc:14224|Revenant Demon]] of Elite Zone II).
 - The [[item:9196|Dragon Trophy]].

@@ -6,8 +6,6 @@ status: published
 ===
 **Oxcus, The King** is a global boss: one spawns for the whole server, and everyone fights the same one. This red and yellow war mech is the donator boss: donations summon it.
 
-![Oxcus, The King](/assets/wiki/images/shots/oxcus.jpg)
-
 ## Requirements
 - None to fight it. It only has to be alive.
 
