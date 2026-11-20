@@ -1,0 +1,16 @@
+type: item
+subject: 16465
+category: Items
+summary: Item, dropped by 49 monsters and found in the Godly Casket, Gold Casket and more.
+status: published
+===
+**PvM Box** is an item.
+
+## How to get it
+
+- Sold in the **Loyalty Points Store** for 10,000 Loyalty Points.
+- Found in the [[item:14025]], 11% of rewards (3 at a time).
+- Found in the [[item:14024]], 10% of rewards (5 at a time).
+- Found in the [[item:4556]], 1.8% of rewards.
+
+{{droppedby item=16465}}

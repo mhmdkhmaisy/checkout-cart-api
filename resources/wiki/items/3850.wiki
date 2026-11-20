@@ -1,0 +1,13 @@
+type: item
+subject: 3850
+category: Items
+summary: Shield, dropped by 1 monster.
+status: published
+===
+**Spikerz off-hand sword** is an item worn in the shield slot.
+
+{{stats item=3850}}
+
+## How to get it
+
+{{droppedby item=3850}}

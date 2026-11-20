@@ -1,0 +1,15 @@
+type: item
+subject: 16600
+category: Items
+summary: Item.
+status: published
+===
+**Titanforged (Range) medalion** is an item.
+
+## How to get it
+
+- A rare from the Rift of the Titans chest (object 8439, opened with a Titan Key): 1 in 650 for any of 5 rares, so about 1 in 3,250 per key (at best about 1 in 1,250 after sacrificing [[item:18403]]).
+
+## Used to make
+
+- [[item:8041]] (1 needed)

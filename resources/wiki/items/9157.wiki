@@ -1,0 +1,17 @@
+type: item
+subject: 9157
+category: Items
+summary: Ring, sold in the Wandering Merchant Shop.
+status: published
+===
+**Wanderer Ring** is an item worn in the ring slot.
+
+{{stats item=9157}}
+
+## How to get it
+
+- Sold in the **Wandering Merchant Shop** for 50,000 Wandering Merchant Token.
+
+## Used to make
+
+- [[item:9390]] (1 needed, 10% success, kept on a failure)

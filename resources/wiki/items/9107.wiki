@@ -1,0 +1,17 @@
+type: item
+subject: 9107
+category: Items
+summary: Shield.
+status: published
+===
+**Prophet Shield (i)** is an item worn in the shield slot.
+
+{{stats item=9107}}
+
+## How to get it
+
+- Use a Prophet Stamp on the Prophet Shield Prophet Shield: both are used up and you get Prophet Shield (i). Stamps come from Isle of Lost Souls Season 4 exchanges (7,500 [[item:21155]] each).
+
+## Used to make
+
+- [[item:17863]] (1 needed)

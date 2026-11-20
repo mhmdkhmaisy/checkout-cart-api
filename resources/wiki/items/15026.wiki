@@ -1,0 +1,17 @@
+type: item
+subject: 15026
+category: Items
+summary: Gloves, made with the item upgrader.
+status: published
+===
+**Primordial gloves** is an item worn in the hands slot.
+
+{{stats item=15026}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:11561]], [[item:5227]], 2 [[item:11314]], 1,000,000,000 [[item:10835]] and 5,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9279]] (1 needed)

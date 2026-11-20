@@ -1,0 +1,15 @@
+type: item
+subject: 14628
+category: Items
+summary: Item.
+status: published
+===
+**Rune Trophy** is an item.
+
+## How to get it
+
+- Earned as a trophy once you have done all of these:
+  - Complete 70 Achievements
+  - Kill 500,000 NPC Kills
+  - Complete 40 Collection Log
+  - Complete Kerberos Log

@@ -1,0 +1,13 @@
+type: item
+subject: 17862
+category: Items
+summary: Aura, made with the item upgrader.
+status: published
+===
+**Divine Prophet Aura** is an item worn in the aura slot.
+
+{{stats item=17862}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9063]], [[item:15204]], 1,000,000,000 [[item:7629]] and 200 [[item:14818]]. The upgrade always works.

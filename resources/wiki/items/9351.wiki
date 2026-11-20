@@ -1,0 +1,21 @@
+type: item
+subject: 9351
+category: Items
+summary: Body armour, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
+status: published
+===
+**Apex Platebody** is an item worn in the body slot.
+
+{{stats item=9351}}
+
+## How to get it
+
+- Found in the [[item:16595]], 1% of rewards.
+- Found in the [[item:11585]], 0.67% of rewards.
+- Found in the [[item:9402]], 0.36% of rewards.
+- Made with the item upgrader from [[item:19732]], [[item:19926]], [[item:3882]], [[item:9506]], [[item:21013]], [[item:3293]], [[item:9125]] and [[item:9409]]. The upgrade has a 10% chance of success. On a failure, the [[item:9409]] is lost; the rest is kept.
+
+## Used to make
+
+- [[item:16630]] (1 needed, 80% success, lost on a failure)
+- [[item:19813]] (1 needed, 10% success, kept on a failure)

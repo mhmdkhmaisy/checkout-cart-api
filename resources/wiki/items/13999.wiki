@@ -1,0 +1,16 @@
+type: item
+subject: 13999
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Prismatic crystal** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:13705]], [[item:13706]] and [[item:13704]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9278]] (1 needed)
+- [[item:9279]] (1 needed)

@@ -1,0 +1,17 @@
+type: item
+subject: 9200
+category: Items
+summary: Body armour.
+status: published
+===
+**Prophet Platebody (i)** is an item worn in the body slot.
+
+{{stats item=9200}}
+
+## How to get it
+
+- Use a Prophet Stamp on the Prophet Platebody Prophet's Platebody: both are used up and you get the (i) platebody. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each).
+
+## Used to make
+
+- [[item:17867]] (1 needed)

@@ -10,9 +10,14 @@
         ['label' => 'Read', 'active' => true],
         auth()->user()?->canEditWiki() ? ['label' => 'Create page', 'icon' => 'pen', 'url' => route('wiki.manage.pages.create', ['type' => 'item', 'subject' => $item->item_id])] : null,
     ]])
+    @include('wiki.partials.hide-toggle', ['type' => 'item', 'id' => $item->item_id, 'hidden' => $hidden ?? false])
 @endsection
 
 @section('wiki-body')
+    @if ($hidden ?? false)
+        <div class="wk-notice wk-notice-hidden"><span class="wk-tag wk-tag-draft">Hidden</span> This {{ 'item' }} is hidden from the wiki: readers get a not-found page. Only owners and wiki editors see it.</div>
+    @endif
+
     @include('wiki.partials.item-body')
 @endsection
 

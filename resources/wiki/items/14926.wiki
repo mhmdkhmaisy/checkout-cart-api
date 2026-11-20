@@ -1,0 +1,20 @@
+type: item
+subject: 14926
+category: Items
+summary: Item, dropped by 8 monsters and sold in the Starters store.
+status: published
+===
+**Starter Box** is an item.
+
+## How to get it
+
+- Sold in the **Starters store** for 300 [[item:19864]].
+- Part of the [[Getting Started|starting kit]] every new account gets (2 of them).
+- Reward for stage 1 of the [[Getting Started|Starter Zone]] (2 of them), for 5 [[npc:12815]] kills.
+- Reward for stage 2 of the [[Getting Started|Starter Zone]] (5 of them), for 10 [[npc:9231]] kills.
+- Can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].
+- Reward for the Adventure task *Claim a vote scroll* (3 of them).
+- Reward for the Adventure task *Complete Starter zone* (5 of them).
+- Reward for the Adventure task *Complete Easy Slayer tasks* (8 of them).
+
+{{droppedby item=14926}}

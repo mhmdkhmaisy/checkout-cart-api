@@ -1,0 +1,13 @@
+type: item
+subject: 18382
+category: Items
+summary: Leg armour, sold in the Claw Token Shop.
+status: published
+===
+**Blazed Platelegs** is an item worn in the legs slot.
+
+{{stats item=18382}}
+
+## How to get it
+
+- Sold in the **Claw Token Shop** for 3 Claws Tokens.

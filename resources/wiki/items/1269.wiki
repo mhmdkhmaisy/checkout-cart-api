@@ -1,0 +1,13 @@
+type: item
+subject: 1269
+category: Items
+summary: Weapon, sold in the Mining Instructors Store.
+status: published
+===
+**Steel pickaxe** is a weapon.
+
+{{stats item=1269}}
+
+## How to get it
+
+- Sold in the **Mining Instructors Store** for 1 [[item:10835]].

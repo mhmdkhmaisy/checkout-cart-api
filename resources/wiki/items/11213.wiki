@@ -1,0 +1,15 @@
+type: item
+subject: 11213
+category: Items
+summary: Item.
+status: published
+===
+**Forsaken Pet** is an item.
+
+## How to get it
+
+- A rare from the Forsaken Chest (object 2161, opened with a Forsaken Key from the Forsaken Trinity): one 1 in 450 roll for any rare, then one of 13 rares, so about 1 in 5,850 per key.
+
+## Used to make
+
+- [[item:12202]] (1 needed)

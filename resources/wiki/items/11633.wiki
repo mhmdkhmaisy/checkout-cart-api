@@ -1,0 +1,13 @@
+type: item
+subject: 11633
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Hades Scythe** is a weapon.
+
+{{stats item=11633}}
+
+## How to get it
+
+{{droppedby item=11633}}

@@ -1,0 +1,29 @@
+type: item
+subject: 9216
+category: Items
+summary: Item, made with the item upgrader and found in the Apex Casket.
+status: published
+===
+**Owner (U) Shard** is an item.
+
+## How to get it
+
+- Found in the [[item:17880]], 0.45% of rewards.
+- Made with the item upgrader from [[item:9407]], 2 [[item:14818]] and 5,000,000 [[item:7629]]. The upgrade has a 10% chance of success. On a failure, everything is lost.
+
+## Used to make
+
+- [[item:7038]] (1 needed)
+- [[item:9133]] (1 needed, 50% success, lost on a failure)
+- [[item:9537]] (1 needed)
+- [[item:9546]] (1 needed)
+- [[item:9555]] (1 needed)
+- [[item:21012]] (1 needed)
+- [[item:21013]] (1 needed)
+- [[item:21014]] (1 needed)
+- [[item:21015]] (2 needed)
+- [[item:21017]] (1 needed)
+- [[item:21018]] (1 needed)
+- [[item:21019]] (1 needed)
+- [[item:21022]] (2 needed)
+- [[item:21023]] (2 needed)

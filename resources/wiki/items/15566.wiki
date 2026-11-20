@@ -1,0 +1,22 @@
+type: item
+subject: 15566
+category: Items
+summary: Cape, found in the Diamond Casket, Mystery Easter Egg and more.
+status: published
+===
+**Owner cape** is an item worn in the cape slot.
+
+{{stats item=15566}}
+
+## How to get it
+
+- Found in the [[item:14023]], 7.5% of rewards.
+- Found in the [[item:9115]], 6% of rewards.
+- Found in the [[item:13996]], 3% of rewards.
+- Found in the [[item:17878]], 2.7% of rewards.
+
+## Used to make
+
+- [[item:7038]] (1 needed)
+- [[item:9353]] (1 needed, 10% success, lost on a failure)
+- [[item:18483]] (1 needed, 35% success, kept on a failure)

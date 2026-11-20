@@ -1,0 +1,17 @@
+type: item
+subject: 11569
+category: Items
+summary: Boots, dropped by 1 monster.
+status: published
+===
+**Ethereal Boots** is an item worn in the feet slot.
+
+{{stats item=11569}}
+
+## How to get it
+
+{{droppedby item=11569}}
+
+## Used to make
+
+- [[item:11575]] (1 needed, 80% success, kept on a failure)

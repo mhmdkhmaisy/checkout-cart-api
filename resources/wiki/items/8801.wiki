@@ -1,0 +1,27 @@
+type: item
+subject: 8801
+category: Items
+summary: Item.
+status: published
+===
+**Blood Slayer Token** is an item.
+
+## How to get it
+
+- Given on every kill of your Blood Slayer task monster: 4 to 9 tokens per kill (doubled while the Well of Goodwill Double Drop Rate perk runs).
+- One-time Adventure task reward: 5,000 tokens (plus 10 [[item:5205]] and Ascendant Boots) for completing 20 Blood Slayer tasks.
+
+## Used to make
+
+- [[item:9893]] (5,000 needed)
+- [[item:9894]] (5,000 needed)
+- [[item:9895]] (5,000 needed)
+- [[item:9896]] (10,000 needed)
+- [[item:9897]] (5,000 needed)
+- [[item:9898]] (5,000 needed)
+- [[item:9899]] (5,000 needed)
+- [[item:10155]] (10,000 needed)
+- [[item:10164]] (5,000 needed)
+- [[item:10900]] (5,000 needed)
+- [[item:10901]] (5,000 needed)
+- [[item:10902]] (10,000 needed)

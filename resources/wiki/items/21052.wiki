@@ -1,0 +1,16 @@
+type: item
+subject: 21052
+category: Items
+summary: Cape, found in the Summer Casket, Toolkit and more.
+status: published
+===
+**Godly Wings** is an item worn in the cape slot.
+
+{{stats item=21052}}
+
+## How to get it
+
+- Found in the [[item:9403]], 6.7% of rewards.
+- Found in the [[item:9265]], 5% of rewards.
+- Found in the [[item:17880]], 1.2% of rewards.
+- Found in the [[item:17878]], 0.42% of rewards.

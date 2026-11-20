@@ -1,0 +1,17 @@
+type: item
+subject: 9133
+category: Items
+summary: Quiver, made with the item upgrader.
+status: published
+===
+**Owner Quiver (u)** is an item worn in the ammo slot.
+
+{{stats item=9133}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:16607]], 2,500 [[item:18654]], 2,500 [[item:18655]], 2,500 [[item:18656]], 2,500 [[item:18657]], 3 [[item:14818]], 25,000,000 [[item:7629]], 5 [[item:14821]] and [[item:9216]]. The upgrade has a 50% chance of success. On a failure, the [[item:18654]], [[item:18655]], [[item:18656]], [[item:18657]], [[item:14818]], [[item:7629]], [[item:14821]] and [[item:9216]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:8798]] (1 needed, 40% success, kept on a failure)

@@ -1,0 +1,13 @@
+type: item
+subject: 16591
+category: Items
+summary: Quiver, made with the item upgrader.
+status: published
+===
+**Apex Quiver** is an item worn in the ammo slot.
+
+{{stats item=16591}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:8798]], 10,000 [[item:18654]], 10,000 [[item:18655]], 10,000 [[item:18656]], 10,000 [[item:18657]], 15 [[item:14821]], 250 [[item:14818]], 1,000,000,000 [[item:7629]] and 250 [[item:9132]]. The upgrade has a 50% chance of success. On a failure, the [[item:18654]], [[item:18655]], [[item:18656]], [[item:18657]], [[item:14821]], [[item:14818]], [[item:7629]] and [[item:9132]] are lost; the rest is kept.

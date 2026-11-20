@@ -1,0 +1,13 @@
+type: item
+subject: 16435
+category: Items
+summary: Weapon, an Adventure task reward.
+status: published
+===
+**Adventurer blade** is a weapon.
+
+{{stats item=16435}}
+
+## How to get it
+
+- Reward for the Adventure task *Complete Easy Slayer tasks*.

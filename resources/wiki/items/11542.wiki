@@ -1,0 +1,17 @@
+type: item
+subject: 11542
+category: Items
+summary: Ring.
+status: published
+===
+**Majestic Ring** is an item worn in the ring slot.
+
+{{stats item=11542}}
+
+## How to get it
+
+- A rare from the Diamond Goodiebag Island chest (opened with a [[item:13441]]): weight 3,000 of 653,000, about 1 in 218 per key.
+
+## Used to make
+
+- [[item:11302]] (1 needed, 10% success, kept on a failure)

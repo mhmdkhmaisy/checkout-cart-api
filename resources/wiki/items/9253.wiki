@@ -1,0 +1,15 @@
+type: item
+subject: 9253
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Umbra the Hound Pet** is an item.
+
+## How to get it
+
+{{droppedby item=9253}}
+
+## Used to make
+
+- [[item:9250]] (1 needed)

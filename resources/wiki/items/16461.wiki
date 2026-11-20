@@ -1,0 +1,15 @@
+type: item
+subject: 16461
+category: Items
+summary: Item, dropped by 29 monsters and found in the Godly Casket, Gold Casket and more.
+status: published
+===
+**OP PvM Box** is an item.
+
+## How to get it
+
+- Found in the [[item:14025]], 11% of rewards (2 at a time).
+- Found in the [[item:14024]], 10% of rewards (4 at a time).
+- Found in the [[item:4556]], 1.8% of rewards.
+
+{{droppedby item=16461}}

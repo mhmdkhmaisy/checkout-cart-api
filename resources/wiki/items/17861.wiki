@@ -1,0 +1,13 @@
+type: item
+subject: 17861
+category: Items
+summary: Ring, made with the item upgrader.
+status: published
+===
+**Divine Prophet Ring** is an item worn in the ring slot.
+
+{{stats item=17861}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9061]], [[item:15204]], 1,000,000,000 [[item:7629]] and 200 [[item:14818]]. The upgrade always works.

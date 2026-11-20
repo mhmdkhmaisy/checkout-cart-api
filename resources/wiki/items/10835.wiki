@@ -1,0 +1,95 @@
+type: item
+subject: 10835
+category: Items
+summary: Item, dropped by 111 monsters and found in the Mystery Easter Egg and Poke Raid Box.
+status: published
+===
+**Aragon Taxbags** is an item.
+
+## How to get it
+
+- Sold in the **Starters store** for 2 [[item:19864]].
+- Found in the [[item:9115]], 6.7% of rewards (50,000,000 at a time).
+- Found in the [[item:4556]], 1.8% of rewards (50,000 at a time).
+- Part of the [[Getting Started|starting kit]] every new account gets (100 of them).
+- Reward for stage 2 of the [[Getting Started|Starter Zone]] (500 of them), for 10 [[npc:9231]] kills.
+- Can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].
+- Reward for the Adventure task *Claim a vote scroll* (250 of them).
+- Reward for the Adventure task *Open boxes of any kind* (500 of them).
+
+{{droppedby item=10835}}
+
+## Used to make
+
+- [[item:2542]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:3817]] (1,000,000,000 needed, 25% success, lost on a failure)
+- [[item:5226]] (500,000,000 needed)
+- [[item:5227]] (500,000,000 needed)
+- [[item:5228]] (500,000,000 needed)
+- [[item:5229]] (500,000,000 needed)
+- [[item:5230]] (500,000,000 needed)
+- [[item:6932]] (500,000,000 needed, 35% success, lost on a failure)
+- [[item:8040]] (2,000,000,000 needed)
+- [[item:8041]] (2,000,000,000 needed)
+- [[item:8042]] (2,000,000,000 needed)
+- [[item:9392]] (500,000,000 needed)
+- [[item:9393]] (100,000,000 needed, 40% success, lost on a failure)
+- [[item:9396]] (500,000,000 needed)
+- [[item:9408]] (1,000,000,000 needed)
+- [[item:9409]] (1,000,000,000 needed)
+- [[item:9410]] (1,000,000,000 needed)
+- [[item:9411]] (1,000,000,000 needed)
+- [[item:9412]] (1,000,000,000 needed)
+- [[item:9530]] (100,000,000 needed, 50% success, lost on a failure)
+- [[item:9531]] (100,000,000 needed, 50% success, lost on a failure)
+- [[item:9532]] (100,000,000 needed, 50% success, lost on a failure)
+- [[item:9533]] (100,000,000 needed, 50% success, lost on a failure)
+- [[item:9534]] (100,000,000 needed, 50% success, lost on a failure)
+- [[item:10946]] (250,000,000 needed, 50% success, lost on a failure)
+- [[item:11629]] (50,000,000 needed, 75% success, lost on a failure)
+- [[item:12708]] (1,000,000,000 needed)
+- [[item:13239]] (1,000,000,000 needed)
+- [[item:13699]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:13700]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:13701]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:14910]] (100,000,000 needed, 40% success, lost on a failure)
+- [[item:15026]] (1,000,000,000 needed)
+- [[item:15032]] (1,000,000,000 needed)
+- [[item:15376]] (100,000,000 needed, 50% success, lost on a failure)
+- [[item:16578]] (1,000,000,000 needed)
+- [[item:16589]] (1,000,000,000 needed)
+- [[item:16601]] (100,000,000 needed, 45% success, lost on a failure)
+- [[item:16603]] (200,000,000 needed, 40% success, lost on a failure)
+- [[item:16604]] (500,000,000 needed, 35% success, lost on a failure)
+- [[item:16605]] (300,000,000 needed, 35% success, lost on a failure)
+- [[item:16607]] (500,000,000 needed, 35% success, lost on a failure)
+- [[item:16609]] (750,000,000 needed)
+- [[item:17868]] (1,000,000,000 needed)
+- [[item:17869]] (1,000,000,000 needed)
+- [[item:17870]] (1,000,000,000 needed)
+- [[item:18441]] (250,000,000 needed, 35% success, lost on a failure)
+- [[item:18483]] (50,000,000 needed, 35% success, lost on a failure)
+- [[item:18491]] (50,000,000 needed, 75% success, lost on a failure)
+- [[item:18495]] (50,000,000 needed, 75% success, lost on a failure)
+- [[item:18497]] (50,000,000 needed, 75% success, lost on a failure)
+- [[item:18498]] (50,000,000 needed, 75% success, lost on a failure)
+- [[item:18499]] (100,000,000 needed, 40% success, lost on a failure)
+- [[item:18501]] (250,000,000 needed, 35% success, lost on a failure)
+- [[item:18634]] (250,000,000 needed, 60% success, lost on a failure)
+- [[item:18660]] (1,000,000,000 needed)
+- [[item:18747]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:18801]] (250,000,000 needed, 60% success, lost on a failure)
+- [[item:18836]] (250,000,000 needed, 60% success, lost on a failure)
+- [[item:18837]] (250,000,000 needed, 60% success, lost on a failure)
+- [[item:18838]] (250,000,000 needed, 60% success, lost on a failure)
+- [[item:18840]] (250,000,000 needed, 60% success, lost on a failure)
+- [[item:19921]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:19922]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:20082]] (500,000,000 needed)
+- [[item:20488]] (250,000,000 needed, 35% success, lost on a failure)
+- [[item:21021]] (500,000,000 needed)
+- [[item:21024]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:21025]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:21041]] (500,000,000 needed)
+- [[item:21113]] (50,000,000 needed, 45% success, lost on a failure)
+- [[item:21114]] (50,000,000 needed, 45% success, lost on a failure)

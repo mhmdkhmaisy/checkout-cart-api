@@ -1,0 +1,17 @@
+type: item
+subject: 19945
+category: Items
+summary: Shield, made with the item upgrader.
+status: published
+===
+**Emperor's Shield** is an item worn in the shield slot.
+
+{{stats item=19945}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9118]], 2 [[item:20950]], [[item:21156]], 25 [[item:14818]] and 100,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9358]] (1 needed, 10% success, kept on a failure)

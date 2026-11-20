@@ -1,0 +1,13 @@
+type: item
+subject: 17839
+category: Items
+summary: Cape, dropped by 1 monster.
+status: published
+===
+**Halloween Wings** is an item worn in the cape slot.
+
+{{stats item=17839}}
+
+## How to get it
+
+{{droppedby item=17839}}

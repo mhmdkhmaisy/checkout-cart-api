@@ -1,0 +1,15 @@
+type: item
+subject: 5606
+category: Items
+summary: Item, sold in the MOB Ticket Store.
+status: published
+===
+**Instance voucher** is an item.
+
+## How to get it
+
+- Sold in the **MOB Ticket Store** for 10,000 [[item:7629]].
+
+## Used to make
+
+- [[item:3816]] (500 needed)

@@ -1,0 +1,21 @@
+type: item
+subject: 16551
+category: Items
+summary: Body armour, found in the Godly Casket, Diamond Casket and more and sold in the Cursed Barrows Shop and Looney Store.
+status: published
+===
+**Cursed Platebody** is an item worn in the body slot.
+
+{{stats item=16551}}
+
+## How to get it
+
+- Sold in the **Cursed Barrows Shop** for 50 Barrows Points.
+- Sold in the **Looney Store**.
+- Found in the [[item:14025]], 5.6% of rewards.
+- Found in the [[item:14023]], 3.1% of rewards.
+- Found in the [[item:14024]], 2.5% of rewards.
+
+## Used to make
+
+- [[item:13700]] (1 needed, 45% success, kept on a failure)

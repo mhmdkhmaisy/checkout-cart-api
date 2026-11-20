@@ -1,0 +1,13 @@
+type: item
+subject: 6310
+category: Items
+summary: Body armour, dropped by 1 monster.
+status: published
+===
+**MysteryMan Chestplate** is an item worn in the body slot.
+
+{{stats item=6310}}
+
+## How to get it
+
+{{droppedby item=6310}}

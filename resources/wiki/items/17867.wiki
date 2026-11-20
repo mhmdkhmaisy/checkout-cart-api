@@ -1,0 +1,13 @@
+type: item
+subject: 17867
+category: Items
+summary: Body armour, made with the item upgrader.
+status: published
+===
+**Divine Prophet Platebody** is an item worn in the body slot.
+
+{{stats item=17867}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9200]], [[item:15204]], 1,000,000,000 [[item:7629]] and 200 [[item:14818]]. The upgrade always works.

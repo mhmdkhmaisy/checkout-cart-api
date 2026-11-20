@@ -1,0 +1,17 @@
+type: item
+subject: 8985
+category: Items
+summary: Cape.
+status: published
+===
+**Prophet Wings (i)** is an item worn in the cape slot.
+
+{{stats item=8985}}
+
+## How to get it
+
+- Use a Prophet Stamp on the Prophet Wings Prophet Wings: both are used up and you get Prophet Wings (i). Prophet Stamps come from Isle of Lost Souls Season 4 exchanges (7,500 [[item:21155]] each, 5 stamps per season).
+
+## Used to make
+
+- [[item:17859]] (1 needed)

@@ -1,0 +1,17 @@
+type: item
+subject: 21026
+category: Items
+summary: Weapon, dropped by 5 monsters.
+status: published
+===
+**Forgotten Scythe** is a weapon.
+
+{{stats item=21026}}
+
+## How to get it
+
+{{droppedby item=21026}}
+
+## Used to make
+
+- [[item:6611]] (1 needed, 50% success, kept on a failure)

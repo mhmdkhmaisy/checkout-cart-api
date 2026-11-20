@@ -1,0 +1,13 @@
+type: item
+subject: 5218
+category: Items
+summary: Helmet, dropped by 1 monster.
+status: published
+===
+**Nymora Helmet** is an item worn in the head slot.
+
+{{stats item=5218}}
+
+## How to get it
+
+{{droppedby item=5218}}

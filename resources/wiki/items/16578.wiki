@@ -1,0 +1,17 @@
+type: item
+subject: 16578
+category: Items
+summary: Boots, made with the item upgrader.
+status: published
+===
+**Astral Boots** is an item worn in the feet slot.
+
+{{stats item=16578}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:11562]], [[item:5226]], 2 [[item:11314]], 1,000,000,000 [[item:10835]] and 5,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9278]] (1 needed)

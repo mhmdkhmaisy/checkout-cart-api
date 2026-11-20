@@ -1,0 +1,15 @@
+type: item
+subject: 5212
+category: Items
+summary: Boots, dropped by 1 monster and found in the Skilling Box.
+status: published
+===
+**Poseidon Boots** is an item worn in the feet slot.
+
+{{stats item=5212}}
+
+## How to get it
+
+- Found in the [[item:16461]], 0.93% of rewards.
+
+{{droppedby item=5212}}

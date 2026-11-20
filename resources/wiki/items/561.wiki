@@ -1,0 +1,11 @@
+type: item
+subject: 561
+category: Items
+summary: Item, sold in the Magic Equipment Store.
+status: published
+===
+**Nature rune** is an item.
+
+## How to get it
+
+- Sold in the **Magic Equipment Store** for 1 [[item:10835]].

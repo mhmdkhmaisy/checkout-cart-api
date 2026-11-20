@@ -1,0 +1,17 @@
+type: item
+subject: 11540
+category: Items
+summary: Cape.
+status: published
+===
+**Majestic Cape** is an item worn in the cape slot.
+
+{{stats item=11540}}
+
+## How to get it
+
+- A rare from the Diamond Goodiebag Island chest (opened with a [[item:13441]]): weight 3,000 of 653,000, about 1 in 218 per key.
+
+## Used to make
+
+- [[item:11300]] (1 needed, 10% success, kept on a failure)

@@ -1,0 +1,17 @@
+type: item
+subject: 8811
+category: Items
+summary: Body armour, made with the item upgrader.
+status: published
+===
+**Galactic Slayer Melee Platebody** is an item worn in the body slot.
+
+{{stats item=8811}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:8884]], 25,000 [[item:8822]], 2,500 [[item:20983]] and [[item:8826]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9247]] (1 needed)

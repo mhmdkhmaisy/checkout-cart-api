@@ -1,0 +1,13 @@
+type: item
+subject: 1023
+category: Items
+summary: Cape, sold in the Fancy Clothing Store.
+status: published
+===
+**Cape** is an item worn in the cape slot.
+
+{{stats item=1023}}
+
+## How to get it
+
+- Sold in the **Fancy Clothing Store** for 2,190 [[item:10835]].

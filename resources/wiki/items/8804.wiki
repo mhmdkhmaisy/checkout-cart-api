@@ -1,0 +1,17 @@
+type: item
+subject: 8804
+category: Items
+summary: Item, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
+status: published
+===
+**Royal Summer Titan Pet** is an item.
+
+## How to get it
+
+- Found in the **Mythical Pet Box**, 1.5% of rewards.
+- Found in the [[item:9323]], 0.42% of rewards.
+- Made with the item upgrader from [[item:8803]], [[item:8805]], [[item:8806]], [[item:8807]], [[item:8808]], [[item:8809]], [[item:8829]], [[item:8830]], [[item:8831]], 10 [[item:14818]], 50,000,000 [[item:7629]] and 2,500 [[item:13233]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9325]] (1 needed)

@@ -1,0 +1,16 @@
+type: item
+subject: 19734
+category: Items
+summary: Boots, dropped by 1 monster and found in the Poke Raid Box and Skilling Box.
+status: published
+===
+**Magician Boots** is an item worn in the feet slot.
+
+{{stats item=19734}}
+
+## How to get it
+
+- Found in the [[item:4556]], 1.8% of rewards.
+- Found in the [[item:16461]], 0.93% of rewards.
+
+{{droppedby item=19734}}

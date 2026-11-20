@@ -1,0 +1,15 @@
+type: item
+subject: 9331
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Ignarok, the Ember Giant Pet** is an item.
+
+## How to get it
+
+{{droppedby item=9331}}
+
+## Used to make
+
+- [[item:18447]] (1 needed)

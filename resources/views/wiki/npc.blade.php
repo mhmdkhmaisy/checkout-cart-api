@@ -10,9 +10,14 @@
         ['label' => 'Read', 'active' => true],
         auth()->user()?->canEditWiki() ? ['label' => 'Create page', 'icon' => 'pen', 'url' => route('wiki.manage.pages.create', ['type' => 'npc', 'subject' => $npc->npc_id])] : null,
     ]])
+    @include('wiki.partials.hide-toggle', ['type' => 'npc', 'id' => $npc->npc_id, 'hidden' => $hidden ?? false])
 @endsection
 
 @section('wiki-body')
+    @if ($hidden ?? false)
+        <div class="wk-notice wk-notice-hidden"><span class="wk-tag wk-tag-draft">Hidden</span> This {{ 'NPC' }} is hidden from the wiki: readers get a not-found page. Only owners and wiki editors see it.</div>
+    @endif
+
     @include('wiki.partials.npc-body')
 @endsection
 

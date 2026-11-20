@@ -1,0 +1,11 @@
+type: item
+subject: 1511
+category: Items
+summary: Item, sold in the Smuggler's Items.
+status: published
+===
+**Logs** is an item.
+
+## How to get it
+
+- Sold in the **Smuggler's Items** for 455 [[item:10835]].

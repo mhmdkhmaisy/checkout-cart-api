@@ -1,0 +1,15 @@
+type: item
+subject: 5236
+category: Items
+summary: Gloves, dropped by 1 monster and found in the Skilling Box.
+status: published
+===
+**Poseidon Gloves** is an item worn in the hands slot.
+
+{{stats item=5236}}
+
+## How to get it
+
+- Found in the [[item:16461]], 0.93% of rewards.
+
+{{droppedby item=5236}}

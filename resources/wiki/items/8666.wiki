@@ -1,0 +1,13 @@
+type: item
+subject: 8666
+category: Items
+summary: Boots, dropped by 1 monster.
+status: published
+===
+**Exotic Boots** is an item worn in the feet slot.
+
+{{stats item=8666}}
+
+## How to get it
+
+{{droppedby item=8666}}

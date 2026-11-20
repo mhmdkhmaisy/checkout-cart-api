@@ -1,0 +1,13 @@
+type: item
+subject: 18491
+category: Items
+summary: Item, dropped by 1 monster and made with the item upgrader.
+status: published
+===
+**Verdant Dragon Pet** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:12159]] and 50,000,000 [[item:10835]]. The upgrade has a 75% chance of success. On a failure, everything is lost.
+
+{{droppedby item=18491}}

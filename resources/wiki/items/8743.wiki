@@ -1,0 +1,13 @@
+type: item
+subject: 8743
+category: Items
+summary: Weapon, dropped by 2 monsters.
+status: published
+===
+**Pilgrim Blunderbuss** is a weapon.
+
+{{stats item=8743}}
+
+## How to get it
+
+{{droppedby item=8743}}

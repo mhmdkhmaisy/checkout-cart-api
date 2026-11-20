@@ -1,0 +1,15 @@
+type: item
+subject: 16596
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Celestial Dust** is an item.
+
+## How to get it
+
+- Made with the item upgrader from 100 [[item:9132]], [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade has a 50% chance of success. On a failure, everything is lost.
+
+## Used to make
+
+- [[item:16598]] (200 needed)

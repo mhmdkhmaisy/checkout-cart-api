@@ -1,0 +1,17 @@
+type: item
+subject: 9208
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Dark Nexus Staff** is a weapon.
+
+{{stats item=9208}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:8042]], 1,000 [[item:9148]], [[item:9163]], 10 [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9127]] (1 needed)

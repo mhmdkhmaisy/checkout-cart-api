@@ -1,0 +1,13 @@
+type: item
+subject: 6936
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Ikelis Staff** is a weapon.
+
+{{stats item=6936}}
+
+## How to get it
+
+{{droppedby item=6936}}

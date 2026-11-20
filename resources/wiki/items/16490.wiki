@@ -1,0 +1,13 @@
+type: item
+subject: 16490
+category: Items
+summary: Body armour, an Adventure task reward.
+status: published
+===
+**Adventure Platebody** is an item worn in the body slot.
+
+{{stats item=16490}}
+
+## How to get it
+
+- Reward for the Adventure task *Complete 10 Achievements*.

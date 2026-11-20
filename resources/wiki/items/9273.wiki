@@ -1,0 +1,17 @@
+type: item
+subject: 9273
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Slayer Crossbow** is a weapon.
+
+{{stats item=9273}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:18501]] and 25,000 [[item:8800]]. The upgrade always works.
+
+## Used to make
+
+- [[item:10155]] (1 needed)

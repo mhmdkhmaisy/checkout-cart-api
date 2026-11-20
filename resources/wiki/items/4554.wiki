@@ -1,0 +1,13 @@
+type: item
+subject: 4554
+category: Items
+summary: Body armour, dropped by 1 monster.
+status: published
+===
+**Hades Platebody** is an item worn in the body slot.
+
+{{stats item=4554}}
+
+## How to get it
+
+{{droppedby item=4554}}

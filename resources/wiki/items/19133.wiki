@@ -1,0 +1,13 @@
+type: item
+subject: 19133
+category: Items
+summary: Leg armour, dropped by 1 monster.
+status: published
+===
+**Lightreaper platelegs** is an item worn in the legs slot.
+
+{{stats item=19133}}
+
+## How to get it
+
+{{droppedby item=19133}}

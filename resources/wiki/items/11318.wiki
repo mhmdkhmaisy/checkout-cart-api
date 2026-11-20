@@ -1,0 +1,13 @@
+type: item
+subject: 11318
+category: Items
+summary: Cape, made with the item upgrader.
+status: published
+===
+**Warchief's Standard** is an item worn in the cape slot.
+
+{{stats item=11318}}
+
+## How to get it
+
+- Made with the item upgrader from 2 [[item:11311]], 2 [[item:11312]], 2 [[item:11313]], 2 [[item:11317]], 40,000 [[item:11310]] and 7,500 [[item:11320]]. The upgrade always works.

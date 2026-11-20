@@ -1,0 +1,20 @@
+type: item
+subject: 9410
+category: Items
+summary: Leg armour, made with the item upgrader and found in the Toolkit and Apex Casket.
+status: published
+===
+**Owner Platelegs** is an item worn in the legs slot.
+
+{{stats item=9410}}
+
+## How to get it
+
+- Found in the [[item:9265]], 5.7% of rewards.
+- Found in the [[item:17880]], 1.5% of rewards.
+- Made with the item upgrader from 7 [[item:9407]], 1,000,000,000 [[item:10835]] and 5,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9352]] (1 needed, 10% success, lost on a failure)
+- [[item:21014]] (1 needed)

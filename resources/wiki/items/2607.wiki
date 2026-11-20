@@ -1,0 +1,9 @@
+type: item
+subject: 2607
+category: Items
+summary: Body armour.
+status: published
+===
+**Gladiator platebody** is an item worn in the body slot.
+
+{{stats item=2607}}

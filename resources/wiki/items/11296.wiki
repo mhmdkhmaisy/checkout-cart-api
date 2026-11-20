@@ -1,0 +1,11 @@
+type: item
+subject: 11296
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Divine Malevolence Scroll** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:11290]], 1,000 [[item:11303]], 1,000,000 [[item:9258]] and 500 [[item:14818]]. The upgrade always works.

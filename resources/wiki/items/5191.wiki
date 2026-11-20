@@ -1,0 +1,16 @@
+type: item
+subject: 5191
+category: Items
+summary: Body armour, dropped by 1 monster and found in the Skilling Box and Fortune Box.
+status: published
+===
+**Morphing platebody** is an item worn in the body slot.
+
+{{stats item=5191}}
+
+## How to get it
+
+- Found in the [[item:16461]], 5.9% of rewards.
+- Found in the [[item:16465]], 4.4% of rewards.
+
+{{droppedby item=5191}}

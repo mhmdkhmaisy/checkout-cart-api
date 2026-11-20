@@ -1,0 +1,13 @@
+type: item
+subject: 11576
+category: Items
+summary: Gloves, made with the item upgrader.
+status: published
+===
+**Omni Gloves** is an item worn in the hands slot.
+
+{{stats item=11576}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:19816]], [[item:11570]], [[item:11572]], [[item:11574]], 2 [[item:7042]], 2 [[item:16638]], 10,000,000 [[item:9258]], 2,000 [[item:14818]] and [[item:11422]]. The upgrade has a 80% chance of success. On a failure, the [[item:11422]] is lost; the rest is kept.

@@ -1,0 +1,13 @@
+type: item
+subject: 6577
+category: Items
+summary: Necklace, a Starter Zone reward.
+status: published
+===
+**Onyx necklace** is an item worn in the neck slot.
+
+{{stats item=6577}}
+
+## How to get it
+
+- Can come out of the Starter Chest at home (rare loot), opened with a [[item:13073]].

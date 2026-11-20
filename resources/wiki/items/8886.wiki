@@ -1,0 +1,17 @@
+type: item
+subject: 8886
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Boss Slayer Sword** is a weapon.
+
+{{stats item=8886}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9896]] and 50,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8813]] (1 needed)

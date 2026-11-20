@@ -1,0 +1,13 @@
+type: item
+subject: 13275
+category: Items
+summary: Boots, sold in the Loyalty Points Store.
+status: published
+===
+**Goku Boots** is an item worn in the feet slot.
+
+{{stats item=13275}}
+
+## How to get it
+
+- Sold in the **Loyalty Points Store** for 200,000 Loyalty Points.

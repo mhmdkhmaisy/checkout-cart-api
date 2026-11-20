@@ -1,0 +1,11 @@
+type: item
+subject: 11254
+category: Items
+summary: Item.
+status: published
+===
+**Ninja impling jar** is an item.
+
+## How to get it
+
+- Caught with Hunter: a Ninja Impling (Hunter level 74).

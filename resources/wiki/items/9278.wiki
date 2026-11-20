@@ -1,0 +1,17 @@
+type: item
+subject: 9278
+category: Items
+summary: Boots, made with the item upgrader.
+status: published
+===
+**Prismatic Boots** is an item worn in the feet slot.
+
+{{stats item=9278}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:13999]], [[item:16578]], [[item:12708]], [[item:13239]], 5 [[item:9280]], 10 [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9347]] (1 needed)

@@ -1,0 +1,13 @@
+type: item
+subject: 9309
+category: Items
+summary: Leg armour, found in the Summer Casket.
+status: published
+===
+**Black Pearl Platelegs** is an item worn in the legs slot.
+
+{{stats item=9309}}
+
+## How to get it
+
+- Found in the [[item:9403]], 0.45% of rewards.

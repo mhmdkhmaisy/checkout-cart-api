@@ -1,0 +1,20 @@
+type: item
+subject: 9507
+category: Items
+summary: Leg armour, dropped by 4 monsters and made with the item upgrader.
+status: published
+===
+**Valkyrie Legs** is an item worn in the legs slot.
+
+{{stats item=9507}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:3967]], [[item:6804]], 3 [[item:14818]] and 20,000,000 [[item:7629]]. The upgrade has a 50% chance of success. On a failure, the [[item:6804]], [[item:14818]] and [[item:7629]] are lost; the rest is kept.
+
+{{droppedby item=9507}}
+
+## Used to make
+
+- [[item:9352]] (1 needed, 10% success, kept on a failure)
+- [[item:19815]] (1 needed, 10% success, kept on a failure)

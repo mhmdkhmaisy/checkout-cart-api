@@ -1,0 +1,20 @@
+type: item
+subject: 20488
+category: Items
+summary: Weapon, made with the item upgrader and found in the Apex Casket.
+status: published
+===
+**Dark Angel Scythe** is a weapon.
+
+{{stats item=20488}}
+
+## How to get it
+
+- Found in the [[item:17880]], 4.3% of rewards.
+- Made with the item upgrader from [[item:9393]], 3 [[item:18019]], 250,000,000 [[item:10835]] and 10,000,000 [[item:7629]]. The upgrade has a 35% chance of success. On a failure, the [[item:18019]] and [[item:10835]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:8040]] (1 needed)
+- [[item:9269]] (1 needed)
+- [[item:18453]] (1 needed)

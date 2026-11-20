@@ -1,0 +1,14 @@
+type: item
+subject: 20000
+category: Items
+summary: Boots, sold in the Member Store II and Pk Points Store.
+status: published
+===
+**Steadfast boots** is an item worn in the feet slot.
+
+{{stats item=20000}}
+
+## How to get it
+
+- Sold in the **Member Store II** for 10,000,001 [[item:10835]].
+- Sold in the **Pk Points Store** for 10,000,001 [[item:10835]].

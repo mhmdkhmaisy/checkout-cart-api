@@ -1,0 +1,17 @@
+type: item
+subject: 11423
+category: Items
+summary: Leg armour.
+status: published
+===
+**Dreadfrost Robe Bottom** is an item worn in the legs slot.
+
+{{stats item=11423}}
+
+## How to get it
+
+- A rare from the Forsaken Chest (object 2161, opened with a Forsaken Key): one 1 in 450 roll for any rare, then one of 13 rares, so about 1 in 5,850 per key.
+
+## Used to make
+
+- [[item:16631]] (1 needed, 80% success, kept on a failure)

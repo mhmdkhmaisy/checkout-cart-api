@@ -1,0 +1,14 @@
+type: item
+subject: 19811
+category: Items
+summary: Item, dropped by 8 monsters and sold in the Trivia Rewards Store and MOB Ticket Store.
+status: published
+===
+**Deathtouch Dart** is an item.
+
+## How to get it
+
+- Sold in the **MOB Ticket Store** for 25,000 [[item:7629]].
+- Sold in the **Trivia Rewards Store** for 10 Trivia Points.
+
+{{droppedby item=19811}}

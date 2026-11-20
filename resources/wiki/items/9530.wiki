@@ -1,0 +1,21 @@
+type: item
+subject: 9530
+category: Items
+summary: Helmet, made with the item upgrader and found in the Eternal Casket.
+status: published
+===
+**Hellborn Helmet** is an item worn in the head slot.
+
+{{stats item=9530}}
+
+## How to get it
+
+- Found in the [[item:17878]], 2.7% of rewards.
+- Made with the item upgrader from 100,000,000 [[item:10835]], [[item:13699]] and [[item:12178]]. The upgrade has a 50% chance of success. On a failure, the [[item:10835]] and [[item:13699]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:5228]] (1 needed)
+- [[item:9214]] (1 needed)
+- [[item:9266]] (1 needed)
+- [[item:9270]] (1 needed)

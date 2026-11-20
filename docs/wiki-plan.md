@@ -248,10 +248,11 @@ Run once, in this order. The site's code (wiki phases 1 to 4, guides, monster pa
 
 **C. Host: written pages**
 
-10. Load the guides, then the 42 monster articles (both create the Guides and Monsters categories and the linked stubs):
+10. Load the guides, the 42 monster articles and the item articles (one per exported item; they create the Guides, Monsters and Items categories and the linked stubs):
     ```bash
     php artisan wiki:page resources/wiki --stubs
     php artisan wiki:page resources/wiki/monsters --stubs
+    php artisan wiki:page resources/wiki/items
     ```
     Load the data (step 9) first: pages and stubs loaded before it are titled from link text and don't follow the game's names.
 11. Check: `/wiki`, `/wiki/getting-started`, a monster page such as Yippie (search for it; render in the infobox, one Drops table), and `/wiki/manage/review`. Under wanted pages, "Adventure Tasks" and "Early Bosses" are expected (not written yet).
@@ -267,6 +268,8 @@ Run once, in this order. The site's code (wiki phases 1 to 4, guides, monster pa
 **After the first setup**
 
 - **Game data changed:** run `export.cmd` on your PC, then press Publish on the link. From now on the "stub pages" box only adds the NPCs and items that are new since the previous import. If an export would leave out an item a page links to, add it to `tools/wiki-export/show.txt`.
+- **Something on the wiki that shouldn't be there:** press **Hide** on its page, or paste ids at `/wiki/manage/hidden`. It stays hidden through every import. To stop the export sending it at all, add it to `tools/wiki-export/hide.txt` in the remaster repo.
+- **Item articles after a data change:** in the remaster repo run `item_sources.py`, then `item_articles.py` (new items only; `--overwrite` to redo all), commit the new `resources/wiki/items` files in the site repo, then `git pull` and `php artisan wiki:page resources/wiki/items` on the host.
 - **New or changed `.wiki` files in the repo:** on the host, `git pull`, then the `wiki:page` line for the file or folder. A page edited on the site since its last load is skipped. Run `php artisan wiki:export` first to keep that edit, or `--force` to replace it.
 - **Keeping site edits in git:** on the host, run `php artisan wiki:export`, copy the files it lists into the repo, and commit them.
 - **Code pulls that change routes or config:** `php artisan optimize:clear`, `php artisan optimize`, `php artisan view:cache`, and `php artisan migrate --force` when there are new migrations.

@@ -1,0 +1,13 @@
+type: item
+subject: 3659
+category: Items
+summary: Boots, sold in the Token Shop.
+status: published
+===
+**Mylos Boots** is an item worn in the feet slot.
+
+{{stats item=3659}}
+
+## How to get it
+
+- Sold in the **Token Shop** for 15,000 Colorful tokens.

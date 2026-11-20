@@ -1,0 +1,13 @@
+type: item
+subject: 6114
+category: Items
+summary: Boots, dropped by 1 monster.
+status: published
+===
+**Soulbane Boots** is an item worn in the feet slot.
+
+{{stats item=6114}}
+
+## How to get it
+
+{{droppedby item=6114}}

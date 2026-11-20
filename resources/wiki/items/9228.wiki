@@ -1,0 +1,17 @@
+type: item
+subject: 9228
+category: Items
+summary: Helmet, made with the item upgrader.
+status: published
+===
+**Boss Slayer Magic Helm** is an item worn in the head slot.
+
+{{stats item=9228}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:10164]] and 25,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8814]] (1 needed)

@@ -1,0 +1,13 @@
+type: item
+subject: 16574
+category: Items
+summary: Ring, made with the item upgrader.
+status: published
+===
+**Band of the Brood** is an item worn in the ring slot.
+
+{{stats item=16574}}
+
+## How to get it
+
+- Made with the item upgrader from 2 [[item:12150]], 2 [[item:12151]], 2 [[item:12152]], 2 [[item:16573]], 60,000 [[item:12149]], 25,000 [[item:9346]] and 12,500 [[item:16576]]. The upgrade always works.

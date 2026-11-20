@@ -1,0 +1,15 @@
+type: item
+subject: 11312
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Bonecutter Axe Head** is an item.
+
+## How to get it
+
+{{droppedby item=11312}}
+
+## Used to make
+
+- [[item:11318]] (2 needed)

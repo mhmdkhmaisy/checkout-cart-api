@@ -276,6 +276,11 @@ Route::prefix('wiki')->name('wiki.')->middleware('wiki.access')->group(function 
         Route::post('/resolve', [$m, 'resolve'])->name('resolve');
         Route::post('/upload', [$m, 'upload'])->name('upload');
 
+        $h = \App\Http\Controllers\WikiHiddenController::class;
+        Route::get('/hidden', [$h, 'index'])->name('hidden.index');
+        Route::post('/hidden', [$h, 'store'])->name('hidden.store');
+        Route::delete('/hidden/{type}/{id}', [$h, 'destroy'])->where('type', 'npc|item')->whereNumber('id')->name('hidden.destroy');
+
         $c = \App\Http\Controllers\WikiCategoryController::class;
         Route::get('/categories', [$c, 'index'])->name('categories.index');
         Route::post('/categories', [$c, 'store'])->name('categories.store');

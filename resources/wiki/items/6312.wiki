@@ -1,0 +1,13 @@
+type: item
+subject: 6312
+category: Items
+summary: Gloves, dropped by 1 monster.
+status: published
+===
+**MysteryMan Gloves** is an item worn in the hands slot.
+
+{{stats item=6312}}
+
+## How to get it
+
+{{droppedby item=6312}}

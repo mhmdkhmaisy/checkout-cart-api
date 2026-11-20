@@ -1,0 +1,13 @@
+type: item
+subject: 1349
+category: Items
+summary: Weapon, sold in the Wilfred's Items.
+status: published
+===
+**Iron hatchet** is a weapon.
+
+{{stats item=1349}}
+
+## How to get it
+
+- Sold in the **Wilfred's Items** for 1 [[item:10835]].

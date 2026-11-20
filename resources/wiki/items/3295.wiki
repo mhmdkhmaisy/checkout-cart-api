@@ -1,0 +1,20 @@
+type: item
+subject: 3295
+category: Items
+summary: Gloves, found in the Solaris Casket, Omni Casket and more.
+status: published
+===
+**Godly Gloves** is an item worn in the hands slot.
+
+{{stats item=3295}}
+
+## How to get it
+
+- Found in the [[item:9402]], 1.2% of rewards.
+- Found in the [[item:11585]], 1.1% of rewards.
+- Found in the [[item:9403]], 1% of rewards.
+- Found in the [[item:9265]], 0.45% of rewards.
+
+## Used to make
+
+- [[item:11422]] (1 needed, 10% success, kept on a failure)

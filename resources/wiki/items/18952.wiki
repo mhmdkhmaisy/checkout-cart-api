@@ -1,0 +1,13 @@
+type: item
+subject: 18952
+category: Items
+summary: Cape, sold in the Cosmetic Store.
+status: published
+===
+**Royal cape** is an item worn in the cape slot.
+
+{{stats item=18952}}
+
+## How to get it
+
+- Sold in the **Cosmetic Store** for 2,000,000 [[item:10835]].

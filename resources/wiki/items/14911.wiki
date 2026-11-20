@@ -1,0 +1,15 @@
+type: item
+subject: 14911
+category: Items
+summary: Shield, made with the item upgrader and found in the Celestial Casket and Omni Casket.
+status: published
+===
+**Solaris Shield** is an item worn in the shield slot.
+
+{{stats item=14911}}
+
+## How to get it
+
+- Found in the [[item:16595]], 0.67% of rewards.
+- Found in the [[item:11585]], 0.36% of rewards.
+- Made with the item upgrader from 2 [[item:9358]], 5 [[item:9125]], 2,000 [[item:9132]], 2 [[item:15251]], 2 [[item:8984]] and [[item:9555]]. The upgrade has a 10% chance of success. On a failure, the [[item:9555]] is lost; the rest is kept.

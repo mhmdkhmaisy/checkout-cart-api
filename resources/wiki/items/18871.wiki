@@ -1,0 +1,13 @@
+type: item
+subject: 18871
+category: Items
+summary: Cape, dropped by 1 monster.
+status: published
+===
+**Lightreaper wings** is an item worn in the cape slot.
+
+{{stats item=18871}}
+
+## How to get it
+
+{{droppedby item=18871}}

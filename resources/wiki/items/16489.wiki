@@ -1,0 +1,13 @@
+type: item
+subject: 16489
+category: Items
+summary: Helmet, an Adventure task reward.
+status: published
+===
+**Adventure Helmet** is an item worn in the head slot.
+
+{{stats item=16489}}
+
+## How to get it
+
+- Reward for the Adventure task *Complete 3 Collection Logs*.

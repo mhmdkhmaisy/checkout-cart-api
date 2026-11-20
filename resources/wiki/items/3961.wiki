@@ -1,0 +1,16 @@
+type: item
+subject: 3961
+category: Items
+summary: Item, sold in the Voting Rewards Store and Donation Shop.
+status: published
+===
+**Eternal Potion** is an item.
+
+## How to get it
+
+- Sold in the **Donation Shop** for 100 Donation Points.
+- Sold in the **Voting Rewards Store** for 20 Voting Points.
+
+## Used to make
+
+- [[item:18483]] (1 needed, 35% success, lost on a failure)

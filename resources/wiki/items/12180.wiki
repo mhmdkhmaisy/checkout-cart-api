@@ -1,0 +1,17 @@
+type: item
+subject: 12180
+category: Items
+summary: Leg armour, found in the Poke Raid Box.
+status: published
+===
+**Voltstrike Legs** is an item worn in the legs slot.
+
+{{stats item=12180}}
+
+## How to get it
+
+- Found in the [[item:4556]], 0.83% of rewards.
+
+## Used to make
+
+- [[item:9532]] (1 needed, 50% success, kept on a failure)

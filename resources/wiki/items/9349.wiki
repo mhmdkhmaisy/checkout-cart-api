@@ -1,0 +1,16 @@
+type: item
+subject: 9349
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Umbra Foot** is an item.
+
+## How to get it
+
+{{droppedby item=9349}}
+
+## Used to make
+
+- [[item:9347]] (1 needed)
+- [[item:9348]] (1 needed)

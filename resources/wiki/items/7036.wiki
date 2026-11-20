@@ -1,0 +1,21 @@
+type: item
+subject: 7036
+category: Items
+summary: Item, found in the Apex Casket, Legendary Pet Mystery Box and more and sold in the Donation Shop.
+status: published
+===
+**Charitable Aragonite** is an item.
+
+## How to get it
+
+- Sold in the **Donation Shop** for 5,000 Donation Points.
+- Found in the [[item:17880]], 8% of rewards.
+- Found in the [[item:9323]], 3.8% of rewards.
+- Found in the [[item:17878]], 2.7% of rewards.
+
+## Used to make
+
+- [[item:14835]] (3 needed)
+- [[item:17868]] (1 needed)
+- [[item:17869]] (1 needed)
+- [[item:17870]] (1 needed)

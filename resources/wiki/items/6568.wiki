@@ -1,0 +1,14 @@
+type: item
+subject: 6568
+category: Items
+summary: Cape, sold in the PvP Pure Store and Tzhaar Hur Lek's Store.
+status: published
+===
+**Obsidian cape** is an item worn in the cape slot.
+
+{{stats item=6568}}
+
+## How to get it
+
+- Sold in the **PvP Pure Store** for 50,600 [[item:10835]].
+- Sold in the **Tzhaar Hur Lek's Store** for 800 Tokkul.

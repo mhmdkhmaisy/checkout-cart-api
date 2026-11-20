@@ -1,0 +1,16 @@
+type: item
+subject: 8805
+category: Items
+summary: Item, found in the Legendary Pet Mystery Box and Summer Casket.
+status: published
+===
+**Aqua Fang Pet** is an item.
+
+## How to get it
+
+- Found in the [[item:9323]], 1.7% of rewards.
+- Found in the [[item:9403]], 1.2% of rewards.
+
+## Used to make
+
+- [[item:8804]] (1 needed)

@@ -1,0 +1,17 @@
+type: item
+subject: 8798
+category: Items
+summary: Quiver, made with the item upgrader.
+status: published
+===
+**Godly Quiver** is an item worn in the ammo slot.
+
+{{stats item=8798}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9133]], 7,000 [[item:18654]], 7,000 [[item:18655]], 7,000 [[item:18656]], 7,000 [[item:18657]], 15 [[item:14818]], 50,000,000 [[item:7629]], 10 [[item:14821]] and 150 [[item:9132]]. The upgrade has a 40% chance of success. On a failure, the [[item:18654]], [[item:18655]], [[item:18656]], [[item:18657]], [[item:14818]], [[item:7629]], [[item:14821]] and [[item:9132]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:16591]] (1 needed, 50% success, kept on a failure)

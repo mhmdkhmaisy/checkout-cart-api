@@ -1,0 +1,17 @@
+type: item
+subject: 11558
+category: Items
+summary: Helmet.
+status: published
+===
+**Dreadfang Hood** is an item worn in the head slot.
+
+{{stats item=11558}}
+
+## How to get it
+
+- A rare from the Forsaken Chest (object 2161, opened with a Forsaken Key): about 1 in 5,850 per key (1 in 450 for any of its 13 rares).
+
+## Used to make
+
+- [[item:16629]] (1 needed, 80% success, kept on a failure)

@@ -1,0 +1,19 @@
+type: item
+subject: 21080
+category: Items
+summary: Item, dropped by 8 monsters and found in the Diamond Casket, Mythical Casket and more.
+status: published
+===
+**Owner Jewelry goodiebag** is an item.
+
+## How to get it
+
+- Found in the [[item:14023]], 14% of rewards (1 or 3 at a time).
+- Found in the [[item:13996]], 10% of rewards (1 or 3 at a time).
+- Found in the [[item:17878]], 8% of rewards (3 at a time).
+- Found in the [[item:17880]], 8% of rewards (5 at a time).
+- Found in the [[item:9115]], 6.7% of rewards.
+- Found in the [[item:9119]], 6.7% of rewards (2 at a time).
+- Found in the [[item:14024]], 2.5% of rewards.
+
+{{droppedby item=21080}}

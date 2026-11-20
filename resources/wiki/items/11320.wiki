@@ -1,0 +1,15 @@
+type: item
+subject: 11320
+category: Items
+summary: Item, dropped by 4 monsters.
+status: published
+===
+**Bloodoath Token** is an item.
+
+## How to get it
+
+{{droppedby item=11320}}
+
+## Used to make
+
+- [[item:11318]] (7,500 needed)

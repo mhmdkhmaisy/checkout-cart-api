@@ -1,0 +1,15 @@
+type: item
+subject: 16573
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Void-lit Eye** is an item.
+
+## How to get it
+
+{{droppedby item=16573}}
+
+## Used to make
+
+- [[item:16574]] (2 needed)

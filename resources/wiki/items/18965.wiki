@@ -1,0 +1,15 @@
+type: item
+subject: 18965
+category: Items
+summary: Weapon, dropped by 1 monster and a Starter Zone reward.
+status: published
+===
+**Animal Bow** is a weapon.
+
+{{stats item=18965}}
+
+## How to get it
+
+- Can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].
+
+{{droppedby item=18965}}

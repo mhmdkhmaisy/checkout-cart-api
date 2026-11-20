@@ -1,0 +1,13 @@
+type: item
+subject: 17891
+category: Items
+summary: Helmet, sold in the Prestige Points Store.
+status: published
+===
+**Deluxe Stoner Hat** is an item worn in the head slot.
+
+{{stats item=17891}}
+
+## How to get it
+
+- Sold in the **Prestige Points Store** for 1,000 Prestige Points.

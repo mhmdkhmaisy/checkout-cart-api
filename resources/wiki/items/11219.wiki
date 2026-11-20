@@ -1,0 +1,11 @@
+type: item
+subject: 11219
+category: Items
+summary: Pet, dropped by 1 monster.
+status: published
+===
+**Venomfang Egg** is a pet.
+
+## How to get it
+
+{{droppedby item=11219}}

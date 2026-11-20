@@ -1,0 +1,22 @@
+type: item
+subject: 17889
+category: Items
+summary: Item, sold in the Useful Aragon Store and Event Token Store.
+status: published
+===
+**Hardened Barrows Blood** is an item.
+
+## How to get it
+
+- Sold in the **Event Token Store** for 50 Event Token.
+- Sold in the **Useful Aragon Store** for 30,000,000 [[item:10835]].
+
+## Used to make
+
+- [[item:16605]] (100 needed, 35% success, lost on a failure)
+- [[item:18634]] (100 needed, 60% success, lost on a failure)
+- [[item:18801]] (100 needed, 60% success, lost on a failure)
+- [[item:18836]] (100 needed, 60% success, lost on a failure)
+- [[item:18837]] (100 needed, 60% success, lost on a failure)
+- [[item:18838]] (100 needed, 60% success, lost on a failure)
+- [[item:18840]] (100 needed, 60% success, lost on a failure)

@@ -1,0 +1,14 @@
+type: item
+subject: 16631
+category: Items
+summary: Leg armour, made with the item upgrader and found in the Celestial Casket.
+status: published
+===
+**Omni Robe Bottom** is an item worn in the legs slot.
+
+{{stats item=16631}}
+
+## How to get it
+
+- Found in the [[item:16595]], 0.71% of rewards.
+- Made with the item upgrader from [[item:19815]], [[item:11661]], [[item:11557]], [[item:11423]], 2 [[item:7042]], 2 [[item:16638]], 10,000,000 [[item:9258]], 2,000 [[item:14818]] and [[item:9352]]. The upgrade has a 80% chance of success. On a failure, the [[item:9352]] is lost; the rest is kept.

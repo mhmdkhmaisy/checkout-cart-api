@@ -1,0 +1,14 @@
+type: item
+subject: 298
+category: Items
+summary: Item, dropped by 13 monsters and sold in the Voting Rewards Store and Donation Shop.
+status: published
+===
+**Keepsake Key** is an item.
+
+## How to get it
+
+- Sold in the **Donation Shop** for 200 Donation Points.
+- Sold in the **Voting Rewards Store** for 20 Voting Points.
+
+{{droppedby item=298}}

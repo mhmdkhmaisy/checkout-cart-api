@@ -1,0 +1,17 @@
+type: item
+subject: 5201
+category: Items
+summary: Necklace, dropped by 1 monster and found in the Fortune Box, Skilling Box and more.
+status: published
+===
+**Bluefire Chain** is an item worn in the neck slot.
+
+{{stats item=5201}}
+
+## How to get it
+
+- Found in the [[item:16465]], 8.8% of rewards.
+- Found in the [[item:16461]], 4.4% of rewards.
+- Found in the [[item:4556]], 1.8% of rewards.
+
+{{droppedby item=5201}}

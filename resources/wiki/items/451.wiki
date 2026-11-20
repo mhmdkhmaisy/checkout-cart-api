@@ -1,0 +1,11 @@
+type: item
+subject: 451
+category: Items
+summary: Item, sold in the Tzhaar Hur Lek's Store.
+status: published
+===
+**Runite ore** is an item.
+
+## How to get it
+
+- Sold in the **Tzhaar Hur Lek's Store** for 250 Tokkul.

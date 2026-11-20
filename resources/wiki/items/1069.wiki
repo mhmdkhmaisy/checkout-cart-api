@@ -1,0 +1,14 @@
+type: item
+subject: 1069
+category: Items
+summary: Leg armour, sold in the Melee Equipment Store and Warrior's Armour Store.
+status: published
+===
+**Steel platelegs** is an item worn in the legs slot.
+
+{{stats item=1069}}
+
+## How to get it
+
+- Sold in the **Melee Equipment Store** for 485 [[item:10835]].
+- Sold in the **Warrior's Armour Store** for 485 [[item:10835]].

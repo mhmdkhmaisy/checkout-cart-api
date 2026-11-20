@@ -1,0 +1,13 @@
+type: item
+subject: 21044
+category: Items
+summary: Shield, made with the item upgrader.
+status: published
+===
+**Dark Nexus Shield** is an item worn in the shield slot.
+
+{{stats item=21044}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:16609]], 1,000 [[item:9148]], [[item:9210]], 10 [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade always works.

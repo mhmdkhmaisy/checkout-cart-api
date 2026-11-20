@@ -1,0 +1,17 @@
+type: item
+subject: 9225
+category: Items
+summary: Leg armour, made with the item upgrader.
+status: published
+===
+**Boss Slayer Ranged Platelegs** is an item worn in the legs slot.
+
+{{stats item=9225}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9899]] and 25,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8820]] (1 needed)

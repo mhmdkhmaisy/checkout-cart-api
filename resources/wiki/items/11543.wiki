@@ -1,0 +1,7 @@
+type: item
+subject: 11543
+category: Items
+summary: Item.
+status: published
+===
+**Aragon Cake** is an item.

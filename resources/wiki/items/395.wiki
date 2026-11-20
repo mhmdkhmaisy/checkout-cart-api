@@ -1,0 +1,11 @@
+type: item
+subject: 395
+category: Items
+summary: Item, sold in the Cook's Items.
+status: published
+===
+**Raw sea turtle** is an item.
+
+## How to get it
+
+- Sold in the **Cook's Items** for 3 [[item:10835]].

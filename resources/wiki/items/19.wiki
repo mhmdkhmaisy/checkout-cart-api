@@ -1,0 +1,17 @@
+type: item
+subject: 19
+category: Items
+summary: Item, dropped by 1 monster and found in the Celestial Casket.
+status: published
+===
+**Holy grail** is an item.
+
+## How to get it
+
+- Found in the [[item:16595]], 0.67% of rewards.
+
+{{droppedby item=19}}
+
+## Used to make
+
+- [[item:11604]] (3 needed)

@@ -1,0 +1,17 @@
+type: item
+subject: 9230
+category: Items
+summary: Leg armour, made with the item upgrader.
+status: published
+===
+**Boss Slayer Magic Platelegs** is an item worn in the legs slot.
+
+{{stats item=9230}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:10901]] and 25,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8816]] (1 needed)

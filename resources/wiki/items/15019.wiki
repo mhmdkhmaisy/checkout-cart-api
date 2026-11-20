@@ -1,0 +1,17 @@
+type: item
+subject: 15019
+category: Items
+summary: Ring, dropped by 1 monster and found in the Fortune Box, Skilling Box and more.
+status: published
+===
+**Infernal ring** is an item worn in the ring slot.
+
+{{stats item=15019}}
+
+## How to get it
+
+- Found in the [[item:16465]], 8.8% of rewards.
+- Found in the [[item:16461]], 4.4% of rewards.
+- Found in the [[item:4556]], 1.8% of rewards.
+
+{{droppedby item=15019}}

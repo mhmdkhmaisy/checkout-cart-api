@@ -1,0 +1,13 @@
+type: item
+subject: 11649
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Monarch Staff** is a weapon.
+
+{{stats item=11649}}
+
+## How to get it
+
+{{droppedby item=11649}}

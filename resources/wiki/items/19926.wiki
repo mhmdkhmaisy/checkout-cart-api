@@ -1,0 +1,19 @@
+type: item
+subject: 19926
+category: Items
+summary: Body armour, dropped by 1 monster and made with the item upgrader.
+status: published
+===
+**Emperor's Platebody** is an item worn in the body slot.
+
+{{stats item=19926}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:13706]], [[item:20950]], 10 [[item:14818]] and 100,000,000 [[item:7629]]. The upgrade always works.
+
+{{droppedby item=19926}}
+
+## Used to make
+
+- [[item:9351]] (1 needed, 10% success, kept on a failure)

@@ -1,0 +1,13 @@
+type: item
+subject: 17854
+category: Items
+summary: Shield, dropped by 1 monster.
+status: published
+===
+**Vendetta Offhand** is an item worn in the shield slot.
+
+{{stats item=17854}}
+
+## How to get it
+
+{{droppedby item=17854}}

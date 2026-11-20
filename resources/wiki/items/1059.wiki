@@ -1,0 +1,13 @@
+type: item
+subject: 1059
+category: Items
+summary: Gloves, sold in the Fancy Clothing Store.
+status: published
+===
+**Leather gloves** is an item worn in the hands slot.
+
+{{stats item=1059}}
+
+## How to get it
+
+- Sold in the **Fancy Clothing Store** for 110 [[item:10835]].

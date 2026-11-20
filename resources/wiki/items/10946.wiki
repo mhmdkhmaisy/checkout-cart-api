@@ -1,0 +1,24 @@
+type: item
+subject: 10946
+category: Items
+summary: Item, dropped by 8 monsters and made with the item upgrader.
+status: published
+===
+**Platinum Battlepass** is an item.
+
+## How to get it
+
+- Found in the [[item:11585]], 7.5% of rewards.
+- Found in the [[item:16595]], 7.5% of rewards (2 at a time).
+- Found in the [[item:9265]], 2% of rewards.
+- Found in the [[item:9402]], 1.2% of rewards.
+- Found in the [[item:9403]], 1% of rewards.
+- Found in the [[item:17880]], 0.45% of rewards.
+- Found in the [[item:17878]], 0.42% of rewards.
+- Made with the item upgrader from 250,000,000 [[item:10835]] and 2 [[item:13691]]. The upgrade has a 50% chance of success. On a failure, the [[item:10835]] is lost; the rest is kept.
+
+{{droppedby item=10946}}
+
+## Used to make
+
+- [[item:11322]] (2 needed, 33% success, kept on a failure)

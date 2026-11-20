@@ -1,0 +1,16 @@
+type: item
+subject: 18634
+category: Items
+summary: Item, made with the item upgrader and found in the Legendary Pet Mystery Box.
+status: published
+===
+**Ahrim the Malefic Pet** is an item.
+
+## How to get it
+
+- Found in the [[item:9323]], 3.8% of rewards.
+- Made with the item upgrader from 250,000,000 [[item:10835]] and 100 [[item:17889]]. The upgrade has a 60% chance of success. On a failure, everything is lost.
+
+## Used to make
+
+- [[item:17869]] (1 needed)

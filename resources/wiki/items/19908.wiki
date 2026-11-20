@@ -1,0 +1,13 @@
+type: item
+subject: 19908
+category: Items
+summary: Body armour, dropped by 3 monsters.
+status: published
+===
+**Iron Platebody** is an item worn in the body slot.
+
+{{stats item=19908}}
+
+## How to get it
+
+{{droppedby item=19908}}

@@ -1,0 +1,13 @@
+type: item
+subject: 19707
+category: Items
+summary: Leg armour, sold in the Prestige Points Store.
+status: published
+===
+**Investigator's trousers** is an item worn in the legs slot.
+
+{{stats item=19707}}
+
+## How to get it
+
+- Sold in the **Prestige Points Store** for 2,000 Prestige Points.

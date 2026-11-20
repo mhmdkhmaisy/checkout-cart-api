@@ -1,0 +1,13 @@
+type: item
+subject: 11636
+category: Items
+summary: Shield, dropped by 1 monster.
+status: published
+===
+**Hades Shield** is an item worn in the shield slot.
+
+{{stats item=11636}}
+
+## How to get it
+
+{{droppedby item=11636}}

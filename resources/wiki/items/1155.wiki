@@ -1,0 +1,13 @@
+type: item
+subject: 1155
+category: Items
+summary: Helmet, sold in the Warrior's Armour Store.
+status: published
+===
+**Bronze full helm** is an item worn in the head slot.
+
+{{stats item=1155}}
+
+## How to get it
+
+- Sold in the **Warrior's Armour Store** for 1 [[item:10835]].

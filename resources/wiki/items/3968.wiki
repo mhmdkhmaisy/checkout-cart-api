@@ -1,0 +1,17 @@
+type: item
+subject: 3968
+category: Items
+summary: Helmet, dropped by 5 monsters.
+status: published
+===
+**Mask of the Forgotten** is an item worn in the head slot.
+
+{{stats item=3968}}
+
+## How to get it
+
+{{droppedby item=3968}}
+
+## Used to make
+
+- [[item:9505]] (1 needed, 50% success, kept on a failure)

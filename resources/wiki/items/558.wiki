@@ -1,0 +1,13 @@
+type: item
+subject: 558
+category: Items
+summary: Item, sold in the Runes Store, Magic Equipment Store and more.
+status: published
+===
+**Mind rune** is an item.
+
+## How to get it
+
+- Sold in the **Magic Equipment Store** for 1 [[item:10835]].
+- Sold in the **Runes Store** for 1 [[item:10835]].
+- Sold in the **Smuggler's Items** for 1 [[item:10835]].

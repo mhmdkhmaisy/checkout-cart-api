@@ -1,0 +1,13 @@
+type: item
+subject: 4176
+category: Items
+summary: Gloves, dropped by 1 monster.
+status: published
+===
+**Hades Gloves** is an item worn in the hands slot.
+
+{{stats item=4176}}
+
+## How to get it
+
+{{droppedby item=4176}}

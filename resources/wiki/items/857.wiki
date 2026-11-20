@@ -1,0 +1,13 @@
+type: item
+subject: 857
+category: Items
+summary: Weapon, sold in the Smuggler's Items.
+status: published
+===
+**Yew shortbow** is a weapon.
+
+{{stats item=857}}
+
+## How to get it
+
+- Sold in the **Smuggler's Items** for 1 [[item:10835]].

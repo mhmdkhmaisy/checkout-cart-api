@@ -1,0 +1,13 @@
+type: item
+subject: 1265
+category: Items
+summary: Weapon, sold in the Mining Instructors Store.
+status: published
+===
+**Bronze pickaxe** is a weapon.
+
+{{stats item=1265}}
+
+## How to get it
+
+- Sold in the **Mining Instructors Store** for 1 [[item:10835]].

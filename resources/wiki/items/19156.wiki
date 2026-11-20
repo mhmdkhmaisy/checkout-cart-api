@@ -1,0 +1,14 @@
+type: item
+subject: 19156
+category: Items
+summary: Aura, a Starter Zone reward.
+status: published
+===
+**Sharingan Aura** is an item worn in the aura slot.
+
+{{stats item=19156}}
+
+## How to get it
+
+- Reward for stage 6 of the [[Getting Started|Starter Zone]], for 50 [[npc:11380]] kills.
+- Can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].

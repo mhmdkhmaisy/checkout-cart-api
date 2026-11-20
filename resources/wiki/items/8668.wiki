@@ -1,0 +1,13 @@
+type: item
+subject: 8668
+category: Items
+summary: Helmet, dropped by 1 monster.
+status: published
+===
+**Exotic Helmet** is an item worn in the head slot.
+
+{{stats item=8668}}
+
+## How to get it
+
+{{droppedby item=8668}}

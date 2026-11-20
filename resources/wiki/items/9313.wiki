@@ -1,0 +1,13 @@
+type: item
+subject: 9313
+category: Items
+summary: Weapon, found in the Summer Casket.
+status: published
+===
+**Black Pearl Rapier** is a weapon.
+
+{{stats item=9313}}
+
+## How to get it
+
+- Found in the [[item:9403]], 0.45% of rewards.

@@ -4,6 +4,7 @@ namespace App\Services\Wiki;
 
 use App\Models\WikiDrop;
 use App\Models\WikiDropTable;
+use App\Models\WikiHiddenSubject;
 use App\Models\WikiImport;
 use App\Models\WikiItem;
 use App\Models\WikiNpc;
@@ -31,6 +32,26 @@ class WikiData
     public function importId(): ?int
     {
         return $this->import()?->id;
+    }
+
+    /** @var array<string, int[]> */
+    private array $hidden = [];
+
+    /** Game ids of the NPCs or items ($type "npc" / "item") an editor hid from the wiki. */
+    public function hiddenIds(string $type): array
+    {
+        return $this->hidden[$type] ??= WikiHiddenSubject::where('type', $type)->pluck('subject_id')->map(fn ($id) => (int) $id)->all();
+    }
+
+    public function isHidden(string $type, int $id): bool
+    {
+        return in_array($id, $this->hiddenIds($type), true);
+    }
+
+    /** Call after hiding or showing something, so the same request sees the change. */
+    public function forgetHidden(): void
+    {
+        $this->hidden = [];
     }
 
     public function npc(int $npcId): ?WikiNpc
@@ -91,6 +112,7 @@ class WikiData
             ->keyBy('key');
         $npcs = WikiNpc::where('import_id', $this->importId())
             ->whereIn('drop_table_key', $tables->keys())
+            ->whereNotIn('npc_id', $this->hiddenIds('npc'))
             ->orderBy('name')
             ->get();
 

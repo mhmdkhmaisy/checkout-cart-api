@@ -1,0 +1,17 @@
+type: item
+subject: 8884
+category: Items
+summary: Body armour, made with the item upgrader.
+status: published
+===
+**Boss Slayer Melee Platebody** is an item worn in the body slot.
+
+{{stats item=8884}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9894]] and 25,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8811]] (1 needed)

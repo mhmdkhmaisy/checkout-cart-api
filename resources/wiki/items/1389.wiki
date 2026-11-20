@@ -1,0 +1,13 @@
+type: item
+subject: 1389
+category: Items
+summary: Weapon, sold in the Merchant's Store.
+status: published
+===
+**Staff** is a weapon.
+
+{{stats item=1389}}
+
+## How to get it
+
+- Sold in the **Merchant's Store** for 2 [[item:10835]].

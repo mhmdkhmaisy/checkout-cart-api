@@ -1,0 +1,12 @@
+type: item
+subject: 12202
+category: Items
+summary: Item, made with the item upgrader and found in the Mythical Pet Box.
+status: published
+===
+**Emperors Dragon** is an item.
+
+## How to get it
+
+- Found in the **Mythical Pet Box**, 0.25% of rewards.
+- Made with the item upgrader from 2 [[item:9325]], [[item:11213]], [[item:7049]], [[item:11653]], [[item:16590]], 3 [[item:9322]], 25,000 [[item:13233]], 7,500 [[item:14818]] and 50,000,000 [[item:9258]]. The upgrade always works.

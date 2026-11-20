@@ -1,0 +1,13 @@
+type: item
+subject: 5205
+category: Items
+summary: Item, dropped by 10 monsters and sold in the Blood Point Store.
+status: published
+===
+**Bloodslayer Key** is an item.
+
+## How to get it
+
+- Sold in the **Blood Point Store** for 30 Bloodslayer Points.
+
+{{droppedby item=5205}}

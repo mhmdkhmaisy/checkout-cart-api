@@ -1,0 +1,20 @@
+type: item
+subject: 5020
+category: Items
+summary: Item, dropped by 22 monsters and found in the Legendary Pet Mystery Box, Diamond Casket and more.
+status: published
+===
+**$100 Bond** is an item.
+
+## How to get it
+
+- Found in the [[item:9323]], 10% of rewards (5 at a time).
+- Found in the [[item:14023]], 9.1% of rewards (1 or 2 at a time).
+- Found in the [[item:17878]], 8% of rewards (5 at a time).
+- Found in the [[item:17880]], 8% of rewards (10 at a time).
+- Found in the [[item:13996]], 6.7% of rewards (2 at a time).
+- Found in the [[item:9115]], 6.7% of rewards (2 at a time).
+- Found in the [[item:9119]], 6.7% of rewards (5 at a time).
+- Found in the [[item:14024]], 2.5% of rewards.
+
+{{droppedby item=5020}}

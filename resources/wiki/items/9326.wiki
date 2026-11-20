@@ -1,0 +1,13 @@
+type: item
+subject: 9326
+category: Items
+summary: Aura, found in the Summer Casket.
+status: published
+===
+**Summer Aura** is an item worn in the aura slot.
+
+{{stats item=9326}}
+
+## How to get it
+
+- Found in the [[item:9403]], 0.45% of rewards.

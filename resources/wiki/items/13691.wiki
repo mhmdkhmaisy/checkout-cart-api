@@ -1,0 +1,24 @@
+type: item
+subject: 13691
+category: Items
+summary: Item, dropped by 12 monsters and found in the Solaris Casket, Toolkit and more.
+status: published
+===
+**Gold Battlepass** is an item.
+
+## How to get it
+
+- Found in the [[item:9402]], 10% of rewards.
+- Found in the [[item:9265]], 5% of rewards.
+- Found in the [[item:9119]], 2.5% of rewards.
+- Found in the [[item:17878]], 2% of rewards.
+- Found in the [[item:13996]], 1.2% of rewards.
+- Found in the [[item:14023]], 1.2% of rewards.
+- Found in the [[item:17880]], 1.2% of rewards.
+
+{{droppedby item=13691}}
+
+## Used to make
+
+- [[item:10946]] (2 needed, 50% success, kept on a failure)
+- [[item:11322]] (1 needed, 33% success, lost on a failure)

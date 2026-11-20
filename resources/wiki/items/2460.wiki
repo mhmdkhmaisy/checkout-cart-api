@@ -1,0 +1,13 @@
+type: item
+subject: 2460
+category: Items
+summary: Weapon, sold in the Pikkupstix's Materials II.
+status: published
+===
+**Flowers** is a weapon.
+
+{{stats item=2460}}
+
+## How to get it
+
+- Sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

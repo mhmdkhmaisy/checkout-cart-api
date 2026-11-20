@@ -1,0 +1,13 @@
+type: item
+subject: 8739
+category: Items
+summary: Cape, dropped by 2 monsters.
+status: published
+===
+**Pilgrim Cape** is an item worn in the cape slot.
+
+{{stats item=8739}}
+
+## How to get it
+
+{{droppedby item=8739}}

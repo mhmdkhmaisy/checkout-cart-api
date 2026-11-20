@@ -1,0 +1,13 @@
+type: item
+subject: 1464
+category: Items
+summary: Item, dropped by 35 monsters and found in the Poke Raid Box.
+status: published
+===
+**$1 Bond** is an item.
+
+## How to get it
+
+- Found in the [[item:4556]], 15% of rewards.
+
+{{droppedby item=1464}}

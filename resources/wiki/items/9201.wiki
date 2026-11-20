@@ -1,0 +1,17 @@
+type: item
+subject: 9201
+category: Items
+summary: Leg armour.
+status: published
+===
+**Prophet Platelegs (i)** is an item worn in the legs slot.
+
+{{stats item=9201}}
+
+## How to get it
+
+- Use a Prophet Stamp on the Prophet Platelegs Prophet's platelegs: both are used up and you get the (i) platelegs. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each).
+
+## Used to make
+
+- [[item:17877]] (1 needed)

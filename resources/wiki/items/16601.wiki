@@ -1,0 +1,17 @@
+type: item
+subject: 16601
+category: Items
+summary: Shield, made with the item upgrader.
+status: published
+===
+**Verdant Shield** is an item worn in the shield slot.
+
+{{stats item=16601}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:21129]], 2 [[item:12159]], 100,000,000 [[item:10835]] and 3,000,000 [[item:7629]]. The upgrade has a 45% chance of success. On a failure, the [[item:12159]], [[item:10835]] and [[item:7629]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:16603]] (1 needed, 40% success, kept on a failure)

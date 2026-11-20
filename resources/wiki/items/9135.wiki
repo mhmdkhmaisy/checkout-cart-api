@@ -1,0 +1,17 @@
+type: item
+subject: 9135
+category: Items
+summary: Shield, made with the item upgrader.
+status: published
+===
+**Voidweaver Shield** is an item worn in the shield slot.
+
+{{stats item=9135}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9118]], 2 [[item:9281]], [[item:9130]], 25 [[item:14818]] and 100,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9358]] (1 needed, 10% success, kept on a failure)

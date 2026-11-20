@@ -1,0 +1,13 @@
+type: item
+subject: 11585
+category: Items
+summary: Item, dropped by 3 monsters and sold in the High-Tier Tickets Shop.
+status: published
+===
+**Omni Casket** is an item.
+
+## How to get it
+
+- Sold in the **High-Tier Tickets Shop** for 1,500 High Tier Tickets.
+
+{{droppedby item=11585}}

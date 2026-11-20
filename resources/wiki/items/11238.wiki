@@ -1,0 +1,11 @@
+type: item
+subject: 11238
+category: Items
+summary: Item.
+status: published
+===
+**Baby impling jar** is an item.
+
+## How to get it
+
+- Caught with Hunter: a Baby Impling (Hunter level 1).

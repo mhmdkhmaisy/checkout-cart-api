@@ -1,0 +1,13 @@
+type: item
+subject: 3650
+category: Items
+summary: Leg armour, sold in the Token Shop.
+status: published
+===
+**Mylos Platelegs** is an item worn in the legs slot.
+
+{{stats item=3650}}
+
+## How to get it
+
+- Sold in the **Token Shop** for 15,000 Colorful tokens.

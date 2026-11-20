@@ -1,0 +1,21 @@
+type: item
+subject: 9354
+category: Items
+summary: Weapon, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
+status: published
+===
+**Apex Scythe** is a weapon.
+
+{{stats item=9354}}
+
+## How to get it
+
+- Found in the [[item:16595]], 1% of rewards.
+- Found in the [[item:11585]], 0.67% of rewards.
+- Found in the [[item:9402]], 0.36% of rewards.
+- Made with the item upgrader from [[item:19931]], [[item:6611]], [[item:21022]], [[item:21079]], 2 [[item:9125]] and [[item:5263]]. The upgrade has a 10% chance of success. On a failure, the [[item:5263]] is lost; the rest is kept.
+
+## Used to make
+
+- [[item:16568]] (1 needed, 10% success, kept on a failure)
+- [[item:16628]] (1 needed, 80% success, lost on a failure)

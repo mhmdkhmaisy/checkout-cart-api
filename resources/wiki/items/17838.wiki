@@ -1,0 +1,13 @@
+type: item
+subject: 17838
+category: Items
+summary: Aura, dropped by 1 monster.
+status: published
+===
+**Halloween Aura** is an item worn in the aura slot.
+
+{{stats item=17838}}
+
+## How to get it
+
+{{droppedby item=17838}}

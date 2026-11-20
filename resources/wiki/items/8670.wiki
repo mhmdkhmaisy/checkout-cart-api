@@ -1,0 +1,13 @@
+type: item
+subject: 8670
+category: Items
+summary: Body armour, dropped by 1 monster.
+status: published
+===
+**Exotic Platebody** is an item worn in the body slot.
+
+{{stats item=8670}}
+
+## How to get it
+
+{{droppedby item=8670}}

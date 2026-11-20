@@ -1,0 +1,13 @@
+type: item
+subject: 3059
+category: Items
+summary: Leg armour, sold in the Fancy Clothing Store.
+status: published
+===
+**Mime legs** is an item worn in the legs slot.
+
+{{stats item=3059}}
+
+## How to get it
+
+- Sold in the **Fancy Clothing Store** for 9,273 [[item:10835]].

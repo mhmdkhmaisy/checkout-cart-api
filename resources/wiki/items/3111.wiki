@@ -1,0 +1,13 @@
+type: item
+subject: 3111
+category: Items
+summary: Boots, dropped by 1 monster.
+status: published
+===
+**Dracula Boots** is an item worn in the feet slot.
+
+{{stats item=3111}}
+
+## How to get it
+
+{{droppedby item=3111}}

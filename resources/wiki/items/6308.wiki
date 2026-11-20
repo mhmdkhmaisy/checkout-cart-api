@@ -1,0 +1,13 @@
+type: item
+subject: 6308
+category: Items
+summary: Helmet, dropped by 1 monster.
+status: published
+===
+**MysteryMan Helmet** is an item worn in the head slot.
+
+{{stats item=6308}}
+
+## How to get it
+
+{{droppedby item=6308}}

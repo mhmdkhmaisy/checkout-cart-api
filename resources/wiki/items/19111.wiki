@@ -1,0 +1,14 @@
+type: item
+subject: 19111
+category: Items
+summary: Cape, sold in the Member Store I and Pk Points Store.
+status: published
+===
+**TokHaar-Kal** is an item worn in the cape slot.
+
+{{stats item=19111}}
+
+## How to get it
+
+- Sold in the **Member Store I**.
+- Sold in the **Pk Points Store**.

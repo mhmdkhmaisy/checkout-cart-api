@@ -37,7 +37,7 @@ class WikiController extends Controller
         $groups = collect();
 
         if ($import) {
-            $npcs = WikiNpc::where('import_id', $import->id)->orderBy('name')->get(['npc_id', 'name', 'combat', 'category', 'slayer_level']);
+            $npcs = WikiNpc::where('import_id', $import->id)->whereNotIn('npc_id', $this->data->hiddenIds('npc'))->orderBy('name')->get(['npc_id', 'name', 'combat', 'category', 'slayer_level']);
             $groups = $npcs->groupBy(fn ($n) => $n->category ?? 'OTHER')
                 ->sortBy(fn ($list, $key) => array_search($key, array_keys(self::CATEGORIES), true) === false ? 99 : array_search($key, array_keys(self::CATEGORIES), true));
         }
@@ -76,9 +76,11 @@ class WikiController extends Controller
         if ($this->data->importId() && mb_strlen($q) >= 2) {
             $like = '%' . addcslashes($q, '%_\\') . '%';
             $npcs = WikiNpc::where('import_id', $this->data->importId())
+                ->whereNotIn('npc_id', $this->data->hiddenIds('npc'))
                 ->where(fn ($w) => $w->where('name', 'like', $like)->orWhere('npc_id', ctype_digit($q) ? (int) $q : -1))
                 ->orderByRaw('name = ? desc', [$q])->orderBy('name')->limit(50)->get();
             $items = WikiItem::where('import_id', $this->data->importId())
+                ->whereNotIn('item_id', $this->data->hiddenIds('item'))
                 ->where(fn ($w) => $w->where('name', 'like', $like)->orWhere('item_id', ctype_digit($q) ? (int) $q : -1))
                 ->orderByRaw('name = ? desc', [$q])->orderBy('name')->limit(50)->get();
         }
@@ -112,7 +114,7 @@ class WikiController extends Controller
         }
 
         $npc = $this->data->npc($id);
-        if (!$npc) {
+        if (!$npc || $this->hiddenFromVisitor('npc', $id)) {
             return $this->missing('NPC', $id);
         }
 
@@ -126,6 +128,7 @@ class WikiController extends Controller
             'drops' => $drops,
             'items' => $this->data->items($drops->pluck('item_id')->all()),
             'categoryLabel' => self::CATEGORIES[$npc->category] ?? null,
+            'hidden' => $this->data->isHidden('npc', $id),
         ]);
     }
 
@@ -136,7 +139,7 @@ class WikiController extends Controller
         }
 
         $item = $this->data->item($id);
-        if (!$item) {
+        if (!$item || $this->hiddenFromVisitor('item', $id)) {
             return $this->missing('item', $id);
         }
 
@@ -144,6 +147,7 @@ class WikiController extends Controller
             'import' => $this->data->import(),
             'item' => $item,
             'droppedBy' => $this->data->droppedBy($id),
+            'hidden' => $this->data->isHidden('item', $id),
         ]);
     }
 
@@ -159,6 +163,7 @@ class WikiController extends Controller
             return redirect($moved->url(), 301);
         }
         abort_unless($page->isPublished() || $this->canEdit($request->user()), 404);
+        abort_if($page->type !== 'article' && $this->hiddenFromVisitor($page->type, (int) $page->subject_id), 404);
 
         $rendered = $markup->render($page->content);
         $placed = $rendered['placed'];
@@ -191,7 +196,11 @@ class WikiController extends Controller
                     $defaults['main'][] = view('wiki.blocks.stats', ['item' => $subject])->render();
                 }
                 if (!isset($placed["droppedby:$key"])) {
-                    $defaults['main'][] = view('wiki.blocks.dropped-by', ['item' => $subject, 'droppedBy' => $this->data->droppedBy($subject->item_id)])->render();
+                    // A written page says where the item comes from, so skip an empty "No monster drops this item".
+                    $droppedBy = $this->data->droppedBy($subject->item_id);
+                    if ($droppedBy->isNotEmpty() || trim((string) $page->content) === '') {
+                        $defaults['main'][] = view('wiki.blocks.dropped-by', ['item' => $subject, 'droppedBy' => $droppedBy])->render();
+                    }
                 }
             }
         }
@@ -205,15 +214,17 @@ class WikiController extends Controller
             'rendered' => $rendered,
             'defaults' => $defaults,
             'canEdit' => $this->canEdit($request->user()),
+            'hidden' => $page->type !== 'article' && $this->data->isHidden($page->type, (int) $page->subject_id),
         ]);
     }
 
     /** /wiki/random: a random published page or monster (pages and monsters equally likely each). */
     public function random()
     {
-        $pages = WikiPage::published();
+        $pages = $this->withoutHidden(WikiPage::published());
         $pageCount = (clone $pages)->count();
-        $npcCount = $this->data->importId() ? WikiNpc::where('import_id', $this->data->importId())->count() : 0;
+        $npcs = WikiNpc::where('import_id', $this->data->importId())->whereNotIn('npc_id', $this->data->hiddenIds('npc'));
+        $npcCount = $this->data->importId() ? (clone $npcs)->count() : 0;
         if ($pageCount + $npcCount === 0) {
             return redirect()->route('wiki.index');
         }
@@ -222,7 +233,7 @@ class WikiController extends Controller
         if ($pick < $pageCount) {
             return redirect((clone $pages)->orderBy('id')->skip($pick)->first()->url());
         }
-        $npc = WikiNpc::where('import_id', $this->data->importId())->orderBy('id')->skip($pick - $pageCount)->first();
+        $npc = $npcs->orderBy('id')->skip($pick - $pageCount)->first();
 
         return redirect()->route('wiki.npc', $npc->npc_id);
     }
@@ -242,7 +253,25 @@ class WikiController extends Controller
     /** Pages the current visitor may see: everything for editors, published pages for everyone else. */
     private function visiblePages()
     {
-        return WikiPage::query()->when(!$this->canEdit(request()->user()), fn ($q) => $q->published());
+        return $this->withoutHidden(WikiPage::query()->when(!$this->canEdit(request()->user()), fn ($q) => $q->published()));
+    }
+
+    /** Leaves out the pages about NPCs and items hidden from the wiki (they only appear in /wiki/manage/hidden). */
+    private function withoutHidden($query)
+    {
+        foreach (['npc', 'item'] as $type) {
+            if ($ids = $this->data->hiddenIds($type)) {
+                $query->whereNot(fn ($q) => $q->where('type', $type)->whereIn('subject_id', $ids));
+            }
+        }
+
+        return $query;
+    }
+
+    /** A hidden NPC or item is 404 for readers; editors still open it (with a notice and a "Show" button). */
+    private function hiddenFromVisitor(string $type, int $id): bool
+    {
+        return $this->data->isHidden($type, $id) && !$this->canEdit(request()->user());
     }
 
     /** The page written about an NPC or item, if the visitor may see it. */

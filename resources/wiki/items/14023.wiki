@@ -1,0 +1,20 @@
+type: item
+subject: 14023
+category: Items
+summary: Item, dropped by 18 monsters and found in the Eternal Casket, Mystery Easter Egg and more.
+status: published
+===
+**Diamond Casket** is an item.
+
+## How to get it
+
+- Sold in the **Donation Shop** for 500 Donation Points.
+- Sold in the **Slayer Points Store** for 500 Slayer Points.
+- Sold in the **Valentine Shop** for 5,000 Valentine Heart.
+- Sold in the **Voting Rewards Store** for 15 Voting Points.
+- Found in the [[item:17878]], 8% of rewards (10 at a time).
+- Found in the [[item:9115]], 6.7% of rewards.
+- Found in the [[item:9119]], 6.7% of rewards (5 at a time).
+- Found in the [[item:14024]], 2.5% of rewards.
+
+{{droppedby item=14023}}

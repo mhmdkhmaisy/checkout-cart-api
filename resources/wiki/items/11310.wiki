@@ -1,0 +1,16 @@
+type: item
+subject: 11310
+category: Items
+summary: Item, dropped by 4 monsters.
+status: published
+===
+**Warforged Scrap** is an item.
+
+## How to get it
+
+{{droppedby item=11310}}
+
+## Used to make
+
+- [[item:8834]] (20,000 needed)
+- [[item:11318]] (40,000 needed)

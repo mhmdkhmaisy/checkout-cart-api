@@ -1,0 +1,21 @@
+type: item
+subject: 18339
+category: Items
+summary: Item, dropped by 10 monsters and found in the Gold Casket, Diamond Casket and more.
+status: published
+===
+**Owner Cape goodiebag** is an item.
+
+## How to get it
+
+- Sold in the **Global Boss Shop** for 500 [[item:21028]].
+- Found in the [[item:14024]], 12% of rewards (1 or 3 at a time).
+- Found in the [[item:14023]], 9.1% of rewards (1 or 3 at a time).
+- Found in the [[item:17878]], 8% of rewards (5 at a time).
+- Found in the [[item:17880]], 8% of rewards (10 at a time).
+- Found in the [[item:13996]], 6.7% of rewards (3 at a time).
+- Found in the [[item:9115]], 6.7% of rewards (2 at a time).
+- Found in the [[item:9119]], 6.7% of rewards (4 at a time).
+- Found in the [[item:14025]], 5.6% of rewards.
+
+{{droppedby item=18339}}

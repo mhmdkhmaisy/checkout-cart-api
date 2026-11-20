@@ -1,0 +1,19 @@
+type: item
+subject: 6932
+category: Items
+summary: Helmet, made with the item upgrader.
+status: published
+===
+**Full Blood Slayer helm (i)** is an item worn in the head slot.
+
+{{stats item=6932}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:15376]], [[item:6803]], 23 [[item:18439]], 500,000,000 [[item:10835]] and 1,000,000 [[item:7629]]. The upgrade has a 35% chance of success. On a failure, the [[item:6803]], [[item:18439]], [[item:10835]] and [[item:7629]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:8810]] (1 needed)
+- [[item:8814]] (1 needed)
+- [[item:8818]] (1 needed)

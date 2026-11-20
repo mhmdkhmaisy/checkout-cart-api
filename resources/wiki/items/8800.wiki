@@ -1,0 +1,27 @@
+type: item
+subject: 8800
+category: Items
+summary: Item.
+status: published
+===
+**Slayer Token** is an item.
+
+## How to get it
+
+- Given on every kill of your Slayer task monster on an Easy, Medium or Hard task: 4 to 9 tokens per kill (doubled while the Well of Goodwill Double Drop Rate perk runs, and a 1 in 10 chance of one more multiple with the pet Toxic King Pet or Shellcrusher Pet out).
+- One-time Adventure task reward: 5,000 tokens (plus 100,000 [[item:7629]] and Ascendant Gloves) for completing 25 Medium Slayer tasks.
+
+## Used to make
+
+- [[item:9214]] (10,000 needed)
+- [[item:9215]] (10,000 needed)
+- [[item:9255]] (10,000 needed)
+- [[item:9256]] (25,000 needed)
+- [[item:9266]] (10,000 needed)
+- [[item:9267]] (10,000 needed)
+- [[item:9268]] (10,000 needed)
+- [[item:9269]] (25,000 needed)
+- [[item:9270]] (10,000 needed)
+- [[item:9271]] (10,000 needed)
+- [[item:9272]] (10,000 needed)
+- [[item:9273]] (25,000 needed)

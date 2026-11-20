@@ -1,0 +1,11 @@
+type: item
+subject: 9594
+category: Items
+summary: Item, sold in the Herblore Store.
+status: published
+===
+**Ground mud runes** is an item.
+
+## How to get it
+
+- Sold in the **Herblore Store** for 4 [[item:10835]].

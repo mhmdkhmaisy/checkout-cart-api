@@ -1,0 +1,13 @@
+type: item
+subject: 12446
+category: Items
+summary: Item, found in the Legendary Pet Mystery Box and sold in the Voting Rewards Store and Donation Shop.
+status: published
+===
+**Venomous Spider Pet (2x KC)** is an item.
+
+## How to get it
+
+- Sold in the **Donation Shop** for 300 Donation Points.
+- Sold in the **Voting Rewards Store** for 25 Voting Points.
+- Found in the [[item:9323]], 10% of rewards.

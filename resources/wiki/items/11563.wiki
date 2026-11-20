@@ -1,0 +1,16 @@
+type: item
+subject: 11563
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Mercurial Crystal** is an item.
+
+## How to get it
+
+{{droppedby item=11563}}
+
+## Used to make
+
+- [[item:12708]] (1 needed)
+- [[item:15032]] (1 needed)

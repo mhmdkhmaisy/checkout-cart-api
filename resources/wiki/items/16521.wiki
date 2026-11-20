@@ -1,0 +1,18 @@
+type: item
+subject: 16521
+category: Items
+summary: Item, made with the item upgrader and found in the Mystery Easter Egg, Mythical Casket and more.
+status: published
+===
+**1.5 DMG Booster** is an item.
+
+## How to get it
+
+- Found in the [[item:9115]], 6% of rewards.
+- Found in the [[item:13996]], 3.8% of rewards.
+- Found in the [[item:14023]], 1.2% of rewards.
+- Made with the item upgrader from 2 [[item:10506]]. The upgrade always works.
+
+## Used to make
+
+- [[item:3817]] (1 needed, 25% success, kept on a failure)

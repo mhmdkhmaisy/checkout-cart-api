@@ -1,0 +1,26 @@
+type: item
+subject: 8826
+category: Items
+summary: Item.
+status: published
+===
+**Galactic Crest** is an item.
+
+## How to get it
+
+- Made by clicking any of the three Galactic Crest parts ([[item:8823]], [[item:8824]], [[item:8825]]) while all three are in the inventory; the parts (dropped by the Galactic Slayer Dungeon monsters such as [[npc:14160]]) are used up and give 1 Galactic Crest.
+
+## Used to make
+
+- [[item:8810]] (1 needed)
+- [[item:8811]] (1 needed)
+- [[item:8812]] (1 needed)
+- [[item:8813]] (2 needed)
+- [[item:8814]] (1 needed)
+- [[item:8815]] (1 needed)
+- [[item:8816]] (1 needed)
+- [[item:8817]] (2 needed)
+- [[item:8818]] (1 needed)
+- [[item:8819]] (1 needed)
+- [[item:8820]] (1 needed)
+- [[item:8821]] (2 needed)

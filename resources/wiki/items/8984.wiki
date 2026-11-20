@@ -1,0 +1,28 @@
+type: item
+subject: 8984
+category: Items
+summary: Item, sold in the Wandering Merchant Shop.
+status: published
+===
+**Wanderer Crystal** is an item.
+
+## How to get it
+
+- Sold in the **Wandering Merchant Shop** for 25,000 Wandering Merchant Token.
+
+## Used to make
+
+- [[item:11300]] (2 needed, 10% success, kept on a failure)
+- [[item:11301]] (2 needed, 10% success, kept on a failure)
+- [[item:11302]] (2 needed, 10% success, kept on a failure)
+- [[item:14871]] (2 needed, 10% success, kept on a failure)
+- [[item:14911]] (2 needed, 10% success, kept on a failure)
+- [[item:16568]] (1 needed, 10% success, kept on a failure)
+- [[item:16569]] (1 needed, 10% success, kept on a failure)
+- [[item:16570]] (1 needed, 10% success, kept on a failure)
+- [[item:16638]] (1 needed, 50% success, kept on a failure)
+- [[item:19812]] (1 needed, 10% success, kept on a failure)
+- [[item:19813]] (1 needed, 10% success, kept on a failure)
+- [[item:19815]] (1 needed, 10% success, kept on a failure)
+- [[item:19816]] (1 needed, 10% success, kept on a failure)
+- [[item:19817]] (1 needed, 10% success, kept on a failure)

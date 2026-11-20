@@ -1,0 +1,15 @@
+type: item
+subject: 14545
+category: Items
+summary: Item.
+status: published
+===
+**Black Trophy** is an item.
+
+## How to get it
+
+- Earned as a trophy once you have done all of these:
+  - Complete 20 Achievements
+  - Kill 50,000 NPC Kills
+  - Complete 10 Collection Log
+  - Complete Poke Raid Log

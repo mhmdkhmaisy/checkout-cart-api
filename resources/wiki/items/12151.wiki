@@ -1,0 +1,15 @@
+type: item
+subject: 12151
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Sanguine Fang** is an item.
+
+## How to get it
+
+{{droppedby item=12151}}
+
+## Used to make
+
+- [[item:16574]] (2 needed)

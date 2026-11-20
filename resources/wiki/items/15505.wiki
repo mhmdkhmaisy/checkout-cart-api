@@ -1,0 +1,13 @@
+type: item
+subject: 15505
+category: Items
+summary: Leg armour, sold in the Cosmetic Store.
+status: published
+===
+**Royal leggings** is an item worn in the legs slot.
+
+{{stats item=15505}}
+
+## How to get it
+
+- Sold in the **Cosmetic Store** for 10,000,000 [[item:10835]].

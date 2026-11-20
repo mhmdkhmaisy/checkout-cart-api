@@ -1,0 +1,13 @@
+type: item
+subject: 16455
+category: Items
+summary: Item, dropped by 19 monsters and sold in the Valentine Shop.
+status: published
+===
+**$25 Bond** is an item.
+
+## How to get it
+
+- Sold in the **Valentine Shop** for 2,500 Valentine Heart.
+
+{{droppedby item=16455}}

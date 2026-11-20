@@ -1,0 +1,13 @@
+type: item
+subject: 3816
+category: Items
+summary: Item, dropped by 1 monster and made with the item upgrader.
+status: published
+===
+**Golden Instance Voucher** is an item.
+
+## How to get it
+
+- Made with the item upgrader from 500 [[item:5606]]. The upgrade always works.
+
+{{droppedby item=3816}}

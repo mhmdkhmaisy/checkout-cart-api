@@ -1,0 +1,13 @@
+type: item
+subject: 21083
+category: Items
+summary: Shield, part of the starting kit.
+status: published
+===
+**Beginner Shield** is an item worn in the shield slot.
+
+{{stats item=21083}}
+
+## How to get it
+
+- Part of the [[Getting Started|starting kit]] every new account gets.

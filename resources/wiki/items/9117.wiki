@@ -1,0 +1,20 @@
+type: item
+subject: 9117
+category: Items
+summary: Ring, made with the item upgrader and found in the Gold Casket, Mythical Casket and more.
+status: published
+===
+**'perfect' ring(i)** is an item worn in the ring slot.
+
+{{stats item=9117}}
+
+## How to get it
+
+- Found in the [[item:14024]], 7.5% of rewards.
+- Found in the [[item:13996]], 6.7% of rewards.
+- Found in the [[item:14023]], 6% of rewards.
+- Made with the item upgrader from 3 [[item:773]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9392]] (10 needed)

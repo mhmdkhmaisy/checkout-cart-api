@@ -1,0 +1,13 @@
+type: item
+subject: 21057
+category: Items
+summary: Cape, sold in the Heroic store.
+status: published
+===
+**Heroic Wings** is an item worn in the cape slot.
+
+{{stats item=21057}}
+
+## How to get it
+
+- Sold in the **Heroic store** for 20 [[item:21028]].

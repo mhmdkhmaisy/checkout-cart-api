@@ -1,0 +1,13 @@
+type: item
+subject: 4776
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Bonescaled Waraxe** is a weapon.
+
+{{stats item=4776}}
+
+## How to get it
+
+{{droppedby item=4776}}

@@ -1,0 +1,21 @@
+type: item
+subject: 14025
+category: Items
+summary: Item, dropped by 20 monsters and found in the Poke Raid Box.
+status: published
+===
+**Silver Casket** is an item.
+
+## How to get it
+
+- Sold in the **Afk Shop** for 100,000 Afk Ticket.
+- Sold in the **Donation Shop** for 50 Donation Points.
+- Sold in the **Global Boss Shop** for 100 [[item:21028]].
+- Sold in the **Loyalty Points Store** for 250,000 Loyalty Points.
+- Sold in the **MOB Ticket Store** for 400,000 [[item:7629]].
+- Sold in the **Slayer Points Store** for 50 Slayer Points.
+- Sold in the **Trivia Rewards Store** for 1,000 Trivia Points.
+- Sold in the **Voting Rewards Store** for 5 Voting Points.
+- Found in the [[item:4556]], 2.5% of rewards.
+
+{{droppedby item=14025}}

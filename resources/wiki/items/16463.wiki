@@ -1,0 +1,13 @@
+type: item
+subject: 16463
+category: Items
+summary: Weapon, an Adventure task reward.
+status: published
+===
+**Adventure Staff** is a weapon.
+
+{{stats item=16463}}
+
+## How to get it
+
+- Reward for the Adventure task *Complete Starter zone*.

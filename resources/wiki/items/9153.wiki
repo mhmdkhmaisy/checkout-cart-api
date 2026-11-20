@@ -1,0 +1,15 @@
+type: item
+subject: 9153
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Eternal Affliction Shard** is an item.
+
+## How to get it
+
+{{droppedby item=9153}}
+
+## Used to make
+
+- [[item:9109]] (1 needed)

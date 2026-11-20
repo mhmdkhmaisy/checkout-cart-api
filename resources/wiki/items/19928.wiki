@@ -1,0 +1,20 @@
+type: item
+subject: 19928
+category: Items
+summary: Boots, dropped by 4 monsters and made with the item upgrader.
+status: published
+===
+**Valkyrie's boots** is an item worn in the feet slot.
+
+{{stats item=19928}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:3970]], [[item:6804]], 3 [[item:14818]] and 20,000,000 [[item:7629]]. The upgrade has a 50% chance of success. On a failure, the [[item:6804]], [[item:14818]] and [[item:7629]] are lost; the rest is kept.
+
+{{droppedby item=19928}}
+
+## Used to make
+
+- [[item:11421]] (1 needed, 10% success, kept on a failure)
+- [[item:19817]] (1 needed, 10% success, kept on a failure)

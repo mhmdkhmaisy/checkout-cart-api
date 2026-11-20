@@ -1,0 +1,13 @@
+type: item
+subject: 15044
+category: Items
+summary: Gloves, sold in the Cosmetic Store.
+status: published
+===
+**Rangers gloves** is an item worn in the hands slot.
+
+{{stats item=15044}}
+
+## How to get it
+
+- Sold in the **Cosmetic Store** for 500,000,000 [[item:10835]].

@@ -1,0 +1,13 @@
+type: item
+subject: 18887
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Iron Sword** is a weapon.
+
+{{stats item=18887}}
+
+## How to get it
+
+{{droppedby item=18887}}

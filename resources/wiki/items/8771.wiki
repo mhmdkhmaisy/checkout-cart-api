@@ -1,0 +1,15 @@
+type: item
+subject: 8771
+category: Items
+summary: Item, dropped by 3 monsters.
+status: published
+===
+**Thanksgiving essence** is an item.
+
+## How to get it
+
+{{droppedby item=8771}}
+
+## Used to make
+
+- [[item:8773]] (5,000 needed)

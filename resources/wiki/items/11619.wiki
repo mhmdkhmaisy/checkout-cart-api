@@ -1,0 +1,13 @@
+type: item
+subject: 11619
+category: Items
+summary: Shield, dropped by 1 monster.
+status: published
+===
+**Silent Whisperer shield** is an item worn in the shield slot.
+
+{{stats item=11619}}
+
+## How to get it
+
+{{droppedby item=11619}}

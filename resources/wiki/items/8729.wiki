@@ -1,0 +1,13 @@
+type: item
+subject: 8729
+category: Items
+summary: Headgear, dropped by 2 monsters.
+status: published
+===
+**Pilgrim Hat** is an item worn in the head slot.
+
+{{stats item=8729}}
+
+## How to get it
+
+{{droppedby item=8729}}

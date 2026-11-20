@@ -1,0 +1,17 @@
+type: item
+subject: 18931
+category: Items
+summary: Weapon, dropped by 5 monsters.
+status: published
+===
+**Forgotten Crossbow** is a weapon.
+
+{{stats item=18931}}
+
+## How to get it
+
+{{droppedby item=18931}}
+
+## Used to make
+
+- [[item:5172]] (1 needed, 50% success, kept on a failure)

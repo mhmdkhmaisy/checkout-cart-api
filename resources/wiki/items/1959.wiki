@@ -1,0 +1,17 @@
+type: item
+subject: 1959
+category: Items
+summary: Item, dropped by 1 monster and sold in the Georgies Halloween Store.
+status: published
+===
+**Pumpkin** is an item.
+
+## How to get it
+
+- Sold in the **Georgies Halloween Store** for 500 Halloween Ticket.
+
+{{droppedby item=1959}}
+
+## Used to make
+
+- Lil' Reaper Pet (2,500 needed)

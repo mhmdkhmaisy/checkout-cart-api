@@ -1,0 +1,17 @@
+type: item
+subject: 17866
+category: Items
+summary: Quiver, made with the item upgrader.
+status: published
+===
+**Hellish Quiver** is an item worn in the ammo slot.
+
+{{stats item=17866}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:17865]], 2,000 [[item:18654]], 2,000 [[item:18655]], 2,000 [[item:18656]], 2,000 [[item:18657]], 15 [[item:18439]] and [[item:14821]]. The upgrade always works.
+
+## Used to make
+
+- [[item:20082]] (1 needed)

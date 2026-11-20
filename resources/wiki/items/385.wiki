@@ -1,0 +1,11 @@
+type: item
+subject: 385
+category: Items
+summary: Item, sold in the Consumables Store.
+status: published
+===
+**Shark** is an item.
+
+## How to get it
+
+- Sold in the **Consumables Store** for 4 [[item:10835]].

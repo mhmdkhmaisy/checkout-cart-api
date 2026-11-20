@@ -1,0 +1,13 @@
+type: item
+subject: 1357
+category: Items
+summary: Weapon, sold in the Wilfred's Items.
+status: published
+===
+**Adamant hatchet** is a weapon.
+
+{{stats item=1357}}
+
+## How to get it
+
+- Sold in the **Wilfred's Items** for 1 [[item:10835]].

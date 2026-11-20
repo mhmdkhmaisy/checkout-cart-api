@@ -1,0 +1,13 @@
+type: item
+subject: 3826
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Spikerz main-hand sword** is a weapon.
+
+{{stats item=3826}}
+
+## How to get it
+
+{{droppedby item=3826}}

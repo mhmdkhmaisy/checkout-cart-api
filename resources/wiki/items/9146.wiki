@@ -1,0 +1,11 @@
+type: item
+subject: 9146
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Eternal Precision Scroll** is an item.
+
+## How to get it
+
+- Made with the item upgrader from 25,000 [[item:21097]], [[item:9155]], 25,000,000 [[item:7629]] and 15 [[item:14818]]. The upgrade always works.

@@ -1,0 +1,13 @@
+type: item
+subject: 3113
+category: Items
+summary: Gloves, dropped by 1 monster.
+status: published
+===
+**Dracula Gloves** is an item worn in the hands slot.
+
+{{stats item=3113}}
+
+## How to get it
+
+{{droppedby item=3113}}

@@ -1,0 +1,16 @@
+type: item
+subject: 3322
+category: Items
+summary: Helmet, dropped by 1 monster and found in the Fortune Box.
+status: published
+===
+**Corrupt Helmet** is an item worn in the head slot.
+
+{{stats item=3322}}
+
+## How to get it
+
+- Found in the [[item:16465]], 7.8% of rewards.
+- Can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].
+
+{{droppedby item=3322}}

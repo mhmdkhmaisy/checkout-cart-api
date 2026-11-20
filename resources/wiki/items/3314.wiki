@@ -1,0 +1,16 @@
+type: item
+subject: 3314
+category: Items
+summary: Leg armour, dropped by 1 monster and found in the Fortune Box.
+status: published
+===
+**Corrupt Platelegs** is an item worn in the legs slot.
+
+{{stats item=3314}}
+
+## How to get it
+
+- Found in the [[item:16465]], 7.8% of rewards.
+- Can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].
+
+{{droppedby item=3314}}

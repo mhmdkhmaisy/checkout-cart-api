@@ -1,0 +1,14 @@
+type: item
+subject: 4626
+category: Items
+summary: Item, dropped by 1 monster and found in the Skilling Box and Poke Raid Box.
+status: published
+===
+**Thor Hammer** is an item.
+
+## How to get it
+
+- Found in the [[item:16461]], 4.4% of rewards.
+- Found in the [[item:4556]], 1.8% of rewards.
+
+{{droppedby item=4626}}

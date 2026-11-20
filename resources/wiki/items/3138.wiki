@@ -1,0 +1,12 @@
+type: item
+subject: 3138
+category: Items
+summary: Item, sold in the Pikkupstix's Materials I and Herblore Store.
+status: published
+===
+**Potato cactus** is an item.
+
+## How to get it
+
+- Sold in the **Herblore Store** for 2 [[item:10835]].
+- Sold in the **Pikkupstix's Materials I** for 2 [[item:10835]].

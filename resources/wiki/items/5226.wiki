@@ -1,0 +1,19 @@
+type: item
+subject: 5226
+category: Items
+summary: Boots, made with the item upgrader.
+status: published
+===
+**Vanquisher Boots** is an item worn in the feet slot.
+
+{{stats item=5226}}
+
+## How to get it
+
+- Made with the item upgrader from 500,000,000 [[item:10835]], 2 [[item:11314]] and [[item:9533]]. The upgrade always works.
+
+## Used to make
+
+- [[item:12708]] (1 needed)
+- [[item:13239]] (1 needed)
+- [[item:16578]] (1 needed)

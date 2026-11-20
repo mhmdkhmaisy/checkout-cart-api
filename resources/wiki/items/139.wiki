@@ -1,0 +1,11 @@
+type: item
+subject: 139
+category: Items
+summary: Item, sold in the Smuggler's Items.
+status: published
+===
+**Prayer potion (3)** is an item.
+
+## How to get it
+
+- Sold in the **Smuggler's Items** for 8,544 [[item:10835]].

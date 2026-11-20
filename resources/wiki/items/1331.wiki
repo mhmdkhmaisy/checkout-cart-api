@@ -1,0 +1,14 @@
+type: item
+subject: 1331
+category: Items
+summary: Weapon, sold in the Melee shop and Smuggler's Items.
+status: published
+===
+**Adamant scimitar** is a weapon.
+
+{{stats item=1331}}
+
+## How to get it
+
+- Sold in the **Melee shop** for 1,579 [[item:10835]].
+- Sold in the **Smuggler's Items** for 1,579 [[item:10835]].

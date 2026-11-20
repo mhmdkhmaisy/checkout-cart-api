@@ -1,0 +1,15 @@
+type: item
+subject: 5143
+category: Items
+summary: Gloves, dropped by 1 monster and a Starter Zone reward.
+status: published
+===
+**Infernal Mage Gloves** is an item worn in the hands slot.
+
+{{stats item=5143}}
+
+## How to get it
+
+- Can come out of the Starter Chest at home (rare loot), opened with a [[item:13073]].
+
+{{droppedby item=5143}}

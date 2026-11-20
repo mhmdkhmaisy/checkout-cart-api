@@ -1,0 +1,9 @@
+type: item
+subject: 11552
+category: Items
+summary: Weapon.
+status: published
+===
+**Uncle Sam's Firework** is a weapon.
+
+{{stats item=11552}}

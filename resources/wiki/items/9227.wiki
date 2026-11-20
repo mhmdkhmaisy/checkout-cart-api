@@ -1,0 +1,17 @@
+type: item
+subject: 9227
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Boss Slayer Crossbow** is a weapon.
+
+{{stats item=9227}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:10155]] and 50,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8821]] (1 needed)

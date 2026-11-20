@@ -1,0 +1,13 @@
+type: item
+subject: 1359
+category: Items
+summary: Weapon, sold in the Wilfred's Items.
+status: published
+===
+**Rune hatchet** is a weapon.
+
+{{stats item=1359}}
+
+## How to get it
+
+- Sold in the **Wilfred's Items** for 5 [[item:10835]].

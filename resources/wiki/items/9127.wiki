@@ -1,0 +1,17 @@
+type: item
+subject: 9127
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Voidweaver Staff** is a weapon.
+
+{{stats item=9127}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9208]], 3 [[item:9281]], 2 [[item:9130]], 50 [[item:14818]] and 250,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9355]] (1 needed, 10% success, kept on a failure)

@@ -1,0 +1,13 @@
+type: item
+subject: 19910
+category: Items
+summary: Boots, dropped by 3 monsters.
+status: published
+===
+**Iron Boots** is an item worn in the feet slot.
+
+{{stats item=19910}}
+
+## How to get it
+
+{{droppedby item=19910}}

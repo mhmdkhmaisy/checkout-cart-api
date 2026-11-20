@@ -1,0 +1,21 @@
+type: item
+subject: 5263
+category: Items
+summary: Weapon, found in the Eternal Casket, Mystery Easter Egg and more.
+status: published
+===
+**Owner Battlesword** is a weapon.
+
+{{stats item=5263}}
+
+## How to get it
+
+- Found in the [[item:17878]], 2% of rewards.
+- Found in the [[item:9115]], 2% of rewards.
+- Found in the [[item:17880]], 1.5% of rewards.
+- Found in the [[item:13996]], 1.2% of rewards.
+
+## Used to make
+
+- [[item:9354]] (1 needed, 10% success, lost on a failure)
+- [[item:21022]] (1 needed)

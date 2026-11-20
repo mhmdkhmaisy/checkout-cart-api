@@ -1,0 +1,13 @@
+type: item
+subject: 21029
+category: Items
+summary: Item, sold in the Useful Aragon Store, Cursed Barrows Shop and more.
+status: published
+===
+**Barrows Point Token** is an item.
+
+## How to get it
+
+- Sold in the **Cursed Barrows Shop** for 1 Barrows Points.
+- Sold in the **Event Token Store** for 10 Event Token.
+- Sold in the **Useful Aragon Store** for 10,000,000 [[item:10835]].

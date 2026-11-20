@@ -1,0 +1,13 @@
+type: item
+subject: 19922
+category: Items
+summary: Gloves, made with the item upgrader.
+status: published
+===
+**Enchantra's Gloves** is an item worn in the hands slot.
+
+{{stats item=19922}}
+
+## How to get it
+
+- Made with the item upgrader from 50,000,000 [[item:10835]], [[item:21113]] and [[item:21136]]. The upgrade has a 45% chance of success. On a failure, the [[item:10835]] and [[item:21136]] are lost; the rest is kept.

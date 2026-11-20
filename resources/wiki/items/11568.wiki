@@ -1,0 +1,15 @@
+type: item
+subject: 11568
+category: Items
+summary: Weapon, dropped by 1 monster and sold in the Halloween Shop.
+status: published
+===
+**Halloween Whip** is a weapon.
+
+{{stats item=11568}}
+
+## How to get it
+
+- Sold in the **Halloween Shop** for 10 Pumpkin Head.
+
+{{droppedby item=11568}}

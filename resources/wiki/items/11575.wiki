@@ -1,0 +1,13 @@
+type: item
+subject: 11575
+category: Items
+summary: Boots, made with the item upgrader.
+status: published
+===
+**Omni Boots** is an item worn in the feet slot.
+
+{{stats item=11575}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:19817]], [[item:11569]], [[item:11571]], [[item:11573]], 2 [[item:7042]], 2 [[item:16638]], 10,000,000 [[item:9258]], 2,000 [[item:14818]] and [[item:11421]]. The upgrade has a 80% chance of success. On a failure, the [[item:11421]] is lost; the rest is kept.

@@ -1,0 +1,13 @@
+type: item
+subject: 9006
+category: Items
+summary: Boots, sold in the Claw Token Shop.
+status: published
+===
+**Fighting boots** is an item worn in the feet slot.
+
+{{stats item=9006}}
+
+## How to get it
+
+- Sold in the **Claw Token Shop** for 3 Claws Tokens.

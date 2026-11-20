@@ -1,0 +1,13 @@
+type: item
+subject: 17850
+category: Items
+summary: Helmet, dropped by 1 monster.
+status: published
+===
+**Vendetta Helmet** is an item worn in the head slot.
+
+{{stats item=17850}}
+
+## How to get it
+
+{{droppedby item=17850}}

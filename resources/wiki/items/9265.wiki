@@ -1,0 +1,13 @@
+type: item
+subject: 9265
+category: Items
+summary: Item, dropped by 15 monsters and sold in the High-Tier Tickets Shop.
+status: published
+===
+**Hydrix Casket** is an item.
+
+## How to get it
+
+- Sold in the **High-Tier Tickets Shop** for 75 High Tier Tickets.
+
+{{droppedby item=9265}}

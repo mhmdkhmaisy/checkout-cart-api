@@ -1,0 +1,17 @@
+type: item
+subject: 9231
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Boss Slayer Trident** is a weapon.
+
+{{stats item=9231}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:10902]] and 50,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8817]] (1 needed)

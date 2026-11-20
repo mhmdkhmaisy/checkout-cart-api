@@ -1,0 +1,11 @@
+type: item
+subject: 377
+category: Items
+summary: Item, sold in the Cook's Items.
+status: published
+===
+**Raw lobster** is an item.
+
+## How to get it
+
+- Sold in the **Cook's Items** for 1 [[item:10835]].

@@ -1,0 +1,13 @@
+type: item
+subject: 1419
+category: Items
+summary: Weapon, sold in the Cosmetic Store.
+status: published
+===
+**Scythe** is a weapon.
+
+{{stats item=1419}}
+
+## How to get it
+
+- Sold in the **Cosmetic Store** for 1 [[item:10835]].

@@ -1,0 +1,17 @@
+type: item
+subject: 782
+category: Items
+summary: Item.
+status: published
+===
+**Slayer Crest** is an item.
+
+## How to get it
+
+- Made by clicking any of the three Slayer Crest parts ([[item:779]], [[item:780]], [[item:781]]) while all three are in the inventory; the three parts are used up and give 1 Slayer Crest.
+
+## Used to make
+
+- [[item:18453]] (1 needed)
+- [[item:18455]] (1 needed)
+- [[item:18461]] (1 needed)

@@ -1,0 +1,21 @@
+type: item
+subject: 9355
+category: Items
+summary: Weapon, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
+status: published
+===
+**Apex Staff** is a weapon.
+
+{{stats item=9355}}
+
+## How to get it
+
+- Found in the [[item:16595]], 1% of rewards.
+- Found in the [[item:11585]], 0.67% of rewards.
+- Found in the [[item:9402]], 0.36% of rewards.
+- Made with the item upgrader from [[item:9127]], [[item:3911]], [[item:21023]], [[item:21131]], 2 [[item:9125]] and [[item:3920]]. The upgrade has a 10% chance of success. On a failure, the [[item:3920]] is lost; the rest is kept.
+
+## Used to make
+
+- [[item:16569]] (1 needed, 10% success, kept on a failure)
+- [[item:16632]] (1 needed, 80% success, lost on a failure)

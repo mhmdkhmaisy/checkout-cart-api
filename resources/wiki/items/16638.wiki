@@ -1,0 +1,23 @@
+type: item
+subject: 16638
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Omnyx** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:8984]], 2 [[item:15251]], 300 [[item:9132]], 2 [[item:9125]], 250,000,000 [[item:7629]] and 50 [[item:14818]]. The upgrade has a 50% chance of success. On a failure, the [[item:9132]], [[item:9125]], [[item:7629]] and [[item:14818]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:11575]] (2 needed, 80% success, kept on a failure)
+- [[item:11576]] (2 needed, 80% success, kept on a failure)
+- [[item:11604]] (3 needed)
+- [[item:16628]] (3 needed, 80% success, kept on a failure)
+- [[item:16629]] (2 needed, 80% success, kept on a failure)
+- [[item:16630]] (2 needed, 80% success, kept on a failure)
+- [[item:16631]] (2 needed, 80% success, kept on a failure)
+- [[item:16632]] (3 needed, 80% success, kept on a failure)
+- [[item:16633]] (3 needed, 80% success, kept on a failure)

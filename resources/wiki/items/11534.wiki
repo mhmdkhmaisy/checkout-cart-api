@@ -1,0 +1,17 @@
+type: item
+subject: 11534
+category: Items
+summary: Weapon.
+status: published
+===
+**Dreadfang Crossbow** is a weapon.
+
+{{stats item=11534}}
+
+## How to get it
+
+- A rare from the Forsaken Chest (object 2161, opened with a Forsaken Key): about 1 in 5,850 per key (1 in 450 for any of its 13 rares).
+
+## Used to make
+
+- [[item:16633]] (2 needed, 80% success, kept on a failure)

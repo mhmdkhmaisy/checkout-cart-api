@@ -1,0 +1,17 @@
+type: item
+subject: 9347
+category: Items
+summary: Boots, made with the item upgrader.
+status: published
+===
+**Elderblood Boots** is an item worn in the feet slot.
+
+{{stats item=9347}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9278]], [[item:9359]], [[item:9360]], [[item:9361]], [[item:9349]], 25 [[item:14818]] and 250,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:11421]] (1 needed, 10% success, kept on a failure)

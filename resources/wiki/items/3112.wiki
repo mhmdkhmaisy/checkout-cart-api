@@ -1,0 +1,13 @@
+type: item
+subject: 3112
+category: Items
+summary: Cape, dropped by 1 monster.
+status: published
+===
+**Dracula Cape** is an item worn in the cape slot.
+
+{{stats item=3112}}
+
+## How to get it
+
+{{droppedby item=3112}}

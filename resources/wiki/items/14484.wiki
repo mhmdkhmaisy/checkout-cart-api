@@ -1,0 +1,14 @@
+type: item
+subject: 14484
+category: Items
+summary: Weapon, sold in the Member Store I and Pk Points Store.
+status: published
+===
+**Dragon claws** is a weapon.
+
+{{stats item=14484}}
+
+## How to get it
+
+- Sold in the **Member Store I** for 10,000,000 [[item:10835]].
+- Sold in the **Pk Points Store** for 10,000,000 [[item:10835]].

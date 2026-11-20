@@ -1,0 +1,18 @@
+type: item
+subject: 9533
+category: Items
+summary: Boots, made with the item upgrader and found in the Eternal Casket.
+status: published
+===
+**Hellborn Boots** is an item worn in the feet slot.
+
+{{stats item=9533}}
+
+## How to get it
+
+- Found in the [[item:17878]], 2.7% of rewards.
+- Made with the item upgrader from 100,000,000 [[item:10835]], [[item:21114]] and [[item:12181]]. The upgrade has a 50% chance of success. On a failure, the [[item:10835]] and [[item:21114]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:5226]] (1 needed)

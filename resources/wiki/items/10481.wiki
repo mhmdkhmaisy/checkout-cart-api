@@ -1,0 +1,11 @@
+type: item
+subject: 10481
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Halloween DMG Booster** is an item.
+
+## How to get it
+
+{{droppedby item=10481}}

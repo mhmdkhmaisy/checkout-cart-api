@@ -1,0 +1,11 @@
+type: item
+subject: 18392
+category: Items
+summary: Item, sold in the Claw Token Shop.
+status: published
+===
+**2% Lucky DR Charm** is an item.
+
+## How to get it
+
+- Sold in the **Claw Token Shop** for 5 Claws Tokens.

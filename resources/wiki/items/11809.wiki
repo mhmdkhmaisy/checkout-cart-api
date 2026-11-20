@@ -1,0 +1,20 @@
+type: item
+subject: 11809
+category: Items
+summary: Item, dropped by 2 monsters and sold in the Event Token Store, Valentine Shop and more.
+status: published
+===
+**Aggressive potion (4)** is an item.
+
+## How to get it
+
+- Sold in the **Donation Shop** for 50 Donation Points.
+- Sold in the **Event Token Store** for 100 Event Token.
+- Sold in the **Slayer Points Store** for 250 Slayer Points.
+- Sold in the **Valentine Shop** for 5,000 Valentine Heart.
+
+{{droppedby item=11809}}
+
+## Used to make
+
+- [[item:9126]] (50 needed, 20% success, lost on a failure)

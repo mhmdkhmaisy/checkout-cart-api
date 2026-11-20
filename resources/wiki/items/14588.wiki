@@ -1,0 +1,15 @@
+type: item
+subject: 14588
+category: Items
+summary: Item.
+status: published
+===
+**Mithril Trophy** is an item.
+
+## How to get it
+
+- Earned as a trophy once you have done all of these:
+  - Complete 35 Achievements
+  - Kill 100,000 NPC Kills
+  - Complete 20 Collection Log
+  - Complete Elite Cursed Barrows Log

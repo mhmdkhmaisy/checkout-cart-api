@@ -1,0 +1,20 @@
+type: item
+subject: 6611
+category: Items
+summary: Weapon, dropped by 4 monsters and made with the item upgrader.
+status: published
+===
+**Valkyrie Blade** is a weapon.
+
+{{stats item=6611}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:21026]], [[item:6804]], 3 [[item:14818]] and 20,000,000 [[item:7629]]. The upgrade has a 50% chance of success. On a failure, the [[item:6804]], [[item:14818]] and [[item:7629]] are lost; the rest is kept.
+
+{{droppedby item=6611}}
+
+## Used to make
+
+- [[item:9354]] (1 needed, 10% success, kept on a failure)
+- [[item:16568]] (1 needed, 10% success, kept on a failure)

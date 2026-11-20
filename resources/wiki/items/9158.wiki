@@ -1,0 +1,15 @@
+type: item
+subject: 9158
+category: Items
+summary: Item.
+status: published
+===
+**Full Dark Totem (Range)** is an item.
+
+## How to get it
+
+- Made by clicking any Dark Totem (Range) part ([[item:9160]], [[item:9161]], [[item:9162]]) while all three are in the inventory; the parts (dropped by Supreme Nex [[npc:3154]]) are used up and give 1 Full Dark Totem (Range).
+
+## Used to make
+
+- [[item:9209]] (1 needed)

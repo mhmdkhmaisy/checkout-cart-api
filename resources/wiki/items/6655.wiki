@@ -1,0 +1,13 @@
+type: item
+subject: 6655
+category: Items
+summary: Leg armour, sold in the Fancy Clothing Store.
+status: published
+===
+**Camo bottoms** is an item worn in the legs slot.
+
+{{stats item=6655}}
+
+## How to get it
+
+- Sold in the **Fancy Clothing Store** for 5,851 [[item:10835]].

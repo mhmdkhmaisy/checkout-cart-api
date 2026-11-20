@@ -1,0 +1,13 @@
+type: item
+subject: 1044
+category: Items
+summary: Mask, sold in the Member Store II.
+status: published
+===
+**Green partyhat** is an item worn in the head slot.
+
+{{stats item=1044}}
+
+## How to get it
+
+- Sold in the **Member Store II** for 10,000,003 [[item:10835]].

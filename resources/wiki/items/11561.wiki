@@ -1,0 +1,16 @@
+type: item
+subject: 11561
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Primordial Crystal** is an item.
+
+## How to get it
+
+{{droppedby item=11561}}
+
+## Used to make
+
+- [[item:13239]] (1 needed)
+- [[item:15026]] (1 needed)

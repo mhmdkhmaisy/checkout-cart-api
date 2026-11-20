@@ -1,0 +1,19 @@
+type: item
+subject: 13390
+category: Items
+summary: Item, dropped by 10 monsters.
+status: published
+===
+**Hellfire Attachment** is an item.
+
+## How to get it
+
+{{droppedby item=13390}}
+
+## Used to make
+
+- [[item:9393]] (3 needed, 40% success, lost on a failure)
+- [[item:11629]] (1 needed, 75% success, lost on a failure)
+- [[item:14910]] (3 needed, 40% success, lost on a failure)
+- [[item:16603]] (3 needed, 40% success, lost on a failure)
+- [[item:18499]] (3 needed, 40% success, lost on a failure)

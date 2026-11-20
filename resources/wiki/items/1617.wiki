@@ -1,0 +1,12 @@
+type: item
+subject: 1617
+category: Items
+summary: Item, sold in the Crafting Items and Tzhaar Hur Lek's Store.
+status: published
+===
+**Uncut diamond** is an item.
+
+## How to get it
+
+- Sold in the **Crafting Items** for 4 [[item:10835]].
+- Sold in the **Tzhaar Hur Lek's Store** for 150 Tokkul.

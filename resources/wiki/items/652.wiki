@@ -1,0 +1,13 @@
+type: item
+subject: 652
+category: Items
+summary: Leg armour, sold in the Fancy Clothing Store.
+status: published
+===
+**Cream robe bottoms** is an item worn in the legs slot.
+
+{{stats item=652}}
+
+## How to get it
+
+- Sold in the **Fancy Clothing Store** for 713 [[item:10835]].

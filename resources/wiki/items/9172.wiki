@@ -1,0 +1,15 @@
+type: item
+subject: 9172
+category: Items
+summary: Item.
+status: published
+===
+**Full Dark Totem (Melee)** is an item.
+
+## How to get it
+
+- Made by clicking any Dark Totem (Melee) part ([[item:9173]], [[item:9205]], [[item:9206]]) while all three are in the inventory; the parts (dropped by Supreme Nex [[npc:3154]]) are used up and give 1 Full Dark Totem (Melee).
+
+## Used to make
+
+- [[item:9207]] (1 needed)

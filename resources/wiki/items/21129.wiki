@@ -1,0 +1,17 @@
+type: item
+subject: 21129
+category: Items
+summary: Shield.
+status: published
+===
+**Bossbane Bulwark** is an item worn in the shield slot.
+
+{{stats item=21129}}
+
+## How to get it
+
+- A rare from the Boss Slayer chest (object 376, opened with a Boss Slayer Key): weight 950 of 96,800, about 1 in 102 per key.
+
+## Used to make
+
+- [[item:16601]] (1 needed, 45% success, kept on a failure)

@@ -1,0 +1,13 @@
+type: item
+subject: 6189
+category: Items
+summary: Body armour, dropped by 1 monster.
+status: published
+===
+**Soulbane Platebody** is an item worn in the body slot.
+
+{{stats item=6189}}
+
+## How to get it
+
+{{droppedby item=6189}}

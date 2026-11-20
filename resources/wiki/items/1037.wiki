@@ -1,0 +1,18 @@
+type: item
+subject: 1037
+category: Items
+summary: Headgear, found in the Legendary Easter Egg and Mystery Easter Egg.
+status: published
+===
+**Bunny ears** is an item worn in the head slot.
+
+{{stats item=1037}}
+
+## How to get it
+
+- Found in the [[item:9119]], 1.9% of rewards.
+- Found in the [[item:9115]], 0.56% of rewards.
+
+## Used to make
+
+- [[item:7047]] (1 needed)

@@ -1,0 +1,18 @@
+type: item
+subject: 18660
+category: Items
+summary: Aura, made with the item upgrader.
+status: published
+===
+**Owner Aura** is an item worn in the aura slot.
+
+{{stats item=18660}}
+
+## How to get it
+
+- Made with the item upgrader from 7 [[item:9407]], 1,000,000,000 [[item:10835]] and 5,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9357]] (1 needed, 10% success, lost on a failure)
+- [[item:21017]] (1 needed)

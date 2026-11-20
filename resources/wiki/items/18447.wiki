@@ -1,0 +1,12 @@
+type: item
+subject: 18447
+category: Items
+summary: Pet, made with the item upgrader and found in the Mythical Pet Box.
+status: published
+===
+**Megnarok Guardian Pet** is a pet.
+
+## How to get it
+
+- Found in the **Mythical Pet Box**, 0.95% of rewards.
+- Made with the item upgrader from [[item:9331]], [[item:9261]], [[item:9319]], 10,000 [[item:13233]], 250 [[item:14818]] and 3,000,000 [[item:9258]]. The upgrade always works.

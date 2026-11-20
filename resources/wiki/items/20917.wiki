@@ -1,0 +1,13 @@
+type: item
+subject: 20917
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Diablo Scythe** is a weapon.
+
+{{stats item=20917}}
+
+## How to get it
+
+{{droppedby item=20917}}

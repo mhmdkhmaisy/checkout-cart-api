@@ -1,0 +1,17 @@
+type: item
+subject: 16604
+category: Items
+summary: Shield, made with the item upgrader.
+status: published
+===
+**Dark Angel Shield** is an item worn in the shield slot.
+
+{{stats item=16604}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:16605]], 4 [[item:18019]], 500,000,000 [[item:10835]] and 10,000,000 [[item:7629]]. The upgrade has a 35% chance of success. On a failure, the [[item:18019]], [[item:10835]] and [[item:7629]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:16609]] (1 needed)

@@ -1,0 +1,13 @@
+type: item
+subject: 9765
+category: Items
+summary: Cape, sold in the Skillcape Store.
+status: published
+===
+**Runecraft cape** is an item worn in the cape slot.
+
+{{stats item=9765}}
+
+## How to get it
+
+- Sold in the **Skillcape Store** for 99,000 [[item:10835]].

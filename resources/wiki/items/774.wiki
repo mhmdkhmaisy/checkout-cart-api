@@ -1,0 +1,19 @@
+type: item
+subject: 774
+category: Items
+summary: Necklace, found in the Godly Casket, Diamond Casket and more.
+status: published
+===
+**'perfect' necklace** is an item worn in the neck slot.
+
+{{stats item=774}}
+
+## How to get it
+
+- Found in the [[item:14025]], 5.6% of rewards.
+- Found in the [[item:14023]], 3.1% of rewards.
+- Found in the [[item:14024]], 2.5% of rewards.
+
+## Used to make
+
+- [[item:9116]] (3 needed)

@@ -1,0 +1,17 @@
+type: item
+subject: 9897
+category: Items
+summary: Helmet, made with the item upgrader.
+status: published
+===
+**Blood Slayer Ranged Helm** is an item worn in the head slot.
+
+{{stats item=9897}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9270]] and 5,000 [[item:8801]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9223]] (1 needed)

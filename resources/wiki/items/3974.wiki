@@ -1,0 +1,13 @@
+type: item
+subject: 3974
+category: Items
+summary: Cape, sold in the Claw Token Shop.
+status: published
+===
+**Infernal Wings** is an item worn in the cape slot.
+
+{{stats item=3974}}
+
+## How to get it
+
+- Sold in the **Claw Token Shop** for 10 Claws Tokens.

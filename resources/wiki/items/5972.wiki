@@ -1,0 +1,11 @@
+type: item
+subject: 5972
+category: Items
+summary: Item, sold in the Herblore Store.
+status: published
+===
+**Papaya fruit** is an item.
+
+## How to get it
+
+- Sold in the **Herblore Store** for 3 [[item:10835]].

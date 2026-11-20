@@ -1,0 +1,13 @@
+type: item
+subject: 928
+category: Items
+summary: Body armour, part of the starting kit.
+status: published
+===
+**Beginner Platebody** is an item worn in the body slot.
+
+{{stats item=928}}
+
+## How to get it
+
+- Part of the [[Getting Started|starting kit]] every new account gets.

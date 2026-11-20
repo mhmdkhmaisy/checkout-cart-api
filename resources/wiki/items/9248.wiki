@@ -1,0 +1,19 @@
+type: item
+subject: 9248
+category: Items
+summary: Leg armour, made with the item upgrader and found in the Solaris Casket and Omni Casket.
+status: published
+===
+**Galactic Slayer Platelegs** is an item worn in the legs slot.
+
+{{stats item=9248}}
+
+## How to get it
+
+- Found in the [[item:9402]], 1.7% of rewards.
+- Found in the [[item:11585]], 1.1% of rewards.
+- Made with the item upgrader from [[item:8812]], [[item:8820]], [[item:8816]], 100,000 [[item:8822]] and [[item:9384]]. The upgrade always works.
+
+## Used to make
+
+- [[item:19815]] (1 needed, 10% success, kept on a failure)

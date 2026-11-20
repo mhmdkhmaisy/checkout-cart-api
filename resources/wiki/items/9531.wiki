@@ -1,0 +1,21 @@
+type: item
+subject: 9531
+category: Items
+summary: Body armour, made with the item upgrader and found in the Eternal Casket.
+status: published
+===
+**Hellborn Platebody** is an item worn in the body slot.
+
+{{stats item=9531}}
+
+## How to get it
+
+- Found in the [[item:17878]], 2.7% of rewards.
+- Made with the item upgrader from 100,000,000 [[item:10835]], [[item:13700]] and [[item:12179]]. The upgrade has a 50% chance of success. On a failure, the [[item:10835]] and [[item:13700]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:5229]] (1 needed)
+- [[item:9215]] (1 needed)
+- [[item:9267]] (1 needed)
+- [[item:9271]] (1 needed)

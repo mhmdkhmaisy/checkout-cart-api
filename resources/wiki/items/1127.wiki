@@ -1,0 +1,15 @@
+type: item
+subject: 1127
+category: Items
+summary: Body armour, sold in the Melee Equipment Store, Melee shop and more.
+status: published
+===
+**Rune platebody** is an item worn in the body slot.
+
+{{stats item=1127}}
+
+## How to get it
+
+- Sold in the **Melee Equipment Store** for 1 [[item:10835]].
+- Sold in the **Melee shop** for 1 [[item:10835]].
+- Sold in the **Warrior's Armour Store** for 1 [[item:10835]].

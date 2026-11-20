@@ -1,0 +1,20 @@
+type: item
+subject: 9353
+category: Items
+summary: Cape, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
+status: published
+===
+**Apex Cape** is an item worn in the cape slot.
+
+{{stats item=9353}}
+
+## How to get it
+
+- Found in the [[item:16595]], 1% of rewards.
+- Found in the [[item:11585]], 0.67% of rewards.
+- Found in the [[item:9402]], 0.36% of rewards.
+- Made with the item upgrader from [[item:3297]], 2 [[item:7038]], 3 [[item:9125]] and [[item:15566]]. The upgrade has a 10% chance of success. On a failure, the [[item:15566]] is lost; the rest is kept.
+
+## Used to make
+
+- [[item:11300]] (1 needed, 10% success, kept on a failure)

@@ -1,0 +1,14 @@
+type: item
+subject: 13441
+category: Items
+summary: Item, dropped by 3 monsters and found in the Celestial Casket.
+status: published
+===
+**Diamond Goodiebag Island** is an item.
+
+## How to get it
+
+- Sold in the **High-Tier Tickets Shop** for 250 High Tier Tickets.
+- Found in the [[item:16595]], 7.5% of rewards (10 at a time).
+
+{{droppedby item=13441}}

@@ -1,0 +1,17 @@
+type: item
+subject: 12179
+category: Items
+summary: Body armour, found in the Poke Raid Box.
+status: published
+===
+**Voltstrike Body** is an item worn in the body slot.
+
+{{stats item=12179}}
+
+## How to get it
+
+- Found in the [[item:4556]], 0.83% of rewards.
+
+## Used to make
+
+- [[item:9531]] (1 needed, 50% success, kept on a failure)

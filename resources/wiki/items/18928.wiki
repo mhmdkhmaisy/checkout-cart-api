@@ -1,0 +1,13 @@
+type: item
+subject: 18928
+category: Items
+summary: Cape, part of the starting kit.
+status: published
+===
+**Beginner wings** is an item worn in the cape slot.
+
+{{stats item=18928}}
+
+## How to get it
+
+- Part of the [[Getting Started|starting kit]] every new account gets.

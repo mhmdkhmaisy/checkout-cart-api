@@ -1,0 +1,17 @@
+type: item
+subject: 9229
+category: Items
+summary: Body armour, made with the item upgrader.
+status: published
+===
+**Boss Slayer Magic Platebody** is an item worn in the body slot.
+
+{{stats item=9229}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:10900]] and 25,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8815]] (1 needed)

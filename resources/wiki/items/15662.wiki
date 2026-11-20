@@ -1,0 +1,13 @@
+type: item
+subject: 15662
+category: Items
+summary: Gloves, part of the starting kit.
+status: published
+===
+**Beginner Gloves** is an item worn in the hands slot.
+
+{{stats item=15662}}
+
+## How to get it
+
+- Part of the [[Getting Started|starting kit]] every new account gets.

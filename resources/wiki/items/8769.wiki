@@ -1,0 +1,15 @@
+type: item
+subject: 8769
+category: Items
+summary: Item, dropped by 3 monsters.
+status: published
+===
+**Turkey feather** is an item.
+
+## How to get it
+
+{{droppedby item=8769}}
+
+## Used to make
+
+- [[item:8773]] (50,000 needed)

@@ -1,0 +1,11 @@
+type: item
+subject: 6693
+category: Items
+summary: Item, sold in the Herblore Store.
+status: published
+===
+**Crushed nest** is an item.
+
+## How to get it
+
+- Sold in the **Herblore Store** for 3 [[item:10835]].

@@ -1,0 +1,24 @@
+type: item
+subject: 19935
+category: Items
+summary: Item, dropped by 36 monsters and found in the Poke Raid Box and Godly Casket.
+status: published
+===
+**$5 Bond** is an item.
+
+## How to get it
+
+- Sold in the **Event Token Store** for 20 Event Token.
+- Sold in the **Global Boss Shop** for 10 [[item:21028]].
+- Sold in the **MOB Ticket Store** for 50,000 [[item:7629]].
+- Sold in the **Prestige Points Store** for 500 Prestige Points.
+- Sold in the **Slayer Points Store** for 100 Slayer Points.
+- Sold in the **Slayer Store**.
+- Sold in the **Token Shop** for 40,000 Colorful tokens.
+- Sold in the **Trivia Rewards Store** for 25 Trivia Points.
+- Sold in the **Valentine Shop** for 500 Valentine Heart.
+- Sold in the **VIP Store** for 10,000 Vip Points.
+- Found in the [[item:4556]], 15% of rewards.
+- Found in the [[item:14025]], 11% of rewards.
+
+{{droppedby item=19935}}

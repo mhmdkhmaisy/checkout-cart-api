@@ -1,0 +1,13 @@
+type: item
+subject: 4764
+category: Items
+summary: Gloves, sold in the Tax Bag Shop.
+status: published
+===
+**Elite Cursed Gloves** is an item worn in the hands slot.
+
+{{stats item=4764}}
+
+## How to get it
+
+- Sold in the **Tax Bag Shop** for 1,000 [[item:10835]].

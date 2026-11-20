@@ -1,0 +1,17 @@
+type: item
+subject: 14562
+category: Items
+summary: Body armour, dropped by 3 monsters and found in the Starter Box.
+status: published
+===
+**Oreo Torva platebody** is an item worn in the body slot.
+
+{{stats item=14562}}
+
+## How to get it
+
+- Sold in the **Starters store** for 200 [[item:19864]].
+- Found in the [[item:14926]], 5.2% of rewards.
+- Can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].
+
+{{droppedby item=14562}}

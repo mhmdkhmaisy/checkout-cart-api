@@ -1,0 +1,13 @@
+type: item
+subject: 18873
+category: Items
+summary: Gloves, dropped by 1 monster.
+status: published
+===
+**Lightreaper gloves** is an item worn in the hands slot.
+
+{{stats item=18873}}
+
+## How to get it
+
+{{droppedby item=18873}}

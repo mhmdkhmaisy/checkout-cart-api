@@ -1,0 +1,13 @@
+type: item
+subject: 5235
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Nymora Bow** is a weapon.
+
+{{stats item=5235}}
+
+## How to get it
+
+{{droppedby item=5235}}

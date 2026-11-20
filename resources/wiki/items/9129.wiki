@@ -1,0 +1,11 @@
+type: item
+subject: 9129
+category: Items
+summary: Item, sold in the Useful Aragon Store.
+status: published
+===
+**CoA Raid Progress** is an item.
+
+## How to get it
+
+- Sold in the **Useful Aragon Store** for 50,000,000 [[item:10835]].

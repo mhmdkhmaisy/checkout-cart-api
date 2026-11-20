@@ -1,0 +1,11 @@
+type: item
+subject: 15374
+category: Items
+summary: Item, sold in the Slayer Store.
+status: published
+===
+**Elemental Mystery Box** is an item.
+
+## How to get it
+
+- Sold in the **Slayer Store** for 1 Slayer Points.

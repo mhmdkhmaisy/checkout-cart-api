@@ -1,0 +1,14 @@
+type: item
+subject: 16632
+category: Items
+summary: Weapon, made with the item upgrader and found in the Celestial Casket.
+status: published
+===
+**Omni Battlestaff** is a weapon.
+
+{{stats item=16632}}
+
+## How to get it
+
+- Found in the [[item:16595]], 0.71% of rewards.
+- Made with the item upgrader from [[item:16569]], 2 [[item:11529]], 3 [[item:7042]], 3 [[item:16638]], 15,000,000 [[item:9258]], 3,000 [[item:14818]] and [[item:9355]]. The upgrade has a 80% chance of success. On a failure, the [[item:9355]] is lost; the rest is kept.

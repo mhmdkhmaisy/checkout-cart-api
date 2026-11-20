@@ -1,0 +1,11 @@
+type: item
+subject: 265
+category: Items
+summary: Item, sold in the Herblore Store.
+status: published
+===
+**Clean cadantine** is an item.
+
+## How to get it
+
+- Sold in the **Herblore Store** for 2 [[item:10835]].

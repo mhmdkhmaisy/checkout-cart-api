@@ -1,0 +1,15 @@
+type: item
+subject: 16576
+category: Items
+summary: Item, dropped by 4 monsters.
+status: published
+===
+**Broodcall Gland** is an item.
+
+## How to get it
+
+{{droppedby item=16576}}
+
+## Used to make
+
+- [[item:16574]] (12,500 needed)

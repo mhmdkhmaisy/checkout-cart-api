@@ -1,0 +1,17 @@
+type: item
+subject: 8040
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Titanforged Scythe** is a weapon.
+
+{{stats item=8040}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:20488]], [[item:16599]], 50,000 [[item:18403]], 2,000,000,000 [[item:10835]] and 25,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9207]] (1 needed)

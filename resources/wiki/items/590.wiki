@@ -1,0 +1,14 @@
+type: item
+subject: 590
+category: Items
+summary: Item, sold in the Wilfred's Items, Ignatius Vulcan's Items and more.
+status: published
+===
+**Tinderbox** is an item.
+
+## How to get it
+
+- Sold in the **Ignatius Vulcan's Items** for 1 [[item:10835]].
+- Sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+- Sold in the **Smuggler's Items** for 1 [[item:10835]].
+- Sold in the **Wilfred's Items** for 1 [[item:10835]].

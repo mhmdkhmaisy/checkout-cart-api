@@ -1,0 +1,16 @@
+type: item
+subject: 9280
+category: Items
+summary: Item.
+status: published
+===
+**Kerberos Shard** is an item.
+
+## How to get it
+
+- Break a Kerberos crystal ([[item:11561]], [[item:11562]] or [[item:11563]], dropped by Kerberos [[npc:3334]]) at the Break Anvil for 1 Kerberos Shard each.
+
+## Used to make
+
+- [[item:9278]] (5 needed)
+- [[item:9279]] (5 needed)

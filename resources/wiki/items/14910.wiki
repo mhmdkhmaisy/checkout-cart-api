@@ -1,0 +1,18 @@
+type: item
+subject: 14910
+category: Items
+summary: Weapon, made with the item upgrader and found in the Eternal Casket.
+status: published
+===
+**Hellfire staff** is a weapon.
+
+{{stats item=14910}}
+
+## How to get it
+
+- Found in the [[item:17878]], 2.7% of rewards.
+- Made with the item upgrader from [[item:21025]], 3 [[item:13390]], 100,000,000 [[item:10835]] and 5,000,000 [[item:7629]]. The upgrade has a 40% chance of success. On a failure, the [[item:13390]] and [[item:10835]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:18441]] (1 needed, 35% success, kept on a failure)

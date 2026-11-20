@@ -1,0 +1,13 @@
+type: item
+subject: 17863
+category: Items
+summary: Shield, made with the item upgrader.
+status: published
+===
+**Divine Prophet Shield** is an item worn in the shield slot.
+
+{{stats item=17863}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9107]], [[item:15204]], 1,000,000,000 [[item:7629]] and 200 [[item:14818]]. The upgrade always works.

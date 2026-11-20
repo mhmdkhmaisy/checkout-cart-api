@@ -1,0 +1,17 @@
+type: item
+subject: 9269
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Slayer Sword** is a weapon.
+
+{{stats item=9269}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:20488]] and 25,000 [[item:8800]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9896]] (1 needed)

@@ -1,0 +1,49 @@
+type: item
+subject: 9125
+category: Items
+summary: Item, found in the Solaris Casket, Toolkit and more.
+status: published
+===
+**Royal Shard** is an item.
+
+## How to get it
+
+- Found in the [[item:9402]], 2.9% of rewards (2 or 5 at a time).
+- Found in the [[item:9265]], 2% of rewards (2 at a time).
+- Found in the [[item:9403]], 1.2% of rewards (2 at a time).
+
+## Used to make
+
+- [[item:9254]] (2 needed, 10% success, kept on a failure)
+- [[item:9260]] (5 needed)
+- [[item:9350]] (1 needed, 10% success, kept on a failure)
+- [[item:9351]] (1 needed, 10% success, kept on a failure)
+- [[item:9352]] (1 needed, 10% success, kept on a failure)
+- [[item:9353]] (3 needed, 10% success, kept on a failure)
+- [[item:9354]] (2 needed, 10% success, kept on a failure)
+- [[item:9355]] (2 needed, 10% success, kept on a failure)
+- [[item:9356]] (2 needed, 10% success, kept on a failure)
+- [[item:9357]] (3 needed, 10% success, kept on a failure)
+- [[item:9358]] (2 needed, 10% success, kept on a failure)
+- [[item:9385]] (1 needed, 10% success, kept on a failure)
+- [[item:9390]] (1 needed, 10% success, kept on a failure)
+- [[item:11300]] (5 needed, 10% success, kept on a failure)
+- [[item:11301]] (5 needed, 10% success, kept on a failure)
+- [[item:11302]] (5 needed, 10% success, kept on a failure)
+- [[item:11421]] (1 needed, 10% success, kept on a failure)
+- [[item:11422]] (1 needed, 10% success, kept on a failure)
+- [[item:11604]] (25 needed)
+- [[item:14871]] (5 needed, 10% success, kept on a failure)
+- [[item:14911]] (5 needed, 10% success, kept on a failure)
+- [[item:16568]] (5 needed, 10% success, kept on a failure)
+- [[item:16569]] (5 needed, 10% success, kept on a failure)
+- [[item:16570]] (5 needed, 10% success, kept on a failure)
+- [[item:16598]] (50 needed)
+- [[item:16638]] (2 needed, 50% success, lost on a failure)
+- [[item:17888]] (10 needed)
+- [[item:18991]] (2 needed, 25% success, kept on a failure)
+- [[item:19812]] (3 needed, 10% success, kept on a failure)
+- [[item:19813]] (3 needed, 10% success, kept on a failure)
+- [[item:19815]] (3 needed, 10% success, kept on a failure)
+- [[item:19816]] (3 needed, 10% success, kept on a failure)
+- [[item:19817]] (3 needed, 10% success, kept on a failure)

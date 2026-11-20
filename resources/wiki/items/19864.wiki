@@ -1,0 +1,11 @@
+type: item
+subject: 19864
+category: Items
+summary: Item, dropped by 6 monsters.
+status: published
+===
+**Starter Ticket** is an item.
+
+## How to get it
+
+{{droppedby item=19864}}

@@ -1,0 +1,18 @@
+type: item
+subject: 21136
+category: Items
+summary: Item, dropped by 8 monsters.
+status: published
+===
+**Enchantra Shard** is an item.
+
+## How to get it
+
+{{droppedby item=21136}}
+
+## Used to make
+
+- [[item:18497]] (1 needed, 75% success, lost on a failure)
+- [[item:18747]] (2 needed, 45% success, lost on a failure)
+- [[item:19921]] (1 needed, 45% success, lost on a failure)
+- [[item:19922]] (1 needed, 45% success, lost on a failure)

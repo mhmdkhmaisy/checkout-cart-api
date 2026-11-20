@@ -1,0 +1,17 @@
+type: item
+subject: 9894
+category: Items
+summary: Body armour, made with the item upgrader.
+status: published
+===
+**Blood Slayer Melee Platebody** is an item worn in the body slot.
+
+{{stats item=9894}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9267]] and 5,000 [[item:8801]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8884]] (1 needed)

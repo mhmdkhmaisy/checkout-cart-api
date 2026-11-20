@@ -1,0 +1,11 @@
+type: item
+subject: 307
+category: Items
+summary: Item, sold in the Master Fisher's Items.
+status: published
+===
+**Fishing rod** is an item.
+
+## How to get it
+
+- Sold in the **Master Fisher's Items** for 3 [[item:10835]].

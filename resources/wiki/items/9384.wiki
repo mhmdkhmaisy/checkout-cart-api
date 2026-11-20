@@ -1,0 +1,17 @@
+type: item
+subject: 9384
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Galactic Skull** is an item.
+
+## How to get it
+
+{{droppedby item=9384}}
+
+## Used to make
+
+- [[item:9246]] (1 needed)
+- [[item:9247]] (1 needed)
+- [[item:9248]] (1 needed)

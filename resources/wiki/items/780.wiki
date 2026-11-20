@@ -1,0 +1,11 @@
+type: item
+subject: 780
+category: Items
+summary: Item, dropped by 3 monsters.
+status: published
+===
+**Slayer Crest Part 2** is an item.
+
+## How to get it
+
+{{droppedby item=780}}

@@ -1,0 +1,11 @@
+type: item
+subject: 4045
+category: Items
+summary: Item, sold in the Sir Kay's items.
+status: published
+===
+**Explosive potion** is an item.
+
+## How to get it
+
+- Sold in the **Sir Kay's items** for 1 [[item:10835]].

@@ -1,0 +1,13 @@
+type: item
+subject: 10010
+category: Items
+summary: Weapon, sold in the Hunting Store.
+status: published
+===
+**Butterfly net** is a weapon.
+
+{{stats item=10010}}
+
+## How to get it
+
+- Sold in the **Hunting Store** for 1 [[item:10835]].

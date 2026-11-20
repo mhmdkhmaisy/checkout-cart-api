@@ -1,0 +1,20 @@
+type: item
+subject: 15193
+category: Items
+summary: Item, made with the item upgrader and sold in the Sanctum of the Lost Kings.
+status: published
+===
+**Hermes hide** is an item.
+
+## How to get it
+
+- Sold in the **Sanctum of the Lost Kings** for 100 Sanctum of the Lost King Points.
+- Made with the item upgrader from [[item:13705]], [[item:13706]] and [[item:13704]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9136]] (2 needed)
+- [[item:13201]] (3 needed)
+- [[item:19730]] (1 needed)
+- [[item:19731]] (1 needed)
+- [[item:19732]] (1 needed)

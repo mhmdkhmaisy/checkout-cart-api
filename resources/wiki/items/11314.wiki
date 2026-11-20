@@ -1,0 +1,26 @@
+type: item
+subject: 11314
+category: Items
+summary: Item, sold in the Chamber of Aragon Shop.
+status: published
+===
+**Vanquisher Attachment** is an item.
+
+## How to get it
+
+- Sold in the **Chamber of Aragon Shop** for 25 Chamber of Aragon Points.
+
+## Used to make
+
+- [[item:5226]] (2 needed)
+- [[item:5227]] (2 needed)
+- [[item:5228]] (2 needed)
+- [[item:5229]] (2 needed)
+- [[item:5230]] (2 needed)
+- [[item:12708]] (2 needed)
+- [[item:13239]] (2 needed)
+- [[item:15026]] (2 needed)
+- [[item:15032]] (2 needed)
+- [[item:16578]] (2 needed)
+- [[item:16589]] (2 needed)
+- [[item:21041]] (2 needed)

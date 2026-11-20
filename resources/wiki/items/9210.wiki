@@ -1,0 +1,15 @@
+type: item
+subject: 9210
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Dark Full Totem (Shield)** is an item.
+
+## How to get it
+
+{{droppedby item=9210}}
+
+## Used to make
+
+- [[item:21044]] (1 needed)

@@ -1,0 +1,13 @@
+type: item
+subject: 16620
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Dracula Blood blade** is a weapon.
+
+{{stats item=16620}}
+
+## How to get it
+
+{{droppedby item=16620}}

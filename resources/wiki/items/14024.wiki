@@ -1,0 +1,17 @@
+type: item
+subject: 14024
+category: Items
+summary: Item, dropped by 25 monsters and found in the Godly Casket.
+status: published
+===
+**Gold Casket** is an item.
+
+## How to get it
+
+- Sold in the **Donation Shop** for 100 Donation Points.
+- Sold in the **Global Boss Shop** for 250 [[item:21028]].
+- Sold in the **Slayer Points Store** for 100 Slayer Points.
+- Sold in the **Voting Rewards Store** for 10 Voting Points.
+- Found in the [[item:14025]], 5.6% of rewards.
+
+{{droppedby item=14024}}

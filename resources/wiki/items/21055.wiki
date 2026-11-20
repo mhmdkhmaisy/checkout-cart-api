@@ -1,0 +1,13 @@
+type: item
+subject: 21055
+category: Items
+summary: Necklace, sold in the Heroic store.
+status: published
+===
+**Heroic Necklace** is an item worn in the neck slot.
+
+{{stats item=21055}}
+
+## How to get it
+
+- Sold in the **Heroic store** for 15 [[item:21028]].

@@ -1,0 +1,13 @@
+type: item
+subject: 5228
+category: Items
+summary: Helmet, made with the item upgrader.
+status: published
+===
+**Vanquisher Helmet** is an item worn in the head slot.
+
+{{stats item=5228}}
+
+## How to get it
+
+- Made with the item upgrader from 500,000,000 [[item:10835]], 2 [[item:11314]] and [[item:9530]]. The upgrade always works.

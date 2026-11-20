@@ -1,0 +1,15 @@
+type: item
+subject: 11301
+category: Items
+summary: Necklace, made with the item upgrader and found in the Celestial Casket and Omni Casket.
+status: published
+===
+**Solaris Necklace** is an item worn in the neck slot.
+
+{{stats item=11301}}
+
+## How to get it
+
+- Found in the [[item:16595]], 0.67% of rewards.
+- Found in the [[item:11585]], 0.36% of rewards.
+- Made with the item upgrader from [[item:9385]], [[item:11541]], 5 [[item:9125]], 2,000 [[item:9132]], 2 [[item:15251]], 2 [[item:8984]] and [[item:9537]]. The upgrade has a 10% chance of success. On a failure, the [[item:9537]] is lost; the rest is kept.

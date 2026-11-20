@@ -1,0 +1,14 @@
+type: item
+subject: 16629
+category: Items
+summary: Helmet, made with the item upgrader and found in the Celestial Casket.
+status: published
+===
+**Omni Hood** is an item worn in the head slot.
+
+{{stats item=16629}}
+
+## How to get it
+
+- Found in the [[item:16595]], 0.71% of rewards.
+- Made with the item upgrader from [[item:19812]], [[item:11659]], [[item:11558]], [[item:11530]], 2 [[item:7042]], 2 [[item:16638]], 10,000,000 [[item:9258]], 2,000 [[item:14818]] and [[item:9350]]. The upgrade has a 80% chance of success. On a failure, the [[item:9350]] is lost; the rest is kept.

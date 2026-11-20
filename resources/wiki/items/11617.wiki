@@ -1,0 +1,13 @@
+type: item
+subject: 11617
+category: Items
+summary: Cape, dropped by 1 monster.
+status: published
+===
+**Vortex cape** is an item worn in the cape slot.
+
+{{stats item=11617}}
+
+## How to get it
+
+{{droppedby item=11617}}

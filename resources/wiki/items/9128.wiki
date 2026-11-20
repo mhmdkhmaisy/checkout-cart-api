@@ -1,0 +1,22 @@
+type: item
+subject: 9128
+category: Items
+summary: Mask, found in the Omni Casket, Solaris Casket and more.
+status: published
+===
+**Crown of Arcania** is an item worn in the head slot.
+
+{{stats item=9128}}
+
+## How to get it
+
+- Found in the [[item:11585]], 7.5% of rewards.
+- Found in the [[item:9402]], 7.5% of rewards.
+- Found in the [[item:9265]], 2% of rewards.
+- Found in the [[item:9403]], 1.2% of rewards.
+- Found in the [[item:17880]], 0.45% of rewards.
+- Found in the [[item:17878]], 0.42% of rewards.
+
+## Used to make
+
+- [[item:18991]] (1 needed, 25% success, kept on a failure)

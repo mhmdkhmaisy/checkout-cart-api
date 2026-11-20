@@ -1,0 +1,20 @@
+type: item
+subject: 11303
+category: Items
+summary: Item.
+status: published
+===
+**Holy Dust** is an item.
+
+## How to get it
+
+- A common reward from the Vorthar Chest (object 35470, opened with a Vorthar Key): 25 Holy Dust, weight 5,500 of 118,500, about 1 in 22 openings that give no rare.
+
+## Used to make
+
+- [[item:11295]] (1,000 needed)
+- [[item:11296]] (1,000 needed)
+- [[item:11297]] (1,000 needed)
+- [[item:11298]] (1,000 needed)
+- [[item:11299]] (2,500 needed)
+- [[item:11604]] (3,000 needed)

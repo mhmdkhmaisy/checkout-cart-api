@@ -1,0 +1,13 @@
+type: item
+subject: 3287
+category: Items
+summary: Weapon, sold in the Slayer Store.
+status: published
+===
+**Dragon Slayer Sword** is a weapon.
+
+{{stats item=3287}}
+
+## How to get it
+
+- Sold in the **Slayer Store** for 30 Slayer Points.

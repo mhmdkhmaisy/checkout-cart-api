@@ -1,0 +1,15 @@
+type: item
+subject: 8852
+category: Items
+summary: Item, dropped by 2 monsters.
+status: published
+===
+**Runic Charge** is an item.
+
+## How to get it
+
+{{droppedby item=8852}}
+
+## Used to make
+
+- [[item:8834]] (10,000 needed)

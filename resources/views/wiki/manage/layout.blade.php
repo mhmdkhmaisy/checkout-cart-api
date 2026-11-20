@@ -17,6 +17,7 @@
         ['label' => 'Recent changes', 'url' => route('wiki.manage.changes'), 'active' => request()->routeIs('wiki.manage.changes')],
         ['label' => 'Review', 'url' => route('wiki.manage.review'), 'active' => request()->routeIs('wiki.manage.review')],
         ['label' => 'Categories', 'url' => route('wiki.manage.categories.index'), 'active' => request()->routeIs('wiki.manage.categories.*')],
+        ['label' => 'Hidden', 'url' => route('wiki.manage.hidden.index'), 'active' => request()->routeIs('wiki.manage.hidden.*')],
         ['label' => 'New page', 'icon' => 'plus', 'url' => route('wiki.manage.pages.create'), 'active' => request()->routeIs('wiki.manage.pages.create')],
     ]])
 @endsection

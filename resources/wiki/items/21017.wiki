@@ -1,0 +1,21 @@
+type: item
+subject: 21017
+category: Items
+summary: Aura, made with the item upgrader and found in the Summer Casket and Toolkit.
+status: published
+===
+**Owner (U) Aura** is an item worn in the aura slot.
+
+{{stats item=21017}}
+
+## How to get it
+
+- Found in the [[item:9403]], 3.8% of rewards.
+- Found in the [[item:9265]], 1.2% of rewards.
+- Made with the item upgrader from [[item:18660]], [[item:9216]], 5 [[item:9407]], 10 [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9357]] (2 needed, 10% success, kept on a failure)
+- [[item:11300]] (1 needed, 10% success, lost on a failure)
+- [[item:14871]] (1 needed, 10% success, lost on a failure)

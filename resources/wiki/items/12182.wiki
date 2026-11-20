@@ -1,0 +1,17 @@
+type: item
+subject: 12182
+category: Items
+summary: Gloves, found in the Poke Raid Box.
+status: published
+===
+**Voltstrike Gloves** is an item worn in the hands slot.
+
+{{stats item=12182}}
+
+## How to get it
+
+- Found in the [[item:4556]], 0.83% of rewards.
+
+## Used to make
+
+- [[item:9534]] (1 needed, 50% success, kept on a failure)

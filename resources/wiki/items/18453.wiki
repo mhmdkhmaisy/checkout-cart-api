@@ -1,0 +1,15 @@
+type: item
+subject: 18453
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Slayer Crest (Melee)** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:782]] and [[item:20488]]. The upgrade always works.
+
+## Used to make
+
+- [[item:20082]] (1 needed)

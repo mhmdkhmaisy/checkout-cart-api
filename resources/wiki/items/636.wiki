@@ -1,0 +1,13 @@
+type: item
+subject: 636
+category: Items
+summary: Body armour, sold in the Fancy Clothing Store.
+status: published
+===
+**Pink robe top** is an item worn in the body slot.
+
+{{stats item=636}}
+
+## How to get it
+
+- Sold in the **Fancy Clothing Store** for 811 [[item:10835]].

@@ -1,0 +1,13 @@
+type: item
+subject: 16575
+category: Items
+summary: Headgear, dropped by 1 monster.
+status: published
+===
+**Eightfold Crown** is an item worn in the head slot.
+
+{{stats item=16575}}
+
+## How to get it
+
+{{droppedby item=16575}}

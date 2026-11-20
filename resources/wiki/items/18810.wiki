@@ -1,0 +1,22 @@
+type: item
+subject: 18810
+category: Items
+summary: Item, dropped by 14 monsters and found in the Legendary Easter Egg, Eternal Casket and more.
+status: published
+===
+**Goodiebag Island** is an item.
+
+## How to get it
+
+- Sold in the **Afk Shop** for 300,000 Afk Ticket.
+- Sold in the **Donation Shop** for 2,000 Donation Points.
+- Sold in the **Event Token Store** for 4,000 Event Token.
+- Sold in the **Slayer Points Store** for 2,000 Slayer Points.
+- Sold in the **Spring Gem Shop** for 2 Spring Gem.
+- Found in the [[item:9119]], 25% of rewards (1 or 3 or 10 or 20 at a time).
+- Found in the [[item:17878]], 8.1% of rewards (3 or 10 or 15 or 25 at a time).
+- Found in the [[item:17880]], 7.5% of rewards (5 or 10 or 20 or 25 at a time).
+- Found in the [[item:9265]], 5.7% of rewards (20 at a time).
+- Found in the [[item:9115]], 5.6% of rewards (1 or 2 or 3 at a time).
+
+{{droppedby item=18810}}

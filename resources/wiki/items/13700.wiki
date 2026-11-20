@@ -1,0 +1,18 @@
+type: item
+subject: 13700
+category: Items
+summary: Body armour, made with the item upgrader and found in the Mythical Casket.
+status: published
+===
+**Jinni Platebody+** is an item worn in the body slot.
+
+{{stats item=13700}}
+
+## How to get it
+
+- Found in the [[item:13996]], 3% of rewards.
+- Made with the item upgrader from [[item:16551]], 50,000,000 [[item:10835]] and 2 [[item:18020]]. The upgrade has a 45% chance of success. On a failure, the [[item:10835]] and [[item:18020]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:9531]] (1 needed, 50% success, lost on a failure)

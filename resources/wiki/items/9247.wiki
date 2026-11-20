@@ -1,0 +1,19 @@
+type: item
+subject: 9247
+category: Items
+summary: Body armour, made with the item upgrader and found in the Solaris Casket and Omni Casket.
+status: published
+===
+**Galactic Slayer Platebody** is an item worn in the body slot.
+
+{{stats item=9247}}
+
+## How to get it
+
+- Found in the [[item:9402]], 1.7% of rewards.
+- Found in the [[item:11585]], 1.1% of rewards.
+- Made with the item upgrader from [[item:8811]], [[item:8819]], [[item:8815]], 100,000 [[item:8822]] and [[item:9384]]. The upgrade always works.
+
+## Used to make
+
+- [[item:19813]] (1 needed, 10% success, kept on a failure)

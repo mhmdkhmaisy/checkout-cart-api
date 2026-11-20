@@ -1,0 +1,28 @@
+type: item
+subject: 13233
+category: Items
+summary: Item, found in the Mythical Pet Box and Legendary Pet Mystery Box and sold in the Event Token Store and Slayer Points Store.
+status: published
+===
+**Pet Token** is an item.
+
+## How to get it
+
+- Sold in the **Event Token Store** for 50 Event Token.
+- Sold in the **Slayer Points Store** for 100 Slayer Points.
+- Found in the **Mythical Pet Box**, 21% of rewards (500 or 1,000 or 1,500 or 5,000 or 10,000 at a time).
+- Found in the [[item:9323]], 17% of rewards (100 or 250 or 500 or 1,000 at a time).
+
+## Used to make
+
+- [[item:8804]] (2,500 needed)
+- [[item:9250]] (5,000 needed)
+- [[item:9325]] (10,000 needed)
+- [[item:12202]] (25,000 needed)
+- [[item:14835]] (1,000 needed)
+- [[item:17868]] (250 needed)
+- [[item:17869]] (250 needed)
+- [[item:17870]] (250 needed)
+- [[item:18447]] (10,000 needed)
+- [[item:18449]] (10,000 needed)
+- [[item:18451]] (10,000 needed)

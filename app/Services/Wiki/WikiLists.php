@@ -96,12 +96,14 @@ class WikiLists
             $rows = new LengthAwarePaginator([], 0, $perPage, 1);
         } elseif ($kind === 'npcs') {
             $rows = WikiNpc::where('import_id', $importId)
+                ->whereNotIn('npc_id', $this->data->hiddenIds('npc'))
                 ->when(isset($filter['category']), fn ($q) => $q->where('category', $filter['category']))
                 ->when(isset($filter['slayer']), fn ($q) => $q->where('slayer_level', '>', 0))
                 ->orderBy($sort, $dir)->orderBy('name')->orderBy('npc_id')
                 ->paginate($perPage, ['*'], 'page', $page);
         } elseif ($kind === 'items') {
             $rows = WikiItem::where('import_id', $importId)
+                ->whereNotIn('item_id', $this->data->hiddenIds('item'))
                 ->when(isset($filter['slot']), fn ($q) => $q->where('slot', $filter['slot']))
                 ->when(isset($filter['bond']), fn ($q) => $q->where('is_bond', true))
                 ->orderBy($sort, $dir)->orderBy('name')->orderBy('item_id')
@@ -128,6 +130,7 @@ class WikiLists
             return [];
         }
         $counts = WikiItem::where('import_id', $this->data->importId())->whereNotNull('slot')
+            ->whereNotIn('item_id', $this->data->hiddenIds('item'))
             ->groupBy('slot')->selectRaw('slot, count(*) as c')->pluck('c', 'slot');
         $out = [];
         foreach (array_keys(WikiFormat::SLOTS) as $slot) {
@@ -147,6 +150,7 @@ class WikiLists
         }
         $drops = WikiDrop::where('import_id', $importId)->whereIn('item_id', $itemIds)->get(['item_id', 'table_key']);
         $perTable = WikiNpc::where('import_id', $importId)->whereIn('drop_table_key', $drops->pluck('table_key')->unique())
+            ->whereNotIn('npc_id', $this->data->hiddenIds('npc'))
             ->groupBy('drop_table_key')->selectRaw('drop_table_key, count(*) as c')->pluck('c', 'drop_table_key');
         $out = [];
         foreach ($drops->groupBy('item_id') as $itemId => $rows) {
@@ -160,6 +164,7 @@ class WikiLists
     private function dropRows(int $importId, array $filter): Collection
     {
         $npcs = WikiNpc::where('import_id', $importId)->whereNotNull('drop_table_key')
+            ->whereNotIn('npc_id', $this->data->hiddenIds('npc'))
             ->when(isset($filter['category']), fn ($q) => $q->where('category', $filter['category']))
             ->get();
         if ($npcs->isEmpty()) {
@@ -168,6 +173,7 @@ class WikiLists
         $keys = $npcs->pluck('drop_table_key')->unique()->values();
         $drops = WikiDrop::where('import_id', $importId)->whereIn('table_key', $keys)
             ->when(isset($filter['rare']), fn ($q) => $q->where('rare', true))
+            ->whereNotIn('item_id', $this->data->hiddenIds('item'))
             ->orderBy('sort')->get()->groupBy('table_key');
         $rules = WikiDropTable::where('import_id', $importId)->whereIn('key', $keys)->pluck('drop_rate_rule', 'key');
         $items = $this->data->items($drops->flatten()->pluck('item_id')->all());

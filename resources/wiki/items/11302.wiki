@@ -1,0 +1,15 @@
+type: item
+subject: 11302
+category: Items
+summary: Ring, made with the item upgrader and found in the Celestial Casket and Omni Casket.
+status: published
+===
+**Solaris Ring** is an item worn in the ring slot.
+
+{{stats item=11302}}
+
+## How to get it
+
+- Found in the [[item:16595]], 0.67% of rewards.
+- Found in the [[item:11585]], 0.36% of rewards.
+- Made with the item upgrader from [[item:9390]], [[item:11542]], 5 [[item:9125]], 2,000 [[item:9132]], 2 [[item:15251]], 2 [[item:8984]] and [[item:9546]]. The upgrade has a 10% chance of success. On a failure, the [[item:9546]] is lost; the rest is kept.

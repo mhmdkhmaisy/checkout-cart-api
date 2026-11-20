@@ -1,0 +1,11 @@
+type: item
+subject: 952
+category: Items
+summary: Item, sold in the Explorer Jack's Items.
+status: published
+===
+**Spade** is an item.
+
+## How to get it
+
+- Sold in the **Explorer Jack's Items** for 1 [[item:10835]].

@@ -1,0 +1,11 @@
+type: item
+subject: 9150
+category: Items
+summary: Item, sold in the Wandering Merchant Shop.
+status: published
+===
+**Wanderer DMG Booster** is an item.
+
+## How to get it
+
+- Sold in the **Wandering Merchant Shop** for 1,000 Wandering Merchant Token.

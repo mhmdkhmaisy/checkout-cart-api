@@ -1,0 +1,13 @@
+type: item
+subject: 16491
+category: Items
+summary: Leg armour, an Adventure task reward.
+status: published
+===
+**Adventure Platelegs** is an item worn in the legs slot.
+
+{{stats item=16491}}
+
+## How to get it
+
+- Reward for the Adventure task *Get 250 total kill count*.

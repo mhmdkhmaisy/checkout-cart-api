@@ -1,0 +1,11 @@
+type: item
+subject: 15517
+category: Items
+summary: Item.
+status: published
+===
+**Kingly impling jar** is an item.
+
+## How to get it
+
+- Caught with Hunter: a Kingly Impling (Hunter level 91) and a Deluxe Impling (Hunter level 98).

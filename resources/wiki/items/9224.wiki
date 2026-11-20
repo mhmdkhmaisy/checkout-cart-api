@@ -1,0 +1,17 @@
+type: item
+subject: 9224
+category: Items
+summary: Body armour, made with the item upgrader.
+status: published
+===
+**Boss Slayer Ranged Platebody** is an item worn in the body slot.
+
+{{stats item=9224}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9898]] and 25,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8819]] (1 needed)

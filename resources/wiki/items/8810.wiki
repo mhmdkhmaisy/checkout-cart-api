@@ -1,0 +1,17 @@
+type: item
+subject: 8810
+category: Items
+summary: Helmet, made with the item upgrader.
+status: published
+===
+**Galactic Slayer Melee Helm** is an item worn in the head slot.
+
+{{stats item=8810}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:6932]], [[item:8883]], 25,000 [[item:8822]], 2,500 [[item:20983]] and [[item:8826]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9246]] (1 needed)

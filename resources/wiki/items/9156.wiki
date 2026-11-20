@@ -1,0 +1,17 @@
+type: item
+subject: 9156
+category: Items
+summary: Necklace, sold in the Wandering Merchant Shop.
+status: published
+===
+**Wanderer Necklace** is an item worn in the neck slot.
+
+{{stats item=9156}}
+
+## How to get it
+
+- Sold in the **Wandering Merchant Shop** for 50,000 Wandering Merchant Token.
+
+## Used to make
+
+- [[item:9385]] (1 needed, 10% success, kept on a failure)

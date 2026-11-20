@@ -1,0 +1,14 @@
+type: item
+subject: 19938
+category: Items
+summary: Item, dropped by 26 monsters and found in the Gold Casket.
+status: published
+===
+**$50 Bond** is an item.
+
+## How to get it
+
+- Sold in the **Trivia Rewards Store** for 210 Trivia Points.
+- Found in the [[item:14024]], 10% of rewards.
+
+{{droppedby item=19938}}

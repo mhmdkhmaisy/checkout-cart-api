@@ -1,0 +1,23 @@
+type: item
+subject: 13705
+category: Items
+summary: Helmet, sold in the Sanctum of the Lost Kings.
+status: published
+===
+**Inferior Helmet** is an item worn in the head slot.
+
+{{stats item=13705}}
+
+## How to get it
+
+- Sold in the **Sanctum of the Lost Kings** for 50 Sanctum of the Lost King Points.
+
+## Used to make
+
+- [[item:3881]] (1 needed)
+- [[item:9281]] (1 needed)
+- [[item:13999]] (1 needed)
+- [[item:15193]] (1 needed)
+- [[item:19730]] (1 needed)
+- [[item:19925]] (1 needed)
+- [[item:20950]] (1 needed)

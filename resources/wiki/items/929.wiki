@@ -1,0 +1,13 @@
+type: item
+subject: 929
+category: Items
+summary: Leg armour, part of the starting kit.
+status: published
+===
+**Beginner Platelegs** is an item worn in the legs slot.
+
+{{stats item=929}}
+
+## How to get it
+
+- Part of the [[Getting Started|starting kit]] every new account gets.

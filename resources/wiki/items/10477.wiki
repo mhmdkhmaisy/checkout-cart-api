@@ -1,0 +1,11 @@
+type: item
+subject: 10477
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Halloween Activity Booster** is an item.
+
+## How to get it
+
+{{droppedby item=10477}}

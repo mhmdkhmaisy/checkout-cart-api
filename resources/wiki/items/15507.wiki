@@ -1,0 +1,13 @@
+type: item
+subject: 15507
+category: Items
+summary: Weapon, sold in the Cosmetic Store.
+status: published
+===
+**Royal sceptre** is a weapon.
+
+{{stats item=15507}}
+
+## How to get it
+
+- Sold in the **Cosmetic Store** for 10,000,000 [[item:10835]].

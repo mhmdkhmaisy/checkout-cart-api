@@ -1,0 +1,13 @@
+type: item
+subject: 6739
+category: Items
+summary: Weapon, sold in the Wilfred's Items.
+status: published
+===
+**Dragon hatchet** is a weapon.
+
+{{stats item=6739}}
+
+## How to get it
+
+- Sold in the **Wilfred's Items** for 300 [[item:10835]].

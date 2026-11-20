@@ -1,0 +1,15 @@
+type: item
+subject: 15652
+category: Items
+summary: Cape, dropped by 1 monster and a Starter Zone reward.
+status: published
+===
+**Purplefire Cape** is an item worn in the cape slot.
+
+{{stats item=15652}}
+
+## How to get it
+
+- Can come out of the Starter Chest at home (rare loot), opened with a [[item:13073]].
+
+{{droppedby item=15652}}

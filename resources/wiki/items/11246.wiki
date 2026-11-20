@@ -1,0 +1,11 @@
+type: item
+subject: 11246
+category: Items
+summary: Item.
+status: published
+===
+**Ess' impling jar** is an item.
+
+## How to get it
+
+- Caught with Hunter: an Essence Impling (Hunter level 40).

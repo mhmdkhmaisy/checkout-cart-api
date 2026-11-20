@@ -1,0 +1,13 @@
+type: item
+subject: 17859
+category: Items
+summary: Cape, made with the item upgrader.
+status: published
+===
+**Divine Prophet Wings** is an item worn in the cape slot.
+
+{{stats item=17859}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:8985]], [[item:15204]], 1,000,000,000 [[item:7629]] and 200 [[item:14818]]. The upgrade always works.

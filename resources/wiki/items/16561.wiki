@@ -1,0 +1,17 @@
+type: item
+subject: 16561
+category: Items
+summary: Weapon, sold in the Tomb of Osiris Shop.
+status: published
+===
+**Osirian Bow** is a weapon.
+
+{{stats item=16561}}
+
+## How to get it
+
+- Sold in the **Tomb of Osiris Shop** for 250 Tomb of Osiris Points.
+
+## Used to make
+
+- [[item:16570]] (2 needed, 10% success, kept on a failure)

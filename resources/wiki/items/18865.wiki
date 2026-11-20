@@ -1,0 +1,15 @@
+type: item
+subject: 18865
+category: Items
+summary: Weapon, dropped by 1 monster and sold in the Tax Bag Shop.
+status: published
+===
+**Lightreaper scythe** is a weapon.
+
+{{stats item=18865}}
+
+## How to get it
+
+- Sold in the **Tax Bag Shop** for 8,000 [[item:10835]].
+
+{{droppedby item=18865}}

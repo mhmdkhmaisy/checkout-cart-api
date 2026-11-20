@@ -1,0 +1,13 @@
+type: item
+subject: 660
+category: Items
+summary: Headgear, sold in the Fancy Clothing Store.
+status: published
+===
+**Blue hat** is an item worn in the head slot.
+
+{{stats item=660}}
+
+## How to get it
+
+- Sold in the **Fancy Clothing Store** for 782 [[item:10835]].

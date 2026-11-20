@@ -1,0 +1,7 @@
+type: item
+subject: 9905
+category: Items
+summary: Item.
+status: published
+===
+**Halloween Potion** is an item.

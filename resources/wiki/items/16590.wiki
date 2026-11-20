@@ -1,0 +1,15 @@
+type: item
+subject: 16590
+category: Items
+summary: Pet.
+status: published
+===
+**Vorthar Pet** is a pet.
+
+## How to get it
+
+- A rare from the Vorthar Chest (object 35470, opened with a Vorthar Key): about 1 in 5,000 per key.
+
+## Used to make
+
+- [[item:12202]] (1 needed)

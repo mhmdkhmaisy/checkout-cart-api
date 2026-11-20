@@ -1,0 +1,22 @@
+type: item
+subject: 7042
+category: Items
+summary: Item, sold in the Tomb of Osiris Shop.
+status: published
+===
+**Osirian Shard** is an item.
+
+## How to get it
+
+- Sold in the **Tomb of Osiris Shop** for 400 Tomb of Osiris Points.
+
+## Used to make
+
+- [[item:11575]] (2 needed, 80% success, kept on a failure)
+- [[item:11576]] (2 needed, 80% success, kept on a failure)
+- [[item:16628]] (3 needed, 80% success, kept on a failure)
+- [[item:16629]] (2 needed, 80% success, kept on a failure)
+- [[item:16630]] (2 needed, 80% success, kept on a failure)
+- [[item:16631]] (2 needed, 80% success, kept on a failure)
+- [[item:16632]] (3 needed, 80% success, kept on a failure)
+- [[item:16633]] (3 needed, 80% success, kept on a failure)

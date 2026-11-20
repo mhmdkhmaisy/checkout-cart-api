@@ -1,0 +1,13 @@
+type: item
+subject: 3652
+category: Items
+summary: Gloves, sold in the Token Shop.
+status: published
+===
+**Mylos Gauntlents** is an item worn in the hands slot.
+
+{{stats item=3652}}
+
+## How to get it
+
+- Sold in the **Token Shop** for 15,000 Colorful tokens.

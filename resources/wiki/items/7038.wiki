@@ -1,0 +1,20 @@
+type: item
+subject: 7038
+category: Items
+summary: Cape, made with the item upgrader and found in the Summer Casket, Toolkit and more.
+status: published
+===
+**Owner (U) Wings** is an item worn in the cape slot.
+
+{{stats item=7038}}
+
+## How to get it
+
+- Found in the [[item:9403]], 3.8% of rewards.
+- Found in the [[item:9265]], 1.2% of rewards.
+- Found in the [[item:17880]], 0.45% of rewards.
+- Made with the item upgrader from [[item:15566]], [[item:9216]], 5 [[item:9407]], 10 [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9353]] (2 needed, 10% success, kept on a failure)

@@ -1,0 +1,13 @@
+type: item
+subject: 9308
+category: Items
+summary: Body armour, found in the Summer Casket.
+status: published
+===
+**Black Pearl Platebody** is an item worn in the body slot.
+
+{{stats item=9308}}
+
+## How to get it
+
+- Found in the [[item:9403]], 0.45% of rewards.

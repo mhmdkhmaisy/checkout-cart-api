@@ -1,0 +1,17 @@
+type: item
+subject: 9710
+category: Items
+summary: Helmet, sold in the Tomb of Osiris Shop.
+status: published
+===
+**Osirian Helm** is an item worn in the head slot.
+
+{{stats item=9710}}
+
+## How to get it
+
+- Sold in the **Tomb of Osiris Shop** for 150 Tomb of Osiris Points.
+
+## Used to make
+
+- [[item:19812]] (2 needed, 10% success, kept on a failure)

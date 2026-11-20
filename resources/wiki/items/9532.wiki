@@ -1,0 +1,21 @@
+type: item
+subject: 9532
+category: Items
+summary: Leg armour, made with the item upgrader and found in the Eternal Casket.
+status: published
+===
+**Hellborn Platelegs** is an item worn in the legs slot.
+
+{{stats item=9532}}
+
+## How to get it
+
+- Found in the [[item:17878]], 2.7% of rewards.
+- Made with the item upgrader from 100,000,000 [[item:10835]], [[item:13701]] and [[item:12180]]. The upgrade has a 50% chance of success. On a failure, the [[item:10835]] and [[item:13701]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:5230]] (1 needed)
+- [[item:9255]] (1 needed)
+- [[item:9268]] (1 needed)
+- [[item:9272]] (1 needed)

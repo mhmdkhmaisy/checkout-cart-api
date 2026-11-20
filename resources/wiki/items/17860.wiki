@@ -1,0 +1,13 @@
+type: item
+subject: 17860
+category: Items
+summary: Necklace, made with the item upgrader.
+status: published
+===
+**Divine Prophet Necklace** is an item worn in the neck slot.
+
+{{stats item=17860}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9060]], [[item:15204]], 1,000,000,000 [[item:7629]] and 200 [[item:14818]]. The upgrade always works.

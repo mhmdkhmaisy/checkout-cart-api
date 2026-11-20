@@ -1,0 +1,13 @@
+type: item
+subject: 11625
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Mustachio staff** is a weapon.
+
+{{stats item=11625}}
+
+## How to get it
+
+{{droppedby item=11625}}

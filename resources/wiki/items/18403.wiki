@@ -1,0 +1,19 @@
+type: item
+subject: 18403
+category: Items
+summary: Item.
+status: published
+===
+**Titanforged Crystal** is an item.
+
+## How to get it
+
+- 150 per completed Rift of the Titans run.
+- A common from the Rift of the Titans chest (object 8439, opened with a Titan Key): 100 crystals, about 1 in 9 openings that give no rare.
+- Break a Titanforged medallion ([[item:16599]], [[item:16600]], [[item:9406]] or [[item:16608]]) at the Break Anvil for 10,000.
+
+## Used to make
+
+- [[item:8040]] (50,000 needed)
+- [[item:8041]] (50,000 needed)
+- [[item:8042]] (50,000 needed)

@@ -1,0 +1,20 @@
+type: item
+subject: 9505
+category: Items
+summary: Helmet, dropped by 4 monsters and made with the item upgrader.
+status: published
+===
+**Valkyrie Helm** is an item worn in the head slot.
+
+{{stats item=9505}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:3968]], [[item:6804]], 3 [[item:14818]] and 20,000,000 [[item:7629]]. The upgrade has a 50% chance of success. On a failure, the [[item:6804]], [[item:14818]] and [[item:7629]] are lost; the rest is kept.
+
+{{droppedby item=9505}}
+
+## Used to make
+
+- [[item:9350]] (1 needed, 10% success, kept on a failure)
+- [[item:19812]] (1 needed, 10% success, kept on a failure)

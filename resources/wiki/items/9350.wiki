@@ -1,0 +1,21 @@
+type: item
+subject: 9350
+category: Items
+summary: Helmet, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
+status: published
+===
+**Apex Helm** is an item worn in the head slot.
+
+{{stats item=9350}}
+
+## How to get it
+
+- Found in the [[item:16595]], 1% of rewards.
+- Found in the [[item:11585]], 0.67% of rewards.
+- Found in the [[item:9402]], 0.36% of rewards.
+- Made with the item upgrader from [[item:19730]], [[item:19925]], [[item:3881]], [[item:9505]], [[item:21012]], [[item:3298]], [[item:9125]] and [[item:9408]]. The upgrade has a 10% chance of success. On a failure, the [[item:9408]] is lost; the rest is kept.
+
+## Used to make
+
+- [[item:16629]] (1 needed, 80% success, lost on a failure)
+- [[item:19812]] (1 needed, 10% success, kept on a failure)

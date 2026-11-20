@@ -1,0 +1,13 @@
+type: item
+subject: 9323
+category: Items
+summary: Item, found in the Solaris Casket and sold in the Wandering Merchant Shop and High-Tier Tickets Shop.
+status: published
+===
+**Legendary Pet Mystery Box** is an item.
+
+## How to get it
+
+- Sold in the **High-Tier Tickets Shop** for 30 High Tier Tickets.
+- Sold in the **Wandering Merchant Shop** for 5,000 Wandering Merchant Token.
+- Found in the [[item:9402]], 19% of rewards (2 or 3 or 10 at a time).

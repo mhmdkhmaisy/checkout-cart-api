@@ -1,0 +1,17 @@
+type: item
+subject: 1115
+category: Items
+summary: Body armour, sold in the Melee Equipment Store, Melee shop and more.
+status: published
+===
+**Iron platebody** is an item worn in the body slot.
+
+{{stats item=1115}}
+
+## How to get it
+
+- Sold in the **Melee Equipment Store** for 1 [[item:10835]].
+- Sold in the **Melee shop** for 1 [[item:10835]].
+- Sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+- Sold in the **PvP Pure Store** for 1 [[item:10835]].
+- Sold in the **Warrior's Armour Store** for 1 [[item:10835]].

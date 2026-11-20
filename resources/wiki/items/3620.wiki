@@ -1,0 +1,13 @@
+type: item
+subject: 3620
+category: Items
+summary: Body armour, dropped by 1 monster.
+status: published
+===
+**Dracula Body** is an item worn in the body slot.
+
+{{stats item=3620}}
+
+## How to get it
+
+{{droppedby item=3620}}

@@ -1,0 +1,34 @@
+type: item
+subject: 9258
+category: Items
+summary: Item, found in the Celestial Casket.
+status: published
+===
+**Platinum Mob ticket** is an item.
+
+## How to get it
+
+- Found in the [[item:16595]], 13% of rewards (1,000,000 at a time).
+
+## Used to make
+
+- [[item:11295]] (1,000,000 needed)
+- [[item:11296]] (1,000,000 needed)
+- [[item:11297]] (1,000,000 needed)
+- [[item:11298]] (1,000,000 needed)
+- [[item:11299]] (10,000,000 needed)
+- [[item:11575]] (10,000,000 needed, 80% success, kept on a failure)
+- [[item:11576]] (10,000,000 needed, 80% success, kept on a failure)
+- [[item:11604]] (10,000,000 needed)
+- [[item:12202]] (50,000,000 needed)
+- [[item:16598]] (25,000,000 needed)
+- [[item:16628]] (15,000,000 needed, 80% success, kept on a failure)
+- [[item:16629]] (10,000,000 needed, 80% success, kept on a failure)
+- [[item:16630]] (10,000,000 needed, 80% success, kept on a failure)
+- [[item:16631]] (10,000,000 needed, 80% success, kept on a failure)
+- [[item:16632]] (15,000,000 needed, 80% success, kept on a failure)
+- [[item:16633]] (15,000,000 needed, 80% success, kept on a failure)
+- [[item:17888]] (5,000,000 needed)
+- [[item:18447]] (3,000,000 needed)
+- [[item:18449]] (3,000,000 needed)
+- [[item:18451]] (3,000,000 needed)

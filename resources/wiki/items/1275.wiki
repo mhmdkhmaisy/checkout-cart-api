@@ -1,0 +1,13 @@
+type: item
+subject: 1275
+category: Items
+summary: Weapon, sold in the Mining Instructors Store.
+status: published
+===
+**Rune pickaxe** is a weapon.
+
+{{stats item=1275}}
+
+## How to get it
+
+- Sold in the **Mining Instructors Store** for 5 [[item:10835]].

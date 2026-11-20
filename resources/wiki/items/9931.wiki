@@ -1,0 +1,13 @@
+type: item
+subject: 9931
+category: Items
+summary: Item, dropped by 2 monsters and found in the Omni Casket.
+status: published
+===
+**Solaris Goodiebag** is an item.
+
+## How to get it
+
+- Found in the [[item:11585]], 0.67% of rewards.
+
+{{droppedby item=9931}}

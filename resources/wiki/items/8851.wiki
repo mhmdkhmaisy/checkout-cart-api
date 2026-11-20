@@ -1,0 +1,15 @@
+type: item
+subject: 8851
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Halloween tokens** is an item.
+
+## How to get it
+
+{{droppedby item=8851}}
+
+## Used to make
+
+- Lil' Reaper Pet (5,000,000 needed)

@@ -1,0 +1,11 @@
+type: item
+subject: 20980
+category: Items
+summary: Item, sold in the Chamber of Aragon Shop.
+status: published
+===
+**Hellraiser Pet** is an item.
+
+## How to get it
+
+- Sold in the **Chamber of Aragon Shop** for 50 Chamber of Aragon Points.

@@ -1,0 +1,17 @@
+type: item
+subject: 8817
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Galactic Slayer Trident** is a weapon.
+
+{{stats item=8817}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9231]], 50,000 [[item:8822]], 5,000 [[item:20983]] and 2 [[item:8826]]. The upgrade always works.
+
+## Used to make
+
+- [[item:16569]] (1 needed, 10% success, kept on a failure)

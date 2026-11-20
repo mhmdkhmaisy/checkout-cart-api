@@ -1,0 +1,17 @@
+type: item
+subject: 17865
+category: Items
+summary: Quiver, made with the item upgrader.
+status: published
+===
+**Essence Quiver** is an item worn in the ammo slot.
+
+{{stats item=17865}}
+
+## How to get it
+
+- Made with the item upgrader from 1,000 [[item:18654]], 1,000 [[item:18655]], 1,000 [[item:18656]], 1,000 [[item:18657]], 5 [[item:12159]] and [[item:14821]]. The upgrade always works.
+
+## Used to make
+
+- [[item:17866]] (1 needed)

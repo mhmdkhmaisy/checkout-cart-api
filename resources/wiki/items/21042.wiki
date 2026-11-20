@@ -1,0 +1,13 @@
+type: item
+subject: 21042
+category: Items
+summary: Cape, sold in the Chamber of Aragon Shop.
+status: published
+===
+**Vanquisher Wings** is an item worn in the cape slot.
+
+{{stats item=21042}}
+
+## How to get it
+
+- Sold in the **Chamber of Aragon Shop** for 50 Chamber of Aragon Points.

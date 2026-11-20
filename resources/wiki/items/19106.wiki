@@ -1,0 +1,14 @@
+type: item
+subject: 19106
+category: Items
+summary: Necklace, sold in the Slayer Points Store and Slayer Store.
+status: published
+===
+**Collectors Necklace(I)** is an item worn in the neck slot.
+
+{{stats item=19106}}
+
+## How to get it
+
+- Sold in the **Slayer Points Store** for 10 Slayer Points.
+- Sold in the **Slayer Store**.

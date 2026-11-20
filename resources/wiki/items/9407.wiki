@@ -1,0 +1,39 @@
+type: item
+subject: 9407
+category: Items
+summary: Item, found in the Mystery Easter Egg.
+status: published
+===
+**Owner Attachment** is an item.
+
+## How to get it
+
+- Found in the [[item:9115]], 11% of rewards (1 or 2 or 3 at a time).
+
+## Used to make
+
+- [[item:7038]] (5 needed)
+- [[item:9216]] (1 needed, 10% success, lost on a failure)
+- [[item:9392]] (5 needed)
+- [[item:9396]] (5 needed)
+- [[item:9408]] (7 needed)
+- [[item:9409]] (7 needed)
+- [[item:9410]] (7 needed)
+- [[item:9411]] (7 needed)
+- [[item:9412]] (7 needed)
+- [[item:9537]] (5 needed)
+- [[item:9546]] (5 needed)
+- [[item:9555]] (5 needed)
+- [[item:16607]] (2 needed, 35% success, lost on a failure)
+- [[item:17744]] (1 needed, 35% success, lost on a failure)
+- [[item:18660]] (7 needed)
+- [[item:21012]] (5 needed)
+- [[item:21013]] (5 needed)
+- [[item:21014]] (5 needed)
+- [[item:21015]] (5 needed)
+- [[item:21017]] (5 needed)
+- [[item:21018]] (5 needed)
+- [[item:21019]] (5 needed)
+- [[item:21021]] (5 needed)
+- [[item:21022]] (5 needed)
+- [[item:21023]] (5 needed)

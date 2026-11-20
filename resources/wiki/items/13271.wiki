@@ -1,0 +1,13 @@
+type: item
+subject: 13271
+category: Items
+summary: Gloves, sold in the Loyalty Points Store.
+status: published
+===
+**Goku Gloves** is an item worn in the hands slot.
+
+{{stats item=13271}}
+
+## How to get it
+
+- Sold in the **Loyalty Points Store** for 200,000 Loyalty Points.

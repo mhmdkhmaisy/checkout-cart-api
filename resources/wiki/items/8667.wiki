@@ -1,0 +1,13 @@
+type: item
+subject: 8667
+category: Items
+summary: Gloves, dropped by 1 monster.
+status: published
+===
+**Exotic Gloves** is an item worn in the hands slot.
+
+{{stats item=8667}}
+
+## How to get it
+
+{{droppedby item=8667}}

@@ -1,0 +1,13 @@
+type: item
+subject: 5250
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Catastrophic staff** is a weapon.
+
+{{stats item=5250}}
+
+## How to get it
+
+{{droppedby item=5250}}

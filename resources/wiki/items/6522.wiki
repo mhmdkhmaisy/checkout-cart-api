@@ -1,0 +1,13 @@
+type: item
+subject: 6522
+category: Items
+summary: Weapon, sold in the Tzhaar Hur Lek's Store.
+status: published
+===
+**Toktz-xil-ul** is a weapon.
+
+{{stats item=6522}}
+
+## How to get it
+
+- Sold in the **Tzhaar Hur Lek's Store** for 20 Tokkul.

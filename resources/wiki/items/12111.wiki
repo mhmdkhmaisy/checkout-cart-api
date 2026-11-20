@@ -1,0 +1,13 @@
+type: item
+subject: 12111
+category: Items
+summary: Headgear, sold in the Pikkupstix's Materials II.
+status: published
+===
+**Guthatrice egg** is an item worn in the head slot.
+
+{{stats item=12111}}
+
+## How to get it
+
+- Sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

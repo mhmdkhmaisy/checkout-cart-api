@@ -1,0 +1,17 @@
+type: item
+subject: 19731
+category: Items
+summary: Leg armour, made with the item upgrader.
+status: published
+===
+**Hermes Platelegs** is an item worn in the legs slot.
+
+{{stats item=19731}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:13704]], [[item:15193]], 10 [[item:14818]] and 100,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9352]] (1 needed, 10% success, kept on a failure)

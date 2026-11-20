@@ -1,0 +1,13 @@
+type: item
+subject: 6190
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Soulbane Bow** is a weapon.
+
+{{stats item=6190}}
+
+## How to get it
+
+{{droppedby item=6190}}

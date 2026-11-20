@@ -1,0 +1,11 @@
+type: item
+subject: 9254
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**2x Booster** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:3817]], 250,000,000 [[item:7629]], 25 [[item:14818]], 2 [[item:9125]] and 2 [[item:9198]]. The upgrade has a 10% chance of success. On a failure, the [[item:9198]] is lost; the rest is kept.

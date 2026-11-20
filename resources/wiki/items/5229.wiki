@@ -1,0 +1,13 @@
+type: item
+subject: 5229
+category: Items
+summary: Body armour, made with the item upgrader.
+status: published
+===
+**Vanquisher Platebody** is an item worn in the body slot.
+
+{{stats item=5229}}
+
+## How to get it
+
+- Made with the item upgrader from 500,000,000 [[item:10835]], 2 [[item:11314]] and [[item:9531]]. The upgrade always works.

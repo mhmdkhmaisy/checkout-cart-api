@@ -1,0 +1,11 @@
+type: item
+subject: 9119
+category: Items
+summary: Item, found in the Mystery Easter Egg.
+status: published
+===
+**Legendary Easter Egg** is an item.
+
+## How to get it
+
+- Found in the [[item:9115]], 0.56% of rewards.

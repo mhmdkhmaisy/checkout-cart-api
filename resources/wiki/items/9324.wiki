@@ -1,0 +1,14 @@
+type: item
+subject: 9324
+category: Items
+summary: Item.
+status: published
+===
+**Bandos Trophy** is an item.
+
+## How to get it
+
+- Earned as a trophy once you have done all of these:
+  - Complete Sanctum of the Lost Kings Collection Log
+  - Kill 2,000,000 NPC Kills
+  - Complete 60 Collection Log

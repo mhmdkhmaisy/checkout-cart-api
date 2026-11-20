@@ -1,0 +1,21 @@
+type: item
+subject: 18991
+category: Items
+summary: Mask, made with the item upgrader and found in the Celestial Casket, Solaris Casket and more.
+status: published
+===
+**Crown of the Kings** is an item worn in the head slot.
+
+{{stats item=18991}}
+
+## How to get it
+
+- Found in the [[item:16595]], 7.5% of rewards.
+- Found in the [[item:9402]], 1.7% of rewards.
+- Found in the [[item:11585]], 1.1% of rewards.
+- Found in the [[item:9403]], 0.45% of rewards.
+- Made with the item upgrader from [[item:18992]], [[item:18993]], [[item:9128]], 2 [[item:9125]], 25,000,000 [[item:7629]], 10 [[item:14818]] and 25 [[item:9132]]. The upgrade has a 25% chance of success. On a failure, the [[item:7629]], [[item:14818]] and [[item:9132]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:9260]] (2 needed)

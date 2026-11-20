@@ -1,0 +1,16 @@
+type: item
+subject: 7049
+category: Items
+summary: Item, sold in the Tomb of Osiris Shop.
+status: published
+===
+**Tomb Raider Pet** is an item.
+
+## How to get it
+
+- Sold in the **Tomb of Osiris Shop** for 200 Tomb of Osiris Points.
+
+## Used to make
+
+- [[item:12202]] (1 needed)
+- [[item:18449]] (1 needed)

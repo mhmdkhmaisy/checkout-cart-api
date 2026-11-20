@@ -1,0 +1,11 @@
+type: item
+subject: 11256
+category: Items
+summary: Item.
+status: published
+===
+**Dragon impling jar** is an item.
+
+## How to get it
+
+- Caught with Hunter: a Dragon Impling (Hunter level 83).

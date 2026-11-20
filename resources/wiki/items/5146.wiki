@@ -1,0 +1,15 @@
+type: item
+subject: 5146
+category: Items
+summary: Leg armour, dropped by 1 monster and a Starter Zone reward.
+status: published
+===
+**Infernal Mage Legs** is an item worn in the legs slot.
+
+{{stats item=5146}}
+
+## How to get it
+
+- Can come out of the Starter Chest at home (rare loot), opened with a [[item:13073]].
+
+{{droppedby item=5146}}

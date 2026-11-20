@@ -1,0 +1,15 @@
+type: item
+subject: 12149
+category: Items
+summary: Item, dropped by 4 monsters.
+status: published
+===
+**Araxxi Silk** is an item.
+
+## How to get it
+
+{{droppedby item=12149}}
+
+## Used to make
+
+- [[item:16574]] (60,000 needed)

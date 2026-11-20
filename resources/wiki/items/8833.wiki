@@ -1,0 +1,15 @@
+type: item
+subject: 8833
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Hollowwing Membrane** is an item.
+
+## How to get it
+
+{{droppedby item=8833}}
+
+## Used to make
+
+- [[item:8834]] (3 needed)

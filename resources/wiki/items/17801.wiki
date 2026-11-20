@@ -1,0 +1,11 @@
+type: item
+subject: 17801
+category: Items
+summary: Item, sold in the Smuggler's Items.
+status: published
+===
+**Raw dusk eel** is an item.
+
+## How to get it
+
+- Sold in the **Smuggler's Items** for 4,568 [[item:10835]].

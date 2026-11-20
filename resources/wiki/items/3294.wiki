@@ -1,0 +1,20 @@
+type: item
+subject: 3294
+category: Items
+summary: Leg armour, found in the Solaris Casket, Omni Casket and more.
+status: published
+===
+**Godly Platelegs** is an item worn in the legs slot.
+
+{{stats item=3294}}
+
+## How to get it
+
+- Found in the [[item:9402]], 1.2% of rewards.
+- Found in the [[item:11585]], 1.1% of rewards.
+- Found in the [[item:9403]], 1% of rewards.
+- Found in the [[item:9265]], 0.45% of rewards.
+
+## Used to make
+
+- [[item:9352]] (1 needed, 10% success, kept on a failure)

@@ -1,0 +1,18 @@
+type: item
+subject: 8807
+category: Items
+summary: Item, dropped by 1 monster and found in the Legendary Pet Mystery Box and Summer Casket.
+status: published
+===
+**Summer Pet** is an item.
+
+## How to get it
+
+- Found in the [[item:9323]], 1.7% of rewards.
+- Found in the [[item:9403]], 1.2% of rewards.
+
+{{droppedby item=8807}}
+
+## Used to make
+
+- [[item:8804]] (1 needed)

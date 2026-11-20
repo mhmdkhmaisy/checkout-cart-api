@@ -1,0 +1,20 @@
+type: item
+subject: 18020
+category: Items
+summary: Item, dropped by 10 monsters.
+status: published
+===
+**Jinni Attachment** is an item.
+
+## How to get it
+
+{{droppedby item=18020}}
+
+## Used to make
+
+- [[item:13699]] (2 needed, 45% success, lost on a failure)
+- [[item:13700]] (2 needed, 45% success, lost on a failure)
+- [[item:13701]] (2 needed, 45% success, lost on a failure)
+- [[item:18498]] (1 needed, 75% success, lost on a failure)
+- [[item:21113]] (1 needed, 45% success, lost on a failure)
+- [[item:21114]] (1 needed, 45% success, lost on a failure)

@@ -1,0 +1,15 @@
+type: item
+subject: 17744
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Owner Potion (i)** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:18483]], [[item:9407]], [[item:14818]] and 1,000,000 [[item:7629]]. The upgrade has a 35% chance of success. On a failure, the [[item:9407]], [[item:14818]] and [[item:7629]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:9197]] (1 needed)

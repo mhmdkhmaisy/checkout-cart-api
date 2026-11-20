@@ -1,0 +1,15 @@
+type: item
+subject: 9197
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Godly Potion** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:17744]], 2 [[item:9198]], 5 [[item:10506]], 25 [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9131]] (1 needed, 33% success, kept on a failure)

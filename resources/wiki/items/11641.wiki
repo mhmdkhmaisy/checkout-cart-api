@@ -1,0 +1,13 @@
+type: item
+subject: 11641
+category: Items
+summary: Helmet, dropped by 1 monster.
+status: published
+===
+**Monarch Helm** is an item worn in the head slot.
+
+{{stats item=11641}}
+
+## How to get it
+
+{{droppedby item=11641}}

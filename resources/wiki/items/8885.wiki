@@ -1,0 +1,17 @@
+type: item
+subject: 8885
+category: Items
+summary: Leg armour, made with the item upgrader.
+status: published
+===
+**Boss Slayer Melee Platelegs** is an item worn in the legs slot.
+
+{{stats item=8885}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9895]] and 25,000 [[item:8802]]. The upgrade always works.
+
+## Used to make
+
+- [[item:8812]] (1 needed)

@@ -1,0 +1,13 @@
+type: item
+subject: 3312
+category: Items
+summary: Cape, sold in the Slayer Store.
+status: published
+===
+**Nirvana Slayer cape** is an item worn in the cape slot.
+
+{{stats item=3312}}
+
+## How to get it
+
+- Sold in the **Slayer Store**.

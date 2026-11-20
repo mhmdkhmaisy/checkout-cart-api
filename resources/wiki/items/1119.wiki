@@ -1,0 +1,15 @@
+type: item
+subject: 1119
+category: Items
+summary: Body armour, sold in the Melee Equipment Store, Pikkupstix's Materials II and more.
+status: published
+===
+**Steel platebody** is an item worn in the body slot.
+
+{{stats item=1119}}
+
+## How to get it
+
+- Sold in the **Melee Equipment Store** for 1 [[item:10835]].
+- Sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+- Sold in the **Warrior's Armour Store** for 1 [[item:10835]].

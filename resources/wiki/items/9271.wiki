@@ -1,0 +1,17 @@
+type: item
+subject: 9271
+category: Items
+summary: Body armour, made with the item upgrader.
+status: published
+===
+**Slayer Range Platebody** is an item worn in the body slot.
+
+{{stats item=9271}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9531]] and 10,000 [[item:8800]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9898]] (1 needed)

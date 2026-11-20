@@ -1,0 +1,13 @@
+type: item
+subject: 3825
+category: Items
+summary: Body armour, dropped by 1 monster.
+status: published
+===
+**Spikerz Platebody** is an item worn in the body slot.
+
+{{stats item=3825}}
+
+## How to get it
+
+{{droppedby item=3825}}

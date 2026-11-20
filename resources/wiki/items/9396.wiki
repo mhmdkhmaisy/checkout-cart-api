@@ -1,0 +1,18 @@
+type: item
+subject: 9396
+category: Items
+summary: Necklace, made with the item upgrader.
+status: published
+===
+**Owner Necklace (i)** is an item worn in the neck slot.
+
+{{stats item=9396}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:5239]], 10 [[item:9116]], 5 [[item:9407]], 500,000,000 [[item:10835]] and 2,500,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9385]] (1 needed, 10% success, lost on a failure)
+- [[item:9537]] (1 needed)

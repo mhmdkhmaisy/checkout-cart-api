@@ -1,0 +1,13 @@
+type: item
+subject: 11622
+category: Items
+summary: Boots, dropped by 1 monster.
+status: published
+===
+**Hades Boots** is an item worn in the feet slot.
+
+{{stats item=11622}}
+
+## How to get it
+
+{{droppedby item=11622}}

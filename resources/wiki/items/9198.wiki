@@ -1,0 +1,18 @@
+type: item
+subject: 9198
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Booster Shards (i)** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:10506]], [[item:14818]] and 1,000,000 [[item:7629]]. The upgrade has a 5% chance of success. On a failure, everything is lost.
+
+## Used to make
+
+- [[item:9126]] (1 needed, 20% success, kept on a failure)
+- [[item:9131]] (1 needed, 33% success, lost on a failure)
+- [[item:9197]] (2 needed)
+- [[item:9254]] (2 needed, 10% success, lost on a failure)

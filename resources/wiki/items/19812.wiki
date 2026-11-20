@@ -1,0 +1,19 @@
+type: item
+subject: 19812
+category: Items
+summary: Helmet, made with the item upgrader and found in the Celestial Casket and Omni Casket.
+status: published
+===
+**Solaris Helm** is an item worn in the head slot.
+
+{{stats item=19812}}
+
+## How to get it
+
+- Found in the [[item:16595]], 0.67% of rewards.
+- Found in the [[item:11585]], 0.36% of rewards.
+- Made with the item upgrader from [[item:9350]], 2 [[item:9710]], [[item:9246]], [[item:9505]], 3 [[item:9125]], 1,000 [[item:9132]], [[item:15251]], [[item:8984]] and [[item:21012]]. The upgrade has a 10% chance of success. On a failure, the [[item:21012]] is lost; the rest is kept.
+
+## Used to make
+
+- [[item:16629]] (1 needed, 80% success, kept on a failure)

@@ -1,0 +1,20 @@
+type: item
+subject: 5238
+category: Items
+summary: Ring, found in the Mythical Casket, Apex Casket and more.
+status: published
+===
+**Owners Ring** is an item worn in the ring slot.
+
+{{stats item=5238}}
+
+## How to get it
+
+- Found in the [[item:13996]], 5% of rewards.
+- Found in the [[item:17880]], 4.3% of rewards.
+- Found in the [[item:17878]], 3% of rewards.
+- Found in the [[item:9115]], 3% of rewards.
+
+## Used to make
+
+- [[item:9392]] (1 needed)

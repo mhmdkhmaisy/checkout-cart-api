@@ -1,0 +1,11 @@
+type: item
+subject: 18426
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Godly's Shard** is an item.
+
+## How to get it
+
+{{droppedby item=18426}}

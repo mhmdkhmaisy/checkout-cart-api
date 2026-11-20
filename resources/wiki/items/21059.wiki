@@ -1,0 +1,13 @@
+type: item
+subject: 21059
+category: Items
+summary: Shield, sold in the Heroic store.
+status: published
+===
+**Heroic Shield** is an item worn in the shield slot.
+
+{{stats item=21059}}
+
+## How to get it
+
+- Sold in the **Heroic store** for 10 [[item:21028]].

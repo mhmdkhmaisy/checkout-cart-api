@@ -1,0 +1,17 @@
+type: item
+subject: 14835
+category: Items
+summary: Item, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
+status: published
+===
+**Solar Dragon** is an item.
+
+## How to get it
+
+- Found in the **Mythical Pet Box**, 1.5% of rewards.
+- Found in the [[item:9323]], 0.42% of rewards.
+- Made with the item upgrader from 10 [[item:14818]], 50,000,000 [[item:7629]], 1,000 [[item:13233]], [[item:17869]], [[item:17868]], [[item:17870]], [[item:19843]], [[item:16617]] and 3 [[item:7036]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9250]] (2 needed)

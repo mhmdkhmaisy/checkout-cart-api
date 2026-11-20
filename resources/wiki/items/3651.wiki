@@ -1,0 +1,13 @@
+type: item
+subject: 3651
+category: Items
+summary: Weapon, sold in the Token Shop.
+status: published
+===
+**Mylos War Axe** is a weapon.
+
+{{stats item=3651}}
+
+## How to get it
+
+- Sold in the **Token Shop** for 15,000 Colorful tokens.

@@ -1,0 +1,13 @@
+type: item
+subject: 1050
+category: Items
+summary: Headgear, sold in the Member Store II.
+status: published
+===
+**Santa hat** is an item worn in the head slot.
+
+{{stats item=1050}}
+
+## How to get it
+
+- Sold in the **Member Store II** for 10,000,003 [[item:10835]].

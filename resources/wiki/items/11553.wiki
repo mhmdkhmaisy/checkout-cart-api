@@ -1,0 +1,9 @@
+type: item
+subject: 11553
+category: Items
+summary: Mask.
+status: published
+===
+**Uncle Sam's Hat** is an item worn in the head slot.
+
+{{stats item=11553}}

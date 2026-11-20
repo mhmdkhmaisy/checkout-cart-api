@@ -1,0 +1,18 @@
+type: item
+subject: 17912
+category: Items
+summary: Body armour, dropped by 1 monster and found in the Skilling Box, Fortune Box and more.
+status: published
+===
+**Abyssal platebody** is an item worn in the body slot.
+
+{{stats item=17912}}
+
+## How to get it
+
+- Found in the [[item:16461]], 5.9% of rewards.
+- Found in the [[item:16465]], 4.4% of rewards.
+- Found in the [[item:4556]], 1.8% of rewards.
+- Can come out of the Starter Chest at home (rare loot), opened with a [[item:13073]].
+
+{{droppedby item=17912}}

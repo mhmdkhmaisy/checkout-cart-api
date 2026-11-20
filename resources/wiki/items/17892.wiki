@@ -1,0 +1,13 @@
+type: item
+subject: 17892
+category: Items
+summary: Body armour, sold in the Prestige Points Store.
+status: published
+===
+**Deluxe Stoner Shirt** is an item worn in the body slot.
+
+{{stats item=17892}}
+
+## How to get it
+
+- Sold in the **Prestige Points Store** for 1,000 Prestige Points.

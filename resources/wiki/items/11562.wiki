@@ -1,0 +1,16 @@
+type: item
+subject: 11562
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Astral Crystal** is an item.
+
+## How to get it
+
+{{droppedby item=11562}}
+
+## Used to make
+
+- [[item:16578]] (1 needed)
+- [[item:16589]] (1 needed)

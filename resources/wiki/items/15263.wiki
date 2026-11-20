@@ -1,0 +1,11 @@
+type: item
+subject: 15263
+category: Items
+summary: Item, sold in the Master Fisher's Items.
+status: published
+===
+**Living minerals** is an item.
+
+## How to get it
+
+- Sold in the **Master Fisher's Items** for 1 [[item:10835]].

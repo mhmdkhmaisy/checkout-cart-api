@@ -1,0 +1,19 @@
+type: item
+subject: 9168
+category: Items
+summary: Shield, found in the Solaris Casket, Omni Casket and more.
+status: published
+===
+**Godly Shield (i)** is an item worn in the shield slot.
+
+{{stats item=9168}}
+
+## How to get it
+
+- Found in the [[item:9402]], 1.2% of rewards.
+- Found in the [[item:11585]], 1.1% of rewards.
+- Found in the [[item:9265]], 0.45% of rewards.
+
+## Used to make
+
+- [[item:9358]] (1 needed, 10% success, kept on a failure)

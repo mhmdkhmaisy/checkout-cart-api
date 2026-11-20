@@ -1,0 +1,13 @@
+type: item
+subject: 8024
+category: Items
+summary: Ring, sold in the Pest Control Store.
+status: published
+===
+**x2 Pest control Charm** is an item worn in the ring slot.
+
+{{stats item=8024}}
+
+## How to get it
+
+- Sold in the **Pest Control Store** for 2,000 Pest Control Points.

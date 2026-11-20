@@ -1,0 +1,13 @@
+type: item
+subject: 5213
+category: Items
+summary: Body armour, dropped by 1 monster.
+status: published
+===
+**Nymora Chestplate** is an item worn in the body slot.
+
+{{stats item=5213}}
+
+## How to get it
+
+{{droppedby item=5213}}

@@ -12,9 +12,16 @@
         $canEdit ? ['label' => 'Edit', 'icon' => 'pen', 'url' => route('wiki.manage.pages.edit', $page)] : null,
         $canEdit ? ['label' => 'History', 'icon' => 'clock-rotate-left', 'url' => route('wiki.manage.pages.history', $page)] : null,
     ]])
+    @if ($page->type !== 'article' && $page->subject_id)
+        @include('wiki.partials.hide-toggle', ['type' => $page->type, 'id' => (int) $page->subject_id, 'hidden' => $hidden ?? false])
+    @endif
 @endsection
 
 @section('wiki-body')
+    @if ($hidden ?? false)
+        <div class="wk-notice wk-notice-hidden"><span class="wk-tag wk-tag-draft">Hidden</span> This {{ $page->type === 'npc' ? 'NPC' : 'item' }} is hidden from the wiki: readers get a not-found page. Only owners and wiki editors see it.</div>
+    @endif
+
     @include('wiki.partials.page-body')
 @endsection
 

@@ -1,0 +1,15 @@
+type: item
+subject: 14454
+category: Items
+summary: Item.
+status: published
+===
+**Iron Trophy** is an item.
+
+## How to get it
+
+- Earned as a trophy once you have done all of these:
+  - Complete 10 Achievements
+  - Kill 10,000 NPC Kills
+  - Complete 5 Collection Log
+  - Complete Cursed Brothers Log

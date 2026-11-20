@@ -1,0 +1,9 @@
+type: item
+subject: 11550
+category: Items
+summary: Aura.
+status: published
+===
+**Firework Aura** is an item worn in the aura slot.
+
+{{stats item=11550}}

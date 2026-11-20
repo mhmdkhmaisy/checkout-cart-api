@@ -1,0 +1,13 @@
+type: item
+subject: 1117
+category: Items
+summary: Body armour, sold in the Warrior's Armour Store.
+status: published
+===
+**Bronze platebody** is an item worn in the body slot.
+
+{{stats item=1117}}
+
+## How to get it
+
+- Sold in the **Warrior's Armour Store** for 15 [[item:10835]].

@@ -1,0 +1,13 @@
+type: item
+subject: 17902
+category: Items
+summary: Leg armour, a Starter Zone reward.
+status: published
+===
+**Dormant legs** is an item worn in the legs slot.
+
+{{stats item=17902}}
+
+## How to get it
+
+- Reward for stage 5 of the [[Getting Started|Starter Zone]], for 30 [[npc:11]] kills.

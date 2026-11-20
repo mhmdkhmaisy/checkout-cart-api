@@ -1,0 +1,21 @@
+type: item
+subject: 9356
+category: Items
+summary: Weapon, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
+status: published
+===
+**Apex Bow** is a weapon.
+
+{{stats item=9356}}
+
+## How to get it
+
+- Found in the [[item:16595]], 1% of rewards.
+- Found in the [[item:11585]], 0.67% of rewards.
+- Found in the [[item:9402]], 0.36% of rewards.
+- Made with the item upgrader from [[item:13201]], [[item:5172]], [[item:21015]], [[item:3299]], 2 [[item:9125]] and [[item:6499]]. The upgrade has a 10% chance of success. On a failure, the [[item:6499]] is lost; the rest is kept.
+
+## Used to make
+
+- [[item:16570]] (1 needed, 10% success, kept on a failure)
+- [[item:16633]] (1 needed, 80% success, lost on a failure)

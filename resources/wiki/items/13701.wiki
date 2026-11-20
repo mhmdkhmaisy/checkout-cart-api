@@ -1,0 +1,18 @@
+type: item
+subject: 13701
+category: Items
+summary: Leg armour, made with the item upgrader and found in the Mythical Casket.
+status: published
+===
+**Jinni Platelegs+** is an item worn in the legs slot.
+
+{{stats item=13701}}
+
+## How to get it
+
+- Found in the [[item:13996]], 3% of rewards.
+- Made with the item upgrader from [[item:16549]], 50,000,000 [[item:10835]] and 2 [[item:18020]]. The upgrade has a 45% chance of success. On a failure, the [[item:10835]] and [[item:18020]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:9532]] (1 needed, 50% success, lost on a failure)

@@ -1,0 +1,13 @@
+type: item
+subject: 9114
+category: Items
+summary: Cape, found in the Legendary Easter Egg.
+status: published
+===
+**Jellybean Cape** is an item worn in the cape slot.
+
+{{stats item=9114}}
+
+## How to get it
+
+- Found in the [[item:9119]], 0.83% of rewards.

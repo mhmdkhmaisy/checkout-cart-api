@@ -1,0 +1,13 @@
+type: item
+subject: 16494
+category: Items
+summary: Boots, an Adventure task reward.
+status: published
+===
+**Adventure Boots** is an item worn in the feet slot.
+
+{{stats item=16494}}
+
+## How to get it
+
+- Reward for the Adventure task *Complete Barrows Minigame*.

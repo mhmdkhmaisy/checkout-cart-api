@@ -1,0 +1,17 @@
+type: item
+subject: 8819
+category: Items
+summary: Body armour, made with the item upgrader.
+status: published
+===
+**Galactic Slayer Ranged Platebody** is an item worn in the body slot.
+
+{{stats item=8819}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9224]], 25,000 [[item:8822]], 2,500 [[item:20983]] and [[item:8826]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9247]] (1 needed)

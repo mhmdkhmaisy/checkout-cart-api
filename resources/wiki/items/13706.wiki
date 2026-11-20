@@ -1,0 +1,23 @@
+type: item
+subject: 13706
+category: Items
+summary: Body armour, sold in the Sanctum of the Lost Kings.
+status: published
+===
+**Inferior Platebody** is an item worn in the body slot.
+
+{{stats item=13706}}
+
+## How to get it
+
+- Sold in the **Sanctum of the Lost Kings** for 50 Sanctum of the Lost King Points.
+
+## Used to make
+
+- [[item:3882]] (1 needed)
+- [[item:9281]] (1 needed)
+- [[item:13999]] (1 needed)
+- [[item:15193]] (1 needed)
+- [[item:19732]] (1 needed)
+- [[item:19926]] (1 needed)
+- [[item:20950]] (1 needed)

@@ -1,0 +1,15 @@
+type: item
+subject: 3817
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**1.75 Booster** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:16521]], [[item:16538]], [[item:10506]], 1,000,000,000 [[item:10835]] and 10,000,000 [[item:7629]]. The upgrade has a 25% chance of success. On a failure, the [[item:10506]], [[item:10835]] and [[item:7629]] are lost; the rest is kept.
+
+## Used to make
+
+- [[item:9254]] (1 needed, 10% success, kept on a failure)

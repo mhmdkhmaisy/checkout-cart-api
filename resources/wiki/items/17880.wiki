@@ -1,0 +1,15 @@
+type: item
+subject: 17880
+category: Items
+summary: Item, dropped by 13 monsters and found in the Toolkit and Legendary Easter Egg.
+status: published
+===
+**Apex Casket** is an item.
+
+## How to get it
+
+- Sold in the **Donation Shop** for 10,000 Donation Points.
+- Found in the [[item:9265]], 5.7% of rewards.
+- Found in the [[item:9119]], 0.83% of rewards.
+
+{{droppedby item=17880}}

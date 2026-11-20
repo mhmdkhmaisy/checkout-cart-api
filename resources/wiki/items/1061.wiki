@@ -1,0 +1,13 @@
+type: item
+subject: 1061
+category: Items
+summary: Boots, sold in the Fancy Clothing Store.
+status: published
+===
+**Leather boots** is an item worn in the feet slot.
+
+{{stats item=1061}}
+
+## How to get it
+
+- Sold in the **Fancy Clothing Store** for 78 [[item:10835]].

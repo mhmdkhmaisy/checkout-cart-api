@@ -1,0 +1,13 @@
+type: item
+subject: 19912
+category: Items
+summary: Cape, dropped by 3 monsters.
+status: published
+===
+**Iron Cape** is an item worn in the cape slot.
+
+{{stats item=19912}}
+
+## How to get it
+
+{{droppedby item=19912}}

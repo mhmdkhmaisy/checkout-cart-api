@@ -1,0 +1,13 @@
+type: item
+subject: 4774
+category: Items
+summary: Shield, dropped by 1 monster.
+status: published
+===
+**Bonescaled Offhand** is an item worn in the shield slot.
+
+{{stats item=4774}}
+
+## How to get it
+
+{{droppedby item=4774}}

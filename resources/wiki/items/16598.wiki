@@ -1,0 +1,13 @@
+type: item
+subject: 16598
+category: Items
+summary: Mask, made with the item upgrader.
+status: published
+===
+**Crown of Emperors** is an item worn in the head slot.
+
+{{stats item=16598}}
+
+## How to get it
+
+- Made with the item upgrader from 2 [[item:17888]], 50 [[item:9125]], 25,000,000 [[item:9258]], 7,500 [[item:14818]] and 200 [[item:16596]]. The upgrade always works.

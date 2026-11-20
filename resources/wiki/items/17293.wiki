@@ -1,0 +1,17 @@
+type: item
+subject: 17293
+category: Items
+summary: Weapon, dropped by 4 monsters.
+status: published
+===
+**Forgotten Staff** is a weapon.
+
+{{stats item=17293}}
+
+## How to get it
+
+{{droppedby item=17293}}
+
+## Used to make
+
+- [[item:3911]] (1 needed, 50% success, kept on a failure)

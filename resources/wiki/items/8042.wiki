@@ -1,0 +1,17 @@
+type: item
+subject: 8042
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Titanforged Staff** is a weapon.
+
+{{stats item=8042}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:18441]], [[item:9406]], 50,000 [[item:18403]], 2,000,000,000 [[item:10835]] and 25,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9208]] (1 needed)

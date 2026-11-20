@@ -1,0 +1,18 @@
+type: item
+subject: 9392
+category: Items
+summary: Ring, made with the item upgrader.
+status: published
+===
+**Owner Ring (i)** is an item worn in the ring slot.
+
+{{stats item=9392}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:5238]], 10 [[item:9117]], 5 [[item:9407]], 500,000,000 [[item:10835]] and 2,500,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9390]] (1 needed, 10% success, lost on a failure)
+- [[item:9546]] (1 needed)

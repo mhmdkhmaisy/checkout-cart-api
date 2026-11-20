@@ -1,0 +1,14 @@
+type: item
+subject: 9402
+category: Items
+summary: Item, dropped by 9 monsters and sold in the Halloween Shop and High-Tier Tickets Shop.
+status: published
+===
+**Solaris Casket** is an item.
+
+## How to get it
+
+- Sold in the **Halloween Shop** for 10 Pumpkin Head.
+- Sold in the **High-Tier Tickets Shop** for 500 High Tier Tickets.
+
+{{droppedby item=9402}}

@@ -1,0 +1,13 @@
+type: item
+subject: 19915
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Iron Bow** is a weapon.
+
+{{stats item=19915}}
+
+## How to get it
+
+{{droppedby item=19915}}

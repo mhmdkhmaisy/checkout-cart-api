@@ -1,0 +1,20 @@
+type: item
+subject: 9385
+category: Items
+summary: Necklace, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
+status: published
+===
+**Apex Necklace** is an item worn in the neck slot.
+
+{{stats item=9385}}
+
+## How to get it
+
+- Found in the [[item:16595]], 1% of rewards.
+- Found in the [[item:11585]], 0.67% of rewards.
+- Found in the [[item:9402]], 0.36% of rewards.
+- Made with the item upgrader from [[item:9156]], [[item:9165]], [[item:9537]], [[item:9125]] and [[item:9396]]. The upgrade has a 10% chance of success. On a failure, the [[item:9396]] is lost; the rest is kept.
+
+## Used to make
+
+- [[item:11301]] (1 needed, 10% success, kept on a failure)

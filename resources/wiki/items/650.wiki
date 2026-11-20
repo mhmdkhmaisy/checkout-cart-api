@@ -1,0 +1,13 @@
+type: item
+subject: 650
+category: Items
+summary: Leg armour, sold in the Fancy Clothing Store.
+status: published
+===
+**Disco Robe Bottom** is an item worn in the legs slot.
+
+{{stats item=650}}
+
+## How to get it
+
+- Sold in the **Fancy Clothing Store** for 245 [[item:10835]].

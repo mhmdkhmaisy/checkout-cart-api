@@ -1,0 +1,13 @@
+type: item
+subject: 18381
+category: Items
+summary: Body armour, sold in the Claw Token Shop.
+status: published
+===
+**Blazed Chestplate** is an item worn in the body slot.
+
+{{stats item=18381}}
+
+## How to get it
+
+- Sold in the **Claw Token Shop** for 3 Claws Tokens.

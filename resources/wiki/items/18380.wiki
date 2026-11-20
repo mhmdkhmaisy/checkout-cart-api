@@ -1,0 +1,13 @@
+type: item
+subject: 18380
+category: Items
+summary: Helmet, sold in the Claw Token Shop.
+status: published
+===
+**Blazed Helmet** is an item worn in the head slot.
+
+{{stats item=18380}}
+
+## How to get it
+
+- Sold in the **Claw Token Shop** for 3 Claws Tokens.

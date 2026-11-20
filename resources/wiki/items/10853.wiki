@@ -1,0 +1,15 @@
+type: item
+subject: 10853
+category: Items
+summary: Item, dropped by 12 monsters and an Adventure task reward.
+status: published
+===
+**Sirenic bones** is an item.
+
+## How to get it
+
+- Reward for the Adventure task *Complete 3 Collection Logs* (25 of them).
+- Reward for the Adventure task *Complete 10 Achievements* (50 of them).
+- Reward for the Adventure task *Get 250 total kill count* (75 of them).
+
+{{droppedby item=10853}}

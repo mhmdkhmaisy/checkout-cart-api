@@ -1,0 +1,13 @@
+type: item
+subject: 19132
+category: Items
+summary: Body armour, dropped by 1 monster.
+status: published
+===
+**Lightreaper platebody** is an item worn in the body slot.
+
+{{stats item=19132}}
+
+## How to get it
+
+{{droppedby item=19132}}

@@ -1,0 +1,13 @@
+type: item
+subject: 4455
+category: Items
+summary: Helmet, dropped by 1 monster.
+status: published
+===
+**Hades Helm** is an item worn in the head slot.
+
+{{stats item=4455}}
+
+## How to get it
+
+{{droppedby item=4455}}

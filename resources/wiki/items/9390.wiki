@@ -1,0 +1,20 @@
+type: item
+subject: 9390
+category: Items
+summary: Ring, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
+status: published
+===
+**Apex Ring** is an item worn in the ring slot.
+
+{{stats item=9390}}
+
+## How to get it
+
+- Found in the [[item:16595]], 1% of rewards.
+- Found in the [[item:11585]], 0.67% of rewards.
+- Found in the [[item:9402]], 0.36% of rewards.
+- Made with the item upgrader from [[item:9157]], [[item:9166]], [[item:9546]], [[item:9125]] and [[item:9392]]. The upgrade has a 10% chance of success. On a failure, the [[item:9392]] is lost; the rest is kept.
+
+## Used to make
+
+- [[item:11302]] (1 needed, 10% success, kept on a failure)

@@ -1,0 +1,7 @@
+type: item
+subject: 9115
+category: Items
+summary: Item.
+status: published
+===
+**Mystery Easter Egg** is an item.

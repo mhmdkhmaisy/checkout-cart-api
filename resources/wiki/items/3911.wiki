@@ -1,0 +1,18 @@
+type: item
+subject: 3911
+category: Items
+summary: Item, dropped by 4 monsters and made with the item upgrader.
+status: published
+===
+**Valkyrie Staff** is an item.
+
+## How to get it
+
+- Made with the item upgrader from [[item:17293]], [[item:6804]], 3 [[item:14818]] and 20,000,000 [[item:7629]]. The upgrade has a 50% chance of success. On a failure, the [[item:6804]], [[item:14818]] and [[item:7629]] are lost; the rest is kept.
+
+{{droppedby item=3911}}
+
+## Used to make
+
+- [[item:9355]] (1 needed, 10% success, kept on a failure)
+- [[item:16569]] (1 needed, 10% success, kept on a failure)

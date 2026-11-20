@@ -1,0 +1,11 @@
+type: item
+subject: 9344
+category: Items
+summary: Pet, dropped by 1 monster.
+status: published
+===
+**Hex** is a pet.
+
+## How to get it
+
+{{droppedby item=9344}}

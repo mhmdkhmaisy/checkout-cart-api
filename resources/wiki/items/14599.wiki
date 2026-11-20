@@ -1,0 +1,17 @@
+type: item
+subject: 14599
+category: Items
+summary: Boots, dropped by 3 monsters and found in the Starter Box.
+status: published
+===
+**Dormant Boots** is an item worn in the feet slot.
+
+{{stats item=14599}}
+
+## How to get it
+
+- Found in the [[item:14926]], 12% of rewards.
+- Reward for stage 6 of the [[Getting Started|Starter Zone]], for 50 [[npc:11380]] kills.
+- Can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].
+
+{{droppedby item=14599}}

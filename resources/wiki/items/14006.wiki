@@ -1,0 +1,15 @@
+type: item
+subject: 14006
+category: Items
+summary: Weapon, dropped by 1 monster and found in the Skilling Box.
+status: published
+===
+**Crystal staff** is a weapon.
+
+{{stats item=14006}}
+
+## How to get it
+
+- Found in the [[item:16461]], 0.93% of rewards.
+
+{{droppedby item=14006}}

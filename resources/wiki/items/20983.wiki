@@ -1,0 +1,26 @@
+type: item
+subject: 20983
+category: Items
+summary: Item, dropped by 6 monsters.
+status: published
+===
+**Cosmic Shard** is an item.
+
+## How to get it
+
+{{droppedby item=20983}}
+
+## Used to make
+
+- [[item:8810]] (2,500 needed)
+- [[item:8811]] (2,500 needed)
+- [[item:8812]] (2,500 needed)
+- [[item:8813]] (5,000 needed)
+- [[item:8814]] (2,500 needed)
+- [[item:8815]] (2,500 needed)
+- [[item:8816]] (2,500 needed)
+- [[item:8817]] (5,000 needed)
+- [[item:8818]] (2,500 needed)
+- [[item:8819]] (2,500 needed)
+- [[item:8820]] (2,500 needed)
+- [[item:8821]] (5,000 needed)

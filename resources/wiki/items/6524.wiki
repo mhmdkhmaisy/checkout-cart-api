@@ -1,0 +1,14 @@
+type: item
+subject: 6524
+category: Items
+summary: Shield, sold in the Melee shop and Tzhaar Hur Lek's Store.
+status: published
+===
+**Toktz-ket-xil** is an item worn in the shield slot.
+
+{{stats item=6524}}
+
+## How to get it
+
+- Sold in the **Melee shop** for 2,238,722 [[item:10835]].
+- Sold in the **Tzhaar Hur Lek's Store** for 5,000 Tokkul.

@@ -1,0 +1,17 @@
+type: item
+subject: 9060
+category: Items
+summary: Necklace.
+status: published
+===
+**Prophet Necklace (i)** is an item worn in the neck slot.
+
+{{stats item=9060}}
+
+## How to get it
+
+- Use a Prophet Stamp on the Prophet Necklace Prophet Amulet: both are used up and you get Prophet Necklace (i). Stamps come from Isle of Lost Souls Season 4 exchanges (7,500 [[item:21155]] each).
+
+## Used to make
+
+- [[item:17860]] (1 needed)

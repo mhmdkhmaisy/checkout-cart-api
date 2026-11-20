@@ -1,0 +1,25 @@
+type: item
+subject: 6804
+category: Items
+summary: Item, dropped by 1 monster and found in the Apex Casket and Eternal Casket.
+status: published
+===
+**Valkyrie Imbue Scroll** is an item.
+
+## How to get it
+
+- Found in the [[item:17880]], 1.2% of rewards.
+- Found in the [[item:17878]], 0.42% of rewards.
+
+{{droppedby item=6804}}
+
+## Used to make
+
+- [[item:3911]] (1 needed, 50% success, lost on a failure)
+- [[item:5172]] (1 needed, 50% success, lost on a failure)
+- [[item:6611]] (1 needed, 50% success, lost on a failure)
+- [[item:9505]] (1 needed, 50% success, lost on a failure)
+- [[item:9506]] (1 needed, 50% success, lost on a failure)
+- [[item:9507]] (1 needed, 50% success, lost on a failure)
+- [[item:19928]] (1 needed, 50% success, lost on a failure)
+- [[item:19929]] (1 needed, 50% success, lost on a failure)

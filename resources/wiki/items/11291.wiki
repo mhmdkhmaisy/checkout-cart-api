@@ -1,0 +1,15 @@
+type: item
+subject: 11291
+category: Items
+summary: Item.
+status: published
+===
+**Divine Desolation Shard** is an item.
+
+## How to get it
+
+- A rare from the Vorthar Chest (object 35470, opened with a Vorthar Key): about 1 in 2,000 per key.
+
+## Used to make
+
+- [[item:11297]] (1 needed)

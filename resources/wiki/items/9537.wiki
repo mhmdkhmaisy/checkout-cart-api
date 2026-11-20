@@ -1,0 +1,20 @@
+type: item
+subject: 9537
+category: Items
+summary: Necklace, made with the item upgrader and found in the Toolkit and Apex Casket.
+status: published
+===
+**Owner (U) Necklace** is an item worn in the neck slot.
+
+{{stats item=9537}}
+
+## How to get it
+
+- Found in the [[item:9265]], 1.2% of rewards.
+- Found in the [[item:17880]], 0.45% of rewards.
+- Made with the item upgrader from [[item:9396]], [[item:9216]], 5 [[item:9407]], 10 [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9385]] (1 needed, 10% success, kept on a failure)
+- [[item:11301]] (1 needed, 10% success, lost on a failure)

@@ -1,0 +1,17 @@
+type: item
+subject: 12181
+category: Items
+summary: Boots, found in the Poke Raid Box.
+status: published
+===
+**Voltstrike Boots** is an item worn in the feet slot.
+
+{{stats item=12181}}
+
+## How to get it
+
+- Found in the [[item:4556]], 0.83% of rewards.
+
+## Used to make
+
+- [[item:9533]] (1 needed, 50% success, kept on a failure)

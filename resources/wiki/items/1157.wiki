@@ -1,0 +1,14 @@
+type: item
+subject: 1157
+category: Items
+summary: Helmet, sold in the Melee Equipment Store and Warrior's Armour Store.
+status: published
+===
+**Steel full helm** is an item worn in the head slot.
+
+{{stats item=1157}}
+
+## How to get it
+
+- Sold in the **Melee Equipment Store** for 1 [[item:10835]].
+- Sold in the **Warrior's Armour Store** for 1 [[item:10835]].

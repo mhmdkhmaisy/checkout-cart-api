@@ -1,0 +1,17 @@
+type: item
+subject: 19730
+category: Items
+summary: Helmet, made with the item upgrader.
+status: published
+===
+**Hermes Helmet** is an item worn in the head slot.
+
+{{stats item=19730}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:13705]], [[item:15193]], 10 [[item:14818]] and 100,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9350]] (1 needed, 10% success, kept on a failure)

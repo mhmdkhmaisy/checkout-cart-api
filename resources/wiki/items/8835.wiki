@@ -1,0 +1,13 @@
+type: item
+subject: 8835
+category: Items
+summary: Headgear, dropped by 1 monster.
+status: published
+===
+**Hollow Crown** is an item worn in the head slot.
+
+{{stats item=8835}}
+
+## How to get it
+
+{{droppedby item=8835}}

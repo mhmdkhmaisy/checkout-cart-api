@@ -1,0 +1,13 @@
+type: item
+subject: 3622
+category: Items
+summary: Leg armour, dropped by 1 monster.
+status: published
+===
+**Dracula Legs** is an item worn in the legs slot.
+
+{{stats item=3622}}
+
+## How to get it
+
+{{droppedby item=3622}}

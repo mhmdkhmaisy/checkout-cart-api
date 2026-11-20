@@ -1,0 +1,13 @@
+type: item
+subject: 15509
+category: Items
+summary: Headgear, sold in the Cosmetic Store.
+status: published
+===
+**Royal crown** is an item worn in the head slot.
+
+{{stats item=15509}}
+
+## How to get it
+
+- Sold in the **Cosmetic Store** for 10,000,000 [[item:10835]].

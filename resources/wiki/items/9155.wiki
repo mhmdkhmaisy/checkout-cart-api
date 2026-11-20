@@ -1,0 +1,15 @@
+type: item
+subject: 9155
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Eternal Precision Shard** is an item.
+
+## How to get it
+
+{{droppedby item=9155}}
+
+## Used to make
+
+- [[item:9146]] (1 needed)

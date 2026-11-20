@@ -1,0 +1,13 @@
+type: item
+subject: 11648
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Monarch Bow** is a weapon.
+
+{{stats item=11648}}
+
+## How to get it
+
+{{droppedby item=11648}}

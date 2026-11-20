@@ -1,0 +1,11 @@
+type: item
+subject: 16431
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Elder Zarathos Spawn** is an item.
+
+## How to get it
+
+- Made with the item upgrader from 5 [[item:17745]] and 5,000,000 [[item:7629]]. The upgrade always works.

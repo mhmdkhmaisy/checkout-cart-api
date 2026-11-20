@@ -1,0 +1,13 @@
+type: item
+subject: 8840
+category: Items
+summary: Leg armour, sold in the Pest Control Store.
+status: published
+===
+**Void knight robe** is an item worn in the legs slot.
+
+{{stats item=8840}}
+
+## How to get it
+
+- Sold in the **Pest Control Store** for 1,000 Pest Control Points.

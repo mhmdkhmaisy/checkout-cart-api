@@ -1,0 +1,13 @@
+type: item
+subject: 6940
+category: Items
+summary: Gloves, dropped by 1 monster.
+status: published
+===
+**Ikelis Gloves** is an item worn in the hands slot.
+
+{{stats item=6940}}
+
+## How to get it
+
+{{droppedby item=6940}}

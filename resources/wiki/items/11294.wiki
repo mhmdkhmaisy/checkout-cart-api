@@ -1,0 +1,15 @@
+type: item
+subject: 11294
+category: Items
+summary: Item.
+status: published
+===
+**Infinite Supremacy Shard** is an item.
+
+## How to get it
+
+- A rare from the Vorthar Chest (object 35470, opened with a Vorthar Key): about 1 in 5,000 per key.
+
+## Used to make
+
+- [[item:11299]] (1 needed)

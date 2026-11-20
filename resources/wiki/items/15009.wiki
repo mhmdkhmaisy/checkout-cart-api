@@ -1,0 +1,13 @@
+type: item
+subject: 15009
+category: Items
+summary: Weapon, sold in the Merchant's Store.
+status: published
+===
+**Pumpkin Staff** is a weapon.
+
+{{stats item=15009}}
+
+## How to get it
+
+- Sold in the **Merchant's Store** for 1 [[item:10835]].

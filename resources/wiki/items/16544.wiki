@@ -1,0 +1,11 @@
+type: item
+subject: 16544
+category: Items
+summary: Item, dropped by 2 monsters.
+status: published
+===
+**Halloween AFK Potion** is an item.
+
+## How to get it
+
+{{droppedby item=16544}}

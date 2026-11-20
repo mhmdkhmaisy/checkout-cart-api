@@ -1,0 +1,11 @@
+type: item
+subject: 21107
+category: Items
+summary: Item, dropped by 3 monsters.
+status: published
+===
+**5K Taxbags pack** is an item.
+
+## How to get it
+
+{{droppedby item=21107}}

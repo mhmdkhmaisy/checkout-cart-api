@@ -1,0 +1,12 @@
+type: item
+subject: 1623
+category: Items
+summary: Item, sold in the Crafting Items and Tzhaar Hur Lek's Store.
+status: published
+===
+**Uncut sapphire** is an item.
+
+## How to get it
+
+- Sold in the **Crafting Items** for 1 [[item:10835]].
+- Sold in the **Tzhaar Hur Lek's Store** for 20 Tokkul.

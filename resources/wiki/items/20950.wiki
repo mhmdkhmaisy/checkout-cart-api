@@ -1,0 +1,20 @@
+type: item
+subject: 20950
+category: Items
+summary: Item, made with the item upgrader and sold in the Sanctum of the Lost Kings.
+status: published
+===
+**Emperor Bar** is an item.
+
+## How to get it
+
+- Sold in the **Sanctum of the Lost Kings** for 100 Sanctum of the Lost King Points.
+- Made with the item upgrader from [[item:13705]], [[item:13706]] and [[item:13704]]. The upgrade always works.
+
+## Used to make
+
+- [[item:19925]] (1 needed)
+- [[item:19926]] (1 needed)
+- [[item:19927]] (1 needed)
+- [[item:19931]] (3 needed)
+- [[item:19945]] (2 needed)

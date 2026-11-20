@@ -1,0 +1,13 @@
+type: item
+subject: 6116
+category: Items
+summary: Helmet, dropped by 1 monster.
+status: published
+===
+**Soulbane Helm** is an item worn in the head slot.
+
+{{stats item=6116}}
+
+## How to get it
+
+{{droppedby item=6116}}

@@ -1,0 +1,20 @@
+type: item
+subject: 21014
+category: Items
+summary: Leg armour, made with the item upgrader and found in the Summer Casket and Toolkit.
+status: published
+===
+**Owner (U) Legs** is an item worn in the legs slot.
+
+{{stats item=21014}}
+
+## How to get it
+
+- Found in the [[item:9403]], 3.8% of rewards.
+- Found in the [[item:9265]], 1.2% of rewards.
+- Made with the item upgrader from [[item:9410]], [[item:9216]], 5 [[item:9407]], 10 [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9352]] (1 needed, 10% success, kept on a failure)
+- [[item:19815]] (1 needed, 10% success, lost on a failure)

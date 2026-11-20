@@ -1,0 +1,17 @@
+type: item
+subject: 8816
+category: Items
+summary: Leg armour, made with the item upgrader.
+status: published
+===
+**Galactic Slayer Magic Platelegs** is an item worn in the legs slot.
+
+{{stats item=8816}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9230]], 25,000 [[item:8822]], 2,500 [[item:20983]] and [[item:8826]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9248]] (1 needed)

@@ -1,0 +1,22 @@
+type: item
+subject: 14821
+category: Items
+summary: Item.
+status: published
+===
+**Toolbox** is an item.
+
+## How to get it
+
+- Hall of the Quiver: each boss kill has about a 1 in 83 chance (1.2%) of a Toolbox, and each finished run another 1 in 83 (both x1.5 with the Well of Goodwill drop-rate boost; 2 instead of 1 with the Double Drop Rate perk).
+- Click any of the four essences ([[item:18654]], [[item:18655]], [[item:18656]], [[item:18657]]) to combine them into a Toolbox; as coded it takes 2,500 Crimson, 5,000 Azure and 2,500 Solar Essence (a typo leaves Verdant out).
+
+## Used to make
+
+- [[item:8798]] (10 needed, 40% success, lost on a failure)
+- [[item:9133]] (5 needed, 50% success, lost on a failure)
+- [[item:16591]] (15 needed, 50% success, lost on a failure)
+- [[item:16607]] (1 needed, 35% success, lost on a failure)
+- [[item:17865]] (1 needed)
+- [[item:17866]] (1 needed)
+- [[item:20082]] (1 needed)

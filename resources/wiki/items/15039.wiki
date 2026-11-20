@@ -1,0 +1,14 @@
+type: item
+subject: 15039
+category: Items
+summary: Headgear, sold in the Cosmetic Store and Loyalty Points Store.
+status: published
+===
+**Lord marshal cap** is an item worn in the head slot.
+
+{{stats item=15039}}
+
+## How to get it
+
+- Sold in the **Cosmetic Store** for 500,000,000 [[item:10835]].
+- Sold in the **Loyalty Points Store** for 50,000 Loyalty Points.

@@ -1,0 +1,15 @@
+type: item
+subject: 5253
+category: Items
+summary: Cape, dropped by 1 monster and found in the Skilling Box.
+status: published
+===
+**Poseidon Wings** is an item worn in the cape slot.
+
+{{stats item=5253}}
+
+## How to get it
+
+- Found in the [[item:16461]], 0.93% of rewards.
+
+{{droppedby item=5253}}

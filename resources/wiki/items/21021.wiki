@@ -1,0 +1,18 @@
+type: item
+subject: 21021
+category: Items
+summary: Shield, made with the item upgrader.
+status: published
+===
+**Owner Shield** is an item worn in the shield slot.
+
+{{stats item=21021}}
+
+## How to get it
+
+- Made with the item upgrader from 5 [[item:9407]], 500,000,000 [[item:10835]] and 2,500,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9358]] (1 needed, 10% success, lost on a failure)
+- [[item:9555]] (1 needed)

@@ -1,0 +1,18 @@
+type: item
+subject: 21097
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Anubis Soul** is an item.
+
+## How to get it
+
+{{droppedby item=21097}}
+
+## Used to make
+
+- [[item:9109]] (25,000 needed)
+- [[item:9137]] (25,000 needed)
+- [[item:9138]] (25,000 needed)
+- [[item:9146]] (25,000 needed)

@@ -1,0 +1,15 @@
+type: item
+subject: 8832
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Crystal Spine** is an item.
+
+## How to get it
+
+{{droppedby item=8832}}
+
+## Used to make
+
+- [[item:8834]] (3 needed)

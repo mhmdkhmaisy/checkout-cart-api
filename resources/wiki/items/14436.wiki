@@ -1,0 +1,16 @@
+type: item
+subject: 14436
+category: Items
+summary: Weapon, dropped by 1 monster and found in the Fortune Box.
+status: published
+===
+**Corrupt Spear** is a weapon.
+
+{{stats item=14436}}
+
+## How to get it
+
+- Found in the [[item:16465]], 7.8% of rewards.
+- Can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].
+
+{{droppedby item=14436}}

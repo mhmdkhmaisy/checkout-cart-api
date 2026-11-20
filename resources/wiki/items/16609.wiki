@@ -1,0 +1,17 @@
+type: item
+subject: 16609
+category: Items
+summary: Shield, made with the item upgrader.
+status: published
+===
+**Titanforged Shield** is an item worn in the shield slot.
+
+{{stats item=16609}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:16604]], [[item:16608]], [[item:21122]], 750,000,000 [[item:10835]] and 15,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:21044]] (1 needed)

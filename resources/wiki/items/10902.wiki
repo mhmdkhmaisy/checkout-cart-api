@@ -1,0 +1,17 @@
+type: item
+subject: 10902
+category: Items
+summary: Weapon, made with the item upgrader.
+status: published
+===
+**Blood Slayer Trident** is a weapon.
+
+{{stats item=10902}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9256]] and 10,000 [[item:8801]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9231]] (1 needed)

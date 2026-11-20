@@ -1,0 +1,11 @@
+type: item
+subject: 9126
+category: Items
+summary: Item, made with the item upgrader.
+status: published
+===
+**Agression potion** is an item.
+
+## How to get it
+
+- Made with the item upgrader from 50 [[item:11809]], 15,000,000 [[item:7629]], 5 [[item:14818]] and [[item:9198]]. The upgrade has a 20% chance of success. On a failure, the [[item:11809]], [[item:7629]] and [[item:14818]] are lost; the rest is kept.

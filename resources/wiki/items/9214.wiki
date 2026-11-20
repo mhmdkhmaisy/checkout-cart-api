@@ -1,0 +1,17 @@
+type: item
+subject: 9214
+category: Items
+summary: Helmet, made with the item upgrader.
+status: published
+===
+**Slayer Magic Helm** is an item worn in the head slot.
+
+{{stats item=9214}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9530]] and 10,000 [[item:8800]]. The upgrade always works.
+
+## Used to make
+
+- [[item:10164]] (1 needed)

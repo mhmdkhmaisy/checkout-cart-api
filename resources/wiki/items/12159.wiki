@@ -1,0 +1,20 @@
+type: item
+subject: 12159
+category: Items
+summary: Item, dropped by 10 monsters.
+status: published
+===
+**Verdant Attachment** is an item.
+
+## How to get it
+
+{{droppedby item=12159}}
+
+## Used to make
+
+- [[item:2542]] (2 needed, 45% success, lost on a failure)
+- [[item:16601]] (2 needed, 45% success, lost on a failure)
+- [[item:17865]] (5 needed)
+- [[item:18491]] (1 needed, 75% success, lost on a failure)
+- [[item:21024]] (2 needed, 45% success, lost on a failure)
+- [[item:21025]] (2 needed, 45% success, lost on a failure)

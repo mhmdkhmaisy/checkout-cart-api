@@ -1,0 +1,13 @@
+type: item
+subject: 3811
+category: Items
+summary: Body armour, dropped by 1 monster.
+status: published
+===
+**Diablo Platebody** is an item worn in the body slot.
+
+{{stats item=3811}}
+
+## How to get it
+
+{{droppedby item=3811}}

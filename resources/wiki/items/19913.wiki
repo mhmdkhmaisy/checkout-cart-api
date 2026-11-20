@@ -1,0 +1,13 @@
+type: item
+subject: 19913
+category: Items
+summary: Necklace, dropped by 3 monsters.
+status: published
+===
+**Iron Amulet** is an item worn in the neck slot.
+
+{{stats item=19913}}
+
+## How to get it
+
+{{droppedby item=19913}}

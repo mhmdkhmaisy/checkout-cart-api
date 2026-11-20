@@ -1,0 +1,13 @@
+type: item
+subject: 19916
+category: Items
+summary: Weapon, dropped by 1 monster.
+status: published
+===
+**Iron Staff** is a weapon.
+
+{{stats item=19916}}
+
+## How to get it
+
+{{droppedby item=19916}}

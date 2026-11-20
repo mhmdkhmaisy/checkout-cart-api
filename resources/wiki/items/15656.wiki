@@ -1,0 +1,13 @@
+type: item
+subject: 15656
+category: Items
+summary: Weapon, part of the starting kit.
+status: published
+===
+**Beginner Staff** is a weapon.
+
+{{stats item=15656}}
+
+## How to get it
+
+- Part of the [[Getting Started|starting kit]] every new account gets.

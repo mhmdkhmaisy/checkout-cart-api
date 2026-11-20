@@ -1,0 +1,16 @@
+type: item
+subject: 19722
+category: Items
+summary: Body armour, dropped by 1 monster and found in the Poke Raid Box and Skilling Box.
+status: published
+===
+**Magician Platebody** is an item worn in the body slot.
+
+{{stats item=19722}}
+
+## How to get it
+
+- Found in the [[item:4556]], 1.8% of rewards.
+- Found in the [[item:16461]], 0.93% of rewards.
+
+{{droppedby item=19722}}

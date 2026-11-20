@@ -1,0 +1,13 @@
+type: item
+subject: 4765
+category: Items
+summary: Boots, sold in the Tax Bag Shop.
+status: published
+===
+**Elite Cursed Boots** is an item worn in the feet slot.
+
+{{stats item=4765}}
+
+## How to get it
+
+- Sold in the **Tax Bag Shop** for 1,000 [[item:10835]].

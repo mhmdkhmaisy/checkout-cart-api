@@ -1,0 +1,11 @@
+type: item
+subject: 16533
+category: Items
+summary: Item, dropped by 16 monsters.
+status: published
+===
+**Incredible Bones** is an item.
+
+## How to get it
+
+{{droppedby item=16533}}

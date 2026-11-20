@@ -1,0 +1,14 @@
+type: item
+subject: 16593
+category: Items
+summary: Item.
+status: published
+===
+**Torva Trophy** is an item.
+
+## How to get it
+
+- Earned as a trophy once you have done all of these:
+  - Complete Forsaken Trinity Collection Log
+  - Kill 2,500,000 NPC Kills
+  - Complete 65 Collection Log

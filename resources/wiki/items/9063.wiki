@@ -1,0 +1,17 @@
+type: item
+subject: 9063
+category: Items
+summary: Aura.
+status: published
+===
+**Prophet Aura (i)** is an item worn in the aura slot.
+
+{{stats item=9063}}
+
+## How to get it
+
+- Use a Prophet Stamp on the Prophet Aura Prophet Aura: both are used up and you get Prophet Aura (i). Stamps come from Isle of Lost Souls Season 4 exchanges (7,500 [[item:21155]] each).
+
+## Used to make
+
+- [[item:17862]] (1 needed)

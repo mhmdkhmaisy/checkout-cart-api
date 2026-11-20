@@ -1,0 +1,15 @@
+type: item
+subject: 1079
+category: Items
+summary: Leg armour, sold in the Melee Equipment Store, Melee shop and more.
+status: published
+===
+**Rune platelegs** is an item worn in the legs slot.
+
+{{stats item=1079}}
+
+## How to get it
+
+- Sold in the **Melee Equipment Store** for 60,000 [[item:10835]].
+- Sold in the **Melee shop** for 60,000 [[item:10835]].
+- Sold in the **Warrior's Armour Store** for 60,000 [[item:10835]].

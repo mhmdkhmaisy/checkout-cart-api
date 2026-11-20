@@ -1,0 +1,13 @@
+type: item
+subject: 19914
+category: Items
+summary: Shield, dropped by 3 monsters.
+status: published
+===
+**Iron Offhand** is an item worn in the shield slot.
+
+{{stats item=19914}}
+
+## How to get it
+
+{{droppedby item=19914}}

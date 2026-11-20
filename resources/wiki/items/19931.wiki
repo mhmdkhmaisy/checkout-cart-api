@@ -1,0 +1,19 @@
+type: item
+subject: 19931
+category: Items
+summary: Weapon, dropped by 1 monster and made with the item upgrader.
+status: published
+===
+**Emperor's scythe** is a weapon.
+
+{{stats item=19931}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9207]], 3 [[item:20950]], 2 [[item:21156]], 50 [[item:14818]] and 250,000,000 [[item:7629]]. The upgrade always works.
+
+{{droppedby item=19931}}
+
+## Used to make
+
+- [[item:9354]] (1 needed, 10% success, kept on a failure)

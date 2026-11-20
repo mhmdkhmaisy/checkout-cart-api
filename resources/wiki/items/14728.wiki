@@ -1,0 +1,14 @@
+type: item
+subject: 14728
+category: Items
+summary: Weapon, found in the Legendary Easter Egg and Mystery Easter Egg.
+status: published
+===
+**Carrot Sword** is a weapon.
+
+{{stats item=14728}}
+
+## How to get it
+
+- Found in the [[item:9119]], 1.9% of rewards.
+- Found in the [[item:9115]], 0.56% of rewards.

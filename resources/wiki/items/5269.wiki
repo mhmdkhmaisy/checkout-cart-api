@@ -1,0 +1,15 @@
+type: item
+subject: 5269
+category: Items
+summary: Body armour, dropped by 1 monster and found in the Skilling Box.
+status: published
+===
+**Ichigo Platebody** is an item worn in the body slot.
+
+{{stats item=5269}}
+
+## How to get it
+
+- Found in the [[item:16461]], 0.93% of rewards.
+
+{{droppedby item=5269}}

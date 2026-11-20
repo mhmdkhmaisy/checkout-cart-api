@@ -1,0 +1,11 @@
+type: item
+subject: 11601
+category: Items
+summary: Item, found in the Celestial Casket.
+status: published
+===
+**Hween Card Pack** is an item.
+
+## How to get it
+
+- Found in the [[item:16595]], 7.5% of rewards.

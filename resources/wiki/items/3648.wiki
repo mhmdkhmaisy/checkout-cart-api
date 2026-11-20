@@ -1,0 +1,13 @@
+type: item
+subject: 3648
+category: Items
+summary: Helmet, sold in the Token Shop.
+status: published
+===
+**Mylos Helmet** is an item worn in the head slot.
+
+{{stats item=3648}}
+
+## How to get it
+
+- Sold in the **Token Shop** for 15,000 Colorful tokens.

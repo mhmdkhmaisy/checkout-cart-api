@@ -1,0 +1,21 @@
+type: item
+subject: 13996
+category: Items
+summary: Item, dropped by 19 monsters and found in the Eternal Casket, Apex Casket and more.
+status: published
+===
+**Mythical Casket** is an item.
+
+## How to get it
+
+- Sold in the **Donation Shop** for 750 Donation Points.
+- Sold in the **Slayer Points Store** for 1,000 Slayer Points.
+- Sold in the **Valentine Shop** for 10,000 Valentine Heart.
+- Sold in the **Voting Rewards Store** for 20 Voting Points.
+- Found in the [[item:17878]], 8% of rewards (5 at a time).
+- Found in the [[item:17880]], 8% of rewards (10 at a time).
+- Found in the [[item:9119]], 6.7% of rewards (3 at a time).
+- Found in the [[item:9115]], 6% of rewards.
+- Found in the [[item:14023]], 1.2% of rewards.
+
+{{droppedby item=13996}}

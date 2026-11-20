@@ -1,0 +1,17 @@
+type: item
+subject: 9136
+category: Items
+summary: Shield, made with the item upgrader.
+status: published
+===
+**Hermes Shield** is an item worn in the shield slot.
+
+{{stats item=9136}}
+
+## How to get it
+
+- Made with the item upgrader from [[item:9118]], 2 [[item:15193]], [[item:9134]], 25 [[item:14818]] and 100,000,000 [[item:7629]]. The upgrade always works.
+
+## Used to make
+
+- [[item:9358]] (1 needed, 10% success, kept on a failure)

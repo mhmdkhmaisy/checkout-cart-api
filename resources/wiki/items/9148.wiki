@@ -1,0 +1,18 @@
+type: item
+subject: 9148
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Nexus Blood** is an item.
+
+## How to get it
+
+{{droppedby item=9148}}
+
+## Used to make
+
+- [[item:9207]] (1,000 needed)
+- [[item:9208]] (1,000 needed)
+- [[item:9209]] (1,000 needed)
+- [[item:21044]] (1,000 needed)

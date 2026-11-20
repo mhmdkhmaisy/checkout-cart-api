@@ -1,0 +1,21 @@
+type: item
+subject: 18655
+category: Items
+summary: Item.
+status: published
+===
+**Azure Essence** is an item.
+
+## How to get it
+
+- Hall of the Quiver: each finished run gives 101-300 of one random essence (1 in 4 it is Azure) plus 1-3M [[item:10835]]; boosted by the Double Drop Rate perk, the Apex or Godly Quiver and the Quiver Lover perk.
+
+## Used to make
+
+- [[item:8798]] (7,000 needed, 40% success, lost on a failure)
+- [[item:9133]] (2,500 needed, 50% success, lost on a failure)
+- [[item:16591]] (10,000 needed, 50% success, lost on a failure)
+- [[item:16607]] (2,500 needed, 35% success, lost on a failure)
+- [[item:17865]] (1,000 needed)
+- [[item:17866]] (2,000 needed)
+- [[item:20082]] (4,000 needed)

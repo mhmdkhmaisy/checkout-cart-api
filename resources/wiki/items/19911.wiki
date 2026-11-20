@@ -1,0 +1,13 @@
+type: item
+subject: 19911
+category: Items
+summary: Gloves, dropped by 3 monsters.
+status: published
+===
+**Iron gloves** is an item worn in the hands slot.
+
+{{stats item=19911}}
+
+## How to get it
+
+{{droppedby item=19911}}
