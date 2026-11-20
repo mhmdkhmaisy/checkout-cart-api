@@ -1,0 +1,33 @@
+type: npc
+subject: 14218
+category: Monsters
+summary: The archer of the Orc Stronghold, Elite Zone I; drops the Bonecutter Axe Head for the Warchief's Standard and the Nock pet.
+status: published
+===
+The **Orc Marksman** is one of the four orcs of **the Orc Stronghold**, Elite Zone I: a war camp on a mountain plateau and the first zone after [[The Zones Chain]]. It guards the yard with the [[npc:14217|Orc Warrior]], [[npc:14219|Orc Shaman]] and [[npc:14220|Orc Brute]].
+
+## Requirements
+- The [[npc:510|Exodia]] collection log.
+- The [[npc:14194|Ignarok]] collection log.
+- The [[item:14618|Adamant Trophy]].
+- Then a one-time sacrifice of **1,000,000,000 [[item:7629|Mob tickets]]** (a [[item:9258|Platinum Mob ticket]] counts as 1,000), from your pouch and inventory. The zone stays unlocked for good.
+
+## Unlocks
+- Its [[item:11312|Bonecutter Axe Head]] is one of the four orc parts of the [[item:11318|Warchief's Standard]], a cape made in the Upgrade window from 2 each of the [[item:11311|Butcher's Cleaver Edge]] (Warrior), the Axe Head, the [[item:11313|Green-Flame Fetish]] (Shaman) and the [[item:11317|Spiked Warplate]] (Brute), with 40,000 [[item:11310|Warforged Scrap]] and 7,500 [[item:11320|Bloodoath Tokens]]. It always works.
+- Worn, the Standard adds 5% to your damage against Elite zone monsters; with the [[item:8834|Sigil of the Sealed Gate]] and the [[item:16574|Band of the Brood]] as well, 15%.
+- Every orc drops Warforged Scrap, which the Sigil of the Sealed Gate also needs.
+- The Orc Stronghold log opens **the Revenant Caves**, Elite Zone II, home of the [[npc:14223|Revenant Horror]] and [[npc:14224|Revenant Demon]].
+
+## Where to find it
+- Ctrl+T, then **Elite Zones > Orc Stronghold** (Elite tab).
+- You arrive on a ledge south of a ravine; the rope bridge and the gatehouse lead into the yard.
+- You get **120 orcs of your own**: 54 Warriors, 24 Marksmen, 18 Shamans and 24 Brutes. Other players can't see or take them. They wander 2 tiles and come back about 6 seconds after they die. The yard is multi-combat, so AOE weapons hit several at once.
+- To leave, step through the **exit portal** by the arrival ledge.
+
+## Combat
+It throws axes (ranged) from up to 7 tiles away, doesn't attack first and has 442,000 HP with a max hit of 170.
+
+{{drops npc=14218}}
+
+## Collection log
+All four orcs fill one **Orc Stronghold** log: the Warforged Scrap, the four orc parts and the Bloodoath Tokens. Completing it pays an [[item:17880|Apex Casket]] and 250 Bloodoath Tokens and opens the Revenant Caves. Its pet, [[item:9343|Nock]], goes in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones; that log pays a [[item:9402|Solaris Casket]] and opens nothing.

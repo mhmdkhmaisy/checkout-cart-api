@@ -1,0 +1,23 @@
+type: npc
+subject: 12830
+category: Monsters
+summary: The monster of the Isle of Lost Souls, for Platinum Battle Pass owners; drops Prophet's Souls for the Isle seasons.
+status: published
+===
+The **Unholy Soldier** is the monster of the **Isle of Lost Souls**, a round graveyard arena for Battle Pass owners.
+
+## Requirements
+- The **Platinum Battle Pass** and Battle Pass level **50**.
+
+## Unlocks
+- Its [[item:21155|Prophet's Souls]] are the currency of the ::isle panel (click a soul to open it). Attune a season there and exchange **7,500 souls** at a time for that season's reward: Prophet armour, accessories, stamps, weapon parts, or the Divine Tabs that open [[npc:13823|The Divine Overlord]].
+
+## Where to find it
+- Ctrl+T, then **Minigames > Isle of the Lost Souls**.
+- You get **36 of your own**: other players can see you but can't take them. They wander 2 tiles and come back about 5 seconds after they die. The arena is single-combat.
+- To leave, use the **Soul gate** behind the north rim.
+
+## Combat
+It fights in melee, doesn't attack first and has 60,000 HP with a max hit of 50.
+
+{{drops npc=12830}}

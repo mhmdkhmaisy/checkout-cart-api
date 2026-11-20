@@ -1,0 +1,28 @@
+type: npc
+subject: 14239
+category: Monsters
+summary: Thanksgiving global boss on the hill in Harvest Hollow, spawned every 50,000 turkeys killed server-wide.
+status: published
+===
+The **Turkey Tyrant** is a Thanksgiving global boss: one spawns for the whole server, and everyone fights the same one in its hilltop arena in **Harvest Hollow**, the Thanksgiving map.
+
+## Requirements
+- None to fight it. It only has to be alive.
+
+## Where to find it
+- Type **::tyrant** to arrive on the arena's ring, next to the boss, or click it in the World Events list in the Quest tab, which also shows the turkey counter. It has no entry in the teleport menu.
+- **How it spawns:** every [[npc:14238|Turkey]] killed in Harvest Hollow, by any player, counts. At **50,000** server-wide, the Tyrant spawns. Turkeys killed while it is alive keep counting, and if the counter is full again when it dies, the next one spawns straight away.
+- A message goes out to every player when it spawns and when it dies.
+- **Loot is shared:** everyone who damaged it recently and is still alive when it dies gets their own drop and a kill, up to the 100 highest damage dealers.
+
+## Combat
+It doesn't attack first and has 200,000,000 HP with a max hit of 520. It is 5 tiles big. No single hit on it can deal more than **5,000,000** damage.
+
+Each time it may act it does the first of these that applies:
+- **Leaf Tornado:** leaves gather round it for 3 ticks, then a tornado swallows it for 6 ticks. Everyone within about 6 tiles is hit up to 234 at each of three pulses, and the Tyrant takes half damage while the tornado stands. Step out and wait. It can do this every 28 ticks.
+- **Cranberry Barrage:** a bomb is lobbed at the tile of every player in the arena (up to 15), each marked with a red ring. Three ticks later they burst, hitting anyone on or next to a marked tile for up to 364. Move off the ring. It can do this every 16 ticks.
+- Otherwise it slams a player next to it with a wing (melee) or throws a single cranberry bomb at its target (ranged).
+
+{{drops npc=14239}}
+
+No drop rate bonus applies to its table, bonds included.

@@ -1,0 +1,24 @@
+type: npc
+subject: 2509
+category: Monsters
+summary: A daily donator boss in the Uber Donator Zone, with a daily kill cap. Drops attachments, caskets, boxes and bonds.
+status: published
+===
+The **Gladiator Boss** is a daily donator boss. It lives in the **Uber Donator Zone**.
+
+## Requirements
+- The **Uber Donator** rank or higher, to enter the zone.
+- You can kill it **10 times a day**. Higher donator ranks raise the cap. Attacking it after that tells you when the cap resets.
+
+## Where to find it
+- Type `::uberzone`. There are **3 Gladiators** in the zone, shared with the other players there.
+- Everyone who damaged it when it dies gets their own drop. Your drop rate bonus doesn't help with its drops, except the dollar bonds.
+
+## Combat
+It fights in **magic** and has 500,000 HP. Its attacks:
+- A normal blast that hits up to 500.
+- Up close, a burst of colour that hits up to 300.
+- Sometimes a double attack: up to 300, then "For Aragon!" and up to 400.
+- Sometimes "Oopsie!": it freezes you and hits up to 700.
+
+{{drops npc=2509}}

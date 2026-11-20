@@ -1,0 +1,30 @@
+type: npc
+subject: 12805
+category: Monsters
+summary: Global boss summoned with Cult Falcon spawn tokens, one per $50 donated; completing its log pays an Apex Casket.
+status: published
+===
+The **Cult Falcon** is a global boss: when it is summoned, everyone on the server can fight the same one. It is summoned with spawn tokens that donators earn.
+
+## Requirements
+- None to fight it. It only has to be alive.
+
+## Where to find it
+- Ctrl+T, then **Global > Cult Falcon**, or type **::cult**.
+- **How it spawns:** only with a **Cult Falcon spawn token**. Donators get one token for every **$50** they donate; the part of a donation that doesn't make a whole token is kept and counts towards the next one.
+- Click the token in your inventory while no Cult Falcon is alive, or offer tokens at the **Cult Falcon altar** beside its arena (use a token on it, or click it and choose how many). The altar keeps a queue of up to 300 tokens and summons one Cult Falcon per token, 3 seconds after the last one dies.
+- A message goes out to every player when it spawns and when it dies.
+- **Loot is shared:** everyone who damaged it recently and is still alive when it dies gets their own drop and a kill, up to the 50 highest damage dealers.
+- Only one account per IP address can be in its area (two for accounts on other game modes).
+
+## Combat
+It fights in melee, doesn't attack first and has 200,000,000 HP with a max hit of 550. It is 5 tiles big. No single hit on it can deal more than **5,000,000** damage.
+
+Each kill adds 1 to the server's count of global boss kills; every 10 summon [[npc:15|Atlas the Globe]].
+
+{{drops npc=12805}}
+
+Your drop rate bonus doesn't apply to its table, except to bonds.
+
+## Collection log
+Completing it pays an [[item:17880|Apex Casket]] straight to your bank.

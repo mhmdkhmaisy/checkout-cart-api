@@ -1,0 +1,128 @@
+title: Daily Routine
+slug: daily-routine
+category: Guides
+summary: What to do every day: the login streak, voting and the vote streak, Vote scrolls, and the Vote and Godly Chests.
+status: published
+===
+A few minutes a day pays for itself many times over. This page covers what to do every day: log in, vote, claim, and open your keys.
+
+## The daily login streak (`::daily`)
+
+**Just log in.** Your day's reward is given automatically at login. Type `::daily` to see the 30-day calendar.
+
+- Log in on a new day to move one day along.
+- **Miss a day and the streak starts again at day 1.** After day 30 it also starts again.
+
+| Day | Reward | Day | Reward | Day | Reward |
+|---|---|---|---|---|---|
+| 1 | 500 [[item:5606|Instance vouchers]] | 11 | 15 [[item:16461|OP PvM Box]] | 21 | 25 [[item:16461|OP PvM Box]] |
+| 2 | 100M [[item:10835|Taxbags]] | 12 | 500M [[item:10835|Taxbags]] | 22 | 500M [[item:10835|Taxbags]] |
+| 3 | [[item:14025|Silver Casket]] | 13 | 1,500 [[item:5606|Instance vouchers]] | 23 | 1,500 [[item:5606|Instance vouchers]] |
+| 4 | 250K [[item:7629|Mob tickets]] | 14 | 500K [[item:7629|Mob tickets]] | 24 | 2M [[item:7629|Mob tickets]] |
+| 5 | [[item:19936|$10 bond]] | 15 | 2 [[item:14024|Gold Caskets]] | 25 | [[item:19938|$50 bond]] |
+| 6 | 10 [[item:16461|OP PvM Box]] | 16 | 25 [[item:16461|OP PvM Box]] | 26 | 25 [[item:16461|OP PvM Box]] |
+| 7 | 250M [[item:10835|Taxbags]] | 17 | 500M [[item:10835|Taxbags]] | 27 | 500M [[item:10835|Taxbags]] |
+| 8 | 1,000 [[item:5606|Instance vouchers]] | 18 | 1,500 [[item:5606|Instance vouchers]] | 28 | 1,500 [[item:5606|Instance vouchers]] |
+| 9 | 250K [[item:7629|Mob tickets]] | 19 | 1M [[item:7629|Mob tickets]] | 29 | 2.5M [[item:7629|Mob tickets]] |
+| 10 | [[item:14024|Gold Casket]] | 20 | [[item:16455|$25 bond]] | 30 | [[item:17878|Eternal Casket]] |
+
+**Milestone bonuses**, on top of that day's reward:
+
+| Day | Bonus |
+|---|---|
+| 7 | 5 [[item:16461|OP PvM Box]] + [[item:14025|Silver Casket]] |
+| 14 | [[item:14024|Gold Casket]] + 1,000 [[item:5606|Instance vouchers]] |
+| 21 | 2 [[item:14024|Gold Caskets]] + 10 [[item:16461|OP PvM Box]] |
+| 30 | [[item:17878|Eternal Casket]] + 1M [[item:7629|Mob tickets]] |
+
+## Voting (`::vote`, then `::claim`)
+
+1. Type `::vote` to open the voting page and vote on each site.
+2. Back in game, type `::claim`.
+
+**Each vote gives you:**
+- **2 [[item:19670|Vote scrolls]]** and **2 Vote Vouchers**;
+- 50 battle pass XP;
+- raffle entries;
+- progress toward the **Vote Boss** ([[npc:842|Borudum]] spawns every 5 votes server-wide; `::vboss` takes you there).
+
+**Every 12 hours**, your first claim also gives a bonus: **5 [[item:8773|Thanksgiving boxes]]** (the current seasonal box) and a 1 in 51 chance of a [[item:10600|Legendary Card Pack]].
+
+### Vote scrolls
+
+Click a [[item:19670|Vote scroll]] to use it. Each one gives:
+- **1 voting point** (spend them in the Voting Rewards Store);
+- **15 minutes** of the vote boost, adding up if you use several: **+50% drop rate and x1.5 damage** while it runs.
+
+Your first Vote scroll also completes the first Beginner Adventure task (see [[Adventure Tasks]]).
+
+> [!tip] Save your scrolls for a long farming session, and use them together so the boost runs the whole time.
+
+### Vote Vouchers and the Vote Chest
+
+A **Vote Voucher** is the key to the **Vote Chest** (at the chest area, `::chests`). Each voucher gives one reward:
+
+- **Common:** 20M [[item:10835|Taxbags]], 500K [[item:7629|Mob tickets]], 50 [[item:5606|Instance vouchers]], [[item:1464|$1]] / [[item:19935|$5]] / [[item:19936|$10]] / [[item:16455|$25]] bonds, caskets, and more.
+- **Rare** (approximate odds): [[item:19938|$50 bond]], [[item:5020|$100 bond]], [[item:14023|Diamond casket]] (1 in 500 each); [[item:13996|Mythical casket]] (1 in 750); a pet (1 in 1,500); [[item:17878|Eternal casket]] (1 in 5,000); [[item:13691|Gold battle pass]] (1 in 8,000); [[item:17880|Apex casket]] (1 in 9,500); [[item:9265|Hydrix casket]], [[item:10946|Platinum battle pass]], [[item:9323|Legendary pet box]] (1 in 19,000 each).
+
+## The vote streak (`::votestreak`)
+
+Vote on a new day to move your vote streak one day along. The day's reward is given with your first `::claim` of the day. **Missing a day of voting starts it again at day 1.**
+
+| Day | Reward | Day | Reward | Day | Reward |
+|---|---|---|---|---|---|
+| 1 | [[item:13996|Mythical Casket]] | 11 | 3 x [[item:5020|$100 bond]] | 21 | 100M [[item:7629|Mob tickets]] |
+| 2 | [[item:5020|$100 bond]] | 12 | [[item:17880|Apex Casket]] | 22 | [[item:13441|Diamond Goodiebag Island]] |
+| 3 | 10 [[item:9159|Godly Keys]] | 13 | 20 [[item:9159|Godly Keys]] | 23 | [[item:9265|Hydrix Casket]] |
+| 4 | [[item:17878|Eternal Casket]] | 14 | 10 [[item:18810|Goodiebag Island]] picks | 24 | 10 [[item:18810|Goodiebag Island]] picks |
+| 5 | 50M [[item:7629|Mob tickets]] | 15 | 75M [[item:7629|Mob tickets]] | 25 | 100M [[item:7629|Mob tickets]] |
+| 6 | 2 x [[item:5020|$100 bond]] | 16 | [[item:17878|Eternal Casket]] | 26 | 10 x [[item:5020|$100 bond]] |
+| 7 | [[item:17880|Apex Casket]] | 17 | 25 [[item:9159|Godly Keys]] | 27 | [[item:13441|Diamond Goodiebag Island]] |
+| 8 | 15 [[item:9159|Godly Keys]] | 18 | [[item:13441|Diamond Goodiebag Island]] | 28 | [[item:9402|Solaris Casket]] |
+| 9 | [[item:17878|Eternal Casket]] | 19 | [[item:9265|Hydrix Casket]] | 29 | [[item:10600|Legendary Card Pack]] |
+| 10 | 50M [[item:7629|Mob tickets]] | 20 | 5 x [[item:5020|$100 bond]] | 30 | [[item:11585|Omni Casket]] |
+
+**Milestone bonuses:**
+
+| Day | Bonus |
+|---|---|
+| 7 | [[item:17880|Apex Casket]] + 100 [[item:9159|Godly Keys]] |
+| 14 | [[item:9265|Hydrix Casket]] + 10 [[item:18810|Goodiebag Island]] |
+| 21 | [[item:9265|Hydrix Casket]] + 10 [[item:18810|Goodiebag Island]] |
+| 30 | [[item:9402|Solaris Casket]] + [[item:13441|Diamond Goodiebag Island]] |
+
+**The vote streak is the best reward in the game for its effort.** The [[item:5020|$100 bonds]] alone are $2,100 over a full 30 days, which raises your donator rank (see [[Currencies]]). Don't miss a day.
+
+## Godly Keys and the Godly Chest
+
+[[item:9159|Godly Keys]] open the **Godly Chest** ("Ragads Dream"). Each key gives one reward:
+
+| Reward | Odds (approximate) |
+|---|---|
+| 10M [[item:10835|Taxbags]] / 100K [[item:7629|Mob tickets]] / [[item:19935|$5 bond]] | 1 in 6 each |
+| [[item:14025|Silver casket]], [[item:19936|$10 bond]] | 1 in 11 each |
+| [[item:14024|Gold casket]], [[item:16455|$25 bond]] | 1 in 18 each |
+| [[item:14023|Diamond casket]], [[item:18339|Owner Cape goodiebag]] | 1 in 27 each |
+| [[item:17745|Global Donation Boss Token]] | 1 in 36 |
+| [[item:19938|$50 bond]], [[item:21080|Owner Jewelry goodiebag]] | 1 in 54 each |
+| [[item:13996|Mythical casket]], [[item:5020|$100 bond]], [[item:18338|Owner Weapon goodiebag]], 5 [[item:11809|Aggressive potions]] | 1 in 109 each |
+| [[item:16521|1.5x Damage Booster]], [[item:16538|1.5x Drop Rate Booster]], [[item:18810|Goodiebag Island]] | 1 in 181 each |
+| [[npc:12805|Cult Falcon]] spawn, [[item:17878|Eternal casket]] | 1 in 311 each |
+| [[item:17880|Apex casket]] | 1 in 519 |
+| Each [[item:18992|Demacia]], [[item:18993|Elvaria]] or [[item:9128|Arcania]] crown | 1 in 3,600 |
+| Each of the 10 Godly armour pieces | 1 in 12,000 |
+| [[item:13691|Gold Battlepass]] | 1 in 10,900 |
+| Each Godly weapon ([[item:3299|Bow]], [[item:21079|Blade]], [[item:21131|Staff]]) | 1 in 21,700 |
+
+**Where Godly Keys come from:** the vote streak, collection log milestones, the Break Anvil (every Godly piece breaks into 200 keys), and some chest commons. Voting itself does not give Godly Keys.
+
+---
+
+## A daily checklist
+
+1. **Log in**: the login streak reward is automatic.
+2. **Vote and `::claim`.** Check `::votestreak` so you don't break it.
+3. **Open your keys and boxes**: Vote Vouchers, [[item:9159|Godly Keys]], [[item:13073|Starter Keys]], caskets.
+4. **Get a Slayer task** before you start farming. See [[Slayer]].
+5. **Check the Well of Goodwill** (`::wog`): if a boost or Happy Hour perk is running, farm while it lasts. See [[Interfaces and Systems]].
+6. **Use your Vote scrolls** when you settle in for a long session.

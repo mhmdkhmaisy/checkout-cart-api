@@ -1,0 +1,31 @@
+type: npc
+subject: 9994
+category: Monsters
+summary: A boss in the Mirage Court that drops the Jinni Attachment for the Jinni armour; needs a one-time 50M Taxbag sacrifice.
+status: published
+===
+The **Jinni** is one of the bosses of the Bosses tab (see [[Early Bosses]]). It lives in **the Mirage Court**, an arena on a plateau with a small landing to the south.
+
+## Requirements
+- A one-time sacrifice of **50,000,000 [[item:10835|Aragon Taxbags]]**, from your inventory or your pouch. Attacking a Jinni before that offers you the sacrifice.
+- Or have it as your **Boss Slayer task** (8,741 XP): a task skips the sacrifice.
+
+## Unlocks
+- Its [[item:18020|Jinni Attachment]] upgrades the Cursed armour into Jinni armour in the Upgrade window: [[item:16558|Cursed Helmet]], [[item:16551|Cursed Platebody]] and [[item:16549|Cursed Platelegs]] into the [[item:13699|Jinni Helmet+]], [[item:13700|Jinni Platebody+]] and [[item:13701|Jinni Platelegs+]] (2 attachments each), [[item:16556|Cursed Gloves]] and [[item:16553|Cursed Boots]] into [[item:21113|Jinni Gloves]] and [[item:21114|Jinni Boots]] (1 attachment each). Each also needs 50M Taxbags and works 45% of the time; a fail keeps the Cursed piece but loses the rest.
+- One attachment and 50M Taxbags make the [[item:18498|Jinni Pet]] (75%).
+- The Jinni Gloves and Boots are the base of [[npc:12846|Enchantra]]'s gloves and boots, and those two unlock [[npc:3334|Kerberos the Wild]].
+- Its kills can be one of the server-wide objectives that summon [[npc:14206|Nexurion]].
+
+## Where to find it
+- Ctrl+T, then **Bosses > Jinni**.
+- You get **20 Jinn of your own**: other players on the map can't see or take them. They wander 2 tiles and come back about 5 seconds after they die. The arena is single-combat.
+- To leave, rub the **Mirage lamp** on the landing.
+- More Jinn stand in the **Godly Donator zone**.
+
+## Combat
+It fights in melee, doesn't attack first and has 30,000 HP with a max hit of 400. It is 3 tiles big.
+
+{{drops npc=9994}}
+
+## Collection log
+Completing it pays 2 [[item:5020|$100 Bonds]].

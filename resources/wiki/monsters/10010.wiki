@@ -1,0 +1,10 @@
+type: npc
+subject: 10010
+category: Monsters
+summary: An old end-game boss, not the Diablo of the Zones chain. It isn't in the game at the moment.
+status: published
+===
+This **Diablo** is an old end-game boss. It is not the [[npc:557|Diablo]] of [[The Zones Chain]]. This boss isn't in the game at the moment: no teleport takes you to it.
+
+## Combat
+It fights in melee, doesn't attack first and has 500,000 HP with a max hit of 600.

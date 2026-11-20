@@ -1,0 +1,36 @@
+type: npc
+subject: 14210
+category: Monsters
+summary: The donator global boss, a war mech that spawns every $200 donated server-wide; completing its log pays a Celestial Casket.
+status: published
+===
+**Oxcus, The King** is a global boss: one spawns for the whole server, and everyone fights the same one. This red and yellow war mech is the donator boss: donations summon it.
+
+## Requirements
+- None to fight it. It only has to be alive.
+
+## Where to find it
+- Type **::oxcus**, or click it in the World Events list in the Quest tab, which also shows the donation counter. It has no entry in the teleport menu.
+- **How it spawns:** every dollar donated by any player counts. At **$200** server-wide, Oxcus spawns. Donations while it is alive keep counting, and if the counter is full again when it dies, the next one spawns straight away.
+- **Tokens:** an **Oxcus Spawn** token summons an extra one without touching the donation counter. Click it in your inventory while no Oxcus is alive, or offer tokens at the **Oxcus altar** beside the arena (use a token on it, or click it and choose how many). The altar keeps a queue of up to 300 tokens and summons one Oxcus per token, 3 seconds after the last one dies. A donation spawn that is due always comes first.
+- A message goes out to every player when it spawns and when it dies.
+- **Loot is shared:** everyone who damaged it recently and is still alive when it dies gets their own drop and a kill, up to the 50 highest damage dealers.
+- Only one account per IP address can be in its arena (two for accounts on other game modes).
+
+## Combat
+It doesn't attack first and has 200,000,000 HP with a max hit of 520. It is 3 tiles big. No single hit on it can deal more than **5,000,000** damage.
+
+Every attack heats its core. Each time it acts it does the first of these that applies:
+- **Overheat:** when its core is full it vents steam, which hits players right next to it for up to 78, then stands slumped and helpless for about 4 seconds before it recharges. This is your window to hit it.
+- **Energy Blast:** orange rings mark the ground around it for 3 ticks, then everyone still within about 5 tiles takes up to 390. Protection prayers don't help: walk out of the rings. It can do this every 20 ticks.
+- **Block:** after 8 of your hits it raises a hexagonal shield for 6 ticks that cuts the damage it takes by 85%. It doesn't attack meanwhile. It can do this every 25 ticks.
+- Otherwise it swings an arm in melee at a player next to it, or fires a magic **Core Bolt** from up to 8 tiles.
+
+Each kill adds 1 to the server's count of global boss kills; every 10 summon [[npc:15|Atlas the Globe]].
+
+{{drops npc=14210}}
+
+Your drop rate bonus doesn't apply to its table, except to bonds.
+
+## Collection log
+Completing it pays a [[item:16595|Celestial Casket]] straight to your bank.

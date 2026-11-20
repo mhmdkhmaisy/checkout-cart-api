@@ -1,0 +1,22 @@
+type: npc
+subject: 12829
+category: Monsters
+summary: Daily donator boss of the Elite Donator zone, with a daily kill cap; drops caskets and bonds.
+status: published
+===
+The **Mutated Dreadnaut** is a daily **donator boss** in **the Elite Donator zone**. You can only kill it a set number of times a day.
+
+## Requirements
+- **Elite Donator** rank or higher, to enter the Elite Donator zone.
+- A daily kill cap: 10 kills a day, 15 at Mythical Donator, 20 at Eternal and Godly Donator, 25 at Emperor and above. Each kill tells you how many you have left; the cap resets every day.
+
+## Where to find it
+- Type **::ezone**. There are **3 Mutated Dreadnauts** in the zone, shared by everyone there.
+- Everyone who damages it gets their own drop when it dies.
+
+## Combat
+It fights in melee, doesn't attack first and has 500,000 HP with a max hit of 860. It is 3 tiles big.
+
+Your drop rate bonus doesn't apply to its drops, except bonds.
+
+{{drops npc=12829}}

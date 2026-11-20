@@ -1,0 +1,28 @@
+type: npc
+subject: 14161
+category: Monsters
+summary: A Galactic Slayer monster in the Starfall Rift; drops Cosmic Shards, Galactic Crest parts and the Galactic Slayer Tab.
+status: published
+===
+**Kraggles** is one of the six **Galactic Slayer** monsters. It lives in **the Starfall Rift**, the Galactic Slayer Dungeon, in an arena of its own off the central plaza.
+
+## Requirements
+- Unlocking the dungeon needs the [[item:14588|Mithril Trophy]] and a one-time payment of **3,000 Slayer Points**.
+- With a **Galactic Slayer task** you can only attack the Galactic monster your task names. Galactic tasks come from **Bravek**, the Galactic Slayer master on the plaza.
+
+## Unlocks
+- Its [[item:9383|Galactic Slayer Tab]] opens a solo fight with [[npc:14183|Nytheron, Slayer of Galaxies]].
+- 10,000 [[item:20983|Cosmic Shard]]s also make one Galactic Slayer Tab: use the shards from your inventory. Cosmic Shards also go into the Galactic Slayer armour upgrades.
+- Galactic tasks pay [[item:8822|Galactic Slayer Token]]s.
+
+## Where to find it
+- Ctrl+T, then **Minigames > Galactic Slayer Dungeon**. The first time, the teleport offers the unlock.
+- The map is shared, but you get **9 Kraggles of your own**. They wander 2 tiles and come back about 5 seconds after they die. The dungeon is single-combat.
+- To leave, use the **rift gate** on the landing.
+
+## Combat
+It fights in melee, doesn't attack first and has 400,000 HP with a max hit of 520. Its Ranged defence (8,550) is ten times its Melee and Magic defence (850).
+
+The Galactic Slayer Tab drop ignores your drop rate bonus.
+
+{{drops npc=14161}}

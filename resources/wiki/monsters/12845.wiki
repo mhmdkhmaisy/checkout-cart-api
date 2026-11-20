@@ -1,0 +1,14 @@
+type: npc
+subject: 12845
+category: Monsters
+summary: An old boss with a room of its own; not reachable in the game at the moment. Drops Sirenic bones.
+status: published
+===
+The **Prophet** is an old boss with a room of its own, where six of them stand.
+
+This boss isn't in the game at the moment: no teleport leads to its room.
+
+## Combat
+It fights with ranged, doesn't attack first and has 30,000 HP with a max hit of 150.
+
+{{drops npc=12845}}

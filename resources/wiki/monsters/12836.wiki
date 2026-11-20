@@ -1,0 +1,32 @@
+type: npc
+subject: 12836
+category: Monsters
+summary: A boss in the Black Sanctum that drops the Dark Angel Attachment; needs 5,000 Hellfire Demon kills.
+status: published
+===
+The **Dark Angel** is one of the bosses of the Bosses tab (see [[Early Bosses]]). It lives in **the Black Sanctum**, an arena on a plateau with a small landing to the south.
+
+## Requirements
+- **5,000 [[npc:12801|Hellfire Demon]] kills**.
+- Or have it as your **Boss Slayer task** (8,741 XP): a task skips the kill requirement.
+- Attacking it too early tells you how many kills you still need.
+
+## Unlocks
+- Its [[item:18019|Dark Angel Attachment]] upgrades the Hellfire weapons in the Upgrade window: the [[item:9393|Hellfire Scythe]] into the [[item:20488|Dark Angel Scythe]], the [[item:18499|Hellfire Bow]] into the [[item:18501|Dark Angel Bow]], the [[item:14910|Hellfire staff]] into the [[item:18441|Dark Angel Staff]]. Each needs 3 attachments, 250M [[item:10835|Taxbags]] and 10M [[item:7629|Mob tickets]] and works 35% of the time; a fail keeps the Hellfire weapon and the Mob tickets but loses the attachments and Taxbags.
+- The [[item:16605|Elite Cursed Shield]] becomes the [[item:16604|Dark Angel Shield]] with 4 attachments, 500M Taxbags and 10M Mob tickets (35%).
+- One attachment and 50M Taxbags make the [[item:18495|Dark Angel Pet]] (75%).
+- **5,000 kills**, 500 [[npc:3334|Kerberos the Wild]] kills and a one-time sacrifice of one Dark Angel Scythe, Bow and Staff unlock the **Rift of the Titans**, an Elite boss.
+- Its kills can be one of the server-wide objectives that summon [[npc:14206|Nexurion]].
+
+## Where to find it
+- Ctrl+T, then **Bosses > Dark Angel**.
+- You get **20 Dark Angels of your own**: other players on the map can't see or take them. They wander 2 tiles and come back about 5 seconds after they die. The arena is single-combat.
+- To leave, touch the **Black flame** on the landing.
+
+## Combat
+It fights in melee, doesn't attack first and has 75,000 HP with a max hit of 340. Every hit also freezes you for a few seconds (most often), stuns you or poisons you, and then the angel jumps to a tile near you.
+
+{{drops npc=12836}}
+
+## Collection log
+Completing it pays 3 [[item:18019|Dark Angel Attachments]].

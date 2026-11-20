@@ -1,0 +1,48 @@
+title: Trophies
+slug: trophies
+category: Guides
+summary: The ten account trophies from Bronze to Torva: how claiming works, requirements, bonuses and what each one unlocks.
+status: published
+===
+Trophies are long-term milestones of your account. Each one has requirements, and each gives permanent bonuses: drop rate, stats, and from Black onwards crit and damage.
+
+## How trophies work
+
+- Open **`::trophy`** to see the track, each trophy's requirements and your progress.
+- **Claim them in order**, Bronze first. Claiming gives you the trophy item and saves the claim on your account.
+- **Your bonus comes from the highest trophy you've claimed.** You don't wear the trophy, and it doesn't need to be in your bank: the bonus stays even if you drop the item. The bonuses don't stack: the newest replaces the one before.
+- **Some content checks a trophy's requirements, not the claim.** For example, Perk Contracts open once you meet the [[item:14456|Steel Trophy]]'s requirements, whether or not you've claimed it.
+
+## The trophies
+
+| Trophy | Requirements | Bonuses |
+|---|---|---|
+| **[[item:14434|Bronze]]** | 5 achievements, 1,000 NPC kills, all 8 Beginner Adventure tasks claimed | +10% drop rate, +100 to every stat |
+| **[[item:14454|Iron]]** | 10 achievements, 10,000 kills, 5 collection logs, the Cursed Brothers log | +15% drop rate, +250 stats |
+| **[[item:14456|Steel]]** | 15 achievements, 25,000 kills, 8 logs, the Aura Hunter log | +20% drop rate, +500 stats |
+| **[[item:14545|Black]]** | 20 achievements, 50,000 kills, 10 logs, the Poke Raid log | +25% drop rate, +1,000 stats, +2% crit damage |
+| **[[item:14588|Mithril]]** | 35 achievements, 100,000 kills, 20 logs, the Elite Cursed Barrows log | +30% drop rate, +1,500 stats, +5% crit damage, x1.05 damage |
+| **[[item:14618|Adamant]]** | 50 achievements, 250,000 kills, 30 logs, the Chamber of Aragon log | +40% drop rate, +2,000 stats, +5% crit damage, +2% crit chance, x1.07 damage |
+| **[[item:14628|Rune]]** | 70 achievements, 500,000 kills, 40 logs, the [[npc:3334|Kerberos]] log | +50% drop rate, +3,000 stats, +7% crit damage, +5% crit chance, x1.08 damage |
+| **[[item:9196|Dragon]]** | 90 achievements, 1,000,000 kills, 50 logs | +60% drop rate, +4,000 stats, +9% crit damage, +7% crit chance, x1.10 damage |
+| **[[item:9324|Bandos]]** | the Sanctum of the Lost Kings log, 2,000,000 kills, 60 logs | +70% drop rate, +5,000 stats, +10% crit damage, +8% crit chance, x1.12 damage |
+| **[[item:16593|Torva]]** | the Forsaken Trinity log, 2,500,000 kills, 65 logs | +100% drop rate, +10,000 stats, +15% crit damage, +10% crit chance, x1.15 damage |
+
+"Stats" means every attack, strength and defence bonus.
+
+## What trophies unlock
+
+| Trophy requirements met | Unlocks |
+|---|---|
+| Steel | Perk Contracts (account perk points); an Advanced Adventure task |
+| Mithril | Galactic Slayer (with 3,000 Slayer Points; see [[Slayer]]), the Wandering Merchant; an Expert Adventure task |
+| Adamant | Elite Zone I, with the [[npc:510|Exodia]] and [[npc:14194|Ignarok]] logs |
+| Rune | [[npc:14154|Umbra, the Eternal Hound]] |
+| Dragon | [[npc:14211|Cerberax]], **Vorthar** and **Dreadfrost** |
+
+## In the early game
+
+By the end of the Zones chain (see [[The Zones Chain]]) you'll usually have the **Bronze and Iron** trophies and be working on **Steel**:
+- **[[item:14434|Bronze]]** comes almost by itself: finish the Beginner Adventure tasks and reach 1,000 kills. See [[Adventure Tasks]].
+- **[[item:14454|Iron]]** needs the Cursed Brothers log (all eight Cursed items), so keep doing Cursed Brothers runs. See [[Early Bosses]].
+- **[[item:14456|Steel]]** needs the Aura Hunter log, from the [[npc:12832|Magical Creatures]] in the Wellspring of Auras.

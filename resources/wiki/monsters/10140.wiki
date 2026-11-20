@@ -1,0 +1,21 @@
+type: npc
+subject: 10140
+category: Monsters
+summary: A superior Slayer monster that can appear while you do Boss Slayer tasks. Drops Slayer Crest parts and the Slayer Imbue Scroll.
+status: published
+===
+**Bal'lak The Pummeler** is a superior Slayer monster. It has no home of its own: it appears next to you while you do a **Boss Slayer task**. See [[Slayer]].
+
+## Requirements
+- Have a **Boss Slayer task**. Each kill on the task has a 1 in 501 chance to spawn it. A [[item:6932|Full Blood Slayer helm (i)]] or a Galactic Slayer helm, and the **Superior Sabotage** perk, make it more likely.
+
+## Unlocks
+- The three [[item:779|Slayer Crest Part 1]], [[item:780|Part 2]] and [[item:781|Part 3]] combine into a [[item:782|Slayer Crest]] when you click one with all three in your inventory.
+
+## Where to find it
+- It spawns where you are, attacks you straight away and only you can fight it. It doesn't come back once it dies.
+
+## Combat
+It fights in melee with 30,000 HP and hits up to **750**. It is 2 tiles big.
+
+{{drops npc=10140}}

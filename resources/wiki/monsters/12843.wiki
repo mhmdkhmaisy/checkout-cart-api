@@ -1,0 +1,29 @@
+type: npc
+subject: 12843
+category: Monsters
+summary: The final boss of the Chamber of Aragon raid; only melee hurts it. Beating it gives a Chamber Key.
+status: published
+===
+The **Rampage Destroyer** is the final boss of the **Chamber of Aragon**, a raid for 1 or 2 players. It is a golem from beneath Aragon and waits in the fourth hall, after the **Apollo Ranger**, the **Slenderman** and **Ahri Nine Tails**.
+
+## Requirements
+- Open **1,000 [[item:4556|Poke Raid Boxes]]** to unlock the Chamber of Aragon.
+
+## Unlocks
+- Killing it completes the raid. Every player in it gets a **Chamber Key**, 1 Chamber of Aragon point and Battle Pass experience.
+- Chamber of Aragon runs count towards unlocking the **Sanctum of the Lost Kings** (see [[npc:12816|Tribal Queen]]).
+
+## Where to find it
+- Ctrl+T, then **Minigames > Chamber of Aragon** opens the instance window. The raid is your own instance.
+- Each wave moves you on to the next hall. If you die, you go back to the start of the instance and your partner fights on.
+
+## Combat
+It has 10,000,000 HP, hits up to 1,030 and attacks first. **Ranged and Magic have no effect on it**: only melee does damage.
+- Its normal attacks are a burst of three quick melee hits or a magic blast. Both reach every player within 20 tiles.
+- Every fifth attack is a special:
+- **Flame trail** ("Dodge this!"): the tiles you walk over catch fire behind you and burn whoever stands on them. Keep moving off them.
+- **Blast** ("Explode!"): a blast lands on your tile and explodes a moment later, hitting 150 to 219 in a 5x5 area. Step away.
+- **Toxin** ("You will be annihilated!"): toxin fills the hall and eight circles appear. Stand in one of them, or take 35 to 49 damage every few seconds until it clears.
+
+## Collection log
+The Chamber of Aragon log (Minigames) holds the loot of the Chamber Keys. Completing it gives 4 [[item:5020|$100 Bonds]].

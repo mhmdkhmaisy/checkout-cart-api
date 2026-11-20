@@ -1,0 +1,28 @@
+type: npc
+subject: 13477
+category: Monsters
+summary: Global boss in the Fight Pits, summoned with Elder Zarathos Spawn tokens; completing its log pays a Celestial Casket.
+status: published
+===
+**Elder Zarathos** is a global boss: when it is summoned, everyone on the server can fight the same one. It lives in **the Fight Pits** and is summoned with spawn tokens.
+
+## Requirements
+- None to fight it. It only has to be alive.
+
+## Where to find it
+- Type **::zarathos** to reach its altar. It has no entry in the teleport menu.
+- **How it spawns:** only with an [[item:16431|Elder Zarathos Spawn]]. You can make one in the Upgrade window (Extras) from 5 [[item:17745|Global Donation Boss Tokens]] and 5M [[item:7629|Mob tickets]]; it always works.
+- Click the token in your inventory while no Elder Zarathos is alive, or offer tokens at the **Elder Zarathos altar** (use a token on it, or click it and choose how many). The altar keeps a queue of up to 300 tokens and summons one Elder Zarathos per token, 3 seconds after the last one dies.
+- A message goes out to every player when it spawns and when it dies.
+- **Loot is shared:** everyone who damaged it recently and is still alive when it dies gets their own drop and a kill, up to the 100 highest damage dealers.
+- Only one account per IP address can be in the Fight Pits (two for accounts on other game modes).
+
+## Combat
+It fights in melee, doesn't attack first and has 300,000,000 HP with a max hit of 120. It is 3 tiles big. No single hit on it can deal more than **5,000,000** damage.
+
+{{drops npc=13477}}
+
+Your drop rate bonus doesn't apply to its table, except to bonds.
+
+## Collection log
+Completing it pays a [[item:16595|Celestial Casket]] straight to your bank.

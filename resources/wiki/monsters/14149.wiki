@@ -1,0 +1,24 @@
+type: npc
+subject: 14149
+category: Monsters
+summary: The monster of the Anubis Trials. Drops Anubis Souls and the Kharos Tab that opens Grand Priest Kharos.
+status: published
+===
+The **Anubis Warrior** is the monster of the **Anubis Trials**, two desert arenas, West and East. Its drops lead to [[npc:14150|Grand Priest Kharos]].
+
+## Requirements
+- Complete the **Heroes Guild** collection log.
+- Then sacrifice **10 prayer scrolls**, once. Any mix of the [[item:18835|Desolation Prayer Scroll]], [[item:18802|Affliction Prayer Scroll]], [[item:15223|Malevolent Prayer Scroll]] and [[item:9330|Ancient Precision Prayer Scroll]] counts. The teleport asks for them until you have given all 10.
+
+## Unlocks
+- Its [[item:9151|Kharos Tab]] opens the fight with [[npc:14150|Grand Priest Kharos]]. Clicking [[item:21097|Anubis Souls]] also turns 5,000 of them into a Kharos Tab.
+- 25,000 Anubis Souls go into each of the Eternal prayer scrolls in the Upgrade window, with a shard from Kharos (see his page).
+
+## Where to find it
+- Ctrl+T, then **Minigames > Anubis Trial (West)** or **Anubis Trial (East)**.
+- Each arena has **49 warriors**, shared with the other players there. They wander 2 tiles and come back after they die.
+
+## Combat
+It fights in melee, doesn't attack first and has 50,000 HP with a max hit of 520.
+
+{{drops npc=14149}}

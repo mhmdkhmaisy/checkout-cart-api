@@ -1,0 +1,12 @@
+type: npc
+subject: 186
+category: Monsters
+summary: An old end-game ranged boss. It isn't in the game at the moment.
+status: published
+===
+The **Archangel Archer** is an old end-game boss. This boss isn't in the game at the moment: no teleport takes you to it.
+
+## Combat
+It fights in **ranged**, doesn't attack first and has 500,000 HP with a max hit of 600. It is 4 tiles big.
+
+{{drops npc=186}}

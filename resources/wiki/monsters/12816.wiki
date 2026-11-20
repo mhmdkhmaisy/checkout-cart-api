@@ -1,0 +1,21 @@
+type: npc
+subject: 12816
+category: Monsters
+summary: The third boss of the Sanctum of the Lost Kings raid; immune to Magic, casts spells and a burning curse trail.
+status: published
+===
+The **Tribal Queen** is the third boss of the **Sanctum of the Lost Kings**, a raid for 1 to 3 players. She comes after [[npc:9855|Lexicus Runewright]] and **Iktomi's Yako**, and before **Leo the Lion**. She is in every difficulty: Easy, Medium, Hard and Elite.
+
+## Requirements
+- The first time, the Sanctum portal asks for **500 Chamber of Aragon runs** and **5 [[item:11314|Vanquisher Attachments]]** (used up). See [[npc:12843|Rampage Destroyer]] for the Chamber of Aragon.
+- Medium, Hard and Elite unlock with runs of the difficulty below and a sacrifice.
+
+## Where to find it
+- Ctrl+T, then **Minigames > Sanctum of the Lost Kings** takes you to the portal. Pick a difficulty there; the raid is your own instance.
+
+## Combat
+She has 30,000 HP and hits up to 520. She doesn't attack first. **Magic has no effect on her**: use melee or ranged.
+- Her normal attacks are spells: Claws of Guthix, Blood Barrage or Water Wave.
+- Every fifth attack is a **curse** ("You will die NOW!"): the tiles you walk over start burning behind you and hit 110 to 259 if you stand on them. Keep moving onto fresh tiles.
+
+Finishing the whole raid gives a **Sanctum Key**; she has no drop table of her own.

@@ -1,0 +1,30 @@
+type: npc
+subject: 14150
+category: Monsters
+summary: A solo instance boss opened with a Kharos Tab from the Anubis Trials. Drops Eternal prayer shards and the Osiris Letter.
+status: published
+===
+**Grand Priest Kharos** is a solo instance boss. You open his chamber with a [[item:9151|Kharos Tab]], which comes from the [[npc:14149|Anubis Warrior]] of the Anubis Trials.
+
+## Requirements
+- Access to the Anubis Trials: the **Heroes Guild** collection log and 10 prayer scrolls sacrificed (see [[npc:14149|Anubis Warrior]]).
+- One [[item:9151|Kharos Tab]] for each fight. The Anubis Warrior drops it, or click 5,000 [[item:21097|Anubis Souls]] to make one.
+
+## Unlocks
+- His Eternal shards make the Eternal prayer scrolls in the Upgrade window (Extras tab): the [[item:9152|Eternal Desolation Shard]] makes the [[item:9137|Eternal Desolation Scroll]], the [[item:9153|Eternal Affliction Shard]] the [[item:9109|Eternal Affliction Scroll]], the [[item:9154|Eternal Malevolence Shard]] the [[item:9138|Eternal Malevolence Scroll]] and the [[item:9155|Eternal Precision Shard]] the [[item:9146|Eternal Precision Scroll]].
+- Each scroll also needs 25,000 [[item:21097|Anubis Souls]], 25M [[item:7629|Mob tickets]] and 15 [[item:14818|Diamond Taxbags]], and always works.
+- His [[item:13292|Osiris Letter]] is sacrificed once to open the **Tombs of Osiris** raid.
+- Completing his collection log is one of the requirements of **Vorthar**, an Elite boss.
+
+## Where to find it
+- Click the [[item:9151|Kharos Tab]] and choose **Enter Instance**. The tab is used up. It is a solo instance: one player only.
+- If you die inside, you are sent back to the start of the chamber.
+
+## Combat
+- He fights in **magic** from up to 10 tiles, with 85,000,000 HP and a max hit of 520.
+- At half HP he calls out "Come forth my minion!" and summons an [[npc:14149|Anubis Warrior]] with 30,000,000 HP. While it lives, Kharos takes no damage: kill the minion first.
+
+{{drops npc=14150}}
+
+## Collection log
+Completing his log pays an [[item:17878|Eternal Casket]] and counts towards **Vorthar**.

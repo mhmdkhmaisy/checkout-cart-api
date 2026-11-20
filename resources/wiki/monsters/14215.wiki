@@ -1,0 +1,32 @@
+type: npc
+subject: 14215
+category: Monsters
+summary: The hybrid spider of the Araxxi Lair, Elite Zone III; drops the Rimed Carapace for the Band of the Brood and the Frostfang Egg.
+status: published
+===
+The **Frostfang Spider** is the toughest of the four spiders of the brood in **the Araxxi Lair**, Elite Zone III: a web-strung plaza of acid pools beneath the spider gate. It swarms the lobby with the [[npc:14213|Venomfang]], [[npc:14214|Bloodfang]] and [[npc:14216|Voidfang]] spiders.
+
+## Requirements
+- The **Revenant Caves** collection log (from the [[npc:14223|Revenant Horror]] and [[npc:14224|Revenant Demon]] of Elite Zone II).
+- The [[item:9196|Dragon Trophy]].
+- Then a one-time sacrifice of **3,000,000,000 [[item:7629|Mob tickets]]** (a [[item:9258|Platinum Mob ticket]] counts as 1,000), from your pouch and inventory. The zone stays unlocked for good.
+
+## Unlocks
+- Its [[item:12152|Rimed Carapace]] is one of the four spider parts of the [[item:16574|Band of the Brood]], a ring made in the Upgrade window from 2 each of the [[item:12150|Venom Sac]] (Venomfang), the [[item:12151|Sanguine Fang]] (Bloodfang), the Rimed Carapace and the [[item:16573|Void-lit Eye]] (Voidfang), with 60,000 [[item:12149|Araxxi Silk]], 25,000 [[item:9346|Wraithdust]] (Revenant Caves) and 12,500 [[item:16576|Broodcall Glands]]. It always works.
+- Worn, the Band adds 5% to your damage against Elite zone monsters; with the [[item:11318|Warchief's Standard]] and the [[item:8834|Sigil of the Sealed Gate]] as well, 15%.
+- The Frostfang drops the most Araxxi Silk and Broodcall Glands of the four.
+
+## Where to find it
+- Ctrl+T, then **Elite Zones > Araxxi Lair** (Elite tab).
+- You arrive in the lobby, just north of the exit ladder. You get **35 spiders of your own**: 9 Venomfang, 9 Bloodfang, 9 Frostfang and 8 Voidfang. Other players can't see or take them. They wander 1 tile and come back about 6 seconds after they die.
+- The lobby is multi-combat, but the splash of area attacks does only a tenth of its usual damage to the other spiders.
+- The spider gate in the north wall leads to the boss arena, which is empty for now.
+- To leave, climb the **exit ladder**.
+
+## Combat
+It uses all three styles: it bites anyone next to it (melee), and from farther away, up to 6 tiles, it shoots a frost shard (ranged) or a frost orb (magic). It doesn't attack first and has 10,200,000 HP with a max hit of 190. It is 2 tiles big.
+
+{{drops npc=14215}}
+
+## Collection log
+All four spiders fill one **Araxxi Lair** log: the Araxxi Silk, the four spider parts and the Broodcall Glands. Completing it pays a [[item:9265|Hydrix Casket]] and 500 Broodcall Glands. Its pet egg, the [[item:11221|Frostfang Egg]], goes in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones; that log pays a [[item:9402|Solaris Casket]].

@@ -1,0 +1,22 @@
+type: npc
+subject: 12819
+category: Monsters
+summary: Daily donator boss of the Epic Donator zone, with a daily kill cap; drops caskets, bonds and attachments.
+status: published
+===
+The **Necrolord** is a daily **donator boss** in **the Epic Donator zone**. You can only kill it a set number of times a day.
+
+## Requirements
+- **Epic Donator** rank or higher, to enter the Epic Donator zone.
+- A daily kill cap: 10 kills a day, 15 at Mythical Donator, 20 at Eternal and Godly Donator, 25 at Emperor and above. Each kill tells you how many you have left; the cap resets every day.
+
+## Where to find it
+- Type **::epiczone**. There are **3 Necrolords** in the zone, shared by everyone there.
+- Everyone who damages it gets their own drop when it dies.
+
+## Combat
+It fights with magic, doesn't attack first and has 500,000 HP with a max hit of 930. It is 3 tiles big.
+
+Your drop rate bonus doesn't apply to its drops, except bonds.
+
+{{drops npc=12819}}

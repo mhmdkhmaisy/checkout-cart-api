@@ -1,0 +1,23 @@
+type: npc
+subject: 14222
+category: Monsters
+summary: Omni Donator boss in the north room of the Apex Donator zone, with a daily kill cap; drops Apex and Hydrix Caskets.
+status: published
+===
+The **Omni Archon** is the **Omni Donator boss**, a daily donator boss in the north room of **the Apex Donator zone**. It shares the room with the [[npc:12813|Haunted Apex]]; the east room holds the [[npc:14221|Solaris Sovereign]].
+
+## Requirements
+- **Apex Donator** rank or higher, to enter the Apex Donator zone.
+- **Omni Donator** rank to attack it. Lower ranks are told only Omni Donators can.
+- A daily kill cap: 10 kills a day, raised by donator rank to 25 at Emperor and above. Each kill tells you how many you have left; the cap resets every day.
+
+## Where to find it
+- Type **::apexzone**, then go to the north room. There are **2 Omni Archons**, shared by everyone in the zone.
+- Up to 100 players who damage it each get their own drop when it dies.
+
+## Combat
+It fights with ranged, doesn't attack first and has 1,000,000 HP with a max hit of 930. It is 3 tiles big.
+
+Your drop rate bonus doesn't apply to its drops, except bonds.
+
+{{drops npc=14222}}

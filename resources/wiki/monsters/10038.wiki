@@ -1,0 +1,19 @@
+type: npc
+subject: 10038
+category: Monsters
+summary: The superior Blood Slayer monster: it can appear when you kill your Blood Slayer task monster.
+status: published
+===
+**To'Kash the Bloodchiller** is the superior monster of **Blood Slayer**. It doesn't live anywhere: it appears next to you while you work on a Blood Slayer task.
+
+## Requirements
+- Have a **Blood Slayer task** and kill your task monster (for example [[npc:354|Ryuk]]). Each task kill has about a 1 in 500 chance to call it up.
+- Wearing a [[item:6932|Full Blood Slayer helm (i)]] or a Galactic Slayer helm ([[item:8810|Melee]], [[item:8814|Magic]] or [[item:8818|Ranged]]) makes it come more often (about 1 in 375). The **Superior Sabotage** perk helps a little more.
+
+## Where to find it
+- It spawns on your tile and attacks you straight away. It is yours alone and doesn't come back once killed.
+
+## Combat
+It is 2 tiles big, has 50,000 HP and hits up to 750. Its Ranged defence (3,333) is high and its Magic defence (411) is the lowest of the three.
+
+{{drops npc=10038}}

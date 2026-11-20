@@ -1,0 +1,22 @@
+type: npc
+subject: 10216
+category: Monsters
+summary: Daily donator boss of the Godly Donator zone, with a daily kill cap; drops caskets, bonds, attachments and Owner goodiebags.
+status: published
+===
+The **Icefiend** is a daily **donator boss** in **the Godly Donator zone**. You can only kill it a set number of times a day.
+
+## Requirements
+- **Godly Donator** rank or higher, to enter the Godly Donator zone.
+- A daily kill cap: 10 kills a day, 15 at Mythical Donator, 20 at Eternal and Godly Donator, 25 at Emperor and above. Each kill tells you how many you have left; the cap resets every day.
+
+## Where to find it
+- Type **::godlyzone**. There are **3 Icefiends** in the zone, shared by everyone there.
+- Everyone who damages it gets their own drop when it dies.
+
+## Combat
+It fights in melee, doesn't attack first and has 2,500,000 HP with a max hit of 370.
+
+Your drop rate bonus doesn't apply to its drops, except bonds.
+
+{{drops npc=10216}}

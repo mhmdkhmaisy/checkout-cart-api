@@ -1,0 +1,21 @@
+type: npc
+subject: 12828
+category: Monsters
+summary: A daily donator boss in the Legendary Donator zone, for Legendary Donators and above, with a daily kill cap.
+status: published
+===
+The **Shadow Emperor** is a daily donator boss. It lives in the **Legendary Donator zone** (::lzone).
+
+## Requirements
+- **Legendary Donator** rank or higher ($2,500 donated).
+- A **daily kill cap**: 10 kills a day, more for the higher donator ranks. Each kill tells you how many you have left, and the count resets every day.
+- Only one account per IP can be at the Shadow Emperor.
+
+## Where to find it
+- ::lzone, or the donator boss list in the info tab.
+- **3 of them** stand in the zone, shared with every player there. Everyone who damaged one gets their own loot when it dies.
+
+## Combat
+It is 3 tiles big and fights in melee, with 500,000 HP and a max hit of 880. It doesn't attack first. Its drops ignore your drop rate bonus.
+
+{{drops npc=12828}}

@@ -1,0 +1,14 @@
+type: npc
+subject: 8948
+category: Monsters
+summary: The boss of the old Mystery Massacre minigame; it gave a Mystery Massacre Key. Not in the game at the moment.
+status: published
+===
+The **Psycho Mystery Guy** is the boss of the old **Mystery Massacre** minigame. This boss isn't in the game at the moment: no teleport or path leads to it.
+
+## Combat
+It is a 3-tile boss that attacks first, with 500,000 HP and a max hit of 700.
+
+When it died, everyone who had damaged it got a [[item:16641|Mystery Massacre Key]] and was sent home.
+
+{{drops npc=8948}}

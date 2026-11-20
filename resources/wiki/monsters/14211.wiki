@@ -1,0 +1,35 @@
+type: npc
+subject: 14211
+category: Monsters
+summary: A three-headed Elite hellhound fought in a party instance; drops the Ethereal, Spectral and Empyrean pieces for the Omni gear.
+status: published
+===
+**Cerberax** is an Elite boss, a three-headed hound of hellfire. Every fight is an instance for you and your party. In the teleport menu it is listed as Cerberax Elite Boss.
+
+## Requirements
+- The [[item:9196|Dragon Trophy]].
+- **1,000 [[npc:14154|Umbra, The Eternal Hound]] kills**.
+- Then a one-time sacrifice of [[item:11422|Apex Gloves]] or [[item:11421|Apex Boots]], your choice, from your inventory. The teleport offers it once you have the rest.
+
+## Unlocks
+- Its boots and gloves make the [[item:11575|Omni Boots]] and [[item:11576|Omni Gloves]] in the Upgrade window. The boots take the [[item:19817|Solaris Boots]], [[item:11569|Ethereal Boots]], [[item:11571|Spectral Boots]], [[item:11573|Empyrean Boots]] and [[item:11421|Apex Boots]]; the gloves the [[item:19816|Solaris Gloves]], [[item:11570|Ethereal Gloves]], [[item:11572|Spectral Gloves]], [[item:11574|Empyrean Gloves]] and [[item:11422|Apex Gloves]]. Each also needs 2 [[item:7042|Osirian Shards]], 2 [[item:16638|Omnyx]], 10M [[item:9258|Platinum Mob tickets]] and 2,000 [[item:14818|Diamond Taxbags]], and works 80% of the time; a fail costs only the Apex piece.
+- Its [[item:11653|Cerberax Pet]] is one of the pets that make the [[item:12202|Emperors Dragon]].
+
+## Where to find it
+- Ctrl+T, then **Elite Bosses > Cerberax Elite Boss** (Elite tab). The teleport opens the instance window: fight alone or with a party of up to 5.
+- One start runs up to 10 fights in a row. If you die, you come back at the start of the arena.
+- Everyone in the party who hit it gets their own loot and the kill.
+
+## Combat
+It has **300,000,000 HP** and an armour bar of 8,000,000,000 on top; the armour grows by 75% for each extra player. It is 3 tiles big, has a max hit of 520 and attacks every 3 seconds.
+- Next to it, it bites and claws in turn (melee). Farther away it spits hellfire (magic).
+- **Hellfire Howl**: red ripples spread over the ground for a moment, then everyone within 7 tiles is hit, harder the closer you stand. Walking away doesn't save you; praying against magic cuts it to about a third.
+- **Infernal Barrier**: after many hits it hides behind crystal spikes for 3 seconds. It soaks up 70% of your damage and burns melee attackers, and it doesn't attack meanwhile.
+- **Leap**: it marks a 3x3 patch of ground on its target, springs out of sight and crashes down there. Anyone on or next to the mark dies outright, so walk off it. It never opens a fight with a leap.
+- At 30% HP it enrages: it attacks faster and its specials come back sooner.
+- The [[item:11653|Cerberax Pet]], when summoned, adds 10% to your damage on Cerberax and gives a 15% chance per kill that your loot is doubled.
+
+{{drops npc=14211}}
+
+## Collection log
+Completing it pays a [[item:9402|Solaris Casket]].

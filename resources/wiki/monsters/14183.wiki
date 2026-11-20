@@ -1,0 +1,30 @@
+type: npc
+subject: 14183
+category: Monsters
+summary: Solo Galactic Slayer boss in the Devoured Star, entered with a Galactic Slayer Tab; drops the Galactic Skull and its pet.
+status: published
+===
+**Nytheron, Slayer of Galaxies** is the **Galactic Slayer boss**. You fight him alone in **the Devoured Star**, an arena next to the Starfall Rift.
+
+## Requirements
+- A [[item:9383|Galactic Slayer Tab]] for each fight. The six Galactic Slayer monsters (such as [[npc:14161|Kraggles]] and [[npc:14165|Skraxling]]) drop it, or use 10,000 [[item:20983|Cosmic Shard]]s from your inventory to make one.
+
+## Unlocks
+- His [[item:9384|Galactic Skull]] is one of the ingredients of the [[item:9246|Galactic Slayer Helm]], [[item:9247|Galactic Slayer Platebody]] and [[item:9248|Galactic Slayer Platelegs]].
+- His pet, [[item:9327|Nytheron, Slayer of Galaxies Pet]], is used in a pet upgrade.
+
+## Where to find it
+- Use the Galactic Slayer Tab from your inventory to start a **solo instance**; the tab is used up. You can't use it while another instance is running.
+- If you die, you are put back on the arena's landing. To leave, use the **void obelisk** on the landing.
+
+## Combat
+He has 100,000,000 HP, doesn't attack first and hits up to 520. He is 3 tiles big.
+- He casts magic from up to 10 tiles away: Claws of Guthix, Blood Barrage or Water Wave.
+- At half HP he calls a [[npc:14165|Skraxling]] minion with 300,000,000 HP. Until you kill it, he takes no damage.
+
+Kills give 50 Battle Pass XP.
+
+{{drops npc=14183}}
+
+## Collection log
+Completing it pays an [[item:17880|Apex Casket]] straight to your bank.

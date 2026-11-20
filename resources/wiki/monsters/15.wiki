@@ -1,0 +1,27 @@
+type: npc
+subject: 15
+category: Monsters
+summary: Global boss that spawns after every 10 global boss kills server-wide; completing its log pays an Eternal Casket.
+status: published
+===
+**Atlas the Globe** is a global boss: one spawns for the whole server, and everyone fights the same one. It is the boss of the other global bosses.
+
+## Requirements
+- None to fight it. It only has to be alive.
+
+## Where to find it
+- Ctrl+T, then **Global > Atlas the Globe**, or type **::atlas**. The World Events list in the Quest tab shows the counter and teleports you when you click it.
+- **How it spawns:** every kill of [[npc:3|Pig the Wizard]], [[npc:12805|Cult Falcon]], [[npc:7005|Death]], the [[npc:12802|Aquatic Frost Beast]], the [[npc:12838|Maleficent Dragon]], [[npc:842|Borudum the Voteboss]] or [[npc:14210|Oxcus, The King]] adds 1 to a server-wide counter. At **10**, Atlas spawns. Kills while Atlas is alive keep counting.
+- A message goes out to every player when it spawns and when it dies.
+- **Loot is shared:** everyone who damaged it recently and is still alive when it dies gets their own drop and a kill, up to the 50 highest damage dealers.
+- Only one account per IP address can be in its area (two for accounts on other game modes).
+
+## Combat
+It fights with magic, attacks you first and has 100,000,000 HP with a max hit of 270. It is 3 tiles big. No single hit on it can deal more than **5,000,000** damage.
+
+{{drops npc=15}}
+
+Your drop rate bonus doesn't apply to its table, except to bonds.
+
+## Collection log
+Completing it pays an [[item:17878|Eternal Casket]] straight to your bank.

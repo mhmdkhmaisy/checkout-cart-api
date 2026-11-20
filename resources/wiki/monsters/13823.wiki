@@ -1,0 +1,30 @@
+type: npc
+subject: 13823
+category: Monsters
+summary: The Isle of Lost Souls boss, fought with Divine Tabs from Isle seasons 7 to 9; drops the Wolf Pelt.
+status: published
+===
+**The Divine Overlord** is the boss of the later **Isle of Lost Souls** seasons. You fight it alone, in an instance of your own.
+
+## Requirements
+- A **Divine Tab** for each fight. You get 20 tabs per exchange in the ::isle panel (open it with a [[item:21155|Prophet's Soul]]), for 7,500 Prophet's Souls, while you are attuned to Season 7, 8 or 9.
+- Those seasons need the **Diamond Battle Pass** and Battle Pass level 50.
+- Prophet's Souls come from the [[npc:12830|Unholy Soldier]].
+
+## Unlocks
+- Its [[item:15204|Wolf pelt]] upgrades the stamped Prophet gear in the Upgrade window (Extras tab), each with 1B [[item:7629|Mob tickets]] and 200 [[item:14818|Diamond Taxbags]]:
+- the Season 4 accessories into the [[item:17860|Divine Prophet Necklace]], [[item:17859|Wings]], [[item:17863|Shield]], [[item:17861|Ring]] and [[item:17862|Aura]];
+- the Season 3 armour into the [[item:17864|Divine Prophet Helmet]], [[item:17867|Platebody]], [[item:17877|Platelegs]], [[item:17921|Boots]] and [[item:9328|Gloves]].
+- A long run of kills without a Wolf pelt ends with a guaranteed one.
+
+## Where to find it
+- Click a Divine Tab to open the instance. Each fight uses one tab. It is solo: one player per instance.
+- If you die, you go back to the start of the instance.
+
+## Combat
+It fights in melee with 300,000,000 HP and a max hit of 520. It doesn't attack first. Death darts don't work on it, and its drops ignore your drop rate bonus.
+
+{{drops npc=13823}}
+
+## Collection log
+The Isle of the Lost Souls (7th) log (Seasonal) holds its drops. Completing it gives an [[item:17880|Apex Casket]].

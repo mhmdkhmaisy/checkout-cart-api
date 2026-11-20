@@ -1,0 +1,38 @@
+type: npc
+subject: 3334
+category: Monsters
+summary: The first Elite boss, a lava wyrm fought in a party instance; drops the crystals for Primordial, Astral and Mercurial gear.
+status: published
+===
+**Kerberos the Wild** is the first Elite boss: a huge wyrm in **the Molten Waste**, a sand plateau over a lake of flowing lava. Every fight is an instance for you and your party.
+
+## Requirements
+- **5,000 [[npc:12846|Enchantra]] kills**.
+- Then a one-time sacrifice of [[item:19922|Enchantra's Gloves]] and [[item:19921|Enchantra's Boots]]. The teleport offers it once you have the kills.
+- Once unlocked, it can also be your **Boss Slayer task** (9,515 XP).
+
+## Unlocks
+- **500 kills**, 5,000 [[npc:12836|Dark Angel]] kills and three Dark Angel weapons unlock the **Rift of the Titans**.
+- **3,500 kills**, the [[item:14628|Rune Trophy]] and 10 [[item:9280|Kerberos Shards]] unlock [[npc:14154|Umbra, The Eternal Hound]].
+- Its collection log is one of the requirements of the [[item:14628|Rune Trophy]].
+- **100 kills** finish an Expert Adventure task (see [[Adventure Tasks]]).
+- Its three crystals make boots and gloves in the Upgrade window: the [[item:11561|Primordial Crystal]] the [[item:13239|Primordial boots]] and [[item:15026|Primordial gloves]], the [[item:11562|Astral Crystal]] the [[item:16578|Astral Boots]] and [[item:16589|Astral Gloves]], the [[item:11563|Mercurial Crystal]] the [[item:12708|Mercurial boots]] and [[item:15032|Mercurial Gloves]]. Each piece takes one crystal, the [[item:5226|Vanquisher Boots]] or [[item:5227|Vanquisher Gloves]], 2 [[item:11314|Vanquisher Attachments]], 1B [[item:10835|Taxbags]] and 5M [[item:7629|Mob tickets]], and always works.
+- Each crystal can also be broken into a [[item:9280|Kerberos Shard]]. Besides the Umbra unlock, shards go into the [[item:9278|Prismatic Boots]] and [[item:9279|Prismatic Gloves]] (5 each).
+- Its pet, [[item:9251|Kerberos the Wild]], is one of the pets that make [[item:9250|Aurelion Prime]].
+- Its kills can count toward the Elite boss objective that helps summon [[npc:14206|Nexurion]].
+
+## Where to find it
+- Ctrl+T, then **Elite Bosses > Kerberos the Wild** (Elite tab). The teleport opens the instance window: fight alone or with a party of up to 5.
+- One start runs up to 10 fights in a row. If you die, you come back at the start of the arena.
+- Everyone in the party who hit it gets their own loot and the kill.
+- To leave, lay a hand on the **obsidian obelisk** on the landing.
+
+## Combat
+It has **30,000,000 HP** and an armour bar of 15,000,000 on top; both grow by half for each extra player. It is 9 tiles big and sits in the middle of the arena.
+- It shoots every player in the arena with ranged attacks, up to 650.
+- Every few attacks it is enraged: for a few seconds the tile you stood on a moment ago bursts into fire, and fire hurts more each second. Keep moving and don't walk back onto burning tiles.
+
+{{drops npc=3334}}
+
+## Collection log
+Completing it pays 3 [[item:5020|$100 Bonds]], and it counts for the [[item:14628|Rune Trophy]].

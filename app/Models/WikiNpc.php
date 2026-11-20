@@ -14,5 +14,7 @@ class WikiNpc extends Model
     protected $casts = [
         'aggressive' => 'boolean',
         'attackable' => 'boolean',
+        'teleports' => 'array',
+        'kill_requirements' => 'array',
     ];
 }

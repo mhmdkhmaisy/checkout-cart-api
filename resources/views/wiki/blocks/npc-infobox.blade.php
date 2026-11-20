@@ -29,5 +29,41 @@
             <dt>Group</dt><dd>{{ $categoryLabel }}</dd>
         @endif
         <dt>NPC id</dt><dd>{{ $npc->npc_id }}</dd>
+        @php
+            // Where it is and what it takes (optional bundle fields npcs[].teleports / killRequirements)
+            $wiki = app(\App\Services\Wiki\WikiData::class);
+            $npcLink = function (?int $id, string $fallback) use ($wiki) {
+                $other = $id ? $wiki->npc($id) : null;
+                return $other && !$wiki->isHidden('npc', $id)
+                    ? '<a href="' . e(route('wiki.npc', $id)) . '">' . e($other->name) . '</a>'
+                    : e($fallback);
+            };
+            $teleports = $npc->teleports ?? [];
+            $kills = $npc->kill_requirements ?? [];
+        @endphp
+        @if ($teleports || $kills)
+            <dt class="wk-infobox-group">How to get there</dt>
+            @foreach ($teleports as $t)
+                <dt>Teleport</dt>
+                <dd>{{ $t['tab'] }} &rsaquo; {{ $t['name'] }}</dd>
+            @endforeach
+            @foreach ($kills as $k)
+                <dt>Requires</dt>
+                <dd>{{ number_format($k['amount']) }} {!! $npcLink($k['npc'] ?? null, 'NPC ' . ($k['npc'] ?? '?')) !!} kills</dd>
+            @endforeach
+            @foreach ($teleports as $t)
+                @foreach ($t['requirements'] ?? [] as $r)
+                    @continue(($r['type'] ?? '') === 'kills' && in_array($r['npc'] ?? null, array_column($kills, 'npc'), true))
+                    <dt>Requires</dt>
+                    <dd>
+                        @if (($r['type'] ?? '') === 'kills' && !empty($r['npc']))
+                            {{ number_format($r['amount'] ?? 0) }} {!! $npcLink($r['npc'], $r['text']) !!} kills
+                        @else
+                            {{ $r['text'] }}
+                        @endif
+                    </dd>
+                @endforeach
+            @endforeach
+        @endif
     </dl>
 </aside>

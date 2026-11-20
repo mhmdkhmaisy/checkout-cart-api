@@ -10,7 +10,8 @@ use App\Models\WikiItem;
  * Checks a decoded wiki data bundle against the export spec (schema version 1, in the remaster repo at
  * docs/wiki/api/wiki-data-export.md). Unknown extra fields are ignored so the exporter can add fields first.
  *
- * Optional fields this site already reads: npcs[].category, items[].isBond (docs/wiki-plan.md, section 3a).
+ * Optional fields this site already reads: npcs[].category, npcs[].teleports, npcs[].killRequirements, items[].isBond
+ * (docs/wiki-plan.md, section 3a).
  */
 class WikiBundleValidator
 {
@@ -166,9 +167,45 @@ class WikiBundleValidator
             if ($category !== null && !in_array($category, self::NPC_CATEGORIES, true)) {
                 $this->error("$p.category " . json_encode($category) . ' is not a known category.');
             }
+            $this->checkTeleports($npc['teleports'] ?? null, "$p.teleports");
+            if (isset($npc['killRequirements'])) {
+                if (!is_array($npc['killRequirements']) || !array_is_list($npc['killRequirements'])) {
+                    $this->error("$p.killRequirements must be a list.");
+                } else {
+                    foreach ($npc['killRequirements'] as $j => $k) {
+                        $this->int($k['npc'] ?? null, "$p.killRequirements[$j].npc");
+                        $this->int($k['amount'] ?? null, "$p.killRequirements[$j].amount");
+                    }
+                }
+            }
         }
 
         return $ids;
+    }
+
+    /** Optional npcs[].teleports: [{name, tab, group, requirements: [{type, text, npc?, amount?}]}]. */
+    private function checkTeleports(mixed $teleports, string $p): void
+    {
+        if ($teleports === null) {
+            return;
+        }
+        if (!is_array($teleports) || !array_is_list($teleports)) {
+            $this->error("$p must be a list.");
+            return;
+        }
+        foreach ($teleports as $j => $t) {
+            foreach (['name', 'tab', 'group'] as $f) {
+                $this->string($t[$f] ?? null, "{$p}[$j].$f", 100);
+            }
+            $reqs = $t['requirements'] ?? [];
+            if (!is_array($reqs) || !array_is_list($reqs)) {
+                $this->error("{$p}[$j].requirements must be a list.");
+                continue;
+            }
+            foreach ($reqs as $k => $r) {
+                $this->string($r['text'] ?? null, "{$p}[$j].requirements[$k].text", 255);
+            }
+        }
     }
 
     /** @return array<string,true> table keys */

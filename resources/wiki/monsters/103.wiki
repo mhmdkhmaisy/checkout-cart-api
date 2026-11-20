@@ -1,0 +1,25 @@
+type: npc
+subject: 103
+category: Monsters
+summary: A Blood Slayer monster in the Blood Slayer cave; only attackable on a Blood Slayer task. Drops Bloodbags and Bloodslayer Keys.
+status: published
+===
+The **Helldemon** is a **Blood Slayer** monster. It lives in **the Blood Slayer cave** with eight other Blood Slayer monsters, and you can only fight it while it is your Blood Slayer task.
+
+## Requirements
+- **Unlock Blood Slayer** once, for **200 Slayer Points**, through the Slayer interface or by talking to the **Blood Imp**. This unlocks the Blood Slayer master and the cave.
+- Have the Helldemon as your **Blood Slayer task**. Without a Blood Slayer task you can't attack any of the cave's monsters, and with a task you can only attack the monster it names.
+- A task is 50 to 70 kills. Each kill gives 8,000 to 9,600 Slayer XP.
+
+## Unlocks
+- Its [[item:17750|Bloodbag]]s convert into a [[item:5205|Bloodslayer Key]] (10,000 Bloodbags for one key): use the bags from your inventory. The key opens the **Blood Slayer Chest**.
+- Finishing Blood Slayer tasks gives Blood Slayer points. 20 tasks finish an Advanced Adventure task (see [[Adventure Tasks]]).
+
+## Where to find it
+- Get a task from the Blood Imp, or use the [[item:8827|Blood Slayer Gem]]: its options give you a task, and its teleport takes you straight to your current task.
+- Helldemons stand in the south half of the cave.
+
+## Combat
+It fights in melee, doesn't attack first and has 10,000 HP with a max hit of 430.
+
+{{drops npc=103}}

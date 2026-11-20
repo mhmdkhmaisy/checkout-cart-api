@@ -1,0 +1,14 @@
+type: npc
+subject: 12115
+category: Monsters
+summary: One of the three Iron Maniacs of the old Ironman zone; not reachable in the game at the moment. Drops the Iron gear.
+status: published
+===
+The **Iron Maniac (Magic)** is one of three Iron Maniacs, with the [[npc:12114|Iron Maniac (Melee)]] and the [[npc:12116|Iron Maniac (Range)]]. They spawn in **the old Ironman zone**, six of each.
+
+This monster isn't in the game at the moment: no teleport leads to the old Ironman zone.
+
+## Combat
+Despite its name it fights in melee. It doesn't attack first and has 6,500 HP with a max hit of 180.
+
+{{drops npc=12115}}

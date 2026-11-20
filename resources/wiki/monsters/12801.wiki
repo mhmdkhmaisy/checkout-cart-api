@@ -1,0 +1,32 @@
+type: npc
+subject: 12801
+category: Monsters
+summary: A boss in the Hellforge that drops the Hellfire Attachment; needs a one-time sacrifice of the three Verdant weapons.
+status: published
+===
+The **Hellfire Demon** is one of the bosses of the Bosses tab (see [[Early Bosses]]). It lives in **the Hellforge**, an arena on a plateau with a small landing to the south.
+
+## Requirements
+- A one-time sacrifice of the Verdant weapon set: one [[item:2542|Verdant Scythe]], [[item:21024|Verdant Bow]] and [[item:21025|Verdant Staff]], all in your inventory. Attacking it before that offers you the sacrifice.
+- Or have it as your **Boss Slayer task** (8,741 XP): a task skips the sacrifice.
+
+## Unlocks
+- **5,000 kills** unlock the [[npc:12836|Dark Angel]].
+- Its [[item:13390|Hellfire Attachment]] upgrades the Verdant weapons in the Upgrade window: the Verdant Scythe into the [[item:9393|Hellfire Scythe]], the Verdant Bow into the [[item:18499|Hellfire Bow]], the Verdant Staff into the [[item:14910|Hellfire staff]]. Each needs 3 attachments, 100M [[item:10835|Taxbags]] and 5M [[item:7629|Mob tickets]] and works 40% of the time; a fail keeps the Verdant weapon and the Mob tickets but loses the attachments and Taxbags.
+- The [[item:16601|Verdant Shield]] becomes the [[item:16603|Hellfire Shield]] the same way (3 attachments, 200M Taxbags, 5M Mob tickets, 40%).
+- One attachment and 50M Taxbags make the [[item:11629|Hellfire Demon Pet]] (75%).
+- The Hellfire weapons are the base of the [[npc:12836|Dark Angel]] weapons.
+- Its kills can be one of the server-wide objectives that summon [[npc:14206|Nexurion]].
+
+## Where to find it
+- Ctrl+T, then **Bosses > Hellfire Demon**.
+- You get **10 Hellfire Demons of your own**: other players on the map can't see or take them. They wander 2 tiles and come back about 5 seconds after they die. The arena is single-combat.
+- To leave, reach into the **Hellfire beacon** on the landing.
+
+## Combat
+It fights with magic, doesn't attack first and has 50,000 HP with a max hit of 380. It is 5 tiles big.
+
+{{drops npc=12801}}
+
+## Collection log
+Completing it pays 3 [[item:13390|Hellfire Attachments]].

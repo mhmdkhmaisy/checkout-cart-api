@@ -1,0 +1,20 @@
+type: npc
+subject: 14221
+category: Monsters
+summary: A daily donator boss in the Apex Donator zone, for Solaris and Omni Donators, with a daily kill cap.
+status: published
+===
+The **Solaris Sovereign** is a daily donator boss, a giant in Solaris armour. It lives in the east room of the **Apex Donator zone** (::apexzone).
+
+## Requirements
+- **Solaris Donator** or **Omni Donator** rank. Lower ranks can't attack it.
+- A **daily kill cap**: 10 kills a day, more for the higher donator ranks. Each kill tells you how many you have left, and the count resets every day.
+
+## Where to find it
+- ::apexzone, or the donator boss list in the info tab.
+- **2 of them** stand in the east room, shared with every player there. Everyone who damaged one gets their own loot when it dies.
+
+## Combat
+It is 3 tiles big and fights at range, with 750,000 HP and a max hit of 930. It doesn't attack first. Its drops ignore your drop rate bonus.
+
+{{drops npc=14221}}

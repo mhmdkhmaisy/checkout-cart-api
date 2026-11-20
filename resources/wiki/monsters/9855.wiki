@@ -1,0 +1,26 @@
+type: npc
+subject: 9855
+category: Monsters
+summary: The first guardian of the Sanctum of the Lost Kings raid, in the Runic Library; its blasts cover the hall floor.
+status: published
+===
+**Lexicus Runewright** is the first of the four guardians of the **Sanctum of the Lost Kings**, a raid for 1 to 3 players. He waits in **the Runic Library**, the first hall; after him come **Iktomi's Yako**, the [[npc:12816|Tribal Queen]] and **Leo the Lion**.
+
+## Requirements
+- The raid has four difficulties: Easy, Medium, Hard and Elite. Each is unlocked once:
+  - **Easy**: 500 Chamber of Aragon runs and 5 [[item:11314|Vanquisher Attachment]]s.
+  - **Medium**: 100 Easy runs and 3 [[item:9280|Kerberos Shard]]s.
+  - **Hard**: 200 Medium runs and 50,000,000 [[item:7629|Mob ticket]]s.
+  - **Elite**: 300 Hard runs and a sacrifice of one Dark Nexus weapon.
+
+## Unlocks
+- Killing him opens the way to the second hall. The raid's rewards come at the end of the run.
+
+## Where to find it
+- Ctrl+T, then **Minigames > Sanctum of the Lost Kings**, then choose a difficulty.
+- Each party gets its own copy of the sanctum. You get back up in the hall when you die, but once the party has died 4 times per player, everyone is sent home.
+
+## Combat
+He has 8,500 HP and attacks first.
+- He doesn't hit you directly. Every attack after his first marks tiles in his hall: a block south of the hall's centre, a column north of it, and patches round him and round you.
+- The marked tiles burst a moment later and hit anyone standing on them with magic, for up to 800 each tick. Step off the marked tiles straight away.

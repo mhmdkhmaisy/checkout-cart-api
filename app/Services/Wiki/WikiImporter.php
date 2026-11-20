@@ -143,6 +143,8 @@ class WikiImporter
                 'slayer_level' => $n['slayerLevel'],
                 'drop_table_key' => $n['dropTable'],
                 'category' => $n['category'] ?? null,
+                'teleports' => !empty($n['teleports']) ? json_encode($n['teleports']) : null,
+                'kill_requirements' => !empty($n['killRequirements']) ? json_encode($n['killRequirements']) : null,
             ];
         }
         $this->insert('wiki_npcs', $rows);

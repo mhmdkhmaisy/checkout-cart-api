@@ -1,0 +1,198 @@
+title: Slayer
+slug: slayer
+category: Guides
+summary: The four Slayer tiers: getting tasks, task lists, points and tokens, the Blood Tree, and the Slayer gear line.
+status: published
+===
+Slayer runs alongside everything else in the early game. A task tells you which monster to kill and how many. Finishing it pays Slayer Points, and every kill on task pays [[item:8800|Slayer Tokens]]. Those buy the Slayer gear line in the Upgrade window.
+
+Slayer comes in four tiers, unlocked one after another:
+
+| Tier | Master | Unlock |
+|---|---|---|
+| **Normal** (Easy, Medium, Hard) | **Vannaka**, at home | none |
+| **Blood Slayer** | **Blood Imp**, at home | 200 Slayer Points |
+| **Boss Slayer** | **Vannaka** (the Boss choice) | 2,000 **Blood** Slayer Points |
+| **Galactic Slayer** | **Bravek**, in the Starfall Rift | [[item:14588|Mithril Trophy]] requirements met + 3,000 Slayer Points |
+
+## Getting a task
+
+Talk to **Vannaka** at home. With no task he asks which kind you want: **Easy**, **Medium**, **Hard** or **Boss** (Boss shows "Locked" until you unlock it).
+
+You can also check or get tasks with a gem from the Slayer Points store:
+
+| Gem | Use |
+|---|---|
+| [[item:4155|Slayer gem]] | normal tasks |
+| [[item:8827|Blood Slayer gem]] | Blood tasks (needs the Blood unlock) |
+| [[item:8828|Boss Slayer Gem]] | Boss tasks (needs the Boss unlock) |
+| [[item:9259|Galactic Slayer Gem]] | Galactic tasks (needs the Galactic unlock) |
+
+### How many kills
+
+| Tier | Kills |
+|---|---|
+| Easy | 30-61 |
+| Medium | 37-76 |
+| Hard | 45-91 |
+| Boss | 30-61 |
+| Galactic | 67-137 |
+| Blood | 50-70 |
+
+Each kill on task gives the task's Slayer XP plus up to a fifth more.
+
+### Task lists
+
+| Tier | Monsters (Slayer XP per kill) |
+|---|---|
+| **Easy** | [[npc:511|Silent Whisperer]] (505), [[npc:512|Spikerz]] (508), [[npc:556|Hollow]] (513), [[npc:518|Mustachio]] (520), [[npc:557|Diablo]] (529), [[npc:3224|Yippie]] (850), [[npc:1265|Emerald Crab]] (900), [[npc:10702|Super angry wolf]] (950), [[npc:1022|Water elemental]] (1,000) |
+| **Medium** | [[npc:702|Hades]] (140), [[npc:703|Thor]] (1,253), [[npc:201|Drakkon]] (1,368), [[npc:706|Avaryss]] (1,485), [[npc:1973|Infernal Hound]] (1,200), [[npc:12213|Shenron]] (1,300), [[npc:9247|Lucid Dragon]] (1,400), [[npc:1070|Belly Blob]] (1,200), [[npc:812|Darksmoke]] (1,150) |
+| **Hard** | [[npc:710|Nymora]] (7,504), [[npc:701|Dracula]] (6,625), [[npc:700|Poseidon]] (6,648), [[npc:666|Ichigo]] (6,673), [[npc:1598|Magician]] (6,700), [[npc:510|Exodia]] (6,729), [[npc:11205|Purplefire Huntress]], [[npc:12835|Demogorgon]], [[npc:366|Ultra Pummeler]] (6,000 each) |
+| **Boss** | [[npc:4972|Verdant Dragon]], [[npc:9994|Jinni]], [[npc:12801|Hellfire Demon]], [[npc:12836|Dark Angel]], [[npc:12846|Enchantra]] (8,741 each); [[npc:3334|Kerberos the Wild]], [[npc:3154|Supreme Nex]], [[npc:14154|Umbra]] (9,515 each, only once you've unlocked them) |
+| **Galactic** | [[npc:14160|Zorblit]], [[npc:14161|Kraggles]], [[npc:14162|Vexmite]], [[npc:14163|Snorvak]], [[npc:14164|Blorbit]], [[npc:14165|Skraxling]] (9,515 each) |
+
+### A task opens locked monsters
+
+> [!tip] **While a monster is your current task, you can attack it even if you haven't unlocked it yet.**
+
+This skips:
+- the kill requirements of the Monsters chain and the Zones (see [[The Monsters Chain]] and [[The Zones Chain]]);
+- the one-time unlocks of the [[npc:9994|Jinni]], the [[npc:12801|Hellfire Demon]] and [[npc:12846|Enchantra]] (see [[Early Bosses]]).
+
+A Hard task on [[npc:510|Exodia]], for example, lets you farm [[npc:510|Exodia]] long before you have 20,000 [[npc:666|Ichigo]] kills. Global boss limits and the Blood Slayer rules still apply.
+
+### Blocking and skipping
+
+| Action | Cost |
+|---|---|
+| Reset (skip) your task | 25 points |
+| Block a task so you never get it again | 100 points (at most 8 blocked) |
+
+Resetting also resets your **task streak** (below).
+
+## Rewards
+
+### Slayer Tokens: every kill on task
+
+Every kill of your task monster gives **4-10 tokens** of that tier. Kills off task give none.
+
+| Task tier | Token |
+|---|---|
+| Easy, Medium, Hard | [[item:8800|Slayer Token]] |
+| Blood | [[item:8801|Blood Slayer Token]] |
+| Boss | [[item:8802|Boss Slayer Token]] (half inside a Slayer instance) |
+| Galactic | [[item:8822|Galactic Slayer Token]] |
+
+The Well of Goodwill's Double Drops perk doubles them (see [[Interfaces and Systems]]).
+
+### Slayer Points: when you finish a task
+
+| Tier | Points |
+|---|---|
+| Easy | 24 |
+| Medium | 30 |
+| Hard | 36 |
+| Boss | 48-58 |
+| Galactic | 54-64 |
+| Blood | 29-39 Blood Slayer Points |
+
+**Task streak:** your streak counts tasks finished in a row. Every **10th task** in a row pays **1.5 times the points plus 3,000 [[item:10835|Taxbags]]**, and the streak starts again.
+
+### Boss task extras
+
+- a **Boss Slayer Key** when you finish the task (a 1 in 3 chance inside a Slayer instance);
+- a 1% chance per kill of an extra **Boss Slayer Key**;
+- a superior, **[[npc:10140|Bal'lak The Pummeler]]**, can appear: 1 in 501 per kill, 1 in 376 with a [[item:6932|Full Blood Slayer helm (i)]] or a Galactic-tier helm, and better again with the Superior Sabotage account perk.
+
+### The Slayer Points store
+
+Slayer Points are spent in the Slayer Points store. A few things it sells:
+
+| Item | Points |
+|---|---|
+| [[item:13263|Slayer helmet]] | 100 |
+| [[item:19935|$5 Bond]] | 100 |
+| [[item:19936|$10 bond]] | 175 |
+| [[item:11809|Aggressive potion (4)]] | 250 |
+| [[item:18810|Goodiebag Island]] | 2,000 |
+| [[item:6803|Slayer Imbue Scroll]] | 3,000 |
+
+## Blood Slayer
+
+**Unlock:** 200 Slayer Points, from the Slayer window or by talking to the **Blood Imp** at home.
+
+**Tasks** come from the **Blood Imp**, 50-70 kills each, all in the **Blood Slayer cave**:
+
+| Blood monsters |
+|---|
+| [[npc:5469|Bloodeye Golem]], [[npc:354|Ryuk]], [[npc:12825|Killer Imps]], [[npc:12806|Blood Ninjas]], [[npc:667|Blood Demon]], [[npc:103|Helldemon]], [[npc:353|Otaku]], [[npc:49|Blood Hellhounds]], [[npc:34|Blood Warriors]] ([[npc:34|Blood Warriors]] come up twice as often) |
+
+> [!warning] **You can only attack Blood monsters while on a Blood task, and only your own task's monster.**
+
+### Bloodbags and the Bloodslayer chest
+
+Every Blood monster drops [[item:17750|Bloodbags]]: 300 at 1 in 2, and 5,000 at 1 in 2,501. They also drop a [[item:5205|Blood Slayer Key]] at 1 in 7,501.
+
+Click your [[item:17750|Bloodbags]] to turn **10,000 Bloodbags into 1 [[item:5205|Blood Slayer Key]]** (or all of them at once). Use the keys on the **Bloodslayer chest** at the chest area (`::chests`).
+
+### The Blood Tree
+
+Blood Slayer Points buy Blood Tree perks. Each one needs the perk listed before it.
+
+| Perk | Needs | Cost | Effect | Where it works |
+|---|---|---|---|---|
+| Blood Hero I | none | 50 | +10% Bloodbags | Blood monsters |
+| Blood Hero II | Hero I | 100 | +25% Bloodbags (replaces Hero I) | Blood monsters |
+| Blood Treasurer I | Hero I | 100 | +10% Blood Slayer Points | Blood tasks |
+| Blood Treasurer II | Treasurer I | 250 | +25% Blood Slayer Points | Blood tasks |
+| Blood Assault | Treasurer II | 300 | +10% melee max hit | your Blood task monster only |
+| Blood Carnage | Assault | 300 | +10% magic max hit | your Blood task monster only |
+| Blood Frenzy | Assault | 300 | +10% ranged max hit | your Blood task monster only |
+| Blood Hound | Carnage | 1,000 | +5% crit chance | **everywhere** |
+| Bloodthirsty | Hound | 1,000 | +5% crit damage | **everywhere** |
+| Bloody Dice | Bloodthirsty | 1,000 | +25% drop rate | **everywhere** |
+
+The last three are worth working towards: they help in every fight in the game.
+
+## Boss Slayer
+
+**Unlock:** 2,000 **Blood Slayer Points**. Pick **Boss** when **Vannaka** asks for a task type.
+
+Boss tasks need you to be able to fight the boss: the [[npc:4972|Verdant Dragon]], [[npc:9994|Jinni]], [[npc:12801|Hellfire Demon]], [[npc:12836|Dark Angel]] and [[npc:12846|Enchantra]] early on. See [[Early Bosses]].
+
+## Galactic Slayer
+
+**Unlock:** meet the **[[item:14588|Mithril Trophy]]** requirements and pay **3,000 Slayer Points**. Use the **Galactic Dungeon** teleport (or `::galactic`) to be offered the unlock. If you pick Yes with fewer than 3,000 points, you're told how many you need and how many you have.
+
+Galactic tasks come only from **Bravek**, on the plaza of the **Starfall Rift**, or from the [[item:9259|Galactic Slayer Gem]]. The six Galactic monsters each have their own arena round the plaza, private to you.
+
+## The Slayer gear line
+
+Every piece is made in the Upgrade window (**Ctrl+U**, Slayer tab). Each tier is an upgrade of the one before, at **100% success** unless noted.
+
+| Tier | Made from |
+|---|---|
+| **Hellborn** [[item:9530|helmet]], [[item:9531|body]], [[item:9532|legs]] (50%) | Jinni piece ([[item:13699|Helmet+]], [[item:13700|Platebody+]], [[item:13701|Platelegs+]]) + matching Voltstrike piece ([[item:12178|Helmet]], [[item:12179|Body]], [[item:12180|Legs]]) + 100M [[item:10835|Taxbags]]; the Jinni piece and the Taxbags are lost on a fail |
+| **Slayer** melee, range and magic helm, body, legs | the Hellborn piece of that slot + 10,000 [[item:8800|Slayer Tokens]] |
+| **Slayer** [[item:9269|sword]], [[item:9273|crossbow]], [[item:9256|trident]] | the [[item:20488|Dark Angel Scythe]], [[item:18501|Bow]] or [[item:18441|Staff]] + 25,000 [[item:8800|Slayer Tokens]] |
+| **Blood** tier | the Slayer piece + 5,000 [[item:8801|Blood Slayer Tokens]] (weapons 10,000) |
+| **Boss** tier | the Blood piece + 25,000 [[item:8802|Boss Slayer Tokens]] (weapons 50,000) |
+| **Galactic** tier | the Boss piece + 25,000 [[item:8822|Galactic Tokens]] + 2,500 [[item:20983|Cosmic Shards]] + 1 [[item:8826|Galactic Crest]] (weapons 50,000 / 5,000 / 2); helmets also need a [[item:6932|Full Blood Slayer helm (i)]] |
+| **Galactic Slayer** [[item:9246|Helm]], [[item:9247|Platebody]], [[item:9248|Platelegs]] | the melee, range and magic Galactic pieces of that slot + 100,000 [[item:8822|Galactic Tokens]] + a [[item:9384|Galactic Skull]] |
+
+### The Blood Slayer helm
+
+| Item | Made from | Success |
+|---|---|---|
+| [[item:15376|Full Blood Slayer helm]] | [[item:13263|Slayer helmet]] + [[item:18439|Bloody Attachment]] + 100M [[item:10835|Taxbags]] | 50% |
+| [[item:6932|Full Blood Slayer helm (i)]] | [[item:15376|Full Blood Slayer helm]] + [[item:6803|Slayer Imbue Scroll]] + 23 [[item:18439|Bloody Attachments]] + 500M [[item:10835|Taxbags]] + 1M [[item:7629|Mob tickets]] | 35% |
+
+**The [[item:15376|Full Blood Slayer helm]] doubles your damage (+100%) against your current Slayer or Blood task monster.** The (i) version and the later Slayer helms (Boss, Galactic and the [[item:9246|Galactic Slayer Helm]]) do the same.
+
+The plain [[item:13263|Slayer helmet]] gives **+5% damage** against your current Slayer task monster.
+
+## Tips
+
+- **Always have a task.** Tokens only come from on-task kills, and a task lets you fight monsters you haven't unlocked yet.
+- **Five Slayer tasks** of any kind finish a Beginner Adventure task (an [[item:16435|Adventurer blade]]); see [[Adventure Tasks]].
+- **Unlock Blood Slayer early** (200 points is about seven Easy tasks), and head for Bloody Dice.

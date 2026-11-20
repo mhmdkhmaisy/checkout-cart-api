@@ -1,0 +1,25 @@
+type: npc
+subject: 54
+category: Monsters
+summary: A group boss in its own arena, shared by the whole server; everyone who hits it gets loot, including the early boss attachments.
+status: published
+===
+**Relinquished** is a group boss: a huge machine in an arena of its own. There is one of it for the whole server, so everyone fights it together, and anyone can attack it.
+
+## Unlocks
+- Its table holds the upgrade materials of the early bosses: the [[item:12159|Verdant Attachment]], [[item:18020|Jinni Attachment]], [[item:13390|Hellfire Attachment]], [[item:18019|Dark Angel Attachment]] and [[item:21136|Enchantra Shard]]. See the [[npc:4972|Verdant Dragon]], [[npc:9994|Jinni]], [[npc:12801|Hellfire Demon]], [[npc:12836|Dark Angel]] and [[npc:12846|Enchantra]] for what they make.
+- Achievements for 100, 1,000 and 2,500 kills.
+
+## Where to find it
+- Ctrl+T, then **Group Bosses > Relinquished** (Bosses tab).
+- It stands in the middle of the arena and comes back a few seconds after it dies.
+- When it dies, the 100 players who did the most damage each get the kill and a roll on its table. Only one account per IP address gets loot, and your drop rate bonus doesn't count here.
+- One IP address may have at most three accounts in the arena: one normal account and two of other game modes.
+
+## Combat
+It fights in melee, doesn't attack first and has 5,000,000 HP behind an armour bar of 150,000,000. No hit on it can do more than 2,500,000. It hits up to 280 and is 4 tiles big.
+
+{{drops npc=54}}
+
+## Collection log
+Completing it pays a [[item:18810|Goodiebag Island]].

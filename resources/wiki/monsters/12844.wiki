@@ -1,0 +1,12 @@
+type: npc
+subject: 12844
+category: Monsters
+summary: An old boss that drops the Emperor's armour and scythe. It isn't in the game at the moment.
+status: published
+===
+The **Emperor** is an old boss. This boss isn't in the game at the moment: no teleport takes you to its arena.
+
+## Combat
+It fights in melee, doesn't attack first and has 30,000 HP with a max hit of 150.
+
+{{drops npc=12844}}

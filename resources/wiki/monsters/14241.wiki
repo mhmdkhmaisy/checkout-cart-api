@@ -1,0 +1,26 @@
+type: npc
+subject: 14241
+category: Monsters
+summary: Thanksgiving global boss that takes the corn field in Harvest Hollow every hour, on the hour.
+status: published
+===
+The **Pilgrim Tyrant** is a Thanksgiving global boss: one spawns for the whole server, and everyone fights the same one. This giant pilgrim with a blunderbuss takes the stubble field on the corn terrace of **Harvest Hollow**, the Thanksgiving map.
+
+## Requirements
+- None to fight it. It only has to be alive.
+
+## Where to find it
+- Type **::pilgrim** to arrive in the fenced lane into its field, or click it in the World Events list in the Quest tab, which also counts down to the next spawn. It has no entry in the teleport menu.
+- **How it spawns:** every hour, at **XX:00**. If the last one is still alive on the hour, no second one spawns.
+- A message goes out to every player when it spawns and when it dies.
+- **Loot is shared:** everyone who damaged it recently and is still alive when it dies gets their own drop and a kill, up to the 100 highest damage dealers.
+
+## Combat
+It fights at range, doesn't attack first and has 200,000,000 HP with a max hit of 520. It is 3 tiles big. No single hit on it can deal more than **5,000,000** damage.
+
+- **Sky Volley:** it points the blunderbuss at the sky and fires four shots up. Then fire rains on the field in three waves: every player in the field gets a burning ring on their tile (up to 15 players) and 8 more land anywhere in the field. Three ticks after each ring appears the fireball lands, burning anyone on or next to it for up to 182. Keep moving. It can do this every 22 ticks.
+- Otherwise it fires a blunderbuss shot at its target.
+
+{{drops npc=14241}}
+
+No drop rate bonus applies to its table, bonds included.

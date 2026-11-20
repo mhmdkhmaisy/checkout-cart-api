@@ -1,0 +1,32 @@
+type: npc
+subject: 14224
+category: Monsters
+summary: The winged revenant of the Revenant Caves, Elite Zone II; drops the Hollowwing Membrane, the Hollow Crown and the Hollow Imp.
+status: published
+===
+The **Revenant Demon** is the bigger of the two revenants of **the Revenant Caves**, Elite Zone II: violet caverns over glowing chasms, crossed by rope and plank bridges. It haunts the ruins with the [[npc:14223|Revenant Horror]].
+
+## Requirements
+- The **Orc Stronghold** collection log (from the [[npc:14217|Orc Warrior]] and the other orcs of Elite Zone I).
+- The [[item:14628|Rune Trophy]].
+- Then a one-time sacrifice of **2,000,000,000 [[item:7629|Mob tickets]]** (a [[item:9258|Platinum Mob ticket]] counts as 1,000), from your pouch and inventory. The zone stays unlocked for good.
+
+## Unlocks
+- Its [[item:8833|Hollowwing Membrane]] goes into the [[item:8834|Sigil of the Sealed Gate]], an amulet made in the Upgrade window from 3 [[item:8832|Crystal Spines]] (Horror), 3 Hollowwing Membranes, 50,000 [[item:9346|Wraithdust]], 20,000 [[item:11310|Warforged Scrap]] (Orc Stronghold) and 10,000 [[item:8852|Runic Charges]]. It always works.
+- Worn, the Sigil adds 5% to your damage against Elite zone monsters; with the [[item:11318|Warchief's Standard]] and the [[item:16574|Band of the Brood]] as well, 15%.
+- Every revenant drops Wraithdust, which the Band of the Brood also needs. The Demon drops more Wraithdust and Runic Charges than the Horror.
+- The Revenant Caves log opens **the Araxxi Lair**, Elite Zone III, home of the spider brood ([[npc:14213|Venomfang]], [[npc:14214|Bloodfang]], [[npc:14215|Frostfang]] and [[npc:14216|Voidfang]]).
+
+## Where to find it
+- Ctrl+T, then **Elite Zones > Revenant Caves** (Elite tab).
+- You arrive on the safe landing in the south; a plank bridge over the south chasm leads into the caves.
+- You get **about 80 revenants of your own**, 13 of them Revenant Demons and the rest Horrors. Other players can't see or take them. They wander 2 tiles and come back about 9 seconds after they die. The caves are multi-combat, so AOE weapons hit several at once.
+- To leave, step into the **exit rift** by the landing.
+
+## Combat
+Next to you it claws (melee); farther away it casts a violet void orb (magic) from up to 7 tiles. It doesn't attack first and has 3,825,000 HP with a max hit of 230. It is 3 tiles big.
+
+{{drops npc=14224}}
+
+## Collection log
+Both revenants fill one **Revenant Caves** log: the Wraithdust, the Crystal Spine, the Hollowwing Membrane and the Runic Charges. Completing it pays an [[item:17880|Apex Casket]] and 400 Runic Charges and opens the Araxxi Lair. Its cosmetic [[item:8835|Hollow Crown]] and its pet, [[item:8854|Hollow Imp]], go in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones; that log pays a [[item:9402|Solaris Casket]] and opens nothing.

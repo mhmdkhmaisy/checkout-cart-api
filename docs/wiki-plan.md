@@ -94,6 +94,7 @@ Found in the remaster server code; both are additive, so `schemaVersion` stays 1
 
 - `items[].isBond` (bool): `NPCDrops.isBond(id)`. Needed for the `bondsOnly` odds and for a "bonds" list.
 - `npcs[].category` (string or null): the NPC's teleport group from `TeleportRegistry.forNpcId(id).getCategory()` (`MONSTERS`, `ZONES`, `BOSSES`, `GROUP_BOSSES`, `ELITE`, `GLOBAL`), with `GLOBAL` also for `GlobalBossRegistry.isGlobalBoss(id)`; `null` when it has no teleport. This is the same grouping the server uses for drop broadcasts, so "Bosses" on the wiki means what it means in game. Version 1 lists "where each monster lives" as later work; this is only the group, not the location.
+- Added 2026-11-20: `npcs[].teleports` (the teleport menu entries leading to the NPC: tab, name, group and requirement rows from `TeleportFactory` / `EliteZones`) and `npcs[].killRequirements` (`KillCountDataFactory` kill gates). Stored as JSON in `wiki_npcs.teleports` / `kill_requirements` and shown in the NPC infobox under "How to get there"; the spec in the remaster repo lists the exact shape.
 
 ### Admin review (`/admin/wiki/imports`)
 
@@ -249,7 +250,7 @@ Run once, in this order. The site's code (wiki phases 1 to 4, guides, monster pa
 
 **C. Host: written pages**
 
-10. Load the guides, the 42 monster articles and the item articles (one per exported item; they create the Guides, Monsters and Items categories and the linked stubs):
+10. Load the guides, the monster articles (one per exported monster) and the item articles (one per exported item; they create the Guides, Monsters and Items categories and the linked stubs):
     ```bash
     php artisan wiki:page resources/wiki --stubs
     php artisan wiki:page resources/wiki/monsters --stubs

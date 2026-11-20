@@ -1,0 +1,14 @@
+type: npc
+subject: 1440
+category: Monsters
+summary: A monster of the old Mystic Donator zone; not reachable in the game at the moment.
+status: published
+===
+The **Mystic Beast** is a monster of **the old Mystic Donator zone**, where 27 of them spawn.
+
+This monster isn't in the game at the moment: the zone's teleport has been removed and nothing else leads there.
+
+## Combat
+It fights in melee, doesn't attack first and has 9,000 HP with a max hit of 80.
+
+{{drops npc=1440}}

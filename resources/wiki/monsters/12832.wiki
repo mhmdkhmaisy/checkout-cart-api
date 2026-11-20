@@ -1,0 +1,29 @@
+type: npc
+subject: 12832
+category: Monsters
+summary: The monster of the Aura Hunter minigame in the Wellspring of Auras; drops the seven auras one by one, in order.
+status: published
+===
+The **Magical Creature** is the monster of the **Aura Hunter** minigame. It lives in **the Wellspring of Auras**, a round arena with seven element shrines round its rim.
+
+## Requirements
+- **1M Aragon Taxbags** for each entry, taken from your inventory or your currency pouch when you teleport in.
+
+## Unlocks
+Killing Magical Creatures gives the auras one at a time, in a fixed order, each rarer than the last: **Mystic Aura**, **Molten Aura**, **Nature Aura**, **Ocean Aura**, **Lightning Aura**, **Arctic Aura** and the [[item:11621|Shadow Aura]].
+- Wear the aura you got last while you hunt the next one. Without it, your chance for the next aura is 25% worse.
+- Every 20 seconds the game tells you your chance for the next aura and your kill count. Your kills never reset, and once they reach twice the current aura's rate the next aura is guaranteed.
+- Getting the Shadow Aura counts towards an Expert Adventure task (see [[Adventure Tasks]]).
+
+## Where to find it
+- Ctrl+T, then **Minigames > Aura Hunter**.
+- The arena is shared, but you get **21 Magical Creatures of your own**. They wander 2 tiles and come back about 5 seconds after they die. The arena is single-combat.
+- To leave, touch **the Wellspring** behind the north rim.
+
+## Combat
+It fights in melee, doesn't attack first and has 1,500 HP with a max hit of 300.
+
+{{drops npc=12832}}
+
+## Collection log
+The Aura Hunter log holds the seven auras. Completing it pays 2 [[item:5020|$100 Bond]]s straight to your bank.

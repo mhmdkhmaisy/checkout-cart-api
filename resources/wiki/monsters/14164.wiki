@@ -1,0 +1,26 @@
+type: npc
+subject: 14164
+category: Monsters
+summary: One of the six Galactic Slayer monsters, in the Starfall Rift. Drops Cosmic Shards, Galactic Crest parts and the Galactic Slayer Tab.
+status: published
+===
+**Blorbit** is one of the six Galactic Slayer monsters. It lives in **the Starfall Rift**, the Galactic Slayer Dungeon, in one of the six arenas round the central plaza. See [[Slayer]].
+
+## Requirements
+- Unlock the dungeon once: the **Mithril Trophy** and **3,000 Slayer points**, paid the first time you use its teleport.
+- It can be your **Galactic Slayer task** (9,515 XP), from **Bravek**, the Galactic Slayer master in the middle of the plaza. On a Galactic task you can only attack the Galactic monster of your task.
+
+## Unlocks
+- Each kill on a Galactic task gives [[item:8822|Galactic Slayer Tokens]]. Tokens and [[item:20983|Cosmic Shards]] go into the Galactic Slayer gear upgrades.
+- [[item:8823|Galactic Crest (Part 1)]], [[item:8824|Part 2]] and [[item:8825|Part 3]] combine into a [[item:8826|Galactic Crest]] when you click one with all three in your inventory.
+- The [[item:9383|Galactic Slayer Tab]] opens the solo fight with [[npc:14183|Nytheron, Slayer of Galaxies]]. 10,000 Cosmic Shards also make one tab.
+
+## Where to find it
+- Ctrl+T, then **Minigames > Galactic Slayer Dungeon**.
+- You get **9 of your own**: other players in the Rift can't attack them. They wander 2 tiles and come back about 5 seconds after they die. The Rift is single-combat.
+- To leave, use the **rift gate** on the landing.
+
+## Combat
+It fights in melee, doesn't attack first and has 400,000 HP with a max hit of 520.
+
+{{drops npc=14164}}

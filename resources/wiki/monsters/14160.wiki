@@ -1,0 +1,27 @@
+type: npc
+subject: 14160
+category: Monsters
+summary: A Galactic Slayer monster in the Starfall Rift; drops Cosmic Shards, Galactic Crest parts and Galactic Slayer Tabs.
+status: published
+===
+**Zorblit** is one of the six Galactic Slayer monsters. It lives in **the Starfall Rift**, the Galactic Slayer Dungeon, in an arena of its own round the central plaza.
+
+## Requirements
+- Complete the **Mithril Trophy**, then pay **3,000 Slayer Points** once to unlock the dungeon.
+- It is also a **Galactic Slayer task** (9,515 XP per kill) from **Bravek**, the Galactic Slayer master in the plaza. While you have a Galactic task, you can only attack your own task monster of the six.
+
+## Unlocks
+- Galactic task kills give [[item:8822|Galactic Slayer Tokens]].
+- Its [[item:20983|Cosmic Shards]] and the tokens upgrade Boss Slayer gear into Galactic Slayer gear, such as the [[item:8810|Galactic Slayer Melee Helm]].
+- The three [[item:8823|Galactic Crest]] parts make a [[item:8826|Galactic Crest]], needed for the same upgrades.
+- The [[item:9383|Galactic Slayer Tab]] opens the instance of [[npc:14183|Nytheron, Slayer of Galaxies]].
+
+## Where to find it
+- Ctrl+T, then **Minigames > Galactic Slayer Dungeon**.
+- You get **9 of your own**: other players can't take them. They wander 2 tiles and come back about 5 seconds after they die. The dungeon is single-combat.
+- To leave, use the **rift gate** on the landing.
+
+## Combat
+It fights in melee, doesn't attack first and has 400,000 HP with a max hit of 520. Its Ranged defence (8,550) is ten times its Melee and Magic defence (850), so ranged is a poor choice.
+
+{{drops npc=14160}}

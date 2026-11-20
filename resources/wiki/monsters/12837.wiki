@@ -1,0 +1,12 @@
+type: npc
+subject: 12837
+category: Monsters
+summary: An old end-game boss with its own pen. It isn't in the game at the moment.
+status: published
+===
+**Akasha** is an old end-game boss. This boss isn't in the game at the moment: no teleport takes you to its pen.
+
+## Combat
+It fights in **magic**, doesn't attack first and has 500,000 HP with a max hit of 600.
+
+{{drops npc=12837}}

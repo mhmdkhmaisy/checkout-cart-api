@@ -1,0 +1,40 @@
+type: npc
+subject: 3154
+category: Monsters
+summary: An Elite boss fought in a party instance; drops Nexus Blood and the Dark Totem pieces for the Dark Nexus weapons.
+status: published
+===
+**Supreme Nex** is an Elite boss. Every fight is an instance for you and your party.
+
+## Requirements
+- **1,000 Rift of the Titans key opens** in total.
+- Then a one-time sacrifice of one [[item:21023|Owner (U) Staff]], [[item:21022|Owner (U) Blade]] or [[item:21015|Owner (U) Bow]], your choice, from your inventory. The teleport offers it once you have the key opens.
+- Once unlocked, it can also be your **Boss Slayer task** (9,515 XP).
+
+## Unlocks
+- Its [[item:9148|Nexus Blood]] and Dark Totems turn the Titanforged weapons into Dark Nexus weapons in the Upgrade window: the [[item:8040|Titanforged Scythe]] into the [[item:9207|Dark Nexus Blade]] with the [[item:9172|Full Dark Totem (Melee)]], the [[item:8041|Titanforged Bow]] into the [[item:9209|Dark Nexus Bow]] with the [[item:9158|Full Dark Totem (Range)]], the [[item:8042|Titanforged Staff]] into the [[item:9208|Dark Nexus Staff]] with the [[item:9163|Full Dark Totem (Magic)]]. Each also takes 1,000 Nexus Blood, 10 [[item:14818|Diamond Taxbags]] and 50M [[item:7629|Mob tickets]], and always works.
+- The [[item:16609|Titanforged Shield]] becomes the [[item:21044|Dark Nexus Shield]] the same way, with the [[item:9210|Dark Full Totem (Shield)]].
+- A Full Dark Totem is made from its three pieces of one style: the Base, Middle and Top, for example [[item:9173|Dark Totem Base (Melee)]], [[item:9205|Dark Totem Middle (Melee)]] and [[item:9206|Dark Totem Top (Melee)]]. Have all three in your inventory and use the Base.
+- Its [[item:9252|Supreme Nex Pet]] is one of the pets that make [[item:9250|Aurelion Prime]].
+- Its kills can count toward the Elite boss objective that helps summon [[npc:14206|Nexurion]].
+
+## Where to find it
+- Ctrl+T, then **Elite Bosses > Supreme Nex** (Elite tab). The teleport opens the instance window: fight alone or with a party of up to 3.
+- One start runs up to 10 fights in a row. If you die, you come back at the start of the arena.
+- Everyone in the party who hit it gets their own loot and the kill.
+
+## Combat
+It has **100,000,000 HP** and an armour bar of 500,000,000 on top; the armour grows by half for each extra player. It is 2 tiles big.
+- Its normal attack is a melee hit on every player in the arena for 320 to 570. **Dampen Melee** cuts it to a third.
+- Every fourth attack it takes a random form instead (it may keep the same one). Each form shrugs off one style: melee, ranged or magic. The game tells you when your attack has no effect, so switch style.
+- With the new form it often uses a special:
+- **"Let the virus flow through you!"**: a magic attack that leaves you coughing.
+- **"Fear the shadow!"**: shadows gather on you. Move: if you are still on the same tile a few seconds later, you take 650 to 750.
+- **"Embrace darkness!"**: for about 6 seconds anyone within 7 tiles takes 320 to 370 a tick (a third with **Dampen Magic**) and the screen goes dark. Run out of range.
+- Your drop rate bonus doesn't count against it.
+- If you go 400 kills without a Dark Totem piece, the next kill gives you a random one.
+
+{{drops npc=3154}}
+
+## Collection log
+Completing it pays an [[item:17878|Eternal Casket]].

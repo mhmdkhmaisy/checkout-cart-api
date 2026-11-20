@@ -1,0 +1,29 @@
+type: npc
+subject: 12802
+category: Monsters
+summary: Global boss that spawns after 40,000 AFK Thieving stall steals server-wide; completing its log pays an Eternal Casket.
+status: published
+===
+The **Aquatic Frost Beast** is a global boss: one spawns for the whole server, and everyone fights the same one. Players thieving from the AFK stalls summon it.
+
+## Requirements
+- None to fight it. It only has to be alive.
+
+## Where to find it
+- Ctrl+T, then **Global > Aquatic Frost Beast**, or type **::frost**. The World Events list in the Quest tab shows the counter and teleports you when you click it.
+- **How it spawns:** every steal from an AFK Thieving stall, by any player, counts. At **40,000** server-wide, the Frost Beast spawns. Steals while it is alive keep counting, and if the counter is full again when it dies, the next one spawns straight away.
+- A message goes out to every player when it spawns and when it dies.
+- **Loot is shared:** everyone who damaged it recently and is still alive when it dies gets their own drop and a kill, up to the 500 highest damage dealers.
+- Only one account per IP address can be in its area (two for accounts on other game modes).
+
+## Combat
+It fights in melee, attacks you first and has 10,000,000 HP with a max hit of 500. It is 3 tiles big. No single hit on it can deal more than **5,000,000** damage.
+
+Each kill adds 1 to the server's count of global boss kills; every 10 summon [[npc:15|Atlas the Globe]].
+
+{{drops npc=12802}}
+
+Your drop rate bonus doesn't apply to its table, except to bonds.
+
+## Collection log
+Completing it pays an [[item:17878|Eternal Casket]] straight to your bank.

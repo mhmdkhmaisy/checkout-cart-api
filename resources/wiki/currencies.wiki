@@ -1,0 +1,94 @@
+title: Currencies
+slug: currencies
+category: Guides
+summary: Taxbags, Mob tickets, the currency pouch, bonds and donator ranks, shop currencies, keys and vouchers.
+status: published
+===
+Aragon has two main currencies, [[item:10835|Aragon Taxbags]] and [[item:7629|Mob tickets]], plus bonds and a few tickets and tokens for particular shops.
+
+## The currency pouch (`::pouch`)
+
+Your **currency pouch** holds Taxbags, Mob tickets and some tokens without using inventory or bank space, with no limit on the amount.
+
+- **Taxbags and Mob tickets you get from drops and rewards go straight into the pouch.**
+- To put a stack in by hand, use the item's first option (Add to pouch): [[item:10835|Taxbags]], [[item:14818|Diamond Taxbags]], [[item:7629|Mob tickets]], [[item:9258|Platinum Mob tickets]], [[item:13233|Pet Tokens]], **Event Tokens** and the seasonal tokens.
+- To take some out, open `::pouch` and withdraw an amount.
+
+> [!warning] **Many things want the currency in your inventory, not your pouch**: upgrade recipes, Well of Goodwill donations and the [[npc:254|Mystery Man]] sacrifice. Withdraw first.
+
+## Aragon Taxbags
+
+The everyday money. Every monster drops them (always or 1 in 21).
+
+| Denomination | Worth |
+|---|---|
+| [[item:10835|Aragon Taxbag]] | 1 |
+| [[item:14818|Diamond Taxbag]] | 1,000,000,000 (1B) |
+
+**Spent on:** upgrade recipes (most need millions), the [[npc:9994|Jinni]] unlock (50M), Well of Goodwill donations, and the Starter Shop (2 [[item:19864|Starter Tickets]] buys a Taxbag, if you're short early).
+
+**Earned from:** every drop table, Dissolve (gear into Taxbags), the daily login streak, chests.
+
+## Mob tickets
+
+The second currency. Every monster drops them at 1 in 6.
+
+| Denomination | Worth |
+|---|---|
+| [[item:7629|Mob ticket]] | 1 |
+| [[item:9258|Platinum Mob ticket]] | 1,000 |
+
+**Spent on:** the MOB Ticket Store, upgrade recipes, the [[npc:254|Mystery Man]] unlock (50M, inventory only), the Elite zone unlocks (1B, 2B, 3B). See [[The Zones Chain]].
+
+### The MOB Ticket Store
+
+| Item | Mob tickets |
+|---|---|
+| [[item:5606|Instance voucher]] | 10,000 |
+| [[item:19811|Deathtouch Dart]] | 25,000 |
+| [[item:19935|$5 Bond]] | 50,000 |
+| [[item:19936|$10 bond]] | 100,000 |
+| [[item:14025|Silver Casket]] | 400,000 |
+| [[item:14818|Diamond Taxbag]] | 3,000,000 |
+
+Buying bonds here is a steady way to raise your donator rank by playing (see below).
+
+## Bonds
+
+Bonds are worth a dollar value: [[item:1464|$1]], [[item:19935|$5]], [[item:19936|$10]], [[item:16455|$25]], [[item:19938|$50]] and [[item:5020|$100]]. **Claim a bond** (click it) to:
+- add its value to your **donated total**, which sets your **donator rank**;
+- get the same value in **donation points**, spent in the Donation Store;
+- add to the server's bond counter (every $10,000 of claimed bonds summons [[npc:3|Pig the Wizard]], a global boss).
+
+**Donator ranks matter in the early game:**
+- each rank adds drop rate (from +1 to +500 at Omni);
+- **Super Donator** ($100 claimed) lets you open your bank from anywhere (`::bank`, Ctrl+B).
+
+**Where bonds come from without paying:** collection log rewards (every log in both chains), the vote streak (21 x $100 over 30 days), the daily login streak, the Vote Chest, the Godly Chest, the MOB Ticket Store and the Slayer Points store. See [[Daily Routine]].
+
+## Shop currencies
+
+| Currency | Where you get it | Where you spend it |
+|---|---|---|
+| **[[item:19864|Starter Tickets]]** | Starter Zone monsters, [[item:11238|Baby]] and [[item:11240|Young impling jars]] | the Starters store (click the tickets, or the Starter Shop NPC); see [[Getting Started]] |
+| **Slayer Points** | finishing Slayer tasks | the Slayer Points store, task resets and blocks, the Blood and Galactic unlocks; see [[Slayer]] |
+| **Blood Slayer Points** | finishing Blood tasks | the Blood Tree, the Boss Slayer unlock |
+| **[[item:8800|Slayer Tokens]]** (four kinds) | every kill on a Slayer task | Slayer gear recipes in the Upgrade window |
+| **Barrows Points** | each Cursed Brothers run | the Cursed Barrows shop (the crypt keeper); see [[Early Bosses]] |
+| **Voting points** | clicking [[item:19670|Vote scrolls]] | the Voting Rewards Store |
+| **Donation points** | claiming bonds | the Donation Store |
+| **Account perk points** | Perk Contracts, **Perk Point Tokens** | `::perks`; see [[Interfaces and Systems]] |
+| **Loyalty points** | the loyalty programme | the Loyalty Points store (a [[item:16465|PvM Box]] is 10,000) |
+
+## Keys and vouchers
+
+| Item | Opens or pays for |
+|---|---|
+| [[item:13073|Starter Key]] | the Starter Chest |
+| **Vote Voucher** | the Vote Chest |
+| [[item:9159|Godly Key]] | the Godly Chest |
+| [[item:5205|Blood Slayer Key]] | the Bloodslayer chest (10,000 [[item:17750|Bloodbags]] make one) |
+| **Boss Slayer Key** | the Boss Slayer chest |
+| [[item:5606|Instance voucher]] | a Slayer instance of a normal monster |
+| [[item:3816|Golden Instance Voucher]] | a Slayer instance of a boss |
+| [[item:21029|Barrows Point Token]] | Elite Cursed Barrows entry |

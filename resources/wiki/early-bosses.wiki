@@ -1,0 +1,142 @@
+title: Early Bosses
+slug: early-bosses
+category: Guides
+summary: The Cursed Brothers, Jinni, Verdant Dragon and Hellfire Demon: unlocks, key drops and the Cursed to Hellfire gear line.
+status: published
+===
+Four bosses sit alongside the two chains. Together they make the first real gear line: **Cursed** armour and weapons from the Cursed Brothers, upgraded into **Jinni** armour and **Verdant** weapons, then **Hellfire** weapons.
+
+| Boss | Where | To unlock |
+|---|---|---|
+| Cursed Brothers | the Cursed Crypt | nothing |
+| [[npc:9994|Jinni]] | the Mirage Court | a one-time 50M Taxbag sacrifice |
+| [[npc:4972|Verdant Dragon]] | the Venom Mire | 5,000 [[npc:701|Dracula]] kills |
+| [[npc:12801|Hellfire Demon]] | the Hellforge | a one-time sacrifice of a [[item:2542|Verdant Scythe]], [[item:21024|Bow]] and [[item:21025|Staff]] |
+
+All four use the teleport menu (Ctrl+T): the Cursed Brothers under **Minigames**, the others under **Bosses**.
+
+## Cursed Brothers (the Cursed Crypt)
+
+**No requirement.** Five runs finish a Beginner Adventure task (the [[item:16493|Adventure Gloves]] and [[item:16494|Boots]]), and the Cursed Brothers log is needed for the [[item:14454|Iron Trophy]].
+
+### A run
+
+1. Teleport in. **Each player gets their own copy of the crypt**, with a crypt keeper by the arrival.
+2. Six sarcophagi stand at the ends of six corridors round the central hall. **Click a sarcophagus to raise its brother**, then kill him.
+3. After at least **five** brothers, open the **chest** in the middle of the hall. Each run one brother is chosen as the chest's guardian: if he is still alive, he rises at the chest ("You dare steal from us!"). Kill him, then open the chest again with **4 free inventory slots** for your reward.
+4. Climb the stairs in the south alcove to go home.
+
+| Brother | Style | Max hit |
+|---|---|---|
+| Ahrim | magic | 125 |
+| Dharok | melee | 200 |
+| Guthan | melee | 130 |
+| Karil | ranged | 130 |
+| Torag | melee | 140 |
+| Verac | melee | 140 |
+
+Each brother has **150,000 HP** in the crypt.
+
+### Rewards per run
+
+| Reward | Chance |
+|---|---|
+| One weapon: [[item:19327|Cursed staff]], [[item:20571|Cursed Bow]] or [[item:18925|Cursed swords]] | 23.8% (7.9% each) |
+| One armour piece: Cursed [[item:16558|Helmet]], [[item:16551|Platebody]], [[item:16549|Platelegs]], [[item:16553|Boots]] or [[item:16556|Gloves]] | 41.4% (8.3% each) |
+| Nothing | 34.8% |
+
+Every completed run also gives **1 Barrows Point**. The **Cursed Grinder** account perk gives about a 5% chance of a double reward.
+
+### The Cursed Barrows shop
+
+Talk to the **crypt keeper** to spend Barrows Points:
+
+| Item | Points |
+|---|---|
+| Any Cursed armour piece | 50 |
+| Any Cursed weapon | 125 |
+| [[item:21029|Barrows Point Token]] | 1 |
+
+[[item:21029|Barrows Point Tokens]] are what **Elite Cursed Barrows** costs to enter (500 of them, with 250M Taxbags), later on.
+
+### Cursed gear
+
+| Piece | Stats | Drop rate |
+|---|---|---|
+| [[item:16558|Helmet]], [[item:16551|Platebody]], [[item:16549|Platelegs]] | 2,000 in every bonus | +15% each |
+| [[item:16556|Gloves]], [[item:16553|Boots]] | 1,000 in every bonus | +15% each |
+| All five | | **+20% set bonus** |
+
+The full Cursed set is **+95% drop rate**, more than the Beginner kit's +65%. It's also the base for the Jinni armour, and the Cursed weapons are the base for the Verdant weapons.
+
+## Jinni (the Mirage Court)
+
+**Unlock:** a one-time sacrifice of **50,000,000 [[item:10835|Aragon Taxbags]]**. It takes them from your inventory, or from your currency pouch if they aren't in your inventory. You're asked when you first try to attack a [[npc:9994|Jinni]].
+
+> [!tip] A [[npc:9994|Jinni]] Boss Slayer task lets you fight Jinn without the unlock. See [[Slayer]].
+
+- **20 Jinn per player**, private to you, in a sunlit court. The **Mirage lamp** at the landing takes you home.
+- **HP 30,000, max hit 400, melee**, 3 tiles big. Not aggressive.
+
+Every kill gives 550 [[item:10835|Aragon Taxbags]] and 250 [[item:7629|Mob tickets]]. The drops that matter are the **[[item:18020|Jinni Attachment]]** (1 in 5,001 at 0% drop rate) and the [[item:18498|Jinni Pet]] (1 in 5,001). See the [[npc:9994|Jinni]] page for the full table.
+
+### Jinni armour (Upgrade window, Armour tab)
+
+| Result | Made from | Success |
+|---|---|---|
+| [[item:13699|Jinni Helmet+]] | [[item:16558|Cursed Helmet]] + 2 [[item:18020|Jinni Attachments]] + 50M Taxbags | 45% |
+| [[item:13700|Jinni Platebody+]] | [[item:16551|Cursed Platebody]] + 2 [[item:18020|Jinni Attachments]] + 50M Taxbags | 45% |
+| [[item:13701|Jinni Platelegs+]] | [[item:16549|Cursed Platelegs]] + 2 [[item:18020|Jinni Attachments]] + 50M Taxbags | 45% |
+| [[item:21113|Jinni Gloves]] | [[item:16556|Cursed Gloves]] + 1 [[item:18020|Jinni Attachment]] + 50M Taxbags | 45% |
+| [[item:21114|Jinni Boots]] | [[item:16553|Cursed Boots]] + 1 [[item:18020|Jinni Attachment]] + 50M Taxbags | 45% |
+
+On a failed attempt you **keep the Cursed piece** but **lose the attachments and the Taxbags**. Each fail adds +2% to that recipe's next try (see [[Interfaces and Systems]]).
+
+[[item:13699|Jinni Helmet+]], [[item:13700|Platebody+]] and [[item:13701|Platelegs+]] later become **Hellborn** armour, the first step of the Slayer gear line (see [[Slayer]]).
+
+## Verdant Dragon (the Venom Mire)
+
+**Unlock:** **5,000 [[npc:701|Dracula]] kills** (the 11th zone; see [[The Zones Chain]]).
+
+- **10 dragons per player**, private, in a dark swamp arena.
+- **HP 25,000, max hit 460, melee**, 5 tiles big. The hardest hitter of the four.
+
+It has no always-drop: 150 [[item:10835|Aragon Taxbags]] and 125 [[item:7629|Mob tickets]] come at 1 in 11 each. The drops that matter are the **[[item:12159|Verdant Attachment]]** (1 in 4,001 at 0% drop rate) and the [[item:18491|Verdant Dragon Pet]] (1 in 4,001). See the [[npc:4972|Verdant Dragon]] page for the full table, which also has a [[item:1464|$1 Bond]] and Taxbag packs.
+
+### Verdant weapons (Upgrade window, Weapons tab)
+
+| Result | Made from | Success |
+|---|---|---|
+| [[item:2542|Verdant Scythe]] | [[item:18925|Cursed swords]] + 2 [[item:12159|Verdant Attachments]] + 50M Taxbags | 45% |
+| [[item:21024|Verdant Bow]] | [[item:20571|Cursed Bow]] + 2 [[item:12159|Verdant Attachments]] + 50M Taxbags | 45% |
+| [[item:21025|Verdant Staff]] | [[item:19327|Cursed staff]] + 2 [[item:12159|Verdant Attachments]] + 50M Taxbags | 45% |
+
+As with the Jinni armour, a fail keeps the Cursed weapon and loses the rest.
+
+## Hellfire Demon (the Hellforge)
+
+**Unlock:** a one-time sacrifice of **one [[item:2542|Verdant Scythe]], one [[item:21024|Verdant Bow]] and one [[item:21025|Verdant Staff]]**, all in your inventory.
+
+> [!tip] A [[npc:12801|Hellfire Demon]] Boss Slayer task lets you fight it without the unlock.
+
+- **10 demons per player**, private, in a burning forge. The **Hellfire beacon** at the landing takes you home.
+- **HP 50,000, max hit 380, magic**, 5 tiles big.
+
+Every kill gives 750 [[item:10835|Aragon Taxbags]] and 400 [[item:7629|Mob tickets]]. The drops that matter are the **[[item:13390|Hellfire Attachment]]** (1 in 5,001 at 0% drop rate) and the [[item:11629|Hellfire Demon Pet]] (1 in 6,001). See the [[npc:12801|Hellfire Demon]] page for the full table.
+
+### Hellfire weapons
+
+| Result | Made from | Success |
+|---|---|---|
+| [[item:9393|Hellfire Scythe]], [[item:18499|Bow]] or [[item:14910|Staff]] | the matching Verdant weapon + 3 [[item:13390|Hellfire Attachments]] + 100M Taxbags + 5M [[item:7629|Mob tickets]] | 40% |
+
+> [!note] The sacrifice uses up one of each Verdant weapon, so you need a second set to upgrade.
+
+**Next:** the [[npc:12836|Dark Angel]] needs 5,000 [[npc:12801|Hellfire Demon]] kills.
+
+## Order to do them in
+
+1. **Cursed Brothers** from day one: the set's drop rate pays for itself, and five runs finish an Adventure task.
+2. **[[npc:9994|Jinni]]** once you can spare 50M Taxbags. The [[item:18020|Jinni Attachments]] are slow (1 in 5,001), so start early.
+3. **[[npc:4972|Verdant Dragon]]** at 5,000 [[npc:701|Dracula]] kills, or on a Boss Slayer task before that.
+4. **[[npc:12801|Hellfire Demon]]** after three Verdant weapons.

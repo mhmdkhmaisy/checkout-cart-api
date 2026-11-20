@@ -1,0 +1,29 @@
+type: npc
+subject: 842
+category: Monsters
+summary: The vote boss: a global boss that spawns from votes claimed server-wide; completing its log pays an Eternal Casket.
+status: published
+===
+**Borudum the Voteboss** is a global boss: one spawns for the whole server, and everyone fights the same one. Players' votes summon it.
+
+## Requirements
+- None to fight it. It only has to be alive.
+
+## Where to find it
+- Ctrl+T, then **Global > Borudum the Voteboss**, or type **::vboss**. The World Events list in the Quest tab shows the vote counter and teleports you when you click it.
+- **How it spawns:** each vote reward a player claims with **::claim** adds **2** to a server-wide counter (3 with the Borudum pet out). At **10**, Borudum spawns. Votes claimed while it is alive keep counting, and if the counter is full again when it dies, the next one spawns straight away.
+- A message goes out to every player when it spawns and when it dies.
+- **Loot is shared:** everyone who damaged it recently and is still alive when it dies gets their own drop and a kill, up to the 500 highest damage dealers.
+- Only one account per IP address can be in its area (two for accounts on other game modes).
+
+## Combat
+It fights in melee, attacks you first and has 100,000,000 HP with a max hit of 650. It is 3 tiles big. No single hit on it can deal more than **5,000,000** damage.
+
+Each kill adds 1 to the server's count of global boss kills; every 10 summon [[npc:15|Atlas the Globe]].
+
+{{drops npc=842}}
+
+Your drop rate bonus doesn't apply to its table, except to bonds.
+
+## Collection log
+Completing it pays an [[item:17878|Eternal Casket]] straight to your bank.

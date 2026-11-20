@@ -1,0 +1,30 @@
+type: npc
+subject: 12846
+category: Monsters
+summary: A boss in the Sunken Library that drops the Enchantra Shard; needs a one-time 100M Taxbag sacrifice and unlocks Kerberos.
+status: published
+===
+**Enchantra** is one of the bosses of the Bosses tab (see [[Early Bosses]]). She lives in **the Sunken Library**, an arena on a plateau with a small landing to the south.
+
+## Requirements
+- A one-time sacrifice of **100,000,000 [[item:10835|Aragon Taxbags]]**, from your inventory or your pouch. Attacking her before that offers you the sacrifice.
+- Or have her as your **Boss Slayer task** (8,741 XP): a task skips the sacrifice.
+
+## Unlocks
+- **5,000 kills** and a one-time sacrifice of [[item:19922|Enchantra's Gloves]] and [[item:19921|Enchantra's Boots]] unlock [[npc:3334|Kerberos the Wild]], the first Elite boss.
+- Her [[item:21136|Enchantra Shard]] makes those two in the Upgrade window: [[item:21113|Jinni Gloves]] into Enchantra's Gloves and [[item:21114|Jinni Boots]] into Enchantra's Boots, each with 1 shard and 50M Taxbags (45%; a fail keeps the Jinni piece but loses the rest).
+- 2 shards and 50M Taxbags make the [[item:18747|Faithful shield]] (45%); 1 shard and 50M Taxbags the [[item:18497|Enchantra Pet]] (75%).
+- Her kills can be one of the server-wide objectives that summon [[npc:14206|Nexurion]].
+
+## Where to find it
+- Ctrl+T, then **Bosses > Enchantra**.
+- You get **20 Enchantras of your own**: other players on the map can't see or take them. They wander 2 tiles and come back about 5 seconds after they die. The arena is single-combat.
+- To leave, touch the **rune stone** on the landing.
+
+## Combat
+She fights with magic, doesn't attack first and has 80,000 HP with a max hit of 150.
+
+{{drops npc=12846}}
+
+## Collection log
+Completing it pays 2 [[item:5020|$100 Bonds]].

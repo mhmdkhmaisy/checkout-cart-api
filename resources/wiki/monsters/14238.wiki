@@ -1,0 +1,27 @@
+type: npc
+subject: 14238
+category: Monsters
+summary: The Thanksgiving event's turkeys in Harvest Hollow, hunted with a Turkey Slayer; drop feathers and essence.
+status: published
+===
+The **Turkey** is the event monster of the **Thanksgiving** event. Turkeys live in the fenced field of **Harvest Hollow**, an autumn valley.
+
+## Requirements
+- A **Turkey Slayer** (tiers I to V). Nothing else hurts a turkey, and spells don't work on them. The **Pilgrim Elder** at the field's south gate gives you Tier I for free.
+- You can shoot **10,000 turkeys per clock hour**, counted by account and by IP. The count resets at the top of each hour.
+
+## Unlocks
+- The Pilgrim Elder upgrades your Turkey Slayer for [[item:8769|Turkey feathers]] and [[item:8771|Thanksgiving essence]]: 100,000 feathers and 10,000 essence for Tier II, up to 1,000,000 feathers and 100,000 essence for Tier V. Tiers II to V also kill turkeys round the one you shoot, and Tiers III to V sometimes double a turkey's loot.
+- 50,000 feathers, 5,000 essence and 10M [[item:7629|Mob tickets]] make a [[item:8773|Thanksgiving box]] in the Upgrade window (Extras tab).
+- Every 50,000 turkeys killed across the server summon the [[npc:14239|Turkey Tyrant]].
+- Turkey kills have their own leaderboard, "Turkeys Killed".
+
+## Where to find it
+- ::tyrant or ::pilgrim takes you into Harvest Hollow. The turkey field is in the middle of the valley.
+- You get **60 of your own**, one per spot in the field. They wander 2 tiles and come back about 6 seconds after they die.
+- To leave, use the **signpost** on the road at the south end of the valley.
+
+## Combat
+A turkey has 1,000 HP and a max hit of 20, but every Turkey Slayer shot that lands kills it outright. Turkeys never attack first, unless you drink a [[item:8775|Turkey AFK Potion]] (5 minutes). Its drops ignore your drop rate bonus and pets; only the Well of Goodwill's double drop and your slayer's double loot count.
+
+{{drops npc=14238}}

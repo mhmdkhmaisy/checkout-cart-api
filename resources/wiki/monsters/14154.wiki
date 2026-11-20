@@ -1,0 +1,37 @@
+type: npc
+subject: 14154
+category: Monsters
+summary: An Elite hellhound fought in a party instance; drops the Elderblood Stones and Umbra Foot for the Elderblood boots and gloves.
+status: published
+===
+**Umbra, The Eternal Hound** is an Elite boss, a shadow hound that calls up an echo of itself. Every fight is an instance for you and your party.
+
+## Requirements
+- The [[item:14628|Rune Trophy]].
+- **3,500 [[npc:3334|Kerberos the Wild]] kills**.
+- Then a one-time sacrifice of **10 [[item:9280|Kerberos Shards]]**. The teleport offers it once you have the rest.
+- Once unlocked, it can also be your **Boss Slayer task** (9,515 XP).
+
+## Unlocks
+- **1,000 kills**, the [[item:9196|Dragon Trophy]] and a one-time sacrifice of [[item:11422|Apex Gloves]] or [[item:11421|Apex Boots]] unlock [[npc:14211|Cerberax]].
+- **1,000 kills**, the Dragon Trophy and a one-time sacrifice of 2.5M [[item:9258|Platinum Mob tickets]] unlock the **Forsaken Trinity**.
+- Its three stones, the [[item:9359|Elderblood Stone (Crimson)]], [[item:9360|Elderblood Stone (Umbra)]] and [[item:9361|Elderblood Stone (Azure)]], and the [[item:9349|Umbra Foot]] make the [[item:9347|Elderblood Boots]] from the [[item:9278|Prismatic Boots]] and the [[item:9348|Elderblood Gloves]] from the [[item:9279|Prismatic Gloves]]. Each piece takes one of each, 25 [[item:14818|Diamond Taxbags]] and 250M [[item:7629|Mob tickets]], and always works.
+- The Elderblood pieces go into the [[item:11421|Apex Boots]] and [[item:11422|Apex Gloves]].
+- Its [[item:9253|Umbra the Hound Pet]] is one of the pets that make [[item:9250|Aurelion Prime]].
+- Its kills can count toward the Elite boss objective that helps summon [[npc:14206|Nexurion]].
+
+## Where to find it
+- Ctrl+T, then **Elite Bosses > Umbra, The Eternal Hound** (Elite tab). The teleport opens the instance window: fight alone or with a party of up to 3.
+- One start runs up to 10 fights in a row. A party may die 4 times per player in a fight; after that everyone is sent home.
+- Everyone in the party who hit it gets their own loot and the kill.
+
+## Combat
+It has **200,000,000 HP** and an armour bar of 500,000,000 on top; the armour grows by half for each extra player. Its defence against ranged is ten times its defence against melee and magic.
+- About every 4 seconds it attacks every player in the arena, each with a random style: melee, ranged or magic. A hit does 750 to 1,270; the matching prayer (**Dampen Melee**, **Dampen Range** or **Dampen Magic**) cuts it to 1. Each style has its own projectile, so watch which one comes and switch prayer.
+- When its armour falls to half it howls "Come forth my minion!" and summons the **Umbra Echo** (100,000,000 HP). Umbra takes no damage until the echo is dead.
+- If you go 750 kills without an Elderblood Stone, the next kill gives you a random one.
+
+{{drops npc=14154}}
+
+## Collection log
+Completing it pays an [[item:17880|Apex Casket]].

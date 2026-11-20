@@ -1,0 +1,20 @@
+type: npc
+subject: 12813
+category: Monsters
+summary: A daily donator boss in the Apex Donator Zone, with a daily kill cap. Drops caskets, goodiebags, attachments and bonds.
+status: published
+===
+The **Haunted Apex** is a daily donator boss. It lives in the **Apex Donator Zone**.
+
+## Requirements
+- The **Apex Donator** rank or higher, to enter the zone.
+- You can kill it **10 times a day**. Higher donator ranks raise the cap. Attacking it after that tells you when the cap resets.
+
+## Where to find it
+- Type `::apexzone`. There are **2 of them**, in the south room of the zone, shared with the other players there.
+- Everyone who damaged it when it dies gets their own drop. Your drop rate bonus doesn't help with its drops, except the dollar bonds.
+
+## Combat
+It fights in **ranged**, doesn't attack first and has 500,000 HP with a max hit of 930. It is 3 tiles big.
+
+{{drops npc=12813}}
