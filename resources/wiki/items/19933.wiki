@@ -4,10 +4,6 @@ category: Items
 summary: Body armour.
 status: published
 ===
-**Prophet's Platebody** is an item worn in the body slot.
+**Prophet's Platebody** is an item worn in the body slot. Isle of Lost Souls (`::isle`) Season 1: each exchange of 7,500 [[item:21155]] gives a Prophet armour piece you don't have yet.
 
 {{stats item=19933}}
-
-## How to get it
-
-- Isle of Lost Souls (`::isle`) Season 1: each exchange of 7,500 [[item:21155]] gives a Prophet armour piece you don't have yet.

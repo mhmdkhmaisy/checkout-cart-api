@@ -4,13 +4,9 @@ category: Items
 summary: Body armour.
 status: published
 ===
-**Dreadfang Robe Top** is an item worn in the body slot.
+**Dreadfang Robe Top** is an item worn in the body slot. A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]]).
 
 {{stats item=11560}}
-
-## How to get it
-
-- A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]]).
 
 ## Used to make
 

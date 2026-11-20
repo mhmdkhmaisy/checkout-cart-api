@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Osirian Key (Hard)** is an item.
-
-## How to get it
-
-- Given for completing the Tomb of Osiris on Hard. The Osiris Master III achievement gives 100.
+**Osirian Key (Hard)** is an item. Given for completing the Tomb of Osiris on Hard. The Osiris Master III achievement gives 100.

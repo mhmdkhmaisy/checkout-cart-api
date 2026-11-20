@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Pet General graardor** is an item.
-
-## How to get it
-
-- Can be found in the Boss Slayer chest, which you open with a [[item:18375]].
+**Pet General graardor** is an item. It can be found in the Boss Slayer chest, which you open with a [[item:18375]].

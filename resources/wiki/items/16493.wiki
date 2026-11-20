@@ -4,10 +4,6 @@ category: Items
 summary: Gloves, an Adventure task reward.
 status: published
 ===
-**Adventure Gloves** is an item worn in the hands slot.
+**Adventure Gloves** is an item worn in the hands slot. It is a reward for the Adventure task *Complete Barrows Minigame*.
 
 {{stats item=16493}}
-
-## How to get it
-
-- Reward for the Adventure task *Complete Barrows Minigame*.

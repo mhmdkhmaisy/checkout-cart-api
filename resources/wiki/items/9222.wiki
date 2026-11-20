@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Prophet's Stick** is an item.
-
-## How to get it
-
-- Isle of Lost Souls (`::isle`) Season 5: one of the exchange rewards for 7,500 [[item:21155]]. Use an [[item:9221]] on it to make a [[item:8705]].
+**Prophet's Stick** is an item. Isle of Lost Souls (`::isle`) Season 5: one of the exchange rewards for 7,500 [[item:21155]]. Use an [[item:9221]] on it to make a [[item:8705]].

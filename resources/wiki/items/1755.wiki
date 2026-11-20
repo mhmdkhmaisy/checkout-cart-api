@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Crafting Items.
 status: published
 ===
-**Chisel** is an item.
-
-## How to get it
-
-- Sold in the **Crafting Items** for 1 [[item:10835]].
+**Chisel** is an item. It is sold in the **Crafting Items** for 1 [[item:10835]].

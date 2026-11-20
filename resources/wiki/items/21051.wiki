@@ -4,13 +4,6 @@ category: Items
 summary: Aura, found in the Summer Casket, Toolkit and more.
 status: published
 ===
-**Godly Aura** is an item worn in the aura slot.
+**Godly Aura** is an item worn in the aura slot. It can be found in the [[item:17880]], [[item:17878]], [[item:9403]] and [[item:9265]].
 
 {{stats item=21051}}
-
-## How to get it
-
-- Can be found in the [[item:17880]].
-- Can be found in the [[item:17878]].
-- Can be found in the [[item:9403]].
-- Can be found in the [[item:9265]].

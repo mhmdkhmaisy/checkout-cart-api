@@ -4,12 +4,6 @@ category: Items
 summary: Quiver, sold in the Ammunition Store, Range shop and more.
 status: published
 ===
-**Hand cannon shot** is an item worn in the ammo slot.
+**Hand cannon shot** is an item worn in the ammo slot. It is sold in the **Ammunition Store** for 1 [[item:10835]]. It is sold in the **Pk Points Store** for 1 [[item:10835]]. It is sold in the **Range shop** for 1 [[item:10835]].
 
 {{stats item=15243}}
-
-## How to get it
-
-- Sold in the **Ammunition Store** for 1 [[item:10835]].
-- Sold in the **Pk Points Store** for 1 [[item:10835]].
-- Sold in the **Range shop** for 1 [[item:10835]].

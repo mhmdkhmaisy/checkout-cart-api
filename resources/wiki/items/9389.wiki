@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Vote Voucher** is an item.
-
-## How to get it
-
-- Every vote you claim with `::claim` gives Vote Vouchers along with [[item:19670]]. They open the Vote Voucher chest.
+**Vote Voucher** is an item. Every vote you claim with `::claim` gives Vote Vouchers along with [[item:19670]]. They open the Vote Voucher chest.

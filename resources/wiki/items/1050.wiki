@@ -4,10 +4,6 @@ category: Items
 summary: Headgear, sold in the Member Store II.
 status: published
 ===
-**Santa hat** is an item worn in the head slot.
+**Santa hat** is an item worn in the head slot. It is sold in the **Member Store II** for 10,000,003 [[item:10835]].
 
 {{stats item=1050}}
-
-## How to get it
-
-- Sold in the **Member Store II** for 10,000,003 [[item:10835]].

@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Swamp lizard** is a weapon.
+**Swamp lizard** is a weapon. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
 
 {{stats item=10149}}
-
-## How to get it
-
-- Sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

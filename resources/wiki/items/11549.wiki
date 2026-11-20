@@ -4,10 +4,6 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Aragon Cake Fork** is a weapon.
+**Aragon Cake Fork** is a weapon. Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.
 
 {{stats item=11549}}
-
-## How to get it
-
-- Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.

@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Wandering Merchant Token** is an item.
-
-## How to get it
-
-- You earn these for completing Wandering Merchant tasks, with a bonus of 7,500 for finishing them all; the Expert task "Wandering Merchant Task" gives 1,000. You spend them at the Wandering Merchant Shop.
+**Wandering Merchant Token** is an item. You earn these for completing Wandering Merchant tasks, with a bonus of 7,500 for finishing them all; the Expert task "Wandering Merchant Task" gives 1,000. You spend them at the Wandering Merchant Shop.

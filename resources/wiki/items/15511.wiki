@@ -4,10 +4,6 @@ category: Items
 summary: Necklace, sold in the Cosmetic Store.
 status: published
 ===
-**Royal amulet** is an item worn in the neck slot.
+**Royal amulet** is an item worn in the neck slot. It is sold in the **Cosmetic Store** for 10,000,000 [[item:10835]].
 
 {{stats item=15511}}
-
-## How to get it
-
-- Sold in the **Cosmetic Store** for 10,000,000 [[item:10835]].

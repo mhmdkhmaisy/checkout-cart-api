@@ -4,10 +4,6 @@ category: Items
 summary: Cape, sold in the Skillcape Store.
 status: published
 ===
-**Mining cape** is an item worn in the cape slot.
+**Mining cape** is an item worn in the cape slot. It is sold in the **Skillcape Store** for 99,000 [[item:10835]].
 
 {{stats item=9792}}
-
-## How to get it
-
-- Sold in the **Skillcape Store** for 99,000 [[item:10835]].

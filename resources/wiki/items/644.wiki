@@ -4,10 +4,6 @@ category: Items
 summary: Body armour, sold in the Fancy Clothing Store.
 status: published
 ===
-**Turquoise robe top** is an item worn in the body slot.
+**Turquoise robe top** is an item worn in the body slot. It is sold in the **Fancy Clothing Store** for 1,127 [[item:10835]].
 
 {{stats item=644}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 1,127 [[item:10835]].

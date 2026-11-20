@@ -4,10 +4,6 @@ category: Items
 summary: Mask, sold in the Fancy Clothing Store.
 status: published
 ===
-**Mime mask** is an item worn in the head slot.
+**Mime mask** is an item worn in the head slot. It is sold in the **Fancy Clothing Store** for 51,289 [[item:10835]].
 
 {{stats item=3057}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 51,289 [[item:10835]].

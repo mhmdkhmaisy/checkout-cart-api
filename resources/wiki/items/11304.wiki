@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Vorthar Key** is an item.
-
-## How to get it
-
-- Given for every Vorthar run.
+**Vorthar Key** is an item. Given for every Vorthar run.

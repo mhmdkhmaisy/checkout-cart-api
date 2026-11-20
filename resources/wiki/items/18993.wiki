@@ -4,18 +4,9 @@ category: Items
 summary: Mask, found in the Omni Casket, Solaris Casket and more.
 status: published
 ===
-**Crown of Elvaria** is an item worn in the head slot.
+**Crown of Elvaria** is an item worn in the head slot. It can be found in the [[item:17880]], [[item:17878]], [[item:11585]], [[item:9402]], [[item:9403]] and [[item:9265]].
 
 {{stats item=18993}}
-
-## How to get it
-
-- Can be found in the [[item:17880]].
-- Can be found in the [[item:17878]].
-- Can be found in the [[item:11585]].
-- Can be found in the [[item:9402]].
-- Can be found in the [[item:9403]].
-- Can be found in the [[item:9265]].
 
 ## Used to make
 

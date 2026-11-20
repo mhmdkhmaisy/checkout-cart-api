@@ -4,10 +4,6 @@ category: Items
 summary: Shield.
 status: published
 ===
-**Prophet Shield** is an item worn in the shield slot.
+**Prophet Shield** is an item worn in the shield slot. Isle of Lost Souls (`::isle`) Season 2: each exchange of 7,500 [[item:21155]] gives a Prophet accessory you don't have yet.
 
 {{stats item=7012}}
-
-## How to get it
-
-- Isle of Lost Souls (`::isle`) Season 2: each exchange of 7,500 [[item:21155]] gives a Prophet accessory you don't have yet.

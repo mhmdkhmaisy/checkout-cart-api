@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Slayer Items.
 status: published
 ===
-**Boss Slayer Gem** is an item.
-
-## How to get it
-
-- Sold in the **Slayer Items** for 1 [[item:10835]].
+**Boss Slayer Gem** is an item. It is sold in the **Slayer Items** for 1 [[item:10835]].

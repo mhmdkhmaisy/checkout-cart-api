@@ -4,11 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Titanforged (Melee) medalion** is an item.
-
-## How to get it
-
-- A rare from the Rift of the Titans chest (object 8439, opened with a [[item:5232]]). Sacrificing [[item:18403]] at the chest makes its rares more likely.
+**Titanforged (Melee) medalion** is an item. A rare from the Rift of the Titans chest (object 8439, opened with a [[item:5232]]). Sacrificing [[item:18403]] at the chest makes its rares more likely.
 
 ## Used to make
 

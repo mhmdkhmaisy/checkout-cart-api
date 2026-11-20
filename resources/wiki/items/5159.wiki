@@ -4,11 +4,6 @@ category: Items
 summary: Ring, a Starter Zone reward.
 status: published
 ===
-**Great Ring** is an item worn in the ring slot.
+**Great Ring** is an item worn in the ring slot. It is a reward for stage 4 of the [[Getting Started|Starter Zone]], for 20 [[npc:11307]] kills. It can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].
 
 {{stats item=5159}}
-
-## How to get it
-
-- Reward for stage 4 of the [[Getting Started|Starter Zone]], for 20 [[npc:11307]] kills.
-- Can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].

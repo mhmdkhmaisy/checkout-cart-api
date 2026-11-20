@@ -4,10 +4,6 @@ category: Items
 summary: Body armour, sold in the Fancy Clothing Store.
 status: published
 ===
-**Mime top** is an item worn in the body slot.
+**Mime top** is an item worn in the body slot. It is sold in the **Fancy Clothing Store** for 14,529 [[item:10835]].
 
 {{stats item=3058}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 14,529 [[item:10835]].

@@ -4,11 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Full Dark Totem (Magic)** is an item.
-
-## How to get it
-
-- Made by clicking any Dark Totem (Magic) part ([[item:9169]], [[item:9170]], [[item:9171]]) while all three are in the inventory; the parts (dropped by Supreme Nex [[npc:3154]]) are used up and give 1 Full Dark Totem (Magic).
+**Full Dark Totem (Magic)** is an item. Made by clicking any Dark Totem (Magic) part ([[item:9169]], [[item:9170]], [[item:9171]]) while all three are in the inventory; the parts (dropped by [[npc:3154]]) are used up and give 1 Full Dark Totem (Magic).
 
 ## Used to make
 

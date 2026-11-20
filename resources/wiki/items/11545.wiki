@@ -4,10 +4,6 @@ category: Items
 summary: Body armour.
 status: published
 ===
-**Aragon Cake Platebody** is an item worn in the body slot.
+**Aragon Cake Platebody** is an item worn in the body slot. Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.
 
 {{stats item=11545}}
-
-## How to get it
-
-- Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.

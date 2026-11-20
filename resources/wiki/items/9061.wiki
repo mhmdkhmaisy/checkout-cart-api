@@ -4,13 +4,9 @@ category: Items
 summary: Ring.
 status: published
 ===
-**Prophet Ring (i)** is an item worn in the ring slot.
+**Prophet Ring (i)** is an item worn in the ring slot. Use a [[item:9204]] on the [[item:6944]]: both are used up and you get Prophet Ring (i). Stamps come from Isle of Lost Souls Season 4 exchanges (7,500 [[item:21155]] each).
 
 {{stats item=9061}}
-
-## How to get it
-
-- Use a [[item:9204]] on the Prophet Ring [[item:6944]]: both are used up and you get Prophet Ring (i). Stamps come from Isle of Lost Souls Season 4 exchanges (7,500 [[item:21155]] each).
 
 ## Used to make
 

@@ -4,10 +4,6 @@ category: Items
 summary: Body armour, sold in the Loyalty Points Store.
 status: published
 ===
-**Goku Body** is an item worn in the body slot.
+**Goku Body** is an item worn in the body slot. It is sold in the **Loyalty Points Store** for 200,000 Loyalty Points.
 
 {{stats item=13274}}
-
-## How to get it
-
-- Sold in the **Loyalty Points Store** for 200,000 Loyalty Points.

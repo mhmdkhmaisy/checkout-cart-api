@@ -4,10 +4,6 @@ category: Items
 summary: Body armour.
 status: published
 ===
-**Gladiator platebody** is an item worn in the body slot.
+**Gladiator platebody** is an item worn in the body slot. A Treasure Trails reward. Clue scrolls are not in the game right now, so it can't be obtained; existing ones are still kept.
 
 {{stats item=2607}}
-
-## How to get it
-
-- A Treasure Trails reward. Clue scrolls are not in the game right now, so it can't be obtained; existing ones are still kept.

@@ -4,16 +4,9 @@ category: Items
 summary: Weapon, found in the Diamond Casket, Gold Casket and more and sold in the Cursed Barrows Shop.
 status: published
 ===
-**Cursed Bow** is a weapon.
+**Cursed Bow** is a weapon. It is sold in the **Cursed Barrows Shop** for 125 Barrows Points. It can be found in the [[item:14023]], [[item:14024]] and [[item:4556]].
 
 {{stats item=20571}}
-
-## How to get it
-
-- Sold in the **Cursed Barrows Shop** for 125 Barrows Points.
-- Can be found in the [[item:14023]].
-- Can be found in the [[item:14024]].
-- Can be found in the [[item:4556]].
 
 ## Used to make
 

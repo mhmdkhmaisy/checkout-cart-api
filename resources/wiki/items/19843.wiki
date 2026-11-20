@@ -4,11 +4,7 @@ category: Items
 summary: Item, found in the Poke Raid Box.
 status: published
 ===
-**Voltstrike Pet** is an item.
-
-## How to get it
-
-- Can be found in the [[item:4556]].
+**Voltstrike Pet** is an item. It can be found in the [[item:4556]].
 
 ## Used to make
 

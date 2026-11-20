@@ -4,11 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Dark Nexus Zicron** is an item.
-
-## How to get it
-
-- Break a Dark Nexus Shield [[item:21044]] at the Break Anvil for 3 Dark Nexus Zicron.
+**Dark Nexus Zicron** is an item. Break a [[item:21044]] at the Break Anvil for 3 Dark Nexus Zicron.
 
 ## Used to make
 

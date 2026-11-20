@@ -4,10 +4,6 @@ category: Items
 summary: Helmet, a Starter Zone reward.
 status: published
 ===
-**Dormant helm** is an item worn in the head slot.
+**Dormant helm** is an item worn in the head slot. It is a reward for stage 5 of the [[Getting Started|Starter Zone]], for 30 [[npc:11]] kills.
 
 {{stats item=17901}}
-
-## How to get it
-
-- Reward for stage 5 of the [[Getting Started|Starter Zone]], for 30 [[npc:11]] kills.

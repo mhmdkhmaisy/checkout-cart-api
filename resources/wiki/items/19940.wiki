@@ -4,10 +4,6 @@ category: Items
 summary: Boots.
 status: published
 ===
-**Prophet's boots** is an item worn in the feet slot.
+**Prophet's boots** is an item worn in the feet slot. Isle of Lost Souls (`::isle`) Season 1: each exchange of 7,500 [[item:21155]] gives a Prophet armour piece you don't have yet.
 
 {{stats item=19940}}
-
-## How to get it
-
-- Isle of Lost Souls (`::isle`) Season 1: each exchange of 7,500 [[item:21155]] gives a Prophet armour piece you don't have yet.

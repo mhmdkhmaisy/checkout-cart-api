@@ -4,13 +4,9 @@ category: Items
 summary: Helmet.
 status: published
 ===
-**Prophet's Helmet (i)** is an item worn in the head slot.
+**Prophet's Helmet (i)** is an item worn in the head slot. Use a [[item:9204]] on the [[item:19948]]: both are used up and you get the (i) helmet. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each, 5 per season).
 
 {{stats item=9199}}
-
-## How to get it
-
-- Use a [[item:9204]] on the Prophet's Helmet [[item:19948]]: both are used up and you get the (i) helmet. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each, 5 per season).
 
 ## Used to make
 

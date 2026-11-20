@@ -4,15 +4,9 @@ category: Items
 summary: Ring, found in the Godly Casket, Diamond Casket and more.
 status: published
 ===
-**'perfect' ring** is an item worn in the ring slot.
+**'perfect' ring** is an item worn in the ring slot. It can be found in the [[item:14023]], [[item:14025]] and [[item:14024]].
 
 {{stats item=773}}
-
-## How to get it
-
-- Can be found in the [[item:14023]].
-- Can be found in the [[item:14025]].
-- Can be found in the [[item:14024]].
 
 ## Used to make
 

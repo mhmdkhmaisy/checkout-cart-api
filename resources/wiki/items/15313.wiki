@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Sir Kay's items.
 status: published
 ===
-**Extreme strength (3)** is an item.
-
-## How to get it
-
-- Sold in the **Sir Kay's items** for 1 [[item:10835]].
+**Extreme strength (3)** is an item. It is sold in the **Sir Kay's items** for 1 [[item:10835]].

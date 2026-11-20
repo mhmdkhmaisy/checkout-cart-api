@@ -4,13 +4,9 @@ category: Items
 summary: Shield, sold in the Chamber of Aragon Shop.
 status: published
 ===
-**Vanquisher Shield** is an item worn in the shield slot.
+**Vanquisher Shield** is an item worn in the shield slot. It is sold in the **Chamber of Aragon Shop** for 50 Chamber of Aragon Points.
 
 {{stats item=21122}}
-
-## How to get it
-
-- Sold in the **Chamber of Aragon Shop** for 50 Chamber of Aragon Points.
 
 ## Used to make
 

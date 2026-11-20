@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, found in the Summer Casket.
 status: published
 ===
-**Black Pearl wand** is a weapon.
+**Black Pearl wand** is a weapon. It can be found in the [[item:9403]].
 
 {{stats item=18891}}
-
-## How to get it
-
-- Can be found in the [[item:9403]].

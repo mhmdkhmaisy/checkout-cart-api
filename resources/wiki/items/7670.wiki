@@ -4,13 +4,9 @@ category: Items
 summary: Boots, sold in the Tomb of Osiris Shop.
 status: published
 ===
-**Osirian Boots** is an item worn in the feet slot.
+**Osirian Boots** is an item worn in the feet slot. It is sold in the **Tomb of Osiris Shop** for 150 Tomb of Osiris Points.
 
 {{stats item=7670}}
-
-## How to get it
-
-- Sold in the **Tomb of Osiris Shop** for 150 Tomb of Osiris Points.
 
 ## Used to make
 

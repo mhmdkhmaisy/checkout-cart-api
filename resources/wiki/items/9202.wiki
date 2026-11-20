@@ -4,13 +4,9 @@ category: Items
 summary: Boots.
 status: published
 ===
-**Prophet Boots (i)** is an item worn in the feet slot.
+**Prophet Boots (i)** is an item worn in the feet slot. Use a [[item:9204]] on the [[item:19940]]: both are used up and you get the (i) boots. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each).
 
 {{stats item=9202}}
-
-## How to get it
-
-- Use a [[item:9204]] on the Prophet Boots [[item:19940]]: both are used up and you get the (i) boots. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each).
 
 ## Used to make
 

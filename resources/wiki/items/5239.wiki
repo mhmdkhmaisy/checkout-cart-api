@@ -4,16 +4,9 @@ category: Items
 summary: Necklace, found in the Mythical Casket, Apex Casket and more.
 status: published
 ===
-**Owners Necklace** is an item worn in the neck slot.
+**Owners Necklace** is an item worn in the neck slot. It can be found in the [[item:17880]], [[item:17878]], [[item:9115]] and [[item:13996]].
 
 {{stats item=5239}}
-
-## How to get it
-
-- Can be found in the [[item:17880]].
-- Can be found in the [[item:17878]].
-- Can be found in the [[item:9115]].
-- Can be found in the [[item:13996]].
 
 ## Used to make
 

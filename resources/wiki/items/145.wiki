@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Super attack (3)** is an item.
-
-## How to get it
-
-- Sold in the **Smuggler's Items** for 2,011 [[item:10835]].
+**Super attack (3)** is an item. It is sold in the **Smuggler's Items** for 2,011 [[item:10835]].

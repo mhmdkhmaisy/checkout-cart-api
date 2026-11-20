@@ -4,10 +4,6 @@ category: Items
 summary: Body armour, sold in the Fancy Clothing Store.
 status: published
 ===
-**Disco Robe Top** is an item worn in the body slot.
+**Disco Robe Top** is an item worn in the body slot. It is sold in the **Fancy Clothing Store** for 3,000,000 [[item:10835]].
 
 {{stats item=640}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 3,000,000 [[item:10835]].

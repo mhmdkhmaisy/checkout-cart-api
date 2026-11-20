@@ -4,10 +4,6 @@ category: Items
 summary: Body armour, a Starter Zone reward.
 status: published
 ===
-**Dormant body** is an item worn in the body slot.
+**Dormant body** is an item worn in the body slot. It is a reward for stage 5 of the [[Getting Started|Starter Zone]], for 30 [[npc:11]] kills.
 
 {{stats item=17899}}
-
-## How to get it
-
-- Reward for stage 5 of the [[Getting Started|Starter Zone]], for 30 [[npc:11]] kills.

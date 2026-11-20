@@ -4,10 +4,6 @@ category: Items
 summary: Aura, found in the Summer Casket.
 status: published
 ===
-**Summer Aura** is an item worn in the aura slot.
+**Summer Aura** is an item worn in the aura slot. It can be found in the [[item:9403]].
 
 {{stats item=9326}}
-
-## How to get it
-
-- Can be found in the [[item:9403]].

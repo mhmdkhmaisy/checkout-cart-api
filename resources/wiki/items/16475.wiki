@@ -4,10 +4,6 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Ascendant blade** is a weapon.
+**Ascendant blade** is a weapon. A reward for the [[item:9232]] task "Claim 50 Votes".
 
 {{stats item=16475}}
-
-## How to get it
-
-- A reward for the Expert Progression Book ([[item:9232]]) task "Claim 50 Votes".

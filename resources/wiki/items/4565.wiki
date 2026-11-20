@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, sold in the Cosmetic Store.
 status: published
 ===
-**Basket of eggs** is a weapon.
+**Basket of eggs** is a weapon. It is sold in the **Cosmetic Store** for 100,000,000 [[item:10835]].
 
 {{stats item=4565}}
-
-## How to get it
-
-- Sold in the **Cosmetic Store** for 100,000,000 [[item:10835]].

@@ -4,11 +4,6 @@ category: Items
 summary: Shield, found in the Legendary Easter Egg and Mystery Easter Egg.
 status: published
 ===
-**Honeyboo** is an item worn in the shield slot.
+**Honeyboo** is an item worn in the shield slot. It can be found in the [[item:9119]] and [[item:9115]].
 
 {{stats item=13087}}
-
-## How to get it
-
-- Can be found in the [[item:9119]].
-- Can be found in the [[item:9115]].

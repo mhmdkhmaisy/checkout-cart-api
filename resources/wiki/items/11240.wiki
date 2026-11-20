@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Young impling jar** is an item.
-
-## How to get it
-
-- Caught with Hunter: a Young Impling (Hunter level 17).
+**Young impling jar** is an item. It is caught with Hunter: a Young Impling (Hunter level 17).

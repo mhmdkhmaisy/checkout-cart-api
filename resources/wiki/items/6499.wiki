@@ -4,16 +4,9 @@ category: Items
 summary: Weapon, found in the Eternal Casket, Mystery Easter Egg and more.
 status: published
 ===
-**Owner Bow** is a weapon.
+**Owner Bow** is a weapon. It can be found in the [[item:17880]], [[item:17878]], [[item:9115]] and [[item:13996]].
 
 {{stats item=6499}}
-
-## How to get it
-
-- Can be found in the [[item:17880]].
-- Can be found in the [[item:17878]].
-- Can be found in the [[item:9115]].
-- Can be found in the [[item:13996]].
 
 ## Used to make
 

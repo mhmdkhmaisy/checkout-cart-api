@@ -4,10 +4,6 @@ category: Items
 summary: Necklace.
 status: published
 ===
-**Prophet Amulet** is an item worn in the neck slot.
+**Prophet Amulet** is an item worn in the neck slot. Isle of Lost Souls (`::isle`) Season 2: each exchange of 7,500 [[item:21155]] gives a Prophet accessory you don't have yet.
 
 {{stats item=7023}}
-
-## How to get it
-
-- Isle of Lost Souls (`::isle`) Season 2: each exchange of 7,500 [[item:21155]] gives a Prophet accessory you don't have yet.

@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Magpie impling jar** is an item.
-
-## How to get it
-
-- Caught with Hunter: a Magpie Impling (Hunter level 65).
+**Magpie impling jar** is an item. It is caught with Hunter: a Magpie Impling (Hunter level 65).

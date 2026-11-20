@@ -4,13 +4,6 @@ category: Items
 summary: Cape, found in the Summer Casket, Toolkit and more.
 status: published
 ===
-**Godly Wings** is an item worn in the cape slot.
+**Godly Wings** is an item worn in the cape slot. It can be found in the [[item:17880]], [[item:17878]], [[item:9403]] and [[item:9265]].
 
 {{stats item=21052}}
-
-## How to get it
-
-- Can be found in the [[item:17880]].
-- Can be found in the [[item:17878]].
-- Can be found in the [[item:9403]].
-- Can be found in the [[item:9265]].

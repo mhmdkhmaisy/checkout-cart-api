@@ -4,8 +4,4 @@ category: Items
 summary: Item, part of the starting kit.
 status: published
 ===
-**Beginner Progression Book** is an item.
-
-## How to get it
-
-- Part of the [[Getting Started|starting kit]] every new account gets.
+**Beginner Progression Book** is an item. It is part of the [[Getting Started|starting kit]] every new account gets.

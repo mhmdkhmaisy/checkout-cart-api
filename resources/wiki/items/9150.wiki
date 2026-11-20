@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Wandering Merchant Shop.
 status: published
 ===
-**Wanderer DMG Booster** is an item.
-
-## How to get it
-
-- Sold in the **Wandering Merchant Shop** for 1,000 [[item:732]].
+**Wanderer DMG Booster** is an item. It is sold in the **Wandering Merchant Shop** for 1,000 [[item:732]].

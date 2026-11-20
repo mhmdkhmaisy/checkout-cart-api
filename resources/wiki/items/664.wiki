@@ -4,10 +4,6 @@ category: Items
 summary: Headgear, sold in the Fancy Clothing Store.
 status: published
 ===
-**Turquoise hat** is an item worn in the head slot.
+**Turquoise hat** is an item worn in the head slot. It is sold in the **Fancy Clothing Store** for 652 [[item:10835]].
 
 {{stats item=664}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 652 [[item:10835]].

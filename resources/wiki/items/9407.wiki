@@ -4,11 +4,7 @@ category: Items
 summary: Item, found in the Mystery Easter Egg.
 status: published
 ===
-**Owner Attachment** is an item.
-
-## How to get it
-
-- Can be found in the [[item:9115]] (1 or 2 or 3 at a time).
+**Owner Attachment** is an item. It can be found in the [[item:9115]] (1 or 2 or 3 at a time).
 
 ## Used to make
 

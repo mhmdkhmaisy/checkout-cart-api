@@ -4,13 +4,9 @@ category: Items
 summary: Body armour, sold in the Tomb of Osiris Shop.
 status: published
 ===
-**Osirian Platebody** is an item worn in the body slot.
+**Osirian Platebody** is an item worn in the body slot. It is sold in the **Tomb of Osiris Shop** for 150 Tomb of Osiris Points.
 
 {{stats item=7039}}
-
-## How to get it
-
-- Sold in the **Tomb of Osiris Shop** for 150 Tomb of Osiris Points.
 
 ## Used to make
 

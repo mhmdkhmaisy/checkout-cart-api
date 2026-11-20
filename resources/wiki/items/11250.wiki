@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Nature impling jar** is an item.
-
-## How to get it
-
-- Caught with Hunter: a Nature Impling (Hunter level 58).
+**Nature impling jar** is an item. It is caught with Hunter: a Nature Impling (Hunter level 58).

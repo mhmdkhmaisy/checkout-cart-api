@@ -4,8 +4,4 @@ category: Items
 summary: Item, found in the Celestial Casket.
 status: published
 ===
-**Hween Card Pack** is an item.
-
-## How to get it
-
-- Can be found in the [[item:16595]].
+**Hween Card Pack** is an item. It can be found in the [[item:16595]].

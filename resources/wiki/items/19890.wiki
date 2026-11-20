@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Slayer Store.
 status: published
 ===
-**2h double drops scroll** is an item.
-
-## How to get it
-
-- Sold in the **Slayer Store**.
+**2h double drops scroll** is an item. It is sold in the **Slayer Store**.

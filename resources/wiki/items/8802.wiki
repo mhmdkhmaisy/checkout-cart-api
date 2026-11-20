@@ -4,12 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Boss Slayer Token** is an item.
-
-## How to get it
-
-- Given on every kill of your Slayer task monster on a Boss Slayer task: 4 to 9 tokens per kill (halved inside a started Slayer instance; doubled by the Well of Goodwill Double Drop Rate perk).
-- One-time Expert Adventure task reward: 5,000 tokens (plus 500,000 [[item:7629]] and 10 [[item:18375]]) for completing 50 Boss Slayer tasks.
+**Boss Slayer Token** is an item. Given on every kill of your Slayer task monster on a Boss Slayer task: 4 to 9 tokens per kill (halved inside a started Slayer instance; doubled by the Well of Goodwill Double Drop Rate perk). One-time Expert Adventure task reward: 5,000 tokens (plus 500,000 [[item:7629]] and 10 [[item:18375]]) for completing 50 Boss Slayer tasks.
 
 ## Used to make
 

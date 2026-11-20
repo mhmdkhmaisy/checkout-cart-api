@@ -4,10 +4,6 @@ category: Items
 summary: Mask, sold in the Member Store II.
 status: published
 ===
-**Red partyhat** is an item worn in the head slot.
+**Red partyhat** is an item worn in the head slot. It is sold in the **Member Store II** for 10,000,003 [[item:10835]].
 
 {{stats item=1038}}
-
-## How to get it
-
-- Sold in the **Member Store II** for 10,000,003 [[item:10835]].

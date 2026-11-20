@@ -4,12 +4,7 @@ category: Items
 summary: Pet, found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Nature Guardian Pet** is a pet.
-
-## How to get it
-
-- Can be found in the [[item:9323]].
-- Can be found in the **Mythical Pet Box**.
+**Nature Guardian Pet** is a pet. It can be found in the [[item:9323]] and **Mythical Pet Box**.
 
 ## Used to make
 

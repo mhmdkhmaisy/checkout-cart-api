@@ -4,11 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Crimson Essence** is an item.
-
-## How to get it
-
-- Hall of the Quiver: each finished run gives 101-300 of one random essence (1 in 4 it is Crimson) plus 1-3M [[item:10835]]; doubled by the Well of Goodwill Double Drop Rate perk, a further multiple at 30% with [[item:16591]] or 25% with [[item:8798]] worn, +10% with the Quiver Lover perk.
+**Crimson Essence** is an item. Hall of the Quiver: each finished run gives 101-300 of one random essence (1 in 4 it is Crimson) plus 1-3M [[item:10835]]; doubled by the Well of Goodwill Double Drop Rate perk, a further multiple at 30% with [[item:16591]] or 25% with [[item:8798]] worn, +10% with the Quiver Lover perk.
 
 ## Used to make
 

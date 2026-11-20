@@ -4,10 +4,6 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Prophet's Bow (i)** is a weapon.
+**Prophet's Bow (i)** is a weapon. Use a [[item:9318]] on a [[item:9220]].
 
 {{stats item=9315}}
-
-## How to get it
-
-- Use a [[item:9318]] on a [[item:9220]].

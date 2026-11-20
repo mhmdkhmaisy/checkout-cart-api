@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Sanctum Key (Elite)** is an item.
-
-## How to get it
-
-- Given for completing the Sanctum of the Lost Kings on Elite.
+**Sanctum Key (Elite)** is an item. Given for completing the Sanctum of the Lost Kings on Elite.

@@ -4,11 +4,6 @@ category: Items
 summary: Shield, a Starter Zone reward.
 status: published
 ===
-**Dark blue dreadful shield** is an item worn in the shield slot.
+**Dark blue dreadful shield** is an item worn in the shield slot. It is a reward for stage 4 of the [[Getting Started|Starter Zone]], for 20 [[npc:11307]] kills. It can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].
 
 {{stats item=18905}}
-
-## How to get it
-
-- Reward for stage 4 of the [[Getting Started|Starter Zone]], for 20 [[npc:11307]] kills.
-- Can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].

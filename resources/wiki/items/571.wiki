@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Water orb** is an item.
-
-## How to get it
-
-- Sold in the **Pikkupstix's Materials II** for 1,269 [[item:10835]].
+**Water orb** is an item. It is sold in the **Pikkupstix's Materials II** for 1,269 [[item:10835]].

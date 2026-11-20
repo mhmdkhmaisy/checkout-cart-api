@@ -4,13 +4,6 @@ category: Items
 summary: Ring, found in the Summer Casket, Toolkit and more.
 status: published
 ===
-**Godly Ring** is an item worn in the ring slot.
+**Godly Ring** is an item worn in the ring slot. It can be found in the [[item:17880]], [[item:17878]], [[item:9403]] and [[item:9265]].
 
 {{stats item=21053}}
-
-## How to get it
-
-- Can be found in the [[item:17880]].
-- Can be found in the [[item:17878]].
-- Can be found in the [[item:9403]].
-- Can be found in the [[item:9265]].

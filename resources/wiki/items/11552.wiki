@@ -4,10 +4,6 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Uncle Sam's Firework** is a weapon.
+**Uncle Sam's Firework** is a weapon. Comes out of an [[item:11543]] (July 2026 Donation Campaign), or dropped by the Uncle Sam boss of that event. Only players who still have a cake can get one now.
 
 {{stats item=11552}}
-
-## How to get it
-
-- Comes out of an [[item:11543]] (July 2026 Donation Campaign), or dropped by the Uncle Sam boss of that event. Only players who still have a cake can get one now.

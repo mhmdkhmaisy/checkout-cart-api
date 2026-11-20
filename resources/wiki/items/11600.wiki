@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Omni Goodiebag** is an item.
-
-## How to get it
-
-- One of the prizes in the [[item:11606]], and a reward at the 500 and 1,000 milestones of the November 2026 donation campaign.
+**Omni Goodiebag** is an item. One of the prizes in the [[item:11606]], and a reward at the 500 and 1,000 milestones of the November 2026 donation campaign.

@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Sanctum Key (Easy)** is an item.
-
-## How to get it
-
-- Given for completing the Sanctum of the Lost Kings on Easy.
+**Sanctum Key (Easy)** is an item. Given for completing the Sanctum of the Lost Kings on Easy.

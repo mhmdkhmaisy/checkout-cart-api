@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Boss Slayer Key** is an item.
-
-## How to get it
-
-- You get one when you complete a Boss Slayer task (always outside the Slayer instance, sometimes inside it). Kills on a Boss Slayer task can give an extra key, and the Expert task "Complete Boss Slayer Tasks" gives 10. It opens the Boss Slayer chest.
+**Boss Slayer Key** is an item. You get one when you complete a Boss Slayer task (always outside the Slayer instance, sometimes inside it). Kills on a Boss Slayer task can give an extra key, and the Expert task "Complete Boss Slayer Tasks" gives 10. It opens the Boss Slayer chest.

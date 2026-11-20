@@ -4,10 +4,6 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Prophet's Blade** is a weapon.
+**Prophet's Blade** is a weapon. Use an [[item:9221]] on a [[item:11690]].
 
 {{stats item=18989}}
-
-## How to get it
-
-- Use an [[item:9221]] on a [[item:11690]].

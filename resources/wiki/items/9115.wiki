@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Mystery Easter Egg** is an item.
-
-## How to get it
-
-- An Easter event item: dropped by the Easter global boss, or made by combining 50,000 Easter Egg. The Easter event isn't running, so no new ones are given out.
+**Mystery Easter Egg** is an item. An Easter event item: dropped by the Easter global boss, or made by combining 50,000 Easter Egg. The Easter event isn't running, so no new ones are given out.

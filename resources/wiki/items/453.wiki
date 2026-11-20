@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Coal** is an item.
-
-## How to get it
-
-- Sold in the **Tzhaar Hur Lek's Store** for 30 Tokkul.
+**Coal** is an item. It is sold in the **Tzhaar Hur Lek's Store** for 30 Tokkul.

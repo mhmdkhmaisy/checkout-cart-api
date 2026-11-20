@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Claw Token Shop.
 status: published
 ===
-**Blazed Scimitar** is an item.
-
-## How to get it
-
-- Sold in the **Claw Token Shop** for 10 Claws Tokens.
+**Blazed Scimitar** is an item. It is sold in the **Claw Token Shop** for 10 Claws Tokens.

@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, sold in the Wilfred's Items.
 status: published
 ===
-**Mithril hatchet** is a weapon.
+**Mithril hatchet** is a weapon. It is sold in the **Wilfred's Items** for 1 [[item:10835]].
 
 {{stats item=1355}}
-
-## How to get it
-
-- Sold in the **Wilfred's Items** for 1 [[item:10835]].

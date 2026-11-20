@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**White berries** is an item.
-
-## How to get it
-
-- Sold in the **Herblore Store** for 1 [[item:10835]].
+**White berries** is an item. It is sold in the **Herblore Store** for 1 [[item:10835]].

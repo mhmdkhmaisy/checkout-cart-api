@@ -4,13 +4,9 @@ category: Items
 summary: Leg armour, sold in the Sanctum of the Lost Kings.
 status: published
 ===
-**Inferior Platelegs** is an item worn in the legs slot.
+**Inferior Platelegs** is an item worn in the legs slot. It is sold in the **Sanctum of the Lost Kings** for 50 Sanctum of the Lost King Points.
 
 {{stats item=13704}}
-
-## How to get it
-
-- Sold in the **Sanctum of the Lost Kings** for 50 Sanctum of the Lost King Points.
 
 ## Used to make
 

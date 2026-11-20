@@ -4,10 +4,6 @@ category: Items
 summary: Leg armour, sold in the Fancy Clothing Store.
 status: published
 ===
-**Pink robe bottoms** is an item worn in the legs slot.
+**Pink robe bottoms** is an item worn in the legs slot. It is sold in the **Fancy Clothing Store** for 245 [[item:10835]].
 
 {{stats item=646}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 245 [[item:10835]].

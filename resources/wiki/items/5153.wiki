@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Pet Blood Dragon** is an item.
-
-## How to get it
-
-- Can be found in the Bloodslayer chest, which you open with a [[item:5205]].
+**Pet Blood Dragon** is an item. It can be found in the Bloodslayer chest, which you open with a [[item:5205]].

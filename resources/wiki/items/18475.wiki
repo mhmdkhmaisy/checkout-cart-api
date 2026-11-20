@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Donation Shop.
 status: published
 ===
-**Wanderer Tasks Reset Scroll** is an item.
-
-## How to get it
-
-- Sold in the **Donation Shop** for 10,000 Donation Points.
+**Wanderer Tasks Reset Scroll** is an item. It is sold in the **Donation Shop** for 10,000 Donation Points.

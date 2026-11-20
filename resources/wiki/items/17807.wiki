@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Raw web snipper** is an item.
-
-## How to get it
-
-- Sold in the **Smuggler's Items** for 7,071 [[item:10835]].
+**Raw web snipper** is an item. It is sold in the **Smuggler's Items** for 7,071 [[item:10835]].

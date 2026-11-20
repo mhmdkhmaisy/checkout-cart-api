@@ -4,11 +4,6 @@ category: Items
 summary: Body armour, sold in the Melee Equipment Store and Warrior's Armour Store.
 status: published
 ===
-**Mithril platebody** is an item worn in the body slot.
+**Mithril platebody** is an item worn in the body slot. It is sold in the **Melee Equipment Store** for 2,978 [[item:10835]]. It is sold in the **Warrior's Armour Store** for 2,978 [[item:10835]].
 
 {{stats item=1121}}
-
-## How to get it
-
-- Sold in the **Melee Equipment Store** for 2,978 [[item:10835]].
-- Sold in the **Warrior's Armour Store** for 2,978 [[item:10835]].

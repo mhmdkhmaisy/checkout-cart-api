@@ -4,10 +4,6 @@ category: Items
 summary: Leg armour, sold in the Loyalty Points Store.
 status: published
 ===
-**Goku Legs** is an item worn in the legs slot.
+**Goku Legs** is an item worn in the legs slot. It is sold in the **Loyalty Points Store** for 200,000 Loyalty Points.
 
 {{stats item=13273}}
-
-## How to get it
-
-- Sold in the **Loyalty Points Store** for 200,000 Loyalty Points.

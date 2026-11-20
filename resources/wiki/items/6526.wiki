@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Toktz-mej-tal** is a weapon.
+**Toktz-mej-tal** is a weapon. It is sold in the **Tzhaar Hur Lek's Store** for 5,000 Tokkul.
 
 {{stats item=6526}}
-
-## How to get it
-
-- Sold in the **Tzhaar Hur Lek's Store** for 5,000 Tokkul.

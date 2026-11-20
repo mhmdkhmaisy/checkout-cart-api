@@ -4,13 +4,9 @@ category: Items
 summary: Gloves.
 status: published
 ===
-**Prophet Gloves (i)** is an item worn in the hands slot.
+**Prophet Gloves (i)** is an item worn in the hands slot. Use a [[item:9204]] on the [[item:19942]]: both are used up and you get the (i) gloves. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each).
 
 {{stats item=9203}}
-
-## How to get it
-
-- Use a [[item:9204]] on the Prophet Gloves [[item:19942]]: both are used up and you get the (i) gloves. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each).
 
 ## Used to make
 

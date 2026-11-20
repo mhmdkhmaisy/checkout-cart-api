@@ -25,12 +25,12 @@ The game remembers which aura you are hunting. Each Magical Creature kill can gi
 
 | # | Aura |
 |---|---|
-| 1 | Mystic Aura |
-| 2 | Molten Aura |
-| 3 | Nature Aura |
-| 4 | Ocean Aura |
-| 5 | Lightning Aura |
-| 6 | Arctic Aura |
+| 1 | [[item:3309|Mystic Aura]] |
+| 2 | [[item:3308|Molten Aura]] |
+| 3 | [[item:11624|Nature Aura]] |
+| 4 | [[item:11623|Ocean Aura]] |
+| 5 | [[item:3307|Lightning Aura]] |
+| 6 | [[item:3310|Arctic Aura]] |
 | 7 | [[item:11621|Shadow Aura]] |
 
 - **Wear the aura you got last** while you hunt the next one. Without it in your aura slot, your chance for the next aura is 25% worse. The first aura has no such rule.

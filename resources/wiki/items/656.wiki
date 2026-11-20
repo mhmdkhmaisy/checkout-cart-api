@@ -4,10 +4,6 @@ category: Items
 summary: Headgear, sold in the Fancy Clothing Store.
 status: published
 ===
-**Pink hat** is an item worn in the head slot.
+**Pink hat** is an item worn in the head slot. It is sold in the **Fancy Clothing Store** for 473 [[item:10835]].
 
 {{stats item=656}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 473 [[item:10835]].

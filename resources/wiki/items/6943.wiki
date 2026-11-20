@@ -4,10 +4,6 @@ category: Items
 summary: Aura.
 status: published
 ===
-**Prophet Aura** is an item worn in the aura slot.
+**Prophet Aura** is an item worn in the aura slot. Isle of Lost Souls (`::isle`) Season 2: each exchange of 7,500 [[item:21155]] gives a Prophet accessory you don't have yet.
 
 {{stats item=6943}}
-
-## How to get it
-
-- Isle of Lost Souls (`::isle`) Season 2: each exchange of 7,500 [[item:21155]] gives a Prophet accessory you don't have yet.

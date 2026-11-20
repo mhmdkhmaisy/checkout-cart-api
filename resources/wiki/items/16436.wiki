@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, an Adventure task reward.
 status: published
 ===
-**Adventure Crossbow** is a weapon.
+**Adventure Crossbow** is a weapon. It is a reward for the Adventure task *Open boxes of any kind*.
 
 {{stats item=16436}}
-
-## How to get it
-
-- Reward for the Adventure task *Open boxes of any kind*.

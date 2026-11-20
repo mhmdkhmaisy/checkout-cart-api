@@ -4,10 +4,6 @@ category: Items
 summary: Helmet, part of the starting kit.
 status: published
 ===
-**Beginner Helm** is an item worn in the head slot.
+**Beginner Helm** is an item worn in the head slot. It is part of the [[Getting Started|starting kit]] every new account gets.
 
 {{stats item=927}}
-
-## How to get it
-
-- Part of the [[Getting Started|starting kit]] every new account gets.

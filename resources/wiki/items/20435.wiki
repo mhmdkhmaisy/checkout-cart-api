@@ -4,9 +4,4 @@ category: Items
 summary: Item, sold in the Useful Aragon Store and Event Token Store.
 status: published
 ===
-**Poke Raid Progress** is an item.
-
-## How to get it
-
-- Sold in the **Event Token Store** for 15 Event Token.
-- Sold in the **Useful Aragon Store** for 20,000,000 [[item:10835]].
+**Poke Raid Progress** is an item. It is sold in the **Event Token Store** for 15 Event Token. It is sold in the **Useful Aragon Store** for 20,000,000 [[item:10835]].

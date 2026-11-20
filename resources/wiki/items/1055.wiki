@@ -4,10 +4,6 @@ category: Items
 summary: Helmet, sold in the Member Store II.
 status: published
 ===
-**Blue h'ween mask** is an item worn in the head slot.
+**Blue h'ween mask** is an item worn in the head slot. It is sold in the **Member Store II** for 40,000,000 [[item:10835]].
 
 {{stats item=1055}}
-
-## How to get it
-
-- Sold in the **Member Store II** for 40,000,000 [[item:10835]].

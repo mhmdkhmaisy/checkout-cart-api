@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, sold in the Cosmetic Store.
 status: published
 ===
-**Scythe** is a weapon.
+**Scythe** is a weapon. It is sold in the **Cosmetic Store** for 1 [[item:10835]].
 
 {{stats item=1419}}
-
-## How to get it
-
-- Sold in the **Cosmetic Store** for 1 [[item:10835]].

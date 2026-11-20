@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Willow branch** is an item.
-
-## How to get it
-
-- Sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Willow branch** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

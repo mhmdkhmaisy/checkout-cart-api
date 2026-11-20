@@ -4,10 +4,6 @@ category: Items
 summary: Helmet.
 status: published
 ===
-**Elite Cursed Helm** is an item worn in the head slot.
+**Elite Cursed Helm** is an item worn in the head slot. It can be found in the Elite Cursed chest, which you open with a [[item:18473]].
 
 {{stats item=4761}}
-
-## How to get it
-
-- Can be found in the Elite Cursed chest, which you open with a [[item:18473]].

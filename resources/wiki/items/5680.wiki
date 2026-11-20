@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, sold in the Melee shop.
 status: published
 ===
-**Dragon dagger (p+)** is a weapon.
+**Dragon dagger (p+)** is a weapon. It is sold in the **Melee shop** for 20,100 [[item:10835]].
 
 {{stats item=5680}}
-
-## How to get it
-
-- Sold in the **Melee shop** for 20,100 [[item:10835]].

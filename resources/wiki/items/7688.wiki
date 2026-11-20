@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the VIP Store.
 status: published
 ===
-**Dogecoin** is an item.
-
-## How to get it
-
-- Sold in the **VIP Store** for 3,000 Vip Points.
+**Dogecoin** is an item. It is sold in the **VIP Store** for 3,000 Vip Points.

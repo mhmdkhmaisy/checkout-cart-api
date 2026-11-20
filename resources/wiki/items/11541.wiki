@@ -4,13 +4,9 @@ category: Items
 summary: Necklace.
 status: published
 ===
-**Majestic Necklace** is an item worn in the neck slot.
+**Majestic Necklace** is an item worn in the neck slot. A rare from the Diamond Goodiebag Island chest (opened with a [[item:13441]]).
 
 {{stats item=11541}}
-
-## How to get it
-
-- A rare from the Diamond Goodiebag Island chest (opened with a [[item:13441]]).
 
 ## Used to make
 

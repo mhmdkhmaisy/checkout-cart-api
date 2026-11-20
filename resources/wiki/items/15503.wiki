@@ -4,10 +4,6 @@ category: Items
 summary: Body armour, sold in the Cosmetic Store.
 status: published
 ===
-**Royal shirt** is an item worn in the body slot.
+**Royal shirt** is an item worn in the body slot. It is sold in the **Cosmetic Store** for 10,000,000 [[item:10835]].
 
 {{stats item=15503}}
-
-## How to get it
-
-- Sold in the **Cosmetic Store** for 10,000,000 [[item:10835]].

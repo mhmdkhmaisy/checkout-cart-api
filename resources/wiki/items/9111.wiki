@@ -4,11 +4,6 @@ category: Items
 summary: Weapon, found in the Legendary Easter Egg and Mystery Easter Egg.
 status: published
 ===
-**Eggplosion Sceptre** is a weapon.
+**Eggplosion Sceptre** is a weapon. It can be found in the [[item:9119]] and [[item:9115]].
 
 {{stats item=9111}}
-
-## How to get it
-
-- Can be found in the [[item:9119]].
-- Can be found in the [[item:9115]].

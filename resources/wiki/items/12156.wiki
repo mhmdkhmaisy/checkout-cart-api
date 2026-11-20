@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials I.
 status: published
 ===
-**Honeycomb** is an item.
-
-## How to get it
-
-- Sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].
+**Honeycomb** is an item. It is sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].

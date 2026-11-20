@@ -4,10 +4,6 @@ category: Items
 summary: Boots, found in the Summer Casket.
 status: published
 ===
-**Black Pearl Boots** is an item worn in the feet slot.
+**Black Pearl Boots** is an item worn in the feet slot. It can be found in the [[item:9403]].
 
 {{stats item=9311}}
-
-## How to get it
-
-- Can be found in the [[item:9403]].

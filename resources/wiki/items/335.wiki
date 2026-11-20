@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Cook's Items.
 status: published
 ===
-**Raw trout** is an item.
-
-## How to get it
-
-- Sold in the **Cook's Items** for 1 [[item:10835]].
+**Raw trout** is an item. It is sold in the **Cook's Items** for 1 [[item:10835]].

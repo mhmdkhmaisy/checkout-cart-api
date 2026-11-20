@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Osirian Key (Medium)** is an item.
-
-## How to get it
-
-- Given for completing the Tomb of Osiris on Medium. The Osiris Master II achievement gives 50.
+**Osirian Key (Medium)** is an item. Given for completing the Tomb of Osiris on Medium. The Osiris Master II achievement gives 50.

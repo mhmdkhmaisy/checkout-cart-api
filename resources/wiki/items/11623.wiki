@@ -1,0 +1,9 @@
+type: item
+subject: 11623
+category: Items
+summary: Aura.
+status: published
+===
+**Ocean Aura** is an item worn in the aura slot. The 4th aura of the [[Aura Hunter]] chain: once you hold the auras before it, each kill of a [[npc:12832]] has a 1 in 500 chance (1 in 625 if you are not wearing [[item:11624]]), and it is guaranteed once your Magical Creature kills reach twice that number.
+
+{{stats item=11623}}

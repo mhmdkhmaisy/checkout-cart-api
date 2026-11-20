@@ -4,13 +4,9 @@ category: Items
 summary: Leg armour.
 status: published
 ===
-**Dreadfrost Robe Bottom** is an item worn in the legs slot.
+**Dreadfrost Robe Bottom** is an item worn in the legs slot. A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]]).
 
 {{stats item=11423}}
-
-## How to get it
-
-- A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]]).
 
 ## Used to make
 

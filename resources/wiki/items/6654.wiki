@@ -4,10 +4,6 @@ category: Items
 summary: Body armour, sold in the Fancy Clothing Store.
 status: published
 ===
-**Camo top** is an item worn in the body slot.
+**Camo top** is an item worn in the body slot. It is sold in the **Fancy Clothing Store** for 8,429 [[item:10835]].
 
 {{stats item=6654}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 8,429 [[item:10835]].

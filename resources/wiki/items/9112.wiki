@@ -4,12 +4,7 @@ category: Items
 summary: Item, found in the Legendary Easter Egg and Mystery Easter Egg.
 status: published
 ===
-**Easter Attachment** is an item.
-
-## How to get it
-
-- Can be found in the [[item:9119]] (1 or 3 at a time).
-- Can be found in the [[item:9115]].
+**Easter Attachment** is an item. It can be found in the [[item:9119]] (1 or 3 at a time) and [[item:9115]].
 
 ## Used to make
 

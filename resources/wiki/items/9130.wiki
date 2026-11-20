@@ -4,11 +4,7 @@ category: Items
 summary: Item, sold in the Sanctum of the Lost Kings.
 status: published
 ===
-**Voidweaver's Soul** is an item.
-
-## How to get it
-
-- Sold in the **Sanctum of the Lost Kings** for 150 Sanctum of the Lost King Points.
+**Voidweaver's Soul** is an item. It is sold in the **Sanctum of the Lost Kings** for 150 Sanctum of the Lost King Points.
 
 ## Used to make
 

@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, sold in the Mining Instructors Store.
 status: published
 ===
-**Adamant pickaxe** is a weapon.
+**Adamant pickaxe** is a weapon. It is sold in the **Mining Instructors Store** for 1 [[item:10835]].
 
 {{stats item=1271}}
-
-## How to get it
-
-- Sold in the **Mining Instructors Store** for 1 [[item:10835]].

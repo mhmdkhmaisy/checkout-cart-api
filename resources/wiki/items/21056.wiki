@@ -4,10 +4,6 @@ category: Items
 summary: Aura, sold in the Heroic store.
 status: published
 ===
-**Heroic Aura** is an item worn in the aura slot.
+**Heroic Aura** is an item worn in the aura slot. It is sold in the **Heroic store** for 15 [[item:21028]].
 
 {{stats item=21056}}
-
-## How to get it
-
-- Sold in the **Heroic store** for 15 [[item:21028]].

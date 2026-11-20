@@ -4,13 +4,7 @@ category: Items
 summary: Item, found in the Solaris Casket, Toolkit and more.
 status: published
 ===
-**Royal Shard** is an item.
-
-## How to get it
-
-- Can be found in the [[item:9402]] (2 or 5 at a time).
-- Can be found in the [[item:9403]] (2 at a time).
-- Can be found in the [[item:9265]] (2 at a time).
+**Royal Shard** is an item. It can be found in the [[item:9402]] (2 or 5 at a time), [[item:9403]] (2 at a time) and [[item:9265]] (2 at a time).
 
 ## Used to make
 

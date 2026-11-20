@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Titan Key** is an item.
-
-## How to get it
-
-- Given for every Rift of the Titans run. You can also turn 1,000 [[item:18403]] into one Titan Key by clicking the crystals.
+**Titan Key** is an item. Given for every Rift of the Titans run. You can also turn 1,000 [[item:18403]] into one Titan Key by clicking the crystals.

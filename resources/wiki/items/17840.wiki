@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**$10 Bond (untradeable)** is an item.
-
-## How to get it
-
-- New players get one as part of the referral starting package (the "where did you hear about us" choice).
+**$10 Bond (untradeable)** is an item. New players get one as part of the referral starting package (the "where did you hear about us" choice).

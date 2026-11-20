@@ -4,10 +4,6 @@ category: Items
 summary: Leg armour, sold in the Warrior's Armour Store.
 status: published
 ===
-**Bronze platelegs** is an item worn in the legs slot.
+**Bronze platelegs** is an item worn in the legs slot. It is sold in the **Warrior's Armour Store** for 22 [[item:10835]].
 
 {{stats item=1075}}
-
-## How to get it
-
-- Sold in the **Warrior's Armour Store** for 22 [[item:10835]].

@@ -1,0 +1,9 @@
+type: item
+subject: 3308
+category: Items
+summary: Aura.
+status: published
+===
+**Molten Aura** is an item worn in the aura slot. The 2nd aura of the [[Aura Hunter]] chain: once you hold the auras before it, each kill of a [[npc:12832]] has a 1 in 100 chance (1 in 125 if you are not wearing [[item:3309]]), and it is guaranteed once your Magical Creature kills reach twice that number.
+
+{{stats item=3308}}

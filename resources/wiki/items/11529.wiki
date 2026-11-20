@@ -4,13 +4,9 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Dreadfrost Staff** is a weapon.
+**Dreadfrost Staff** is a weapon. A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]]).
 
 {{stats item=11529}}
-
-## How to get it
-
-- A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]]).
 
 ## Used to make
 

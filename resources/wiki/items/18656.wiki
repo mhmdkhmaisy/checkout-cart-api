@@ -4,11 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Verdant Essence** is an item.
-
-## How to get it
-
-- Hall of the Quiver: each finished run gives 101-300 of one random essence (1 in 4 it is Verdant) plus 1-3M [[item:10835]]; boosted by the Double Drop Rate perk, the Apex or Godly Quiver and the Quiver Lover perk.
+**Verdant Essence** is an item. Hall of the Quiver: each finished run gives 101-300 of one random essence (1 in 4 it is Verdant) plus 1-3M [[item:10835]]; boosted by the Double Drop Rate perk, the Apex or Godly Quiver and the Quiver Lover perk.
 
 ## Used to make
 

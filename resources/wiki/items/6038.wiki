@@ -4,10 +4,6 @@ category: Items
 summary: Ring.
 status: published
 ===
-**Prophet's string** is an item worn in the ring slot.
+**Prophet's string** is an item worn in the ring slot. Isle of Lost Souls (`::isle`) Season 5: one of the exchange rewards for 7,500 [[item:21155]]. Use an [[item:9221]] on it to make a [[item:9220]].
 
 {{stats item=6038}}
-
-## How to get it
-
-- Isle of Lost Souls (`::isle`) Season 5: one of the exchange rewards for 7,500 [[item:21155]]. Use an [[item:9221]] on it to make a [[item:9220]].

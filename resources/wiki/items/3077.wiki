@@ -4,11 +4,6 @@ category: Items
 summary: Weapon, a Starter Zone reward.
 status: published
 ===
-**Shadow bow** is a weapon.
+**Shadow bow** is a weapon. It is a reward for stage 3 of the [[Getting Started|Starter Zone]], for 15 [[npc:5957]] kills. It can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].
 
 {{stats item=3077}}
-
-## How to get it
-
-- Reward for stage 3 of the [[Getting Started|Starter Zone]], for 15 [[npc:5957]] kills.
-- Can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].

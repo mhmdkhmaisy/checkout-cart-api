@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Harpoon** is an item.
-
-## How to get it
-
-- Sold in the **Master Fisher's Items** for 10 [[item:10835]].
+**Harpoon** is an item. It is sold in the **Master Fisher's Items** for 10 [[item:10835]].

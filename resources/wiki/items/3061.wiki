@@ -4,10 +4,6 @@ category: Items
 summary: Boots, sold in the Fancy Clothing Store.
 status: published
 ===
-**Mime boots** is an item worn in the feet slot.
+**Mime boots** is an item worn in the feet slot. It is sold in the **Fancy Clothing Store** for 6,080 [[item:10835]].
 
 {{stats item=3061}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 6,080 [[item:10835]].

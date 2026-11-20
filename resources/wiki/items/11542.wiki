@@ -4,13 +4,9 @@ category: Items
 summary: Ring.
 status: published
 ===
-**Majestic Ring** is an item worn in the ring slot.
+**Majestic Ring** is an item worn in the ring slot. A rare from the Diamond Goodiebag Island chest (opened with a [[item:13441]]).
 
 {{stats item=11542}}
-
-## How to get it
-
-- A rare from the Diamond Goodiebag Island chest (opened with a [[item:13441]]).
 
 ## Used to make
 

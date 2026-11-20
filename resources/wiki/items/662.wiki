@@ -4,10 +4,6 @@ category: Items
 summary: Headgear, sold in the Fancy Clothing Store.
 status: published
 ===
-**Cream hat** is an item worn in the head slot.
+**Cream hat** is an item worn in the head slot. It is sold in the **Fancy Clothing Store** for 933 [[item:10835]].
 
 {{stats item=662}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 933 [[item:10835]].

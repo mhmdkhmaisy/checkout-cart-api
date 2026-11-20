@@ -4,10 +4,6 @@ category: Items
 summary: Headgear, sold in the Fancy Clothing Store.
 status: published
 ===
-**Camo helmet** is an item worn in the head slot.
+**Camo helmet** is an item worn in the head slot. It is sold in the **Fancy Clothing Store** for 24,100 [[item:10835]].
 
 {{stats item=6656}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 24,100 [[item:10835]].

@@ -4,10 +4,6 @@ category: Items
 summary: Mask, sold in the Cosmetic Store.
 status: published
 ===
-**Camel mask** is an item worn in the head slot.
+**Camel mask** is an item worn in the head slot. It is sold in the **Cosmetic Store** for 500,000,000 [[item:10835]].
 
 {{stats item=7003}}
-
-## How to get it
-
-- Sold in the **Cosmetic Store** for 500,000,000 [[item:10835]].

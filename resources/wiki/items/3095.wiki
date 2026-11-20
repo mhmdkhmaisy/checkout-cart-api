@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, sold in the Pikkupstix's Materials I.
 status: published
 ===
-**Bronze claws** is a weapon.
+**Bronze claws** is a weapon. It is sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].
 
 {{stats item=3095}}
-
-## How to get it
-
-- Sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].

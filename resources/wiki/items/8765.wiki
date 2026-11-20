@@ -4,10 +4,6 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Turkey Slayer IV** is a weapon.
+**Turkey Slayer IV** is a weapon. The Pilgrim Elder upgrades a [[item:8763]] into this for 500,000 [[item:8769]] and 50,000 [[item:8771]].
 
 {{stats item=8765}}
-
-## How to get it
-
-- The Pilgrim Elder upgrades a [[item:8763]] into this for 500,000 [[item:8769]] and 50,000 [[item:8771]].

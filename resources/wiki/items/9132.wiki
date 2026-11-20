@@ -4,11 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Godly Dust** is an item.
-
-## How to get it
-
-- Break a Godly Key [[item:9159]] at the Break Anvil for 1 Godly Dust (one key per dust).
+**Godly Dust** is an item. Break a [[item:9159]] at the Break Anvil for 1 Godly Dust (one key per dust).
 
 ## Used to make
 

@@ -4,10 +4,6 @@ category: Items
 summary: Necklace, part of the starting kit.
 status: published
 ===
-**Beginner Necklace** is an item worn in the neck slot.
+**Beginner Necklace** is an item worn in the neck slot. It is part of the [[Getting Started|starting kit]] every new account gets.
 
 {{stats item=8496}}
-
-## How to get it
-
-- Part of the [[Getting Started|starting kit]] every new account gets.

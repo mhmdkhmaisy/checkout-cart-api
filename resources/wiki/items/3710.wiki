@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Perk's Contract** is an item.
-
-## How to get it
-
-- The Perk Master at home gives you one for free ("Get a Contract Scroll").
+**Perk's Contract** is an item. The Perk Master at home gives you one for free ("Get a Contract Scroll").

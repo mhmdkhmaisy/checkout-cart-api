@@ -4,10 +4,6 @@ category: Items
 summary: Leg armour.
 status: published
 ===
-**Aragon Cake Platelegs** is an item worn in the legs slot.
+**Aragon Cake Platelegs** is an item worn in the legs slot. Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.
 
 {{stats item=11546}}
-
-## How to get it
-
-- Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.

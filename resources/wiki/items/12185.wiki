@@ -4,10 +4,6 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Elite Cursed Scythe** is a weapon.
+**Elite Cursed Scythe** is a weapon. It can be found in the Elite Cursed chest, which you open with a [[item:18473]].
 
 {{stats item=12185}}
-
-## How to get it
-
-- Can be found in the Elite Cursed chest, which you open with a [[item:18473]].

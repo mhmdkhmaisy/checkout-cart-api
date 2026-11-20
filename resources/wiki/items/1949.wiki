@@ -4,10 +4,6 @@ category: Items
 summary: Headgear, sold in the Fancy Clothing Store.
 status: published
 ===
-**Chef's hat** is an item worn in the head slot.
+**Chef's hat** is an item worn in the head slot. It is sold in the **Fancy Clothing Store** for 173 [[item:10835]].
 
 {{stats item=1949}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 173 [[item:10835]].

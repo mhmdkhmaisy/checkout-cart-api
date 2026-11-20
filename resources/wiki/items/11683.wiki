@@ -4,10 +4,6 @@ category: Items
 summary: Aura, sold in the Pest Control Store.
 status: published
 ===
-**Void Aura** is an item worn in the aura slot.
+**Void Aura** is an item worn in the aura slot. It is sold in the **Pest Control Store** for 1,000 Pest Control Points.
 
 {{stats item=11683}}
-
-## How to get it
-
-- Sold in the **Pest Control Store** for 1,000 Pest Control Points.

@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials I.
 status: published
 ===
-**Spirit shards** is an item.
-
-## How to get it
-
-- Sold in the **Pikkupstix's Materials I**.
+**Spirit shards** is an item. It is sold in the **Pikkupstix's Materials I**.

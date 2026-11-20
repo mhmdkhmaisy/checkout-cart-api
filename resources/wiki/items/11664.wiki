@@ -4,10 +4,6 @@ category: Items
 summary: Headgear, sold in the Pest Control Store.
 status: published
 ===
-**Void Helmet** is an item worn in the head slot.
+**Void Helmet** is an item worn in the head slot. It is sold in the **Pest Control Store** for 1,000 Pest Control Points.
 
 {{stats item=11664}}
-
-## How to get it
-
-- Sold in the **Pest Control Store** for 1,000 Pest Control Points.

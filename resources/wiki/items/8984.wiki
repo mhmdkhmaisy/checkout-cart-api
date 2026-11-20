@@ -4,11 +4,7 @@ category: Items
 summary: Item, sold in the Wandering Merchant Shop.
 status: published
 ===
-**Wanderer Crystal** is an item.
-
-## How to get it
-
-- Sold in the **Wandering Merchant Shop** for 25,000 [[item:732]].
+**Wanderer Crystal** is an item. It is sold in the **Wandering Merchant Shop** for 25,000 [[item:732]].
 
 ## Used to make
 

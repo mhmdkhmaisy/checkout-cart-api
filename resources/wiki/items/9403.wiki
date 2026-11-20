@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Beach Ball Store.
 status: published
 ===
-**Summer Casket** is an item.
-
-## How to get it
-
-- Sold in the **Beach Ball Store** for 6 Beach Ball.
+**Summer Casket** is an item. It is sold in the **Beach Ball Store** for 6 Beach Ball.

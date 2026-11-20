@@ -4,10 +4,6 @@ category: Items
 summary: Gloves, sold in the Fancy Clothing Store.
 status: published
 ===
-**Mime gloves** is an item worn in the hands slot.
+**Mime gloves** is an item worn in the hands slot. It is sold in the **Fancy Clothing Store** for 5,420 [[item:10835]].
 
 {{stats item=3060}}
-
-## How to get it
-
-- Sold in the **Fancy Clothing Store** for 5,420 [[item:10835]].

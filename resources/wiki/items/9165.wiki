@@ -4,15 +4,9 @@ category: Items
 summary: Necklace.
 status: published
 ===
-**Godly Necklace (i)** is an item worn in the neck slot.
+**Godly Necklace (i)** is an item worn in the neck slot. A rare reward from the Godly Chest (object 4164, opened with a [[item:9159]]). One of the 20 rewards of the [[item:9404]] (which comes from the Diamond Goodiebag Island chest, key [[item:13441]]). A possible Gold-tier card from Card Packs (e.g. [[item:10600]]).
 
 {{stats item=9165}}
-
-## How to get it
-
-- A rare reward from the Godly Chest (object 4164, opened with a [[item:9159]]).
-- One of the 20 rewards of the Godly Goodiebag [[item:9404]] (which comes from the Diamond Goodiebag Island chest, key [[item:13441]]).
-- A possible Gold-tier card from Card Packs (e.g. [[item:10600]]).
 
 ## Used to make
 

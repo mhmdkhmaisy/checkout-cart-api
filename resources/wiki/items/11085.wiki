@@ -4,15 +4,9 @@ category: Items
 summary: Gloves, found in the Apex Casket, Eternal Casket and more.
 status: published
 ===
-**Owner bracelet** is an item worn in the hands slot.
+**Owner bracelet** is an item worn in the hands slot. It can be found in the [[item:17880]], [[item:17878]] and [[item:9115]].
 
 {{stats item=11085}}
-
-## How to get it
-
-- Can be found in the [[item:17880]].
-- Can be found in the [[item:17878]].
-- Can be found in the [[item:9115]].
 
 ## Used to make
 

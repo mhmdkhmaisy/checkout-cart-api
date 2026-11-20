@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, part of the starting kit.
 status: published
 ===
-**Beginner Whip** is a weapon.
+**Beginner Whip** is a weapon. It is part of the [[Getting Started|starting kit]] every new account gets.
 
 {{stats item=16588}}
-
-## How to get it
-
-- Part of the [[Getting Started|starting kit]] every new account gets.

@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, found in the Summer Casket.
 status: published
 ===
-**Black Pearl Rifle** is a weapon.
+**Black Pearl Rifle** is a weapon. It can be found in the [[item:9403]].
 
 {{stats item=9312}}
-
-## How to get it
-
-- Can be found in the [[item:9403]].

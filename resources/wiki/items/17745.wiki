@@ -4,13 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Global Donation Boss Token** is an item.
-
-## How to get it
-
-- Godly Chest (object 4164, opened with a [[item:9159]]): 1 token.
-- Goodiebag Island chest (opened with a [[item:18810]]): 3 tokens or 5 tokens.
-- Card Packs: a Bronze-tier card of 5 to 10 tokens.
+**Global Donation Boss Token** is an item. Godly Chest (object 4164, opened with a [[item:9159]]): 1 token. Goodiebag Island chest (opened with a [[item:18810]]): 3 tokens or 5 tokens. Card Packs: a Bronze-tier card of 5 to 10 tokens.
 
 ## Used to make
 

@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean kwuarm** is an item.
-
-## How to get it
-
-- Sold in the **Herblore Store** for 2 [[item:10835]].
+**Clean kwuarm** is an item. It is sold in the **Herblore Store** for 2 [[item:10835]].

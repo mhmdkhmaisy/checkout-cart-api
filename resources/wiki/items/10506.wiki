@@ -4,11 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Booster Shards** is an item.
-
-## How to get it
-
-- Break a 1.5 DMG Booster [[item:16521]] or a 1.5 DR Booster [[item:16538]] at the Break Anvil for 1 Booster Shard (the boosters come from the Godly Chest).
+**Booster Shards** is an item. Break a [[item:16521]] or a [[item:16538]] at the Break Anvil for 1 Booster Shard (the boosters come from the Godly Chest).
 
 ## Used to make
 

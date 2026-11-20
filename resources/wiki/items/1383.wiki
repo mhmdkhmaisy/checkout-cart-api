@@ -4,12 +4,6 @@ category: Items
 summary: Weapon, sold in the Magic Equipment Store, PvP Pure Store and more.
 status: published
 ===
-**Staff of water** is a weapon.
+**Staff of water** is a weapon. It is sold in the **Magic Equipment Store** for 1 [[item:10835]]. It is sold in the **PvP Pure Store** for 1 [[item:10835]]. It is sold in the **Smuggler's Items** for 1 [[item:10835]].
 
 {{stats item=1383}}
-
-## How to get it
-
-- Sold in the **Magic Equipment Store** for 1 [[item:10835]].
-- Sold in the **PvP Pure Store** for 1 [[item:10835]].
-- Sold in the **Smuggler's Items** for 1 [[item:10835]].

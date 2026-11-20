@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, sold in the Wilfred's Items.
 status: published
 ===
-**Steel hatchet** is a weapon.
+**Steel hatchet** is a weapon. It is sold in the **Wilfred's Items** for 1 [[item:10835]].
 
 {{stats item=1353}}
-
-## How to get it
-
-- Sold in the **Wilfred's Items** for 1 [[item:10835]].

@@ -4,11 +4,6 @@ category: Items
 summary: Boots, sold in the Cosmetic Store and Loyalty Points Store.
 status: published
 ===
-**Lord marshal boots** is an item worn in the feet slot.
+**Lord marshal boots** is an item worn in the feet slot. It is sold in the **Cosmetic Store** for 500,000,000 [[item:10835]]. It is sold in the **Loyalty Points Store** for 50,000 Loyalty Points.
 
 {{stats item=15043}}
-
-## How to get it
-
-- Sold in the **Cosmetic Store** for 500,000,000 [[item:10835]].
-- Sold in the **Loyalty Points Store** for 50,000 Loyalty Points.

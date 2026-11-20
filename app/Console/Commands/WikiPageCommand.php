@@ -35,6 +35,9 @@ use Illuminate\Support\Str;
  * whose text was edited on the site since its last load or export is skipped (with an error) unless --force, so a
  * reload never silently drops an editor's work. `synced_revision_id` records the revision that matches the file.
  *
+ * Output: one line per page added or changed (with what changed), skipped or wrong; unchanged pages only with -v.
+ * It ends with a table counting pages added, changed, unchanged, skipped and wrong, categories and stub pages.
+ *
  * --stubs also creates an empty draft page for every [[npc:]] / [[item:]] / {{block npc= item=}} id the text uses
  * that has no page yet, titled with the game's name (or the link's text when the id is not in the published data).
  */
@@ -47,6 +50,12 @@ class WikiPageCommand extends Command
         {--force : Also replace pages whose text was edited on the site since their last load or export}';
 
     protected $description = 'Create or update wiki pages from markup files in the repo';
+
+    /** Counts for the closing table. */
+    private array $tally = ['added' => 0, 'changed' => 0, 'unchanged' => 0, 'skipped' => 0, 'errors' => 0, 'categories' => 0, 'stubs' => 0];
+
+    /** Set when load() returns null because a page was skipped on purpose (edited on the site), not because its file is wrong. */
+    private bool $lastSkipped = false;
 
     public function handle(WikiPages $pages, WikiData $data): int
     {
@@ -66,12 +75,20 @@ class WikiPageCommand extends Command
         $contents = [];
         foreach ($files as $file) {
             $content = $this->load($file, $pages, $data);
-            $content === null ? $failed = true : $contents[] = $content;
+            if ($content === null) {
+                $failed = true;
+                $this->tally[$this->lastSkipped ? 'skipped' : 'errors']++;
+                $this->lastSkipped = false;
+            } else {
+                $contents[] = $content;
+            }
         }
 
         if ($this->option('stubs') && $contents) {
             $this->stubs(implode("\n", $contents), $pages, $data, (bool) $this->option('dry-run'));
         }
+
+        $this->summary(count($files));
 
         return $failed ? self::FAILURE : self::SUCCESS;
     }
@@ -136,6 +153,7 @@ class WikiPageCommand extends Command
             $page = WikiPage::withTrashed()->where('type', $type)->where('subject_id', $subject)->first();
             if ($page?->trashed()) {
                 $this->warn("$name: the $type $subject page was deleted on the site; skipped (restore it there first).");
+                $this->tally['skipped']++;
 
                 return $content;
             }
@@ -160,6 +178,7 @@ class WikiPageCommand extends Command
             if (!$category && !$dry) {
                 $category = WikiCategory::create(['name' => $head['category'], 'slug' => Str::slug($head['category']), 'sort' => (int) WikiCategory::max('sort') + 1]);
                 $this->line("Created category {$category->name}.");
+                $this->tally['categories']++;
             }
             $categoryId = $category?->id;
         }
@@ -171,19 +190,26 @@ class WikiPageCommand extends Command
         $where = $type === 'article' ? "/wiki/$slug" : "$type $subject (/wiki/$slug)";
 
         if ($same) {
-            $this->line("Unchanged: $where");
+            $this->tally['unchanged']++;
+            if ($this->output->isVerbose()) {
+                $this->line("Unchanged: $where");
+            }
             if (!$dry && $page->synced_revision_id !== $page->revisions()->value('id')) {
                 $page->markSynced();
             }
         } elseif ($page && !$this->sameText($page->content, $content) && $page->editedSinceSync() && !$this->option('force')) {
             // Someone changed the text on the site since this file was last loaded or exported: don't overwrite it.
+            $this->lastSkipped = true;
             $this->error("Skipped $where: its text was edited on the site since it was last loaded from or exported to a file. "
                 . "Run wiki:export to bring the site's text into the file, or --force to replace it (the site's text stays in the history).");
 
             return null;
         } elseif ($dry) {
-            $this->info(($page ? 'Would update' : 'Would create') . " $where.");
+            $this->tally[$page ? 'changed' : 'added']++;
+            $what = $page ? $this->changes($page, compact('title', 'slug', 'content', 'status', 'summary', 'categoryId')) : '';
+            $this->info(($page ? 'Would update' : 'Would create') . " $where$what.");
         } else {
+            $what = $page ? $this->changes($page, compact('title', 'slug', 'content', 'status', 'summary', 'categoryId')) : '';
             $page = $pages->save($page, [
                 'type' => $type,
                 'subject_id' => $subject,
@@ -197,7 +223,8 @@ class WikiPageCommand extends Command
                 'note' => 'Loaded from ' . $name,
             ], null, $page?->revisions()->value('id'));
             $page->markSynced();
-            $this->info(($page->wasRecentlyCreated ? 'Created' : 'Updated') . ' ' . ($type === 'article' ? '' : "$type $subject ") . "/wiki/{$page->slug} ($status).");
+            $this->tally[$page->wasRecentlyCreated ? 'added' : 'changed']++;
+            $this->info(($page->wasRecentlyCreated ? 'Created' : 'Updated') . ' ' . ($type === 'article' ? '' : "$type $subject ") . "/wiki/{$page->slug} ($status)$what.");
         }
 
         return $content;
@@ -243,10 +270,48 @@ class WikiPageCommand extends Command
                 $made++;
             }
         }
+        $this->tally['stubs'] = $made;
         $this->info(($dry ? 'Would create' : 'Created') . " $made stub pages ($skipped already had a page).");
         if (!$importId) {
             $this->warn('No game data is published, so stubs were titled from the link text.');
         }
+    }
+
+    /** What a reload changes on an existing page, e.g. " (text, summary)"; empty when nothing a reader sees changes. */
+    private function changes(WikiPage $page, array $new): string
+    {
+        $what = array_keys(array_filter([
+            'text' => !$this->sameText($page->content, $new['content']),
+            'title' => $page->title !== $new['title'],
+            'address' => $page->slug !== $new['slug'],
+            'status' => $page->status !== $new['status'],
+            'summary' => $page->summary !== $new['summary'],
+            'category' => $page->category_id !== $new['categoryId'],
+        ]));
+
+        return $what ? ' (' . implode(', ', $what) . ')' : '';
+    }
+
+    /** The closing table (left out for a single file whose own line says it all). */
+    private function summary(int $files): void
+    {
+        $t = $this->tally;
+        if ($files === 1 && !$t['unchanged'] && !$t['categories'] && !$this->option('stubs')) {
+            return;
+        }
+        if ($t['unchanged'] && !$this->output->isVerbose()) {
+            $this->line("{$t['unchanged']} unchanged page(s) not listed; add -v to list them.");
+        }
+        $this->newLine();
+        $this->table(['', $this->option('dry-run') ? 'Would be' : 'Count'], array_values(array_filter([
+            ['Pages added', $t['added']],
+            ['Pages changed', $t['changed']],
+            ['Pages unchanged', $t['unchanged']],
+            ['Pages skipped', $t['skipped']],
+            ['Files with errors', $t['errors']],
+            $t['categories'] ? ['Categories created', $t['categories']] : null,
+            $this->option('stubs') ? ['Stub pages ' . ($this->option('dry-run') ? 'to create' : 'created'), $t['stubs']] : null,
+        ])));
     }
 
     /** Same page text, ignoring line endings and blank lines at the ends (the site editor may store either). */

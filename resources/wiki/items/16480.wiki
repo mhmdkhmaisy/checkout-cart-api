@@ -4,10 +4,6 @@ category: Items
 summary: Helmet.
 status: published
 ===
-**Ascendant helmet** is an item worn in the head slot.
+**Ascendant helmet** is an item worn in the head slot. A reward for the [[item:9391]] task "Steel Trophy Completed".
 
 {{stats item=16480}}
-
-## How to get it
-
-- A reward for the Advanced Progression Book ([[item:9391]]) task "Steel Trophy Completed".

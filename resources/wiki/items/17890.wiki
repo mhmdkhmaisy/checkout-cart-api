@@ -4,10 +4,6 @@ category: Items
 summary: Leg armour, sold in the Prestige Points Store.
 status: published
 ===
-**Deluxe Stoner Pants** is an item worn in the legs slot.
+**Deluxe Stoner Pants** is an item worn in the legs slot. It is sold in the **Prestige Points Store** for 1,000 Prestige Points.
 
 {{stats item=17890}}
-
-## How to get it
-
-- Sold in the **Prestige Points Store** for 1,000 Prestige Points.

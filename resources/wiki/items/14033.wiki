@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Slayer Store.
 status: published
 ===
-**Green arsenic chest** is an item.
-
-## How to get it
-
-- Sold in the **Slayer Store**.
+**Green arsenic chest** is an item. It is sold in the **Slayer Store**.

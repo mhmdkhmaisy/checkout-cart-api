@@ -4,10 +4,6 @@ category: Items
 summary: Helmet.
 status: published
 ===
-**Aragon Cake Helmet** is an item worn in the head slot.
+**Aragon Cake Helmet** is an item worn in the head slot. Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.
 
 {{stats item=11544}}
-
-## How to get it
-
-- Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.

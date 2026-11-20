@@ -4,10 +4,6 @@ category: Items
 summary: Ring, a Starter Zone reward.
 status: published
 ===
-**Onyx ring** is an item worn in the ring slot.
+**Onyx ring** is an item worn in the ring slot. It can come out of the Starter Chest at home (rare loot), opened with a [[item:13073]].
 
 {{stats item=6575}}
-
-## How to get it
-
-- Can come out of the Starter Chest at home (rare loot), opened with a [[item:13073]].

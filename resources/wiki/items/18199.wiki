@@ -4,8 +4,4 @@ category: Items
 summary: Item, sold in the Merchant's Store.
 status: published
 ===
-**Banana** is an item.
-
-## How to get it
-
-- Sold in the **Merchant's Store** for 1 [[item:10835]].
+**Banana** is an item. It is sold in the **Merchant's Store** for 1 [[item:10835]].

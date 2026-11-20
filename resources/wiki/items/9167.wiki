@@ -4,13 +4,9 @@ category: Items
 summary: Aura, found in the Toolkit.
 status: published
 ===
-**Godly Aura (i)** is an item worn in the aura slot.
+**Godly Aura (i)** is an item worn in the aura slot. It can be found in the [[item:9265]].
 
 {{stats item=9167}}
-
-## How to get it
-
-- Can be found in the [[item:9265]].
 
 ## Used to make
 

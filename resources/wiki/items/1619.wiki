@@ -4,9 +4,4 @@ category: Items
 summary: Item, sold in the Crafting Items and Tzhaar Hur Lek's Store.
 status: published
 ===
-**Uncut ruby** is an item.
-
-## How to get it
-
-- Sold in the **Crafting Items** for 3 [[item:10835]].
-- Sold in the **Tzhaar Hur Lek's Store** for 70 Tokkul.
+**Uncut ruby** is an item. It is sold in the **Crafting Items** for 3 [[item:10835]]. It is sold in the **Tzhaar Hur Lek's Store** for 70 Tokkul.

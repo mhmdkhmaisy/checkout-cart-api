@@ -4,10 +4,6 @@ category: Items
 summary: Weapon, part of the starting kit.
 status: published
 ===
-**Beginner Crossbow** is a weapon.
+**Beginner Crossbow** is a weapon. It is part of the [[Getting Started|starting kit]] every new account gets.
 
 {{stats item=8001}}
-
-## How to get it
-
-- Part of the [[Getting Started|starting kit]] every new account gets.

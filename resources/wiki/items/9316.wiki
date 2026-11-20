@@ -4,10 +4,6 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Prophet's sceptre (i)** is a weapon.
+**Prophet's sceptre (i)** is a weapon. Use a [[item:9318]] on a [[item:8705]].
 
 {{stats item=9316}}
-
-## How to get it
-
-- Use a [[item:9318]] on a [[item:8705]].

@@ -4,10 +4,6 @@ category: Items
 summary: Helmet, sold in the Slayer Store.
 status: published
 ===
-**Peacekeeper Slayer helmet** is an item worn in the head slot.
+**Peacekeeper Slayer helmet** is an item worn in the head slot. It is sold in the **Slayer Store**.
 
 {{stats item=3949}}
-
-## How to get it
-
-- Sold in the **Slayer Store**.

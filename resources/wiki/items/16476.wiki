@@ -4,10 +4,6 @@ category: Items
 summary: Weapon.
 status: published
 ===
-**Ascendant crossbow** is a weapon.
+**Ascendant crossbow** is a weapon. A reward for the [[item:9232]] task "Chamber of Aragon Runs" (100 runs).
 
 {{stats item=16476}}
-
-## How to get it
-
-- A reward for the Expert Progression Book ([[item:9232]]) task "Chamber of Aragon Runs" (100 runs).

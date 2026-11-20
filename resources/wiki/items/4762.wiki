@@ -4,10 +4,6 @@ category: Items
 summary: Body armour.
 status: published
 ===
-**Elite Cursed Platebody** is an item worn in the body slot.
+**Elite Cursed Platebody** is an item worn in the body slot. It can be found in the Elite Cursed chest, which you open with a [[item:18473]].
 
 {{stats item=4762}}
-
-## How to get it
-
-- Can be found in the Elite Cursed chest, which you open with a [[item:18473]].

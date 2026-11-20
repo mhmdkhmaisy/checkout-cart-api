@@ -4,10 +4,6 @@ category: Items
 summary: Ring, sold in the Master Farmer's Items.
 status: published
 ===
-**Magic watering can** is an item worn in the ring slot.
+**Magic watering can** is an item worn in the ring slot. It is sold in the **Master Farmer's Items** for 1 [[item:10835]].
 
 {{stats item=18682}}
-
-## How to get it
-
-- Sold in the **Master Farmer's Items** for 1 [[item:10835]].

@@ -4,8 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Summer Tokens** is an item.
-
-## How to get it
-
-- A Summer event currency: dropped by the Summer event bosses and given as a Bingo Season 2 reward (June 2026). The Summer event isn't running, so no new tokens are given out.
+**Summer Tokens** is an item. A Summer event currency: dropped by the Summer event bosses and given as a Bingo Season 2 reward (June 2026). The Summer event isn't running, so no new tokens are given out.

@@ -4,10 +4,6 @@ category: Items
 summary: Helmet, found in the Summer Casket.
 status: published
 ===
-**Black Pearl Helm** is an item worn in the head slot.
+**Black Pearl Helm** is an item worn in the head slot. It can be found in the [[item:9403]].
 
 {{stats item=9307}}
-
-## How to get it
-
-- Can be found in the [[item:9403]].
