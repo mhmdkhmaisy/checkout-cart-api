@@ -18,6 +18,7 @@ class WikiBlocks
         'stats' => ['item', 'Equipment stats of an item'],
         'droppedby' => ['item', 'Every NPC that drops an item'],
         'list' => ['name|slot', 'A list from the game data: name=pets, bonds, bosses, slayer, rare-drops... or slot=RING'],
+        'loot' => ['item', 'Rewards of a loot box (item=<box>) or a key chest (item=<key>), by rarity, never with chances'],
         'recipe' => ['make', 'An item upgrade: make=<result> needs=<id>x<amount>,... [lost=<ids>|all] [rate=<%>] [mark=<id>]'],
     ];
 
@@ -75,6 +76,10 @@ class WikiBlocks
             }
 
             return ['html' => $html, 'key' => "$name:npc:$npcId"];
+        }
+
+        if ($name === 'loot' && $itemId !== null) {
+            return ['html' => $this->lootBlock($itemId), 'key' => "loot:item:$itemId"];
         }
 
         if (in_array($name, ['infobox', 'stats', 'droppedby'], true) && $itemId !== null) {
@@ -144,6 +149,26 @@ class WikiBlocks
             'mark' => isset($args['mark']) && ctype_digit($args['mark']) ? (int) $args['mark'] : null,
             'items' => $items,
         ])->render();
+    }
+
+    /** Every loot table of the item (its box, the chest its key opens), or a problem note when it has none. */
+    public function lootBlock(int $itemId): string
+    {
+        $tables = $this->data->lootTables($itemId);
+        if ($tables->isEmpty()) {
+            return $this->problem("Item {$itemId} is not a loot box or chest key in the game data.");
+        }
+        $hidden = $this->data->hiddenIds('item');
+        $html = '';
+        foreach ($tables as $table) {
+            $table->rewards = array_values(array_filter($table->rewards, fn ($r) => !in_array($r['item'], $hidden, true)));
+            $html .= view('wiki.blocks.loot', [
+                'table' => $table,
+                'items' => $this->data->items(array_column($table->rewards, 'item')),
+            ])->render();
+        }
+
+        return $html;
     }
 
     private function gone(string $what): string

@@ -1,7 +1,11 @@
 type: item
 subject: 16571
 category: Items
-summary: Item.
+summary: Key to the Osiris Elite chest.
 status: published
 ===
-**Osirian Key (Elite)** is an item. Given for completing the Tomb of Osiris on Elite.
+**Osirian Key (Elite)** is the key to the **Osiris Elite chest**: its rewards are listed below. Given for completing the Tomb of Osiris on Elite.
+
+## Chest rewards
+
+{{loot item=16571}}

@@ -44,6 +44,10 @@ class WikiDiff
                 $this->tables($toImportId),
                 $itemNames,
             ),
+            'lootTables' => $this->diffRows(
+                $fromImportId ? $this->lootTables($fromImportId, $itemNames) : [],
+                $this->lootTables($toImportId, $itemNames),
+            ),
         ];
     }
 
@@ -170,6 +174,23 @@ class WikiDiff
         foreach (DB::table('wiki_items')->where('import_id', $importId)->orderBy('item_id')->get() as $row) {
             $out[$row->item_id] = $this->pick($row, $fields);
         }
+
+        return $out;
+    }
+
+    /** Loot tables keyed "box:<item>" / "chest:<key>", rewards as one readable line (no weights are exported). */
+    private function lootTables(int $importId, array $itemNames): array
+    {
+        $out = [];
+        foreach (DB::table('wiki_loot_tables')->where('import_id', $importId)->get() as $row) {
+            $rewards = array_map(
+                fn ($r) => ($itemNames[$r['item']] ?? ($r['name'] ?: 'Item ' . $r['item'])) . ($r['amount'] > 1 ? ' x' . $r['amount'] : '') . " ({$r['rarity']}, {$r['group']})",
+                json_decode($row->rewards, true) ?: [],
+            );
+            sort($rewards);
+            $out["{$row->kind}:{$row->item_id}"] = ['name' => $row->name, 'rewards' => implode('; ', $rewards)];
+        }
+        ksort($out);
 
         return $out;
     }

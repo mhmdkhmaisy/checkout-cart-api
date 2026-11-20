@@ -1,10 +1,14 @@
 type: item
 subject: 9265
 category: Items
-summary: Item, dropped by 15 monsters and sold in the High-Tier Tickets Shop.
+summary: Loot box, dropped by 15 monsters and sold in the High-Tier Tickets Shop.
 status: published
 ===
-**Hydrix Casket** is an item.
+**Hydrix Casket** is a casket: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=9265}}
 
 ## How to get it
 

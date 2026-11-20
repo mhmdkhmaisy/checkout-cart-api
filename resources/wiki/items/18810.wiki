@@ -1,10 +1,14 @@
 type: item
 subject: 18810
 category: Items
-summary: Item, dropped by 14 monsters and found in the Legendary Easter Egg, Eternal Casket and more.
+summary: Opens in the chest window, dropped by 14 monsters and found in the Legendary Easter Egg, Eternal Casket and more.
 status: published
 ===
-**Goodiebag Island** is an item.
+**Goodiebag Island** opens in the chest window and gives a reward from the lists below.
+
+## Chest rewards
+
+{{loot item=18810}}
 
 ## How to get it
 

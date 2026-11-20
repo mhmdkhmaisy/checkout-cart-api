@@ -1,10 +1,14 @@
 type: item
 subject: 13441
 category: Items
-summary: Item, dropped by 3 monsters and found in the Celestial Casket.
+summary: Opens in the chest window, dropped by 3 monsters and found in the Celestial Casket.
 status: published
 ===
-**Diamond Goodiebag Island** is an item.
+**Diamond Goodiebag Island** opens in the chest window and gives a reward from the lists below.
+
+## Chest rewards
+
+{{loot item=13441}}
 
 ## How to get it
 

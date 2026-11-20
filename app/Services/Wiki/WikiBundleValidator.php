@@ -10,8 +10,8 @@ use App\Models\WikiItem;
  * Checks a decoded wiki data bundle against the export spec (schema version 1, in the remaster repo at
  * docs/wiki/api/wiki-data-export.md). Unknown extra fields are ignored so the exporter can add fields first.
  *
- * Optional fields this site already reads: npcs[].category, npcs[].teleports, npcs[].killRequirements, npcs[].slayerTask, items[].isBond
- * (docs/wiki-plan.md, section 3a).
+ * Optional fields this site already reads: npcs[].category, npcs[].teleports, npcs[].killRequirements, npcs[].slayerTask, items[].isBond,
+ * lootTables (loot box and key chest rewards, no weights) (docs/wiki-plan.md, section 3a).
  */
 class WikiBundleValidator
 {
@@ -77,7 +77,62 @@ class WikiBundleValidator
             }
         }
 
+        if (array_key_exists('lootTables', $bundle)) {
+            $this->checkLootTables($bundle['lootTables']);
+        }
+
         return array_slice($this->errors, 0, self::MAX_ERRORS);
+    }
+
+    /**
+     * Optional lootTables: [{kind: box|chest, item, name, rewards: [{item, name, amount, rarity, group: common|rare}]}].
+     * item is the box, or the chest's key. Reward items need not be exported items (the page falls back to the name).
+     */
+    private function checkLootTables(mixed $tables): void
+    {
+        if (!is_array($tables) || !array_is_list($tables)) {
+            $this->error('lootTables must be an array.');
+
+            return;
+        }
+        $seen = [];
+        foreach ($tables as $i => $t) {
+            $p = "lootTables[$i]";
+            if (!is_array($t)) {
+                $this->error("$p must be an object.");
+                continue;
+            }
+            if (!in_array($t['kind'] ?? null, ['box', 'chest'], true)) {
+                $this->error("$p.kind must be \"box\" or \"chest\".");
+            }
+            if ($this->int($t['item'] ?? null, "$p.item")) {
+                $key = ($t['kind'] ?? '') . ':' . $t['item'];
+                if (isset($seen[$key])) {
+                    $this->error("$p: item {$t['item']} has more than one {$t['kind']} table.");
+                }
+                $seen[$key] = true;
+            }
+            $this->string($t['name'] ?? null, "$p.name", 120);
+            $rewards = $t['rewards'] ?? null;
+            if (!is_array($rewards) || !array_is_list($rewards)) {
+                $this->error("$p.rewards must be an array.");
+                continue;
+            }
+            foreach ($rewards as $j => $r) {
+                $q = "$p.rewards[$j]";
+                if (!is_array($r)) {
+                    $this->error("$q must be an object.");
+                    continue;
+                }
+                $this->int($r['item'] ?? null, "$q.item");
+                $this->string($r['name'] ?? null, "$q.name", 255, true);
+                $this->int($r['amount'] ?? null, "$q.amount");
+                $this->string($r['rarity'] ?? null, "$q.rarity", 30);
+                if (!in_array($r['group'] ?? null, ['common', 'rare'], true)) {
+                    $this->error("$q.group must be \"common\" or \"rare\".");
+                }
+            }
+        }
     }
 
     /** @return array<int,true> item ids */

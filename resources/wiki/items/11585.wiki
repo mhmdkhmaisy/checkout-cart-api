@@ -1,10 +1,14 @@
 type: item
 subject: 11585
 category: Items
-summary: Item, dropped by 3 monsters and sold in the High-Tier Tickets Shop.
+summary: Loot box, dropped by 3 monsters and sold in the High-Tier Tickets Shop.
 status: published
 ===
-**Omni Casket** is an item.
+**Omni Casket** is a casket: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=11585}}
 
 ## How to get it
 

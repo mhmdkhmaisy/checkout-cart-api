@@ -1,10 +1,14 @@
 type: item
 subject: 14025
 category: Items
-summary: Item, dropped by 20 monsters and found in the Poke Raid Box.
+summary: Loot box, dropped by 20 monsters and found in the Poke Raid Box.
 status: published
 ===
-**Silver Casket** is an item.
+**Silver Casket** is a casket: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=14025}}
 
 ## How to get it
 

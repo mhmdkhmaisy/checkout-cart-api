@@ -1,10 +1,14 @@
 type: item
 subject: 5205
 category: Items
-summary: Item, dropped by 10 monsters and sold in the Blood Point Store.
+summary: Key to the Bloodslayer chest, dropped by 10 monsters and sold in the Blood Point Store.
 status: published
 ===
-**Bloodslayer Key** is an item.
+**Bloodslayer Key** is the key to the **Bloodslayer chest**: its rewards are listed below.
+
+## Chest rewards
+
+{{loot item=5205}}
 
 ## How to get it
 

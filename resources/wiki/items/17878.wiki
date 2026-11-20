@@ -1,10 +1,14 @@
 type: item
 subject: 17878
 category: Items
-summary: Item, dropped by 17 monsters and found in the Legendary Easter Egg.
+summary: Loot box, dropped by 17 monsters and found in the Legendary Easter Egg.
 status: published
 ===
-**Eternal Casket** is an item.
+**Eternal Casket** is a casket: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=17878}}
 
 ## How to get it
 

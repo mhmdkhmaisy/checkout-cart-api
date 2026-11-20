@@ -1,7 +1,11 @@
 type: item
 subject: 9709
 category: Items
-summary: Item.
+summary: Key to the Osiris Easy chest.
 status: published
 ===
-**Osirian Key (Easy)** is an item. Given for completing the Tomb of Osiris on Easy. The Osiris Master I achievement gives 25.
+**Osirian Key (Easy)** is the key to the **Osiris Easy chest**: its rewards are listed below. Given for completing the Tomb of Osiris on Easy. The Osiris Master I achievement gives 25.
+
+## Chest rewards
+
+{{loot item=9709}}

@@ -204,7 +204,7 @@ export class BlockPopover extends Popover {
         const c = cfg();
         this.type = h('select.wk-input', { 'aria-label': 'Block type' }, [
             ['drops', 'Drop table (monster)'], ['infobox', 'Infobox (monster or item)'], ['stats', 'Item stats'],
-            ['droppedby', 'Dropped by (item)'], ['list', 'List from the game data'],
+            ['droppedby', 'Dropped by (item)'], ['loot', 'Loot table (box or chest key)'], ['list', 'List from the game data'],
             ['recipe', 'Upgrade recipe (edit as wiki text)'],
         ].map(([v, l]) => h('option', { value: v, text: l })));
         this.listName = h('select.wk-input', { 'aria-label': 'List' }, [
@@ -237,7 +237,7 @@ export class BlockPopover extends Popover {
         this.view = view;
         this.pos = pos;
         this.attrs = { name: attrs.name, args: attrs.args || '' };
-        this.type.value = this.attrs.name in { drops: 1, infobox: 1, stats: 1, droppedby: 1, list: 1, recipe: 1 } ? this.attrs.name : 'drops';
+        this.type.value = this.attrs.name in { drops: 1, infobox: 1, stats: 1, droppedby: 1, loot: 1, list: 1, recipe: 1 } ? this.attrs.name : 'drops';
         if (this.attrs.name === 'list' && this.attrs.args) {
             const opt = [...this.listName.options].find((o) => this.attrs.args.split(' ').includes(o.value));
             if (opt) this.listName.value = opt.value;

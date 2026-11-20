@@ -1,10 +1,14 @@
 type: item
 subject: 13073
 category: Items
-summary: Item, dropped by 4 monsters and found in the Starter Box.
+summary: Key to the Starter Chest, dropped by 4 monsters and found in the Starter Box.
 status: published
 ===
-**Starter Key** is an item.
+**Starter Key** is the key to the **Starter Chest**: its rewards are listed below.
+
+## Chest rewards
+
+{{loot item=13073}}
 
 ## How to get it
 

@@ -1,7 +1,11 @@
 type: item
 subject: 9115
 category: Items
-summary: Item.
+summary: Loot box.
 status: published
 ===
-**Mystery Easter Egg** is an item. An Easter event item: dropped by the Easter global boss, or made by combining 50,000 Easter Egg. The Easter event isn't running, so no new ones are given out.
+**Mystery Easter Egg** is an egg: click it to open it and get a reward from the table below. An Easter event item: dropped by the Easter global boss, or made by combining 50,000 Easter Egg. The Easter event isn't running, so no new ones are given out.
+
+## Contents
+
+{{loot item=9115}}

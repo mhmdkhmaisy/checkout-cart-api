@@ -1,7 +1,11 @@
 type: item
 subject: 5232
 category: Items
-summary: Item.
+summary: Key to the Rift of the Titans chest.
 status: published
 ===
-**Titan Key** is an item. Given for every Rift of the Titans run. You can also turn 1,000 [[item:18403]] into one Titan Key by clicking the crystals.
+**Titan Key** is the key to the **Rift of the Titans chest**: its rewards are listed below. Given for every Rift of the Titans run. You can also turn 1,000 [[item:18403]] into one Titan Key by clicking the crystals.
+
+## Chest rewards
+
+{{loot item=5232}}

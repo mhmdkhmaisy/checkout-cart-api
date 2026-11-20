@@ -81,7 +81,7 @@
                         </td>
                         <td class="px-4 py-3 text-dragon-silver-dark">
                             @if($import->changes)
-                                @foreach(['npcs' => 'NPCs', 'dropTables' => 'Tables', 'items' => 'Items'] as $key => $label)
+                                @foreach(['npcs' => 'NPCs', 'dropTables' => 'Tables', 'items' => 'Items', 'lootTables' => 'Loot'] as $key => $label)
                                     @php $c = $import->changes[$key] ?? ['added' => 0, 'changed' => 0, 'removed' => 0]; @endphp
                                     <div>{{ $label }}:
                                         <span class="text-green-400">+{{ $c['added'] }}</span>

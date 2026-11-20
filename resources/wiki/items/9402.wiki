@@ -1,10 +1,14 @@
 type: item
 subject: 9402
 category: Items
-summary: Item, dropped by 9 monsters and sold in the Halloween Shop and High-Tier Tickets Shop.
+summary: Loot box, dropped by 9 monsters and sold in the Halloween Shop and High-Tier Tickets Shop.
 status: published
 ===
-**Solaris Casket** is an item.
+**Solaris Casket** is a casket: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=9402}}
 
 ## How to get it
 

@@ -1,10 +1,14 @@
 type: item
 subject: 14023
 category: Items
-summary: Item, dropped by 18 monsters and found in the Eternal Casket, Mystery Easter Egg and more.
+summary: Loot box, dropped by 18 monsters and found in the Eternal Casket, Mystery Easter Egg and more.
 status: published
 ===
-**Diamond Casket** is an item.
+**Diamond Casket** is a casket: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=14023}}
 
 ## How to get it
 

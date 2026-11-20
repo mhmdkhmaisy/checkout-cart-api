@@ -1,7 +1,11 @@
 type: item
 subject: 18473
 category: Items
-summary: Item.
+summary: Key to the Elite Cursed chest.
 status: published
 ===
-**Cursed Key** is an item. You get Cursed Keys for every Elite Cursed Barrows run, 10 from the Advanced task "Elite Cursed Barrows", and by dissolving Elite Cursed gear (10 per armour piece, 15 per weapon). They open the Elite Cursed chest.
+**Cursed Key** is the key to the **Elite Cursed chest**: its rewards are listed below. You get Cursed Keys for every Elite Cursed Barrows run, 10 from the Advanced task "Elite Cursed Barrows", and by dissolving Elite Cursed gear (10 per armour piece, 15 per weapon). They open the Elite Cursed chest.
+
+## Chest rewards
+
+{{loot item=18473}}

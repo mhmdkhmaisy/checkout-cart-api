@@ -1,7 +1,11 @@
 type: item
 subject: 9708
 category: Items
-summary: Item.
+summary: Key to the Osiris Hard chest.
 status: published
 ===
-**Osirian Key (Hard)** is an item. Given for completing the Tomb of Osiris on Hard. The Osiris Master III achievement gives 100.
+**Osirian Key (Hard)** is the key to the **Osiris Hard chest**: its rewards are listed below. Given for completing the Tomb of Osiris on Hard. The Osiris Master III achievement gives 100.
+
+## Chest rewards
+
+{{loot item=9708}}

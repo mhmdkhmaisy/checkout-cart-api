@@ -3,7 +3,7 @@
 @section('title', 'Wiki Import #' . $import->id . ' - Admin')
 
 @php
-    $kinds = ['npcs' => 'NPCs', 'dropTables' => 'Drop tables', 'items' => 'Items'];
+    $kinds = ['npcs' => 'NPCs', 'dropTables' => 'Drop tables', 'items' => 'Items', 'lootTables' => 'Loot tables'];
     $fmt = function ($v) {
         if ($v === null) return '—';
         if (is_bool($v)) return $v ? 'yes' : 'no';
@@ -104,7 +104,7 @@
         @endif
 
         @foreach($kinds as $key => $label)
-            @php $part = $changes[$key]; @endphp
+            @php $part = $changes[$key] ?? ['added' => [], 'changed' => [], 'removed' => []]; @endphp
             @if($part['added'] || $part['changed'] || $part['removed'])
                 <div class="glass-effect rounded-xl border border-dragon-border">
                     <div class="px-5 py-3 border-b border-dragon-border text-dragon-silver font-semibold">{{ $label }}</div>

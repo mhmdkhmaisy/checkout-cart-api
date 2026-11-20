@@ -1,7 +1,11 @@
 type: item
 subject: 11209
 category: Items
-summary: Item.
+summary: Key to the Forsaken Chest.
 status: published
 ===
-**Forsaken Key** is an item. Given for every Forsaken Trinity run.
+**Forsaken Key** is the key to the **Forsaken Chest**: its rewards are listed below. Given for every Forsaken Trinity run.
+
+## Chest rewards
+
+{{loot item=11209}}

@@ -1,10 +1,14 @@
 type: item
 subject: 14926
 category: Items
-summary: Item, dropped by 8 monsters and sold in the Starters store.
+summary: Loot box, dropped by 8 monsters and sold in the Starters store.
 status: published
 ===
-**Starter Box** is an item.
+**Starter Box** is a box: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=14926}}
 
 ## How to get it
 

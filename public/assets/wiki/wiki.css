@@ -354,6 +354,21 @@
 .wk-quicklinks a { padding: 0.3rem 0.8rem; font-size: 0.85rem; background: var(--wk-bg); border: 1px solid var(--wk-border); border-radius: 999px; }
 .wk-quicklinks a:hover { border-color: var(--wk-gold); }
 
+/* Loot box and chest rewards ({{loot}}). --rarity is the game's colour for the rarity (WikiLootTable::colour); the text
+ * is lightened a little so the darker ones (Rare blue, Epic purple) stay readable on the dark sheet. Never a chance. */
+.wk-loot { margin: 0.6rem 0 1.2rem; }
+.wk-loot-key { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin-bottom: 0.6rem; }
+.wk-loot-keylabel { margin-right: 0.2rem; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--wk-dim); }
+.wk-loot-count { margin-left: auto; font-size: 0.8rem; color: var(--wk-faint); }
+.wk-rarity { display: inline-block; padding: 0.08rem 0.55rem; border-radius: 999px; font-size: 0.78rem; font-weight: 700; white-space: nowrap;
+    color: color-mix(in srgb, var(--rarity, #c0c0c0) 72%, #fff); background: color-mix(in srgb, var(--rarity, #c0c0c0) 16%, #0b0909);
+    border: 1px solid color-mix(in srgb, var(--rarity, #c0c0c0) 65%, transparent); text-shadow: 0 1px 0 #000; }
+.wk-loot-table tbody tr { box-shadow: inset 3px 0 0 var(--rarity, transparent); }
+.wk-loot-item { display: inline-flex; align-items: center; gap: 0.5rem; }
+.wk-loot-group { margin: 1rem 0 0.4rem; font-size: 1rem; color: var(--wk-gold); }
+.wk-loot-group.is-rare { color: #6fb2ff; }
+.wk-loot-group small { font-weight: 400; color: var(--wk-faint); }
+
 /* ==== Wiki shell (wiki/layout.blade.php): a classic wiki layout in the site's colours =====================
  * Sidebar navigation, page tabs on top of one article sheet, flat sections with serif headings, an infobox that
  * floats right with the text wrapping around it, bordered tables. Overrides the card look above for every page

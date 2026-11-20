@@ -1,10 +1,14 @@
 type: item
 subject: 13996
 category: Items
-summary: Item, dropped by 19 monsters and found in the Eternal Casket, Apex Casket and more.
+summary: Loot box, dropped by 19 monsters and found in the Eternal Casket, Apex Casket and more.
 status: published
 ===
-**Mythical Casket** is an item.
+**Mythical Casket** is a casket: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=13996}}
 
 ## How to get it
 

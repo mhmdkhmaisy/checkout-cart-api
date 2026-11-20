@@ -64,6 +64,7 @@ class WikiImporter
                     'npcs' => count($bundle['npcs']),
                     'dropTables' => count($bundle['dropTables']),
                     'items' => count($bundle['items']),
+                    'lootTables' => count($bundle['lootTables'] ?? []),
                 ],
                 'compared_to_import_id' => $published?->id,
                 'uploaded_via' => $via,
@@ -205,6 +206,24 @@ class WikiImporter
             $rows[] = $row;
         }
         $this->insert('wiki_items', $rows);
+
+        $rows = [];
+        foreach ($bundle['lootTables'] ?? [] as $t) {
+            $rows[] = [
+                'import_id' => $importId,
+                'kind' => $t['kind'],
+                'item_id' => $t['item'],
+                'name' => $t['name'],
+                'rewards' => json_encode(array_map(fn ($r) => [
+                    'item' => $r['item'],
+                    'name' => $r['name'],
+                    'amount' => $r['amount'],
+                    'rarity' => $r['rarity'],
+                    'group' => $r['group'],
+                ], $t['rewards'])),
+            ];
+        }
+        $this->insert('wiki_loot_tables', $rows);
     }
 
     private function insert(string $table, array $rows): void

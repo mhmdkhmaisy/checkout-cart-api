@@ -1,7 +1,11 @@
 type: item
 subject: 9403
 category: Items
-summary: Item, sold in the Beach Ball Store.
+summary: Loot box, sold in the Beach Ball Store.
 status: published
 ===
-**Summer Casket** is an item. It is sold in the [[Beach Ball Store]] for 6 Beach Ball.
+**Summer Casket** is a casket: click it to open it and get a reward from the table below. It is sold in the [[Beach Ball Store]] for 6 Beach Ball.
+
+## Contents
+
+{{loot item=9403}}

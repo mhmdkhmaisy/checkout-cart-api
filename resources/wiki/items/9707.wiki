@@ -1,7 +1,11 @@
 type: item
 subject: 9707
 category: Items
-summary: Item.
+summary: Key to the Osiris Medium chest.
 status: published
 ===
-**Osirian Key (Medium)** is an item. Given for completing the Tomb of Osiris on Medium. The Osiris Master II achievement gives 50.
+**Osirian Key (Medium)** is the key to the **Osiris Medium chest**: its rewards are listed below. Given for completing the Tomb of Osiris on Medium. The Osiris Master II achievement gives 50.
+
+## Chest rewards
+
+{{loot item=9707}}

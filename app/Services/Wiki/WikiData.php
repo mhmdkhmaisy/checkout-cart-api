@@ -7,6 +7,7 @@ use App\Models\WikiDropTable;
 use App\Models\WikiHiddenSubject;
 use App\Models\WikiImport;
 use App\Models\WikiItem;
+use App\Models\WikiLootTable;
 use App\Models\WikiNpc;
 use Illuminate\Support\Collection;
 
@@ -72,6 +73,20 @@ class WikiData
         }
 
         return WikiItem::where('import_id', $this->importId())->whereIn('item_id', array_unique($itemIds))->get()->keyBy('item_id');
+    }
+
+    /** The loot tables of an item: the box it opens ("box") and/or the chest its key opens ("chest"). */
+    public function lootTables(int $itemId): Collection
+    {
+        return $this->importId()
+            ? WikiLootTable::where('import_id', $this->importId())->where('item_id', $itemId)->orderBy('kind')->get()
+            : collect();
+    }
+
+    /** Every box and key item id with a loot table, keyed by item id => kind. */
+    public function lootItemIds(): array
+    {
+        return $this->importId() ? WikiLootTable::where('import_id', $this->importId())->pluck('kind', 'item_id')->all() : [];
     }
 
     public function dropTable(string $key): ?WikiDropTable

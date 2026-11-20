@@ -150,6 +150,7 @@
             <label><input type="radio" name="wkBlockType" value="infobox"> Infobox (NPC or item)</label>
             <label><input type="radio" name="wkBlockType" value="stats"> Stats (item)</label>
             <label><input type="radio" name="wkBlockType" value="droppedby"> Dropped by (item)</label>
+            <label><input type="radio" name="wkBlockType" value="loot"> Loot (box or chest key)</label>
         </div>
         <input type="search" class="wk-input" id="wkPickerSearch" placeholder="Search by name or id" autocomplete="off">
         <div class="wk-picker-results" id="wkPickerResults"></div>

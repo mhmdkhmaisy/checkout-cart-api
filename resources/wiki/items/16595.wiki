@@ -1,10 +1,14 @@
 type: item
 subject: 16595
 category: Items
-summary: Item, dropped by 1 monster.
+summary: Loot box, dropped by 1 monster.
 status: published
 ===
-**Celestial Casket** is an item.
+**Celestial Casket** is a casket: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=16595}}
 
 ## How to get it
 

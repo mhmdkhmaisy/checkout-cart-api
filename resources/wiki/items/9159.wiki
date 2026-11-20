@@ -1,10 +1,14 @@
 type: item
 subject: 9159
 category: Items
-summary: Item, dropped by 18 monsters and found in the Legendary Easter Egg, Omni Casket and more.
+summary: Key to the Godly Chest, dropped by 18 monsters and found in the Legendary Easter Egg, Omni Casket and more.
 status: published
 ===
-**Godly Key** is an item.
+**Godly Key** is the key to the **Godly Chest**: its rewards are listed below.
+
+## Chest rewards
+
+{{loot item=9159}}
 
 ## How to get it
 

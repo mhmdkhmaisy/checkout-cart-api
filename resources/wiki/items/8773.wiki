@@ -1,10 +1,14 @@
 type: item
 subject: 8773
 category: Items
-summary: Item, dropped by 3 monsters and made with the item upgrader.
+summary: Opens in the chest window, dropped by 3 monsters and made with the item upgrader.
 status: published
 ===
-**Thanksgiving box** is an item.
+**Thanksgiving box** opens in the chest window and gives a reward from the lists below.
+
+## Chest rewards
+
+{{loot item=8773}}
 
 ## How to get it
 

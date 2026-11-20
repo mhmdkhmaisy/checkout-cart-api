@@ -91,6 +91,9 @@
 .wk-reforged .wk-bonus-group .is-pos { color: var(--rf-green); }
 .wk-reforged .wk-bonus-group .is-neg { color: var(--rf-crimson-bright); }
 .wk-reforged .wk-recipe { border-radius: 2px; }
+.wk-reforged .wk-rarity { border-radius: 2px; font-family: var(--rf-font-pixel); font-weight: 400; font-size: 0.62rem; letter-spacing: 0.04em; padding: 0.2rem 0.5rem; }
+.wk-reforged .wk-loot-group { font-family: var(--rf-font-display); color: var(--rf-gold); }
+.wk-reforged .wk-loot-group.is-rare { color: #6fb2ff; }
 
 .wk-reforged .wk-side { top: 1.5rem; }
 

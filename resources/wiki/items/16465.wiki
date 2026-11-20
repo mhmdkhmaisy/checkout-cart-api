@@ -1,10 +1,14 @@
 type: item
 subject: 16465
 category: Items
-summary: Item, dropped by 49 monsters and found in the Godly Casket, Gold Casket and more.
+summary: Loot box, dropped by 49 monsters and found in the Godly Casket, Gold Casket and more.
 status: published
 ===
-**PvM Box** is an item.
+**PvM Box** is a box: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=16465}}
 
 ## How to get it
 

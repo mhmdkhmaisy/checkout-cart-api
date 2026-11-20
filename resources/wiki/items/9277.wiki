@@ -1,7 +1,11 @@
 type: item
 subject: 9277
 category: Items
-summary: Item.
+summary: Key to the Sanctum of the Lost Kings (Hard) chest.
 status: published
 ===
-**Sanctum Key (Hard)** is an item. Given for completing the Sanctum of the Lost Kings on Hard.
+**Sanctum Key (Hard)** is the key to the **Sanctum of the Lost Kings (Hard) chest**: its rewards are listed below. Given for completing the Sanctum of the Lost Kings on Hard.
+
+## Chest rewards
+
+{{loot item=9277}}

@@ -1,10 +1,14 @@
 type: item
 subject: 14024
 category: Items
-summary: Item, dropped by 25 monsters and found in the Godly Casket.
+summary: Loot box, dropped by 25 monsters and found in the Godly Casket.
 status: published
 ===
-**Gold Casket** is an item.
+**Gold Casket** is a casket: click it to open it and get a reward from the table below.
+
+## Contents
+
+{{loot item=14024}}
 
 ## How to get it
 

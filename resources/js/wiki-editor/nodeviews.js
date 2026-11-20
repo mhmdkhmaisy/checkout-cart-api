@@ -8,7 +8,7 @@ import { imageAllowed, imageUrl, CALLOUT_STYLES } from './schema.js';
 
 export const blockSource = (attrs) => '{{' + attrs.name + (attrs.args ? ' ' + attrs.args : '') + '}}';
 
-const BLOCK_LABELS = { infobox: 'Infobox', drops: 'Drop table', stats: 'Item stats', droppedby: 'Dropped by', list: 'List', recipe: 'Upgrade recipe' };
+const BLOCK_LABELS = { infobox: 'Infobox', drops: 'Drop table', stats: 'Item stats', droppedby: 'Dropped by', loot: 'Loot table', list: 'List', recipe: 'Upgrade recipe' };
 
 export function describeBlock(attrs) {
     const args = Object.fromEntries(attrs.args.split(' ').filter(Boolean).map((p) => p.split('=')));

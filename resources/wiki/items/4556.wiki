@@ -1,7 +1,11 @@
 type: item
 subject: 4556
 category: Items
-summary: Item, sold in the Useful Aragon Store.
+summary: Loot box, sold in the Useful Aragon Store.
 status: published
 ===
-**Poke Raid Box** is an item. It is sold in the [[Useful Aragon Store]] for 100,000,000 [[item:10835]].
+**Poke Raid Box** is a box: click it to open it and get a reward from the table below. It is sold in the [[Useful Aragon Store]] for 100,000,000 [[item:10835]].
+
+## Contents
+
+{{loot item=4556}}

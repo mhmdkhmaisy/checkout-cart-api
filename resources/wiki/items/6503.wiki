@@ -1,10 +1,14 @@
 type: item
 subject: 6503
 category: Items
-summary: Item, dropped by 1 monster.
+summary: Key to the Halloween Chest, dropped by 1 monster.
 status: published
 ===
-**Halloween box** is an item.
+**Halloween box** opens the **Halloween Chest**: its rewards are listed below.
+
+## Chest rewards
+
+{{loot item=6503}}
 
 ## How to get it
 

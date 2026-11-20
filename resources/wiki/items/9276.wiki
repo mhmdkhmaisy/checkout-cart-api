@@ -1,7 +1,11 @@
 type: item
 subject: 9276
 category: Items
-summary: Item.
+summary: Key to the Sanctum of the Lost Kings (Medium) chest.
 status: published
 ===
-**Sanctum Key (Medium)** is an item. Given for completing the Sanctum of the Lost Kings on Medium.
+**Sanctum Key (Medium)** is the key to the **Sanctum of the Lost Kings (Medium) chest**: its rewards are listed below. Given for completing the Sanctum of the Lost Kings on Medium.
+
+## Chest rewards
+
+{{loot item=9276}}
