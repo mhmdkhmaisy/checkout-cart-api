@@ -37,7 +37,7 @@ class WikiController extends Controller
         $groups = collect();
 
         if ($import) {
-            $npcs = WikiNpc::where('import_id', $import->id)->whereNotIn('npc_id', $this->data->hiddenIds('npc'))->orderBy('name')->get(['npc_id', 'name', 'combat', 'category', 'slayer_level']);
+            $npcs = WikiNpc::where('import_id', $import->id)->whereNotIn('npc_id', $this->data->hiddenIds('npc'))->orderBy('name')->get(['npc_id', 'name', 'combat', 'category', 'slayer_level', 'slayer_task']);
             $groups = $npcs->groupBy(fn ($n) => $n->category ?? 'OTHER')
                 ->sortBy(fn ($list, $key) => array_search($key, array_keys(self::CATEGORIES), true) === false ? 99 : array_search($key, array_keys(self::CATEGORIES), true));
         }
