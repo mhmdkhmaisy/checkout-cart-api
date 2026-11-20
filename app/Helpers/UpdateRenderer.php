@@ -81,11 +81,41 @@ class UpdateRenderer
         $lines = explode("\n", $text);
         $html = '';
         $listStack = [];
-        
-        foreach ($lines as $line) {
+        $lineCount = count($lines);
+
+        for ($i = 0; $i < $lineCount; $i++) {
+            $line = $lines[$i];
             $trimmedLine = ltrim($line);
             $indentLevel = (strlen($line) - strlen($trimmedLine)) / 2; // Assuming 2 spaces per indent
-            
+
+            // Quotes, same as Discord: ">>> " quotes every remaining line, "> " quotes consecutive lines
+            if (preg_match('/^>(>>)?(\s|$)/', $trimmedLine, $quoteMatch)) {
+                // Close any open lists
+                while (!empty($listStack)) {
+                    array_pop($listStack);
+                    $html .= '</ul>';
+                }
+
+                $quoteLines = [];
+                if (!empty($quoteMatch[1])) {
+                    $quoteLines[] = preg_replace('/^>>>\s?/', '', $trimmedLine);
+                    while ($i + 1 < $lineCount) {
+                        $quoteLines[] = $lines[++$i];
+                    }
+                } else {
+                    $quoteLines[] = preg_replace('/^>\s?/', '', $trimmedLine);
+                    while ($i + 1 < $lineCount && preg_match('/^>(?!>>)(\s|$)/', ltrim($lines[$i + 1]))) {
+                        $quoteLines[] = preg_replace('/^>\s?/', '', ltrim($lines[++$i]));
+                    }
+                }
+
+                // Quote content supports the same formatting (lists, headings, inline styles)
+                $html .= '<blockquote style="border-left: 4px solid var(--primary-color, #d40000); background: rgba(255, 255, 255, 0.04); margin: 0.5rem 0 1rem; padding: 0.5rem 1rem; border-radius: 0 6px 6px 0; color: var(--text-color, #ccc);">'
+                       . self::formatRichText(implode("\n", $quoteLines))
+                       . '</blockquote>';
+                continue;
+            }
+
             // Check for markdown heading (# H1, ## H2, ### H3)
             if (preg_match('/^(#{1,3})\s+(.+)$/', $trimmedLine, $matches)) {
                 // Close any open lists

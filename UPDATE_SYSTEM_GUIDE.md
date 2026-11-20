@@ -151,7 +151,11 @@ Updates only use webhooks with `event_type = 'update.published'` and `is_active 
 | `**bold**` | `<strong>` (primary color) | passed through (Discord bold) |
 | `*italic*` | `<em>` | passed through (Discord italic) |
 | `` `code` `` | highlighted `<code>` | passed through (Discord inline code) |
+| `> quoted line` (consecutive `>` lines form one quote) | `<blockquote>` (left border) | passed through (Discord quote) |
+| `>>> text` (quotes this line and **every line after it** in the paragraph) | one `<blockquote>` | passed through (Discord multi-line quote) |
 | any other line | `<p>` | plain line |
+
+Quote contents use the same formatting, so a quote can hold lists, headings, bold and so on (`> - item`, `> **Note:** …`). A `>` in the middle of a line (`5 > 3`) is just text.
 
 HTML is escaped on the website (`e()`), so raw HTML in a paragraph shows up as text.
 
