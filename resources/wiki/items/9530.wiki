@@ -10,12 +10,18 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:17878]], 2.7% of rewards.
-- Made with the item upgrader from 100,000,000 [[item:10835]], [[item:13699]] and [[item:12178]]. The upgrade has a 50% chance of success. On a failure, the [[item:10835]] and [[item:13699]] are lost; the rest is kept.
+- Can be found in the [[item:17878]].
+
+### How to make
+
+{{recipe make=9530 needs=10835x100000000,13699,12178 lost=10835,13699 rate=50}}
 
 ## Used to make
 
-- [[item:5228]] (1 needed)
-- [[item:9214]] (1 needed)
-- [[item:9266]] (1 needed)
-- [[item:9270]] (1 needed)
+{{recipe make=9214 needs=9530,8800x10000 mark=9530}}
+
+{{recipe make=9266 needs=9530,8800x10000 mark=9530}}
+
+{{recipe make=9270 needs=9530,8800x10000 mark=9530}}
+
+{{recipe make=5228 needs=10835x500000000,11314x2,9530 mark=9530}}

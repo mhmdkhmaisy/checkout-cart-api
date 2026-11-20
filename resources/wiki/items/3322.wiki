@@ -10,7 +10,7 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:16465]], 7.8% of rewards.
+- Can be found in the [[item:16465]].
 - Can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].
 
 {{droppedby item=3322}}

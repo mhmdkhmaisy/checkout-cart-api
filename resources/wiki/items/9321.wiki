@@ -8,9 +8,9 @@ status: published
 
 ## How to get it
 
-- Found in the **Mythical Pet Box**, 2.5% of rewards.
-- Found in the [[item:9323]], 0.42% of rewards.
+- Can be found in the [[item:9323]].
+- Can be found in the **Mythical Pet Box**.
 
 ## Used to make
 
-- [[item:18451]] (1 needed)
+{{recipe make=18451 needs=9262,9321,9322,9264,13233x10000,14818x250,9258x3000000 mark=9321}}

@@ -10,7 +10,7 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:16461]], 4.4% of rewards.
-- Found in the [[item:4556]], 1.8% of rewards.
+- Can be found in the [[item:4556]].
+- Can be found in the [[item:16461]].
 
 {{droppedby item=5088}}

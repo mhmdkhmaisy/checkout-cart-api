@@ -8,11 +8,11 @@ import { imageAllowed, imageUrl, CALLOUT_STYLES } from './schema.js';
 
 export const blockSource = (attrs) => '{{' + attrs.name + (attrs.args ? ' ' + attrs.args : '') + '}}';
 
-const BLOCK_LABELS = { infobox: 'Infobox', drops: 'Drop table', stats: 'Item stats', droppedby: 'Dropped by', list: 'List' };
+const BLOCK_LABELS = { infobox: 'Infobox', drops: 'Drop table', stats: 'Item stats', droppedby: 'Dropped by', list: 'List', recipe: 'Upgrade recipe' };
 
 export function describeBlock(attrs) {
     const args = Object.fromEntries(attrs.args.split(' ').filter(Boolean).map((p) => p.split('=')));
-    const what = args.npc ? 'monster ' + args.npc : args.item ? 'item ' + args.item : args.name ? args.name.replace(/-/g, ' ')
+    const what = args.npc ? 'monster ' + args.npc : args.item ? 'item ' + args.item : args.make ? 'makes item ' + args.make : args.name ? args.name.replace(/-/g, ' ')
         : args.slot ? args.slot.replace(/-/g, ' ') + ' slot' : '';
     return (BLOCK_LABELS[attrs.name] || attrs.name) + (what ? ' · ' + what : '');
 }

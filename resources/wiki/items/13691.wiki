@@ -8,17 +8,18 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9402]], 10% of rewards.
-- Found in the [[item:9265]], 5% of rewards.
-- Found in the [[item:9119]], 2.5% of rewards.
-- Found in the [[item:17878]], 2% of rewards.
-- Found in the [[item:13996]], 1.2% of rewards.
-- Found in the [[item:14023]], 1.2% of rewards.
-- Found in the [[item:17880]], 1.2% of rewards.
+- Can be found in the [[item:17880]].
+- Can be found in the [[item:14023]].
+- Can be found in the [[item:17878]].
+- Can be found in the [[item:9119]].
+- Can be found in the [[item:13996]].
+- Can be found in the [[item:9402]].
+- Can be found in the [[item:9265]].
 
 {{droppedby item=13691}}
 
 ## Used to make
 
-- [[item:10946]] (2 needed, 50% success, kept on a failure)
-- [[item:11322]] (1 needed, 33% success, lost on a failure)
+{{recipe make=11322 needs=10946x2,13691 lost=13691 rate=33 mark=13691}}
+
+{{recipe make=10946 needs=10835x250000000,13691x2 lost=10835 rate=50 mark=13691}}

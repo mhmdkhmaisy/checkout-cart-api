@@ -9,7 +9,10 @@ status: published
 ## How to get it
 
 - Sold in the **High-Tier Tickets Shop** for 2,000 High Tier Tickets.
-- Found in the [[item:16595]], 1% of rewards.
-- Made with the item upgrader from 2 [[item:10946]] and [[item:13691]]. The upgrade has a 33% chance of success. On a failure, the [[item:13691]] is lost; the rest is kept.
+- Can be found in the [[item:16595]].
+
+### How to make
+
+{{recipe make=11322 needs=10946x2,13691 lost=13691 rate=33}}
 
 {{droppedby item=11322}}

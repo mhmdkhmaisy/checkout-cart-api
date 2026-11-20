@@ -8,13 +8,13 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9323]], 10% of rewards (5 at a time).
-- Found in the [[item:14023]], 9.1% of rewards (1 or 2 at a time).
-- Found in the [[item:17878]], 8% of rewards (5 at a time).
-- Found in the [[item:17880]], 8% of rewards (10 at a time).
-- Found in the [[item:13996]], 6.7% of rewards (2 at a time).
-- Found in the [[item:9115]], 6.7% of rewards (2 at a time).
-- Found in the [[item:9119]], 6.7% of rewards (5 at a time).
-- Found in the [[item:14024]], 2.5% of rewards.
+- Can be found in the [[item:17880]] (10 at a time).
+- Can be found in the [[item:14023]] (1 or 2 at a time).
+- Can be found in the [[item:17878]] (5 at a time).
+- Can be found in the [[item:14024]].
+- Can be found in the [[item:9119]] (5 at a time).
+- Can be found in the [[item:9323]] (5 at a time).
+- Can be found in the [[item:9115]] (2 at a time).
+- Can be found in the [[item:13996]] (2 at a time).
 
 {{droppedby item=5020}}

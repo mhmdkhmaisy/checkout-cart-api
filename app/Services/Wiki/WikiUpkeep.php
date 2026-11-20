@@ -48,6 +48,15 @@ class WikiUpkeep
             foreach ($pairs as $p) {
                 $refs[strtolower($p[1])][] = (int) $p[2];
             }
+            // {{recipe make=.. needs=1x2,3 mark=..}}: every id is an item
+            preg_match_all('/\b(make|needs|mark)\s*=\s*([\dx,]+)/i', $args, $recipe, PREG_SET_ORDER);
+            foreach ($recipe as $r) {
+                foreach (explode(',', $r[2]) as $part) {
+                    if (preg_match('/^(\d+)/', $part, $id)) {
+                        $refs['item'][] = (int) $id[1];
+                    }
+                }
+            }
         }
 
         return [

@@ -18,6 +18,7 @@ class WikiBlocks
         'stats' => ['item', 'Equipment stats of an item'],
         'droppedby' => ['item', 'Every NPC that drops an item'],
         'list' => ['name|slot', 'A list from the game data: name=pets, bonds, bosses, slayer, rare-drops... or slot=RING'],
+        'recipe' => ['make', 'An item upgrade: make=<result> needs=<id>x<amount>,... [lost=<ids>|all] [rate=<%>] [mark=<id>]'],
     ];
 
     // Rows an embedded list shows before its "All N" link.
@@ -47,6 +48,10 @@ class WikiBlocks
 
         if ($name === 'list') {
             return ['html' => $this->listBlock($args), 'key' => null];
+        }
+
+        if ($name === 'recipe') {
+            return ['html' => $this->recipeBlock($args), 'key' => null];
         }
 
         if (in_array($name, ['infobox', 'drops'], true) && $npcId !== null) {
@@ -106,6 +111,39 @@ class WikiBlocks
         }
 
         return view('wiki.blocks.list', ['list' => $list, 'embedded' => true])->render();
+    }
+
+    /**
+     * {{recipe make=2542 needs=18925,12159x2,10835x50000000 lost=12159,10835 rate=45 mark=2542}}: the ingredients
+     * (amount after "x"), which are lost when the upgrade fails ("all" for every one), the success chance (none =
+     * always works) and an ingredient to highlight (the page's own item, under "Used to make").
+     */
+    private function recipeBlock(array $args): string
+    {
+        $make = isset($args['make']) && ctype_digit($args['make']) ? (int) $args['make'] : null;
+        if ($make === null || !isset($args['needs'])) {
+            return $this->problem('{{recipe}} needs make=<item id> and needs=<id>x<amount>,..., e.g. {{recipe make=2542 needs=18925,12159x2 rate=45}}.');
+        }
+        $needs = [];
+        foreach (explode(',', $args['needs']) as $part) {
+            if (preg_match('/^(\d+)(?:x(\d+))?$/i', trim($part), $m)) {
+                $needs[] = ['id' => (int) $m[1], 'amount' => isset($m[2]) ? (int) $m[2] : 1];
+            }
+        }
+        $lostAll = strtolower($args['lost'] ?? '') === 'all';
+        $lost = $lostAll ? array_column($needs, 'id') : array_map('intval', array_filter(explode(',', $args['lost'] ?? ''), 'ctype_digit'));
+        $rate = isset($args['rate']) && ctype_digit($args['rate']) ? min(100, (int) $args['rate']) : 100;
+        $ids = array_merge([$make], array_column($needs, 'id'));
+        $items = $this->data->items($ids)->reject(fn ($i) => $this->data->isHidden('item', $i->item_id));
+
+        return view('wiki.blocks.recipe', [
+            'make' => $make,
+            'needs' => $needs,
+            'lost' => $rate < 100 ? $lost : [],
+            'rate' => $rate,
+            'mark' => isset($args['mark']) && ctype_digit($args['mark']) ? (int) $args['mark'] : null,
+            'items' => $items,
+        ])->render();
     }
 
     private function gone(string $what): string

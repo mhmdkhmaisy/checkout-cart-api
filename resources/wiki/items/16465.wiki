@@ -9,8 +9,8 @@ status: published
 ## How to get it
 
 - Sold in the **Loyalty Points Store** for 10,000 Loyalty Points.
-- Found in the [[item:14025]], 11% of rewards (3 at a time).
-- Found in the [[item:14024]], 10% of rewards (5 at a time).
-- Found in the [[item:4556]], 1.8% of rewards.
+- Can be found in the [[item:14025]] (3 at a time).
+- Can be found in the [[item:14024]] (5 at a time).
+- Can be found in the [[item:4556]].
 
 {{droppedby item=16465}}

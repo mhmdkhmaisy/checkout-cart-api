@@ -12,4 +12,4 @@ status: published
 
 ## Used to make
 
-- [[item:9138]] (1 needed)
+{{recipe make=9138 needs=21097x25000,9154,7629x25000000,14818x15 mark=9154}}

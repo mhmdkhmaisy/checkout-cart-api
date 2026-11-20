@@ -12,6 +12,8 @@ status: published
 
 ## Used to make
 
-- [[item:9135]] (1 needed)
-- [[item:9136]] (1 needed)
-- [[item:19945]] (1 needed)
+{{recipe make=19945 needs=9118,20950x2,21156,14818x25,7629x100000000 mark=9118}}
+
+{{recipe make=9136 needs=9118,15193x2,9134,14818x25,7629x100000000 mark=9118}}
+
+{{recipe make=9135 needs=9118,9281x2,9130,14818x25,7629x100000000 mark=9118}}

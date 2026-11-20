@@ -7,3 +7,7 @@ status: published
 **Gladiator platelegs** is an item worn in the legs slot.
 
 {{stats item=2609}}
+
+## How to get it
+
+- A Treasure Trails reward. Clue scrolls are not in the game right now, so it can't be obtained; existing ones are still kept.

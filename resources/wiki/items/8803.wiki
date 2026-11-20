@@ -10,10 +10,10 @@ status: published
 
 - Sold in the **Beach Ball Store** for 35 Beach Ball.
 - Sold in the **Wandering Merchant Shop** for 20,000 Wandering Merchant Token.
-- Found in the **Mythical Pet Box**, 6% of rewards.
-- Found in the [[item:9323]], 2% of rewards.
-- Found in the [[item:9403]], 0.45% of rewards.
+- Can be found in the [[item:9323]].
+- Can be found in the **Mythical Pet Box**.
+- Can be found in the [[item:9403]].
 
 ## Used to make
 
-- [[item:8804]] (1 needed)
+{{recipe make=8804 needs=8803,8805,8806,8807,8808,8809,8829,8830,8831,14818x10,7629x50000000,13233x2500 mark=8803}}

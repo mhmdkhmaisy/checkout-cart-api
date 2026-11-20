@@ -8,6 +8,8 @@ status: published
 
 ## How to get it
 
-- Made with the item upgrader from 500 [[item:5606]]. The upgrade always works.
+### How to make
+
+{{recipe make=3816 needs=5606x500}}
 
 {{droppedby item=3816}}

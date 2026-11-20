@@ -12,10 +12,10 @@ status: published
 
 - Sold in the **Cursed Barrows Shop** for 50 Barrows Points.
 - Sold in the **Looney Store**.
-- Found in the [[item:14025]], 5.6% of rewards.
-- Found in the [[item:14023]], 3.1% of rewards.
-- Found in the [[item:14024]], 2.5% of rewards.
+- Can be found in the [[item:14023]].
+- Can be found in the [[item:14025]].
+- Can be found in the [[item:14024]].
 
 ## Used to make
 
-- [[item:13699]] (1 needed, 45% success, kept on a failure)
+{{recipe make=13699 needs=10835x50000000,16558,18020x2 lost=10835,18020 rate=45 mark=16558}}

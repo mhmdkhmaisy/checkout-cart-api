@@ -12,6 +12,8 @@ status: published
 
 ## Used to make
 
-- [[item:18453]] (1 needed)
-- [[item:18455]] (1 needed)
-- [[item:18461]] (1 needed)
+{{recipe make=18461 needs=782,18441 mark=782}}
+
+{{recipe make=18453 needs=782,20488 mark=782}}
+
+{{recipe make=18455 needs=782,18501 mark=782}}

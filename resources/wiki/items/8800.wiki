@@ -13,15 +13,26 @@ status: published
 
 ## Used to make
 
-- [[item:9214]] (10,000 needed)
-- [[item:9215]] (10,000 needed)
-- [[item:9255]] (10,000 needed)
-- [[item:9256]] (25,000 needed)
-- [[item:9266]] (10,000 needed)
-- [[item:9267]] (10,000 needed)
-- [[item:9268]] (10,000 needed)
-- [[item:9269]] (25,000 needed)
-- [[item:9270]] (10,000 needed)
-- [[item:9271]] (10,000 needed)
-- [[item:9272]] (10,000 needed)
-- [[item:9273]] (25,000 needed)
+{{recipe make=9273 needs=18501,8800x25000 mark=8800}}
+
+{{recipe make=9214 needs=9530,8800x10000 mark=8800}}
+
+{{recipe make=9215 needs=9531,8800x10000 mark=8800}}
+
+{{recipe make=9255 needs=9532,8800x10000 mark=8800}}
+
+{{recipe make=9266 needs=9530,8800x10000 mark=8800}}
+
+{{recipe make=9267 needs=9531,8800x10000 mark=8800}}
+
+{{recipe make=9268 needs=9532,8800x10000 mark=8800}}
+
+{{recipe make=9270 needs=9530,8800x10000 mark=8800}}
+
+{{recipe make=9271 needs=9531,8800x10000 mark=8800}}
+
+{{recipe make=9272 needs=9532,8800x10000 mark=8800}}
+
+{{recipe make=9269 needs=20488,8800x25000 mark=8800}}
+
+{{recipe make=9256 needs=18441,8800x25000 mark=8800}}

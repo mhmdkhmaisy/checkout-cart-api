@@ -10,11 +10,11 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9402]], 1.2% of rewards.
-- Found in the [[item:11585]], 1.1% of rewards.
-- Found in the [[item:9403]], 1% of rewards.
-- Found in the [[item:9265]], 0.45% of rewards.
+- Can be found in the [[item:11585]].
+- Can be found in the [[item:9402]].
+- Can be found in the [[item:9403]].
+- Can be found in the [[item:9265]].
 
 ## Used to make
 
-- [[item:9356]] (1 needed, 10% success, kept on a failure)
+{{recipe make=9356 needs=13201,5172,21015,3299,9125x2,6499 lost=6499 rate=10 mark=3299}}

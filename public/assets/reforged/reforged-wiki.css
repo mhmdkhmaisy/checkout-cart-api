@@ -90,7 +90,7 @@
 .wk-reforged .wk-bonus-group h3 { font-family: var(--rf-font-pixel); font-weight: 400; font-size: 0.66rem; color: var(--rf-gold); }
 .wk-reforged .wk-bonus-group .is-pos { color: var(--rf-green); }
 .wk-reforged .wk-bonus-group .is-neg { color: var(--rf-crimson-bright); }
-.wk-reforged .wk-special { border-top-color: var(--rf-steel-dark); }
+.wk-reforged .wk-recipe { border-radius: 2px; }
 
 .wk-reforged .wk-side { top: 1.5rem; }
 

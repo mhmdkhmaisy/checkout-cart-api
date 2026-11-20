@@ -5,3 +5,8 @@ summary: Item.
 status: published
 ===
 **Aragon Cake** is an item.
+
+## How to get it
+
+- The 300 reward of the July 2026 Donation Campaign, and a drop from the Uncle Sam boss of the same event. The campaign has ended, so no new cakes are given out.
+- Clicking a cake still opens it: it can give a [[item:11550]], [[item:11552]] or [[item:11553]].

@@ -7,3 +7,7 @@ status: published
 **Firework Aura** is an item worn in the aura slot.
 
 {{stats item=11550}}
+
+## How to get it
+
+- Comes out of an [[item:11543]] (July 2026 Donation Campaign), or dropped by the Uncle Sam boss of that event. Only players who still have a cake can get one now.

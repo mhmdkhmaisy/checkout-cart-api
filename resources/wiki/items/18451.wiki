@@ -8,5 +8,8 @@ status: published
 
 ## How to get it
 
-- Found in the **Mythical Pet Box**, 0.95% of rewards.
-- Made with the item upgrader from [[item:9262]], [[item:9321]], [[item:9322]], [[item:9264]], 10,000 [[item:13233]], 250 [[item:14818]] and 3,000,000 [[item:9258]]. The upgrade always works.
+- Can be found in the **Mythical Pet Box**.
+
+### How to make
+
+{{recipe make=18451 needs=9262,9321,9322,9264,13233x10000,14818x250,9258x3000000}}

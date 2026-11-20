@@ -26,5 +26,12 @@
             <dt>Requires</dt><dd>{{ $level }} {{ ucfirst(strtolower(str_replace('_', ' ', $skill))) }}</dd>
         @endforeach
         <dt>Item id</dt><dd>{{ $item->item_id }}</dd>
+        @if ($special = $F::specialStats($item))
+            <dt class="wk-infobox-group">Bonuses</dt>
+            @foreach ($special as $label => [$value, $icon, $hint, $tone])
+                <dt class="wk-infobox-perk {{ $tone }}" title="{{ $hint }}"><i class="fas fa-{{ $icon }}" aria-hidden="true"></i> {{ $label }}</dt>
+                <dd class="wk-infobox-perk {{ $tone }}" title="{{ $hint }}">{{ $value }}</dd>
+            @endforeach
+        @endif
     </dl>
 </aside>

@@ -7,3 +7,7 @@ status: published
 **Uncle Sam's Hat** is an item worn in the head slot.
 
 {{stats item=11553}}
+
+## How to get it
+
+- Comes out of an [[item:11543]] (July 2026 Donation Campaign), or dropped by the Uncle Sam boss of that event. Only players who still have a cake can get one now.

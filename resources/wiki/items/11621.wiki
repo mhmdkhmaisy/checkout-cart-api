@@ -10,8 +10,8 @@ status: published
 
 ## How to get it
 
-- The 7th aura of the Aura Hunter chain: once you hold the six before it, each kill of a Magical Creature [[npc:12832]] has a 1 in 2,000 chance (1 in 2,500 if you are not wearing Arctic Aura; halved for League Master), and it is guaranteed at twice that many kills.
+- The 7th aura of the Aura Hunter chain: once you hold the six before it, each kill of a Magical Creature [[npc:12832]] has a 1 in 2,000 chance (1 in 2,500 if you are not wearing Arctic Aura), and it is guaranteed at twice that many kills.
 
 ## Used to make
 
-- [[item:21041]] (1 needed)
+{{recipe make=21041 needs=10835x500000000,11314x2,11621 mark=11621}}

@@ -8,4 +8,4 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:16595]], 7.5% of rewards.
+- Can be found in the [[item:16595]].

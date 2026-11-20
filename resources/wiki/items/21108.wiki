@@ -8,9 +8,9 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:14025]], 11% of rewards (100 at a time).
-- Found in the [[item:14024]], 10% of rewards (250 at a time).
-- Found in the [[item:13996]], 6.7% of rewards (500 at a time).
-- Found in the [[item:14023]], 3.1% of rewards (300 at a time).
+- Can be found in the [[item:14023]] (300 at a time).
+- Can be found in the [[item:14025]] (100 at a time).
+- Can be found in the [[item:14024]] (250 at a time).
+- Can be found in the [[item:13996]] (500 at a time).
 
 {{droppedby item=21108}}

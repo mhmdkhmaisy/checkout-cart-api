@@ -9,8 +9,8 @@ status: published
 ## How to get it
 
 - Sold in the **Starters store** for 2 [[item:19864]].
-- Found in the [[item:9115]], 6.7% of rewards (50,000,000 at a time).
-- Found in the [[item:4556]], 1.8% of rewards (50,000 at a time).
+- Can be found in the [[item:9115]] (50,000,000 at a time).
+- Can be found in the [[item:4556]] (50,000 at a time).
 - Part of the [[Getting Started|starting kit]] every new account gets (100 of them).
 - Reward for stage 2 of the [[Getting Started|Starter Zone]] (500 of them), for 10 [[npc:9231]] kills.
 - Can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].
@@ -21,75 +21,146 @@ status: published
 
 ## Used to make
 
-- [[item:2542]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:3817]] (1,000,000,000 needed, 25% success, lost on a failure)
-- [[item:5226]] (500,000,000 needed)
-- [[item:5227]] (500,000,000 needed)
-- [[item:5228]] (500,000,000 needed)
-- [[item:5229]] (500,000,000 needed)
-- [[item:5230]] (500,000,000 needed)
-- [[item:6932]] (500,000,000 needed, 35% success, lost on a failure)
-- [[item:8040]] (2,000,000,000 needed)
-- [[item:8041]] (2,000,000,000 needed)
-- [[item:8042]] (2,000,000,000 needed)
-- [[item:9392]] (500,000,000 needed)
-- [[item:9393]] (100,000,000 needed, 40% success, lost on a failure)
-- [[item:9396]] (500,000,000 needed)
-- [[item:9408]] (1,000,000,000 needed)
-- [[item:9409]] (1,000,000,000 needed)
-- [[item:9410]] (1,000,000,000 needed)
-- [[item:9411]] (1,000,000,000 needed)
-- [[item:9412]] (1,000,000,000 needed)
-- [[item:9530]] (100,000,000 needed, 50% success, lost on a failure)
-- [[item:9531]] (100,000,000 needed, 50% success, lost on a failure)
-- [[item:9532]] (100,000,000 needed, 50% success, lost on a failure)
-- [[item:9533]] (100,000,000 needed, 50% success, lost on a failure)
-- [[item:9534]] (100,000,000 needed, 50% success, lost on a failure)
-- [[item:10946]] (250,000,000 needed, 50% success, lost on a failure)
-- [[item:11629]] (50,000,000 needed, 75% success, lost on a failure)
-- [[item:12708]] (1,000,000,000 needed)
-- [[item:13239]] (1,000,000,000 needed)
-- [[item:13699]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:13700]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:13701]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:14910]] (100,000,000 needed, 40% success, lost on a failure)
-- [[item:15026]] (1,000,000,000 needed)
-- [[item:15032]] (1,000,000,000 needed)
-- [[item:15376]] (100,000,000 needed, 50% success, lost on a failure)
-- [[item:16578]] (1,000,000,000 needed)
-- [[item:16589]] (1,000,000,000 needed)
-- [[item:16601]] (100,000,000 needed, 45% success, lost on a failure)
-- [[item:16603]] (200,000,000 needed, 40% success, lost on a failure)
-- [[item:16604]] (500,000,000 needed, 35% success, lost on a failure)
-- [[item:16605]] (300,000,000 needed, 35% success, lost on a failure)
-- [[item:16607]] (500,000,000 needed, 35% success, lost on a failure)
-- [[item:16609]] (750,000,000 needed)
-- [[item:17868]] (1,000,000,000 needed)
-- [[item:17869]] (1,000,000,000 needed)
-- [[item:17870]] (1,000,000,000 needed)
-- [[item:18441]] (250,000,000 needed, 35% success, lost on a failure)
-- [[item:18483]] (50,000,000 needed, 35% success, lost on a failure)
-- [[item:18491]] (50,000,000 needed, 75% success, lost on a failure)
-- [[item:18495]] (50,000,000 needed, 75% success, lost on a failure)
-- [[item:18497]] (50,000,000 needed, 75% success, lost on a failure)
-- [[item:18498]] (50,000,000 needed, 75% success, lost on a failure)
-- [[item:18499]] (100,000,000 needed, 40% success, lost on a failure)
-- [[item:18501]] (250,000,000 needed, 35% success, lost on a failure)
-- [[item:18634]] (250,000,000 needed, 60% success, lost on a failure)
-- [[item:18660]] (1,000,000,000 needed)
-- [[item:18747]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:18801]] (250,000,000 needed, 60% success, lost on a failure)
-- [[item:18836]] (250,000,000 needed, 60% success, lost on a failure)
-- [[item:18837]] (250,000,000 needed, 60% success, lost on a failure)
-- [[item:18838]] (250,000,000 needed, 60% success, lost on a failure)
-- [[item:18840]] (250,000,000 needed, 60% success, lost on a failure)
-- [[item:19921]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:19922]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:20082]] (500,000,000 needed)
-- [[item:20488]] (250,000,000 needed, 35% success, lost on a failure)
-- [[item:21021]] (500,000,000 needed)
-- [[item:21024]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:21025]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:21041]] (500,000,000 needed)
-- [[item:21113]] (50,000,000 needed, 45% success, lost on a failure)
-- [[item:21114]] (50,000,000 needed, 45% success, lost on a failure)
+{{recipe make=3817 needs=16521,16538,10506,10835x1000000000,7629x10000000 lost=10506,10835,7629 rate=25 mark=10835}}
+
+{{recipe make=18634 needs=10835x250000000,17889x100 lost=all rate=60 mark=10835}}
+
+{{recipe make=16578 needs=11562,5226,11314x2,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=16589 needs=11562,5227,11314x2,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=17870 needs=10835x1000000000,7629x5000000,18838,18840,7036,13233x250 mark=10835}}
+
+{{recipe make=18501 needs=18499,18019x3,10835x250000000,7629x10000000 lost=18019,10835 rate=35 mark=10835}}
+
+{{recipe make=18495 needs=18019,10835x50000000 lost=all rate=75 mark=10835}}
+
+{{recipe make=20488 needs=9393,18019x3,10835x250000000,7629x10000000 lost=18019,10835 rate=35 mark=10835}}
+
+{{recipe make=16604 needs=16605,18019x4,10835x500000000,7629x10000000 lost=18019,10835,7629 rate=35 mark=10835}}
+
+{{recipe make=18441 needs=14910,18019x3,10835x250000000,7629x10000000 lost=18019,10835 rate=35 mark=10835}}
+
+{{recipe make=18838 needs=10835x250000000,17889x100 lost=all rate=60 mark=10835}}
+
+{{recipe make=16605 needs=16603,17889x100,10835x300000000,7629x7500000 lost=17889,10835,7629 rate=35 mark=10835}}
+
+{{recipe make=18497 needs=21136,10835x50000000 lost=all rate=75 mark=10835}}
+
+{{recipe make=19921 needs=10835x50000000,21114,21136 lost=10835,21136 rate=45 mark=10835}}
+
+{{recipe make=19922 needs=10835x50000000,21113,21136 lost=10835,21136 rate=45 mark=10835}}
+
+{{recipe make=17868 needs=10835x1000000000,7629x5000000,18836,18837,7036,13233x250 mark=10835}}
+
+{{recipe make=18747 needs=10835x50000000,21136x2 lost=all rate=45 mark=10835}}
+
+{{recipe make=20082 needs=17866,18654x4000,18655x4000,18656x4000,18657x4000,10835x500000000,7629x10000000,18453,18455,18461,14821 mark=10835}}
+
+{{recipe make=15376 needs=10835x100000000,13263,18439 lost=10835,18439 rate=50 mark=10835}}
+
+{{recipe make=6932 needs=15376,6803,18439x23,10835x500000000,7629x1000000 lost=6803,18439,10835,7629 rate=35 mark=10835}}
+
+{{recipe make=18840 needs=10835x250000000,17889x100 lost=all rate=60 mark=10835}}
+
+{{recipe make=9533 needs=10835x100000000,21114,12181 lost=10835,21114 rate=50 mark=10835}}
+
+{{recipe make=9534 needs=10835x100000000,21113,12182 lost=10835,21113 rate=50 mark=10835}}
+
+{{recipe make=9530 needs=10835x100000000,13699,12178 lost=10835,13699 rate=50 mark=10835}}
+
+{{recipe make=9531 needs=10835x100000000,13700,12179 lost=10835,13700 rate=50 mark=10835}}
+
+{{recipe make=9532 needs=10835x100000000,13701,12180 lost=10835,13701 rate=50 mark=10835}}
+
+{{recipe make=18499 needs=21024,13390x3,10835x100000000,7629x5000000 lost=13390,10835 rate=40 mark=10835}}
+
+{{recipe make=11629 needs=13390,10835x50000000 lost=all rate=75 mark=10835}}
+
+{{recipe make=9393 needs=2542,13390x3,10835x100000000,7629x5000000 lost=13390,10835 rate=40 mark=10835}}
+
+{{recipe make=16603 needs=16601,13390x3,10835x200000000,7629x5000000 lost=13390,10835,7629 rate=40 mark=10835}}
+
+{{recipe make=14910 needs=21025,13390x3,10835x100000000,7629x5000000 lost=13390,10835 rate=40 mark=10835}}
+
+{{recipe make=17869 needs=10835x1000000000,7629x5000000,18634,18801,7036,13233x250 mark=10835}}
+
+{{recipe make=21114 needs=16553,10835x50000000,18020 lost=10835,18020 rate=45 mark=10835}}
+
+{{recipe make=21113 needs=16556,10835x50000000,18020 lost=10835,18020 rate=45 mark=10835}}
+
+{{recipe make=13699 needs=10835x50000000,16558,18020x2 lost=10835,18020 rate=45 mark=10835}}
+
+{{recipe make=18498 needs=18020,10835x50000000 lost=all rate=75 mark=10835}}
+
+{{recipe make=13700 needs=16551,10835x50000000,18020x2 lost=10835,18020 rate=45 mark=10835}}
+
+{{recipe make=13701 needs=16549,10835x50000000,18020x2 lost=10835,18020 rate=45 mark=10835}}
+
+{{recipe make=18837 needs=10835x250000000,17889x100 lost=all rate=60 mark=10835}}
+
+{{recipe make=15032 needs=11563,5227,11314x2,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=12708 needs=11563,5226,11314x2,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=18660 needs=9407x7,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=9412 needs=9407x7,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=9411 needs=11085,9407x7,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=9408 needs=9407x7,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=9396 needs=5239,9116x10,9407x5,10835x500000000,7629x2500000 mark=10835}}
+
+{{recipe make=9409 needs=9407x7,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=9410 needs=9407x7,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=18483 needs=3961,15566,10835x50000000 lost=3961,10835 rate=35 mark=10835}}
+
+{{recipe make=16607 needs=20082,18654x2500,18655x2500,18656x2500,18657x2500,10835x500000000,7629x15000000,14821,9407x2 lost=18654,18655,18656,18657,10835,7629,14821,9407 rate=35 mark=10835}}
+
+{{recipe make=9392 needs=5238,9117x10,9407x5,10835x500000000,7629x2500000 mark=10835}}
+
+{{recipe make=21021 needs=9407x5,10835x500000000,7629x2500000 mark=10835}}
+
+{{recipe make=10946 needs=10835x250000000,13691x2 lost=10835 rate=50 mark=10835}}
+
+{{recipe make=13239 needs=11561,5226,11314x2,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=15026 needs=11561,5227,11314x2,10835x1000000000,7629x5000000 mark=10835}}
+
+{{recipe make=8041 needs=18501,16600,18403x50000,10835x2000000000,7629x25000000 mark=10835}}
+
+{{recipe make=8040 needs=20488,16599,18403x50000,10835x2000000000,7629x25000000 mark=10835}}
+
+{{recipe make=16609 needs=16604,16608,21122,10835x750000000,7629x15000000 mark=10835}}
+
+{{recipe make=8042 needs=18441,9406,18403x50000,10835x2000000000,7629x25000000 mark=10835}}
+
+{{recipe make=18836 needs=10835x250000000,17889x100 lost=all rate=60 mark=10835}}
+
+{{recipe make=21041 needs=10835x500000000,11314x2,11621 mark=10835}}
+
+{{recipe make=5226 needs=10835x500000000,11314x2,9533 mark=10835}}
+
+{{recipe make=5227 needs=10835x500000000,11314x2,9534 mark=10835}}
+
+{{recipe make=5228 needs=10835x500000000,11314x2,9530 mark=10835}}
+
+{{recipe make=5229 needs=10835x500000000,11314x2,9531 mark=10835}}
+
+{{recipe make=5230 needs=10835x500000000,11314x2,9532 mark=10835}}
+
+{{recipe make=18801 needs=10835x250000000,17889x100 lost=all rate=60 mark=10835}}
+
+{{recipe make=21024 needs=20571,12159x2,10835x50000000 lost=12159,10835 rate=45 mark=10835}}
+
+{{recipe make=18491 needs=12159,10835x50000000 lost=all rate=75 mark=10835}}
+
+{{recipe make=2542 needs=18925,12159x2,10835x50000000 lost=12159,10835 rate=45 mark=10835}}
+
+{{recipe make=16601 needs=21129,12159x2,10835x100000000,7629x3000000 lost=12159,10835,7629 rate=45 mark=10835}}
+
+{{recipe make=21025 needs=19327,12159x2,10835x50000000 lost=12159,10835 rate=45 mark=10835}}

@@ -10,4 +10,4 @@ status: published
 
 ## How to get it
 
-- Made with the item upgrader from 50,000,000 [[item:10835]] and 2 [[item:21136]]. The upgrade has a 45% chance of success. On a failure, everything is lost.
+{{recipe make=18747 needs=10835x50000000,21136x2 lost=all rate=45}}

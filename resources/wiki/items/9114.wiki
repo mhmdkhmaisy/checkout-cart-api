@@ -10,4 +10,4 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9119]], 0.83% of rewards.
+- Can be found in the [[item:9119]].

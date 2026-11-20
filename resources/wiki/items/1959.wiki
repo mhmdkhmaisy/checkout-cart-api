@@ -11,7 +11,3 @@ status: published
 - Sold in the **Georgies Halloween Store** for 500 Halloween Ticket.
 
 {{droppedby item=1959}}
-
-## Used to make
-
-- Lil' Reaper Pet (2,500 needed)

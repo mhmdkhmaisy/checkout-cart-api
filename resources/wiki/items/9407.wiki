@@ -8,32 +8,56 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9115]], 11% of rewards (1 or 2 or 3 at a time).
+- Can be found in the [[item:9115]] (1 or 2 or 3 at a time).
 
 ## Used to make
 
-- [[item:7038]] (5 needed)
-- [[item:9216]] (1 needed, 10% success, lost on a failure)
-- [[item:9392]] (5 needed)
-- [[item:9396]] (5 needed)
-- [[item:9408]] (7 needed)
-- [[item:9409]] (7 needed)
-- [[item:9410]] (7 needed)
-- [[item:9411]] (7 needed)
-- [[item:9412]] (7 needed)
-- [[item:9537]] (5 needed)
-- [[item:9546]] (5 needed)
-- [[item:9555]] (5 needed)
-- [[item:16607]] (2 needed, 35% success, lost on a failure)
-- [[item:17744]] (1 needed, 35% success, lost on a failure)
-- [[item:18660]] (7 needed)
-- [[item:21012]] (5 needed)
-- [[item:21013]] (5 needed)
-- [[item:21014]] (5 needed)
-- [[item:21015]] (5 needed)
-- [[item:21017]] (5 needed)
-- [[item:21018]] (5 needed)
-- [[item:21019]] (5 needed)
-- [[item:21021]] (5 needed)
-- [[item:21022]] (5 needed)
-- [[item:21023]] (5 needed)
+{{recipe make=21017 needs=18660,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=21022 needs=5263,9216x2,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=21013 needs=9409,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=21018 needs=9412,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=21015 needs=6499,9216x2,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=21019 needs=9411,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=21012 needs=9408,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=21014 needs=9410,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=9537 needs=9396,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=9546 needs=9392,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=9216 needs=9407,14818x2,7629x5000000 lost=all rate=10 mark=9407}}
+
+{{recipe make=21023 needs=3920,9216x2,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=7038 needs=15566,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=9555 needs=21021,9216,9407x5,14818x10,7629x50000000 mark=9407}}
+
+{{recipe make=18660 needs=9407x7,10835x1000000000,7629x5000000 mark=9407}}
+
+{{recipe make=9412 needs=9407x7,10835x1000000000,7629x5000000 mark=9407}}
+
+{{recipe make=9411 needs=11085,9407x7,10835x1000000000,7629x5000000 mark=9407}}
+
+{{recipe make=9408 needs=9407x7,10835x1000000000,7629x5000000 mark=9407}}
+
+{{recipe make=9396 needs=5239,9116x10,9407x5,10835x500000000,7629x2500000 mark=9407}}
+
+{{recipe make=9409 needs=9407x7,10835x1000000000,7629x5000000 mark=9407}}
+
+{{recipe make=9410 needs=9407x7,10835x1000000000,7629x5000000 mark=9407}}
+
+{{recipe make=17744 needs=18483,9407,14818,7629x1000000 lost=9407,14818,7629 rate=35 mark=9407}}
+
+{{recipe make=16607 needs=20082,18654x2500,18655x2500,18656x2500,18657x2500,10835x500000000,7629x15000000,14821,9407x2 lost=18654,18655,18656,18657,10835,7629,14821,9407 rate=35 mark=9407}}
+
+{{recipe make=9392 needs=5238,9117x10,9407x5,10835x500000000,7629x2500000 mark=9407}}
+
+{{recipe make=21021 needs=9407x5,10835x500000000,7629x2500000 mark=9407}}

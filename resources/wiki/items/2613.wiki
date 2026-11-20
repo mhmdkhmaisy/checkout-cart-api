@@ -7,3 +7,7 @@ status: published
 **Gladiator helmet** is an item worn in the head slot.
 
 {{stats item=2613}}
+
+## How to get it
+
+- A Treasure Trails reward. Clue scrolls are not in the game right now, so it can't be obtained; existing ones are still kept.

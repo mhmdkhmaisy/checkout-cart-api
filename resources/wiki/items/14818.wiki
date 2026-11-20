@@ -14,99 +14,194 @@ status: published
 
 ## Used to make
 
-- [[item:3881]] (10 needed)
-- [[item:3882]] (10 needed)
-- [[item:3883]] (10 needed)
-- [[item:3911]] (3 needed, 50% success, lost on a failure)
-- [[item:5172]] (3 needed, 50% success, lost on a failure)
-- [[item:6611]] (3 needed, 50% success, lost on a failure)
-- [[item:7038]] (10 needed)
-- [[item:8798]] (15 needed, 40% success, lost on a failure)
-- [[item:8804]] (10 needed)
-- [[item:9109]] (15 needed)
-- [[item:9126]] (5 needed, 20% success, lost on a failure)
-- [[item:9127]] (50 needed)
-- [[item:9131]] (5 needed, 33% success, lost on a failure)
-- [[item:9133]] (3 needed, 50% success, lost on a failure)
-- [[item:9135]] (25 needed)
-- [[item:9136]] (25 needed)
-- [[item:9137]] (15 needed)
-- [[item:9138]] (15 needed)
-- [[item:9146]] (15 needed)
-- [[item:9197]] (25 needed)
-- [[item:9198]] (1 needed, 5% success, lost on a failure)
-- [[item:9207]] (10 needed)
-- [[item:9208]] (10 needed)
-- [[item:9209]] (10 needed)
-- [[item:9216]] (2 needed, 10% success, lost on a failure)
-- [[item:9250]] (50 needed)
-- [[item:9254]] (25 needed, 10% success, kept on a failure)
-- [[item:9260]] (500 needed)
-- [[item:9278]] (10 needed)
-- [[item:9279]] (10 needed)
-- [[item:9325]] (250 needed)
-- [[item:9328]] (200 needed)
-- [[item:9347]] (25 needed)
-- [[item:9348]] (25 needed)
-- [[item:9505]] (3 needed, 50% success, lost on a failure)
-- [[item:9506]] (3 needed, 50% success, lost on a failure)
-- [[item:9507]] (3 needed, 50% success, lost on a failure)
-- [[item:9537]] (10 needed)
-- [[item:9546]] (10 needed)
-- [[item:9555]] (10 needed)
-- [[item:11295]] (500 needed)
-- [[item:11296]] (500 needed)
-- [[item:11297]] (500 needed)
-- [[item:11298]] (500 needed)
-- [[item:11299]] (2,500 needed)
-- [[item:11575]] (2,000 needed, 80% success, kept on a failure)
-- [[item:11576]] (2,000 needed, 80% success, kept on a failure)
-- [[item:11604]] (2,500 needed)
-- [[item:12202]] (7,500 needed)
-- [[item:13201]] (50 needed)
-- [[item:14835]] (10 needed)
-- [[item:16591]] (250 needed, 50% success, lost on a failure)
-- [[item:16596]] (1 needed, 50% success, lost on a failure)
-- [[item:16598]] (7,500 needed)
-- [[item:16628]] (3,000 needed, 80% success, kept on a failure)
-- [[item:16629]] (2,000 needed, 80% success, kept on a failure)
-- [[item:16630]] (2,000 needed, 80% success, kept on a failure)
-- [[item:16631]] (2,000 needed, 80% success, kept on a failure)
-- [[item:16632]] (3,000 needed, 80% success, kept on a failure)
-- [[item:16633]] (3,000 needed, 80% success, kept on a failure)
-- [[item:16638]] (50 needed, 50% success, lost on a failure)
-- [[item:17744]] (1 needed, 35% success, lost on a failure)
-- [[item:17859]] (200 needed)
-- [[item:17860]] (200 needed)
-- [[item:17861]] (200 needed)
-- [[item:17862]] (200 needed)
-- [[item:17863]] (200 needed)
-- [[item:17864]] (200 needed)
-- [[item:17867]] (200 needed)
-- [[item:17877]] (200 needed)
-- [[item:17888]] (2,500 needed)
-- [[item:17921]] (200 needed)
-- [[item:18447]] (250 needed)
-- [[item:18449]] (250 needed)
-- [[item:18451]] (250 needed)
-- [[item:18991]] (10 needed, 25% success, lost on a failure)
-- [[item:19730]] (10 needed)
-- [[item:19731]] (10 needed)
-- [[item:19732]] (10 needed)
-- [[item:19925]] (10 needed)
-- [[item:19926]] (10 needed)
-- [[item:19927]] (10 needed)
-- [[item:19928]] (3 needed, 50% success, lost on a failure)
-- [[item:19929]] (3 needed, 50% success, lost on a failure)
-- [[item:19931]] (50 needed)
-- [[item:19945]] (25 needed)
-- [[item:21012]] (10 needed)
-- [[item:21013]] (10 needed)
-- [[item:21014]] (10 needed)
-- [[item:21015]] (10 needed)
-- [[item:21017]] (10 needed)
-- [[item:21018]] (10 needed)
-- [[item:21019]] (10 needed)
-- [[item:21022]] (10 needed)
-- [[item:21023]] (10 needed)
-- [[item:21044]] (10 needed)
+{{recipe make=9254 needs=3817,7629x250000000,14818x25,9125x2,9198x2 lost=9198 rate=10 mark=14818}}
+
+{{recipe make=9126 needs=11809x50,7629x15000000,14818x5,9198 lost=11809,7629,14818 rate=20 mark=14818}}
+
+{{recipe make=16591 needs=8798,18654x10000,18655x10000,18656x10000,18657x10000,14821x15,14818x250,7629x1000000000,9132x250 lost=18654,18655,18656,18657,14821,14818,7629,9132 rate=50 mark=14818}}
+
+{{recipe make=9250 needs=14835x2,9251,9252,9253,13233x5000,14818x50,7629x500000000 mark=14818}}
+
+{{recipe make=9198 needs=10506,14818,7629x1000000 lost=all rate=5 mark=14818}}
+
+{{recipe make=16596 needs=9132x100,14818,7629x50000000 lost=all rate=50 mark=14818}}
+
+{{recipe make=16598 needs=17888x2,9125x50,9258x25000000,14818x7500,16596x200 mark=14818}}
+
+{{recipe make=9260 needs=18991x2,9125x5,7629x1000000000,14818x500,9132x1000 mark=14818}}
+
+{{recipe make=18991 needs=18992,18993,9128,9125x2,7629x25000000,14818x10,9132x25 lost=7629,14818,9132 rate=25 mark=14818}}
+
+{{recipe make=17888 needs=9260x2,9125x10,9258x5000000,14818x2500,9132x2500 mark=14818}}
+
+{{recipe make=9207 needs=8040,9148x1000,9172,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=9209 needs=8041,9148x1000,9158,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=21044 needs=16609,9148x1000,9210,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=9208 needs=8042,9148x1000,9163,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=11298 needs=11293,11303x1000,9258x1000000,14818x500 mark=14818}}
+
+{{recipe make=11297 needs=11291,11303x1000,9258x1000000,14818x500 mark=14818}}
+
+{{recipe make=11296 needs=11290,11303x1000,9258x1000000,14818x500 mark=14818}}
+
+{{recipe make=11295 needs=11289,11303x1000,9258x1000000,14818x500 mark=14818}}
+
+{{recipe make=17862 needs=9063,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=17921 needs=9202,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=9328 needs=9203,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=17864 needs=9199,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=17860 needs=9060,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=17867 needs=9200,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=17877 needs=9201,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=17861 needs=9061,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=17863 needs=9107,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=17859 needs=8985,15204,7629x1000000000,14818x200 mark=14818}}
+
+{{recipe make=9347 needs=9278,9359,9360,9361,9349,14818x25,7629x250000000 mark=14818}}
+
+{{recipe make=9348 needs=9279,9359,9360,9361,9349,14818x25,7629x250000000 mark=14818}}
+
+{{recipe make=19925 needs=13705,20950,14818x10,7629x100000000 mark=14818}}
+
+{{recipe make=19926 needs=13706,20950,14818x10,7629x100000000 mark=14818}}
+
+{{recipe make=19927 needs=13704,20950,14818x10,7629x100000000 mark=14818}}
+
+{{recipe make=19945 needs=9118,20950x2,21156,14818x25,7629x100000000 mark=14818}}
+
+{{recipe make=19931 needs=9207,20950x3,21156x2,14818x50,7629x250000000 mark=14818}}
+
+{{recipe make=12202 needs=9325x2,11213,7049,11653,16590,9322x3,13233x25000,14818x7500,9258x50000000 mark=14818}}
+
+{{recipe make=9109 needs=21097x25000,9153,7629x25000000,14818x15 mark=14818}}
+
+{{recipe make=9137 needs=21097x25000,9152,7629x25000000,14818x15 mark=14818}}
+
+{{recipe make=9138 needs=21097x25000,9154,7629x25000000,14818x15 mark=14818}}
+
+{{recipe make=9146 needs=21097x25000,9155,7629x25000000,14818x15 mark=14818}}
+
+{{recipe make=9197 needs=17744,9198x2,10506x5,14818x25,7629x50000000 mark=14818}}
+
+{{recipe make=9131 needs=9197,9198,14818x5,7629x15000000 lost=9198,14818,7629 rate=33 mark=14818}}
+
+{{recipe make=8798 needs=9133,18654x7000,18655x7000,18656x7000,18657x7000,14818x15,7629x50000000,14821x10,9132x150 lost=18654,18655,18656,18657,14818,7629,14821,9132 rate=40 mark=14818}}
+
+{{recipe make=19730 needs=13705,15193,14818x10,7629x100000000 mark=14818}}
+
+{{recipe make=19732 needs=13706,15193,14818x10,7629x100000000 mark=14818}}
+
+{{recipe make=19731 needs=13704,15193,14818x10,7629x100000000 mark=14818}}
+
+{{recipe make=9136 needs=9118,15193x2,9134,14818x25,7629x100000000 mark=14818}}
+
+{{recipe make=13201 needs=9209,15193x3,9134x2,14818x50,7629x250000000 mark=14818}}
+
+{{recipe make=11299 needs=11294,11303x2500,9258x10000000,14818x2500 mark=14818}}
+
+{{recipe make=18447 needs=9331,9261,9319,13233x10000,14818x250,9258x3000000 mark=14818}}
+
+{{recipe make=16632 needs=16569,11529x2,7042x3,16638x3,9258x15000000,14818x3000,9355 lost=9355 rate=80 mark=14818}}
+
+{{recipe make=11575 needs=19817,11569,11571,11573,7042x2,16638x2,9258x10000000,14818x2000,11421 lost=11421 rate=80 mark=14818}}
+
+{{recipe make=11576 needs=19816,11570,11572,11574,7042x2,16638x2,9258x10000000,14818x2000,11422 lost=11422 rate=80 mark=14818}}
+
+{{recipe make=16633 needs=16570,11534x2,7042x3,16638x3,9258x15000000,14818x3000,9356 lost=9356 rate=80 mark=14818}}
+
+{{recipe make=16629 needs=19812,11659,11558,11530,7042x2,16638x2,9258x10000000,14818x2000,9350 lost=9350 rate=80 mark=14818}}
+
+{{recipe make=16631 needs=19815,11661,11557,11423,7042x2,16638x2,9258x10000000,14818x2000,9352 lost=9352 rate=80 mark=14818}}
+
+{{recipe make=16630 needs=19813,11660,11560,11531,7042x2,16638x2,9258x10000000,14818x2000,9351 lost=9351 rate=80 mark=14818}}
+
+{{recipe make=16628 needs=16568,11658x2,7042x3,16638x3,9258x15000000,14818x3000,9354 lost=9354 rate=80 mark=14818}}
+
+{{recipe make=16638 needs=8984,15251x2,9132x300,9125x2,7629x250000000,14818x50 lost=9132,9125,7629,14818 rate=50 mark=14818}}
+
+{{recipe make=21017 needs=18660,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=21022 needs=5263,9216x2,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=21013 needs=9409,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=21018 needs=9412,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=21015 needs=6499,9216x2,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=21019 needs=9411,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=21012 needs=9408,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=21014 needs=9410,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=9537 needs=9396,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=9546 needs=9392,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=9216 needs=9407,14818x2,7629x5000000 lost=all rate=10 mark=14818}}
+
+{{recipe make=21023 needs=3920,9216x2,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=7038 needs=15566,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=9555 needs=21021,9216,9407x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=17744 needs=18483,9407,14818,7629x1000000 lost=9407,14818,7629 rate=35 mark=14818}}
+
+{{recipe make=9133 needs=16607,18654x2500,18655x2500,18656x2500,18657x2500,14818x3,7629x25000000,14821x5,9216 lost=18654,18655,18656,18657,14818,7629,14821,9216 rate=50 mark=14818}}
+
+{{recipe make=9278 needs=13999,16578,12708,13239,9280x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=9279 needs=13999,16589,15032,15026,9280x5,14818x10,7629x50000000 mark=14818}}
+
+{{recipe make=8804 needs=8803,8805,8806,8807,8808,8809,8829,8830,8831,14818x10,7629x50000000,13233x2500 mark=14818}}
+
+{{recipe make=18449 needs=7049,9263,9320,13233x10000,14818x250,9258x3000000 mark=14818}}
+
+{{recipe make=18451 needs=9262,9321,9322,9264,13233x10000,14818x250,9258x3000000 mark=14818}}
+
+{{recipe make=14835 needs=14818x10,7629x50000000,13233x1000,17869,17868,17870,19843,16617,7036x3 mark=14818}}
+
+{{recipe make=9325 needs=9250x2,9147,8804,9322,9327,13233x10000,14818x250,7629x2000000000 mark=14818}}
+
+{{recipe make=11604 needs=19x3,16638x3,11303x3000,9125x25,9258x10000000,14818x2500 mark=14818}}
+
+{{recipe make=6611 needs=21026,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=14818}}
+
+{{recipe make=9506 needs=3966,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=14818}}
+
+{{recipe make=5172 needs=18931,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=14818}}
+
+{{recipe make=9505 needs=3968,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=14818}}
+
+{{recipe make=9507 needs=3967,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=14818}}
+
+{{recipe make=3911 needs=17293,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=14818}}
+
+{{recipe make=19928 needs=3970,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=14818}}
+
+{{recipe make=19929 needs=3969,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=14818}}
+
+{{recipe make=9135 needs=9118,9281x2,9130,14818x25,7629x100000000 mark=14818}}
+
+{{recipe make=9127 needs=9208,9281x3,9130x2,14818x50,7629x250000000 mark=14818}}
+
+{{recipe make=3881 needs=13705,9281,14818x10,7629x100000000 mark=14818}}
+
+{{recipe make=3883 needs=13704,9281,14818x10,7629x100000000 mark=14818}}
+
+{{recipe make=3882 needs=13706,9281,14818x10,7629x100000000 mark=14818}}

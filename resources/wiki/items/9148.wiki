@@ -12,7 +12,10 @@ status: published
 
 ## Used to make
 
-- [[item:9207]] (1,000 needed)
-- [[item:9208]] (1,000 needed)
-- [[item:9209]] (1,000 needed)
-- [[item:21044]] (1,000 needed)
+{{recipe make=9207 needs=8040,9148x1000,9172,14818x10,7629x50000000 mark=9148}}
+
+{{recipe make=9209 needs=8041,9148x1000,9158,14818x10,7629x50000000 mark=9148}}
+
+{{recipe make=21044 needs=16609,9148x1000,9210,14818x10,7629x50000000 mark=9148}}
+
+{{recipe make=9208 needs=8042,9148x1000,9163,14818x10,7629x50000000 mark=9148}}

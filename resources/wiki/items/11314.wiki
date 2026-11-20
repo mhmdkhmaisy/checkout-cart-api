@@ -12,15 +12,26 @@ status: published
 
 ## Used to make
 
-- [[item:5226]] (2 needed)
-- [[item:5227]] (2 needed)
-- [[item:5228]] (2 needed)
-- [[item:5229]] (2 needed)
-- [[item:5230]] (2 needed)
-- [[item:12708]] (2 needed)
-- [[item:13239]] (2 needed)
-- [[item:15026]] (2 needed)
-- [[item:15032]] (2 needed)
-- [[item:16578]] (2 needed)
-- [[item:16589]] (2 needed)
-- [[item:21041]] (2 needed)
+{{recipe make=16578 needs=11562,5226,11314x2,10835x1000000000,7629x5000000 mark=11314}}
+
+{{recipe make=16589 needs=11562,5227,11314x2,10835x1000000000,7629x5000000 mark=11314}}
+
+{{recipe make=15032 needs=11563,5227,11314x2,10835x1000000000,7629x5000000 mark=11314}}
+
+{{recipe make=12708 needs=11563,5226,11314x2,10835x1000000000,7629x5000000 mark=11314}}
+
+{{recipe make=13239 needs=11561,5226,11314x2,10835x1000000000,7629x5000000 mark=11314}}
+
+{{recipe make=15026 needs=11561,5227,11314x2,10835x1000000000,7629x5000000 mark=11314}}
+
+{{recipe make=21041 needs=10835x500000000,11314x2,11621 mark=11314}}
+
+{{recipe make=5226 needs=10835x500000000,11314x2,9533 mark=11314}}
+
+{{recipe make=5227 needs=10835x500000000,11314x2,9534 mark=11314}}
+
+{{recipe make=5228 needs=10835x500000000,11314x2,9530 mark=11314}}
+
+{{recipe make=5229 needs=10835x500000000,11314x2,9531 mark=11314}}
+
+{{recipe make=5230 needs=10835x500000000,11314x2,9532 mark=11314}}

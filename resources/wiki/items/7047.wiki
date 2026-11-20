@@ -10,8 +10,4 @@ status: published
 
 ## How to get it
 
-- Made with the item upgrader from [[item:1037]] and [[item:9112]]. The upgrade always works.
-
-## Used to make
-
-- Jellybean Hood (1 needed)
+{{recipe make=7047 needs=1037,9112}}

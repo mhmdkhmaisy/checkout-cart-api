@@ -9,6 +9,6 @@ status: published
 ## How to get it
 
 - Sold in the **Trivia Rewards Store** for 210 Trivia Points.
-- Found in the [[item:14024]], 10% of rewards.
+- Can be found in the [[item:14024]].
 
 {{droppedby item=19938}}

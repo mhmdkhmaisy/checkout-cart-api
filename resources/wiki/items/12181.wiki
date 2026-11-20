@@ -10,8 +10,8 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:4556]], 0.83% of rewards.
+- Can be found in the [[item:4556]].
 
 ## Used to make
 
-- [[item:9533]] (1 needed, 50% success, kept on a failure)
+{{recipe make=9533 needs=10835x100000000,21114,12181 lost=10835,21114 rate=50 mark=12181}}

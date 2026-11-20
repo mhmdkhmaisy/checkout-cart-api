@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:16595]], 13% of rewards (2 at a time).
-- Found in the **Mythical Pet Box**, 10% of rewards.
+- Can be found in the [[item:16595]] (2 at a time).
+- Can be found in the **Mythical Pet Box**.
 
 {{droppedby item=10600}}

@@ -11,10 +11,10 @@ status: published
 ## How to get it
 
 - Sold in the **Cursed Barrows Shop** for 125 Barrows Points.
-- Found in the [[item:14023]], 3.1% of rewards.
-- Found in the [[item:14024]], 2.5% of rewards.
-- Found in the [[item:4556]], 2.5% of rewards.
+- Can be found in the [[item:14023]].
+- Can be found in the [[item:14024]].
+- Can be found in the [[item:4556]].
 
 ## Used to make
 
-- [[item:21025]] (1 needed, 45% success, kept on a failure)
+{{recipe make=21025 needs=19327,12159x2,10835x50000000 lost=12159,10835 rate=45 mark=19327}}

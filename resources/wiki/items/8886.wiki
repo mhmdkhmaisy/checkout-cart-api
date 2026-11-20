@@ -10,8 +10,8 @@ status: published
 
 ## How to get it
 
-- Made with the item upgrader from [[item:9896]] and 50,000 [[item:8802]]. The upgrade always works.
+{{recipe make=8886 needs=9896,8802x50000}}
 
 ## Used to make
 
-- [[item:8813]] (1 needed)
+{{recipe make=8813 needs=8886,8822x50000,20983x5000,8826x2 mark=8886}}

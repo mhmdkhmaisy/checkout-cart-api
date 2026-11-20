@@ -10,8 +10,8 @@ status: published
 
 ## How to get it
 
-- Made with the item upgrader from [[item:17866]], 4,000 [[item:18654]], 4,000 [[item:18655]], 4,000 [[item:18656]], 4,000 [[item:18657]], 500,000,000 [[item:10835]], 10,000,000 [[item:7629]], [[item:18453]], [[item:18455]], [[item:18461]] and [[item:14821]]. The upgrade always works.
+{{recipe make=20082 needs=17866,18654x4000,18655x4000,18656x4000,18657x4000,10835x500000000,7629x10000000,18453,18455,18461,14821}}
 
 ## Used to make
 
-- [[item:16607]] (1 needed, 35% success, kept on a failure)
+{{recipe make=16607 needs=20082,18654x2500,18655x2500,18656x2500,18657x2500,10835x500000000,7629x15000000,14821,9407x2 lost=18654,18655,18656,18657,10835,7629,14821,9407 rate=35 mark=20082}}

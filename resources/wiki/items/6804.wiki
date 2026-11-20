@@ -8,18 +8,25 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:17880]], 1.2% of rewards.
-- Found in the [[item:17878]], 0.42% of rewards.
+- Can be found in the [[item:17880]].
+- Can be found in the [[item:17878]].
 
 {{droppedby item=6804}}
 
 ## Used to make
 
-- [[item:3911]] (1 needed, 50% success, lost on a failure)
-- [[item:5172]] (1 needed, 50% success, lost on a failure)
-- [[item:6611]] (1 needed, 50% success, lost on a failure)
-- [[item:9505]] (1 needed, 50% success, lost on a failure)
-- [[item:9506]] (1 needed, 50% success, lost on a failure)
-- [[item:9507]] (1 needed, 50% success, lost on a failure)
-- [[item:19928]] (1 needed, 50% success, lost on a failure)
-- [[item:19929]] (1 needed, 50% success, lost on a failure)
+{{recipe make=6611 needs=21026,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=6804}}
+
+{{recipe make=9506 needs=3966,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=6804}}
+
+{{recipe make=5172 needs=18931,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=6804}}
+
+{{recipe make=9505 needs=3968,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=6804}}
+
+{{recipe make=9507 needs=3967,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=6804}}
+
+{{recipe make=3911 needs=17293,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=6804}}
+
+{{recipe make=19928 needs=3970,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=6804}}
+
+{{recipe make=19929 needs=3969,6804,14818x3,7629x20000000 lost=6804,14818,7629 rate=50 mark=6804}}

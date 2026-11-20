@@ -17,4 +17,4 @@ status: published
 
 ## Used to make
 
-- [[item:9126]] (50 needed, 20% success, lost on a failure)
+{{recipe make=9126 needs=11809x50,7629x15000000,14818x5,9198 lost=11809,7629,14818 rate=20 mark=11809}}

@@ -8,9 +8,9 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9323]], 1.7% of rewards.
-- Found in the [[item:9403]], 1.2% of rewards.
+- Can be found in the [[item:9323]].
+- Can be found in the [[item:9403]].
 
 ## Used to make
 
-- [[item:8804]] (1 needed)
+{{recipe make=8804 needs=8803,8805,8806,8807,8808,8809,8829,8830,8831,14818x10,7629x50000000,13233x2500 mark=8831}}

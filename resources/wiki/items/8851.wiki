@@ -9,7 +9,3 @@ status: published
 ## How to get it
 
 {{droppedby item=8851}}
-
-## Used to make
-
-- Lil' Reaper Pet (5,000,000 needed)

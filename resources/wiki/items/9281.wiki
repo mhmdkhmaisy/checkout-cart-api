@@ -9,12 +9,19 @@ status: published
 ## How to get it
 
 - Sold in the **Sanctum of the Lost Kings** for 100 Sanctum of the Lost King Points.
-- Made with the item upgrader from [[item:13705]], [[item:13706]] and [[item:13704]]. The upgrade always works.
+
+### How to make
+
+{{recipe make=9281 needs=13705,13706,13704}}
 
 ## Used to make
 
-- [[item:3881]] (1 needed)
-- [[item:3882]] (1 needed)
-- [[item:3883]] (1 needed)
-- [[item:9127]] (3 needed)
-- [[item:9135]] (2 needed)
+{{recipe make=9135 needs=9118,9281x2,9130,14818x25,7629x100000000 mark=9281}}
+
+{{recipe make=9127 needs=9208,9281x3,9130x2,14818x50,7629x250000000 mark=9281}}
+
+{{recipe make=3881 needs=13705,9281,14818x10,7629x100000000 mark=9281}}
+
+{{recipe make=3883 needs=13704,9281,14818x10,7629x100000000 mark=9281}}
+
+{{recipe make=3882 needs=13706,9281,14818x10,7629x100000000 mark=9281}}

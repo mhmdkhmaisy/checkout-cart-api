@@ -107,10 +107,49 @@
 .wk-bonus-group .is-pos { color: #7ee2a8; }
 .wk-bonus-group .is-neg { color: #ff8a9b; }
 .wk-bonus-group .is-zero { color: var(--wk-faint); }
-.wk-special { display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; margin: 1rem 0 0; padding-top: 0.9rem; border-top: 1px solid var(--wk-border); }
-.wk-special div { display: flex; gap: 0.5rem; }
-.wk-special dt { color: var(--wk-dim); }
-.wk-special dd { margin: 0; font-weight: 600; color: #fff; }
+/* Special stats in the item infobox (WikiFormat::specialStats): a "Bonuses" heading row, then icon + label, value */
+.wk-wiki .wk-infobox dt.wk-infobox-group { grid-column: 1 / -1; padding: 0.35rem 0.75rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.06em; text-align: center; color: var(--wk-gold); background: rgba(0, 0, 0, 0.35); }
+.wk-wiki .wk-infobox .wk-infobox-perk { --tone: var(--wk-gold); cursor: help; }
+.wk-wiki .wk-infobox .wk-infobox-perk.is-luck { --tone: #5fd38d; }
+.wk-wiki .wk-infobox .wk-infobox-perk.is-power { --tone: #ff9a7a; }
+.wk-wiki .wk-infobox .wk-infobox-perk.is-reach { --tone: #7fbcff; }
+.wk-wiki .wk-infobox dt.wk-infobox-perk i { width: 1.1em; margin-right: 0.2rem; text-align: center; color: var(--tone); }
+.wk-wiki .wk-infobox dd.wk-infobox-perk { font-weight: 700; color: var(--tone); font-variant-numeric: tabular-nums; }
+
+/* Upgrade recipe card ({{recipe}} block): ingredients -> result, then the success chance */
+.wk-recipe { margin: 0 0 0.75rem; padding: 0.75rem 0.9rem 0.6rem; background: var(--wk-bg-2, rgba(32, 24, 24, 0.9));
+    border: 1px solid var(--wk-border); border-radius: 6px; }
+.wk-recipe-row { display: flex; align-items: center; gap: 0.9rem; flex-wrap: wrap; }
+.wk-recipe-needs, .wk-recipe ul.wk-recipe-needs { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; margin: 0; padding: 0; list-style: none; flex: 0 1 auto; min-width: 0; }
+.wk-recipe-item { display: flex; flex-direction: column; align-items: center; gap: 0.3rem; width: 84px; text-align: center; }
+.wk-recipe-slot { position: relative; display: inline-flex; }
+.wk-recipe-slot .wk-slot { width: 48px; height: 48px; }
+.wk-recipe-slot .wk-slot img { width: 40px; height: 40px; }
+.wk-recipe-qty { position: absolute; top: -6px; left: -6px; padding: 0 0.3rem; font-size: 0.72rem; font-weight: 700; line-height: 1.4; white-space: nowrap;
+    color: #ffe08a; background: rgba(0, 0, 0, 0.85); border: 1px solid var(--wk-border); border-radius: 4px; font-variant-numeric: tabular-nums; }
+.wk-recipe-lost { position: absolute; right: -6px; bottom: -6px; display: inline-flex; align-items: center; justify-content: center;
+    width: 18px; height: 18px; font-size: 0.62rem; color: #fff; background: #b3263a; border-radius: 50%; box-shadow: 0 0 0 2px var(--wk-sheet, #161010); }
+.wk-recipe-name { font-size: 0.8rem; line-height: 1.25; overflow-wrap: anywhere; }
+.wk-recipe-name.is-off { color: var(--wk-dim); }
+.wk-recipe-item.is-marked .wk-slot { border-color: var(--wk-gold); box-shadow: 0 0 0 2px color-mix(in srgb, var(--wk-gold) 45%, transparent); }
+.wk-recipe-item.is-marked .wk-recipe-name { color: var(--wk-gold); font-weight: 700; }
+.wk-recipe-arrow { flex: none; color: var(--wk-gold); font-size: 1.3rem; opacity: 0.85; }
+.wk-recipe-result .wk-slot { width: 56px; height: 56px; border-color: color-mix(in srgb, var(--wk-gold) 55%, var(--wk-border)); }
+.wk-recipe-result .wk-slot img { width: 48px; height: 48px; }
+.wk-recipe-result .wk-recipe-name { font-weight: 700; }
+.wk-recipe-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; margin-top: 0.65rem; padding-top: 0.55rem;
+    border-top: 1px dashed var(--wk-border); font-size: 0.82rem; color: var(--wk-dim); }
+.wk-recipe-tag { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.1rem 0.55rem; border-radius: 999px;
+    color: var(--wk-text); background: rgba(255, 255, 255, 0.06); border: 1px solid var(--wk-border); }
+.wk-recipe-tag.is-sure { color: #7ee2a8; border-color: rgba(126, 226, 168, 0.35); }
+.wk-recipe-tag.is-rate { color: #ffd27a; border-color: rgba(255, 210, 122, 0.35); }
+.wk-recipe-note i { color: #ff8a9b; }
+.wk-embed-recipe + .wk-embed-recipe .wk-recipe { margin-top: -0.25rem; }
+@media (max-width: 600px) {
+    .wk-recipe-item { width: 70px; }
+    .wk-recipe-arrow { transform: rotate(90deg); flex-basis: 100%; text-align: center; }
+}
 
 .wk-index { columns: 2 420px; column-gap: 1.5rem; }
 .wk-index .wk-block { break-inside: avoid; display: inline-block; width: 100%; }

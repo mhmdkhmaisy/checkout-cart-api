@@ -81,6 +81,22 @@ final class WikiFormat
         return $value > 0 ? '+' . number_format($value) : number_format($value);
     }
 
+    /**
+     * The item's special stats, shown in the infobox: label => [value, Font Awesome icon, short explanation, tone class].
+     * Empty when the item has none.
+     */
+    public static function specialStats(object $item): array
+    {
+        return array_filter([
+            'Drop rate' => $item->drop_rate ? [self::signed($item->drop_rate) . '%', 'clover', 'Better odds on drop tables while worn', 'is-luck'] : null,
+            'Double drops' => $item->double_drop ? [$item->double_drop . '%', 'clone', 'Chance a kill drops its loot twice', 'is-luck'] : null,
+            'Crit chance' => $item->crit_chance ? [self::signed($item->crit_chance) . '%', 'crosshairs', 'Chance a hit is critical', 'is-power'] : null,
+            'Crit damage' => $item->crit_damage ? [self::signed($item->crit_damage) . '%', 'burst', 'Extra damage on critical hits', 'is-power'] : null,
+            'Area of effect' => $item->aoe ? [$item->aoe . ' ' . ((int) $item->aoe === 1 ? 'tile' : 'tiles'), 'bullseye', 'Each attack also hits monsters in this radius', 'is-reach'] : null,
+            'Hits per attack' => $item->hit_count > 1 ? [$item->hit_count . '×', 'bolt', 'Number of hits each attack deals', 'is-reach'] : null,
+        ]);
+    }
+
     public static function slot(?string $slot): ?string
     {
         return $slot ? (self::SLOTS[$slot] ?? ucfirst(strtolower(str_replace('_', ' ', $slot)))) : null;

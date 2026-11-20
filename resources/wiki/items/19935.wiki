@@ -18,7 +18,7 @@ status: published
 - Sold in the **Trivia Rewards Store** for 25 Trivia Points.
 - Sold in the **Valentine Shop** for 500 Valentine Heart.
 - Sold in the **VIP Store** for 10,000 Vip Points.
-- Found in the [[item:4556]], 15% of rewards.
-- Found in the [[item:14025]], 11% of rewards.
+- Can be found in the [[item:14025]].
+- Can be found in the [[item:4556]].
 
 {{droppedby item=19935}}

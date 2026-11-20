@@ -12,10 +12,10 @@ status: published
 - Sold in the **Slayer Points Store** for 1,000 Slayer Points.
 - Sold in the **Valentine Shop** for 10,000 Valentine Heart.
 - Sold in the **Voting Rewards Store** for 20 Voting Points.
-- Found in the [[item:17878]], 8% of rewards (5 at a time).
-- Found in the [[item:17880]], 8% of rewards (10 at a time).
-- Found in the [[item:9119]], 6.7% of rewards (3 at a time).
-- Found in the [[item:9115]], 6% of rewards.
-- Found in the [[item:14023]], 1.2% of rewards.
+- Can be found in the [[item:17880]] (10 at a time).
+- Can be found in the [[item:14023]].
+- Can be found in the [[item:17878]] (5 at a time).
+- Can be found in the [[item:9119]] (3 at a time).
+- Can be found in the [[item:9115]].
 
 {{droppedby item=13996}}

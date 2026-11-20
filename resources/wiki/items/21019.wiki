@@ -10,12 +10,16 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9403]], 3.8% of rewards.
-- Found in the [[item:9265]], 1.2% of rewards.
-- Found in the [[item:17880]], 0.45% of rewards.
-- Made with the item upgrader from [[item:9411]], [[item:9216]], 5 [[item:9407]], 10 [[item:14818]] and 50,000,000 [[item:7629]]. The upgrade always works.
+- Can be found in the [[item:17880]].
+- Can be found in the [[item:9403]].
+- Can be found in the [[item:9265]].
+
+### How to make
+
+{{recipe make=21019 needs=9411,9216,9407x5,14818x10,7629x50000000}}
 
 ## Used to make
 
-- [[item:11422]] (1 needed, 10% success, kept on a failure)
-- [[item:19816]] (1 needed, 10% success, lost on a failure)
+{{recipe make=11422 needs=9348,3295,21019,19929,9125,9411 lost=9411 rate=10 mark=21019}}
+
+{{recipe make=19816 needs=11422,7621x2,19929,9125x3,9132x1000,15251,8984,21019 lost=21019 rate=10 mark=21019}}

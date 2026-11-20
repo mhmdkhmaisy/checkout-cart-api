@@ -205,6 +205,7 @@ export class BlockPopover extends Popover {
         this.type = h('select.wk-input', { 'aria-label': 'Block type' }, [
             ['drops', 'Drop table (monster)'], ['infobox', 'Infobox (monster or item)'], ['stats', 'Item stats'],
             ['droppedby', 'Dropped by (item)'], ['list', 'List from the game data'],
+            ['recipe', 'Upgrade recipe (edit as wiki text)'],
         ].map(([v, l]) => h('option', { value: v, text: l })));
         this.listName = h('select.wk-input', { 'aria-label': 'List' }, [
             ...Object.entries(c.lists || {}).map(([v, l]) => h('option', { value: 'name=' + v, text: l })),
@@ -236,7 +237,7 @@ export class BlockPopover extends Popover {
         this.view = view;
         this.pos = pos;
         this.attrs = { name: attrs.name, args: attrs.args || '' };
-        this.type.value = this.attrs.name in { drops: 1, infobox: 1, stats: 1, droppedby: 1, list: 1 } ? this.attrs.name : 'drops';
+        this.type.value = this.attrs.name in { drops: 1, infobox: 1, stats: 1, droppedby: 1, list: 1, recipe: 1 } ? this.attrs.name : 'drops';
         if (this.attrs.name === 'list' && this.attrs.args) {
             const opt = [...this.listName.options].find((o) => this.attrs.args.split(' ').includes(o.value));
             if (opt) this.listName.value = opt.value;
@@ -248,14 +249,14 @@ export class BlockPopover extends Popover {
         this.type.focus();
         this.subjectName = '';
         // Inserting a new drops/infobox/... block: picking the monster or item inserts it straight away.
-        this.autoApply = pos === null && attrs.name !== 'list' && !/(npc|item)=/.test(this.attrs.args);
+        this.autoApply = pos === null && attrs.name !== 'list' && attrs.name !== 'recipe' && !/(npc|item)=/.test(this.attrs.args);
         if (this.autoApply) this.pickSubject();
     }
 
     syncRows() {
         const isList = this.type.value === 'list';
         this.listRow.hidden = !isList;
-        this.subjectRow.hidden = isList;
+        this.subjectRow.hidden = isList || this.type.value === 'recipe';
         const m = /(npc|item)=(\d+)/.exec(this.attrs.args);
         this.subject.textContent = m ? (m[1] === 'npc' ? 'Monster ' : 'Item ') + m[2] + (this.subjectName ? ' (' + this.subjectName + ')' : '') : 'nothing chosen yet';
     }
@@ -263,6 +264,9 @@ export class BlockPopover extends Popover {
     toRaw() {
         if (this.type.value === 'list') {
             this.attrs = { name: 'list', args: this.listName.value };
+        } else if (this.type.value === 'recipe') {
+            // made=, needs=, lost=, rate= are typed in the wiki text field
+            this.attrs = { name: 'recipe', args: this.attrs.name === 'recipe' ? this.attrs.args : 'make= needs=' };
         } else {
             const m = /(npc|item)=(\d+)/.exec(this.attrs.args);
             this.attrs = { name: this.type.value, args: m ? m[1] + '=' + m[2] : '' };
@@ -300,7 +304,11 @@ export class BlockPopover extends Popover {
 
     apply() {
         if (this.raw.classList.contains('is-invalid')) return;
-        if (this.attrs.name !== 'list' && !/(npc|item)=\d+/.test(this.attrs.args)) {
+        if (this.attrs.name === 'recipe') {
+            const ok = /(^| )make=\d+/.test(this.attrs.args) && /(^| )needs=\d/.test(this.attrs.args);
+            this.raw.classList.toggle('is-invalid', !ok);
+            if (!ok) return;
+        } else if (this.attrs.name !== 'list' && !/(npc|item)=\d+/.test(this.attrs.args)) {
             this.subject.textContent = 'choose a monster or item first';
             this.subject.classList.add('is-invalid');
             return;

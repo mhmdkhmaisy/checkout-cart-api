@@ -8,5 +8,5 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9119]], 2.7% of rewards (1 or 3 at a time).
-- Found in the [[item:9115]], 0.56% of rewards.
+- Can be found in the [[item:9119]] (1 or 3 at a time).
+- Can be found in the [[item:9115]].

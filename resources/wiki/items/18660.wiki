@@ -10,9 +10,10 @@ status: published
 
 ## How to get it
 
-- Made with the item upgrader from 7 [[item:9407]], 1,000,000,000 [[item:10835]] and 5,000,000 [[item:7629]]. The upgrade always works.
+{{recipe make=18660 needs=9407x7,10835x1000000000,7629x5000000}}
 
 ## Used to make
 
-- [[item:9357]] (1 needed, 10% success, lost on a failure)
-- [[item:21017]] (1 needed)
+{{recipe make=9357 needs=9167,21017x2,9125x3,18660 lost=18660 rate=10 mark=18660}}
+
+{{recipe make=21017 needs=18660,9216,9407x5,14818x10,7629x50000000 mark=18660}}

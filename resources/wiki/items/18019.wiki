@@ -12,8 +12,12 @@ status: published
 
 ## Used to make
 
-- [[item:16604]] (4 needed, 35% success, lost on a failure)
-- [[item:18441]] (3 needed, 35% success, lost on a failure)
-- [[item:18495]] (1 needed, 75% success, lost on a failure)
-- [[item:18501]] (3 needed, 35% success, lost on a failure)
-- [[item:20488]] (3 needed, 35% success, lost on a failure)
+{{recipe make=18501 needs=18499,18019x3,10835x250000000,7629x10000000 lost=18019,10835 rate=35 mark=18019}}
+
+{{recipe make=18495 needs=18019,10835x50000000 lost=all rate=75 mark=18019}}
+
+{{recipe make=20488 needs=9393,18019x3,10835x250000000,7629x10000000 lost=18019,10835 rate=35 mark=18019}}
+
+{{recipe make=16604 needs=16605,18019x4,10835x500000000,7629x10000000 lost=18019,10835,7629 rate=35 mark=18019}}
+
+{{recipe make=18441 needs=14910,18019x3,10835x250000000,7629x10000000 lost=18019,10835 rate=35 mark=18019}}

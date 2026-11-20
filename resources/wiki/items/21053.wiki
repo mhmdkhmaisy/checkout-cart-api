@@ -10,7 +10,7 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9403]], 6.7% of rewards.
-- Found in the [[item:9265]], 5% of rewards.
-- Found in the [[item:17880]], 1.2% of rewards.
-- Found in the [[item:17878]], 0.42% of rewards.
+- Can be found in the [[item:17880]].
+- Can be found in the [[item:17878]].
+- Can be found in the [[item:9403]].
+- Can be found in the [[item:9265]].

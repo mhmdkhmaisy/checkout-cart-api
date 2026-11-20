@@ -8,22 +8,38 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:17880]], 0.45% of rewards.
-- Made with the item upgrader from [[item:9407]], 2 [[item:14818]] and 5,000,000 [[item:7629]]. The upgrade has a 10% chance of success. On a failure, everything is lost.
+- Can be found in the [[item:17880]].
+
+### How to make
+
+{{recipe make=9216 needs=9407,14818x2,7629x5000000 lost=all rate=10}}
 
 ## Used to make
 
-- [[item:7038]] (1 needed)
-- [[item:9133]] (1 needed, 50% success, lost on a failure)
-- [[item:9537]] (1 needed)
-- [[item:9546]] (1 needed)
-- [[item:9555]] (1 needed)
-- [[item:21012]] (1 needed)
-- [[item:21013]] (1 needed)
-- [[item:21014]] (1 needed)
-- [[item:21015]] (2 needed)
-- [[item:21017]] (1 needed)
-- [[item:21018]] (1 needed)
-- [[item:21019]] (1 needed)
-- [[item:21022]] (2 needed)
-- [[item:21023]] (2 needed)
+{{recipe make=21017 needs=18660,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=21022 needs=5263,9216x2,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=21013 needs=9409,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=21018 needs=9412,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=21015 needs=6499,9216x2,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=21019 needs=9411,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=21012 needs=9408,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=21014 needs=9410,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=9537 needs=9396,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=9546 needs=9392,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=21023 needs=3920,9216x2,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=7038 needs=15566,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=9555 needs=21021,9216,9407x5,14818x10,7629x50000000 mark=9216}}
+
+{{recipe make=9133 needs=16607,18654x2500,18655x2500,18656x2500,18657x2500,14818x3,7629x25000000,14821x5,9216 lost=18654,18655,18656,18657,14818,7629,14821,9216 rate=50 mark=9216}}

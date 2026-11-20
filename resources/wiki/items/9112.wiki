@@ -8,11 +8,9 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:9119]], 2.7% of rewards (1 or 3 at a time).
-- Found in the [[item:9115]], 0.56% of rewards.
+- Can be found in the [[item:9119]] (1 or 3 at a time).
+- Can be found in the [[item:9115]].
 
 ## Used to make
 
-- [[item:7047]] (1 needed)
-- Honeyboo (i) (3 needed)
-- Jellybean Hood (3 needed)
+{{recipe make=7047 needs=1037,9112 mark=9112}}

@@ -12,15 +12,26 @@ status: published
 
 ## Used to make
 
-- [[item:8810]] (1 needed)
-- [[item:8811]] (1 needed)
-- [[item:8812]] (1 needed)
-- [[item:8813]] (2 needed)
-- [[item:8814]] (1 needed)
-- [[item:8815]] (1 needed)
-- [[item:8816]] (1 needed)
-- [[item:8817]] (2 needed)
-- [[item:8818]] (1 needed)
-- [[item:8819]] (1 needed)
-- [[item:8820]] (1 needed)
-- [[item:8821]] (2 needed)
+{{recipe make=8821 needs=9227,8822x50000,20983x5000,8826x2 mark=8826}}
+
+{{recipe make=8814 needs=6932,9228,8822x25000,20983x2500,8826 mark=8826}}
+
+{{recipe make=8815 needs=9229,8822x25000,20983x2500,8826 mark=8826}}
+
+{{recipe make=8816 needs=9230,8822x25000,20983x2500,8826 mark=8826}}
+
+{{recipe make=8810 needs=6932,8883,8822x25000,20983x2500,8826 mark=8826}}
+
+{{recipe make=8811 needs=8884,8822x25000,20983x2500,8826 mark=8826}}
+
+{{recipe make=8812 needs=8885,8822x25000,20983x2500,8826 mark=8826}}
+
+{{recipe make=8818 needs=6932,9223,8822x25000,20983x2500,8826 mark=8826}}
+
+{{recipe make=8819 needs=9224,8822x25000,20983x2500,8826 mark=8826}}
+
+{{recipe make=8820 needs=9225,8822x25000,20983x2500,8826 mark=8826}}
+
+{{recipe make=8813 needs=8886,8822x50000,20983x5000,8826x2 mark=8826}}
+
+{{recipe make=8817 needs=9231,8822x50000,20983x5000,8826x2 mark=8826}}

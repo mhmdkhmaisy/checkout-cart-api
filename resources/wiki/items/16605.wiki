@@ -10,8 +10,8 @@ status: published
 
 ## How to get it
 
-- Made with the item upgrader from [[item:16603]], 100 [[item:17889]], 300,000,000 [[item:10835]] and 7,500,000 [[item:7629]]. The upgrade has a 35% chance of success. On a failure, the [[item:17889]], [[item:10835]] and [[item:7629]] are lost; the rest is kept.
+{{recipe make=16605 needs=16603,17889x100,10835x300000000,7629x7500000 lost=17889,10835,7629 rate=35}}
 
 ## Used to make
 
-- [[item:16604]] (1 needed, 35% success, kept on a failure)
+{{recipe make=16604 needs=16605,18019x4,10835x500000000,7629x10000000 lost=18019,10835,7629 rate=35 mark=16605}}

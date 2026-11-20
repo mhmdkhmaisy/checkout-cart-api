@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:14023]], 10% of rewards.
-- Found in the [[item:13996]], 6.8% of rewards.
+- Can be found in the [[item:14023]].
+- Can be found in the [[item:13996]].
 
 {{droppedby item=18338}}

@@ -11,7 +11,7 @@ status: published
 ## How to get it
 
 - Sold in the **Starters store** for 200 [[item:19864]].
-- Found in the [[item:14926]], 5.2% of rewards.
+- Can be found in the [[item:14926]].
 - Can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].
 
 {{droppedby item=5087}}

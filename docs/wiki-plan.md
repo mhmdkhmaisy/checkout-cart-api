@@ -152,9 +152,10 @@ Found in the remaster server code; both are additive, so `schemaVersion` stays 1
 - **Blocks for version 1:**
   - `infobox npc=` / `infobox item=`.
   - `drops npc=`: always / main / extra groups in the server's order, with quantity, odds, a rare badge, the item icon and a link to the item.
-  - `stats item=`: the bonus table, requirements and the special numbers (crit, drop rate, double drop, AoE, hits).
+  - `stats item=`: the bonus table (only for items with a combat bonus). The special numbers (drop rate, double drops, crit chance and damage, area of effect, hits per attack) are a "Bonuses" group in the item infobox (`WikiFormat::specialStats`).
   - `droppedby item=`: every NPC and odds.
   - `list name=... | slot=...` (section 7).
+  - `recipe make=<id> needs=<id>[x<amount>],... [lost=<ids>|all] [rate=<%>] [mark=<id>]` (2026-11-20): an item upgrade drawn as a card: ingredient slots with amounts (fire mark on the ones lost on a failure), arrow, result, then "Always works" or the success chance and what a failure costs. `mark` highlights the item whose page it is on ("Used to make"). Item articles use it for "How to make" and "Used to make".
 - **Removed ids:** a block whose id is not in the published import shows "No longer in the game". Its page goes into the review queue, along with red links and pages whose subject was renamed. The review queue is `/wiki/manage/review`, open to editors.
   - Built 2026-11-20 (`WikiUpkeep::queue`): sections "No longer in the game" (page subject or any `[[npc:]]` / `[[item:]]` / `{{block npc= item=}}` id missing from the published import), "Wanted pages" (red-link titles, most linked first, with a Create link), "Renamed in the game" (NPC/item pages with their own title that differs from the game name; `title_from_data` pages are renamed automatically) and "Drafts" (stubs marked). It is worked out on each visit from the page texts, so there is nothing to keep in sync.
 - **Icons:**

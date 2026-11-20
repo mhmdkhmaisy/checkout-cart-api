@@ -8,6 +8,8 @@ status: published
 
 ## How to get it
 
-- Made with the item upgrader from 50,000 [[item:8769]], 5,000 [[item:8771]] and 10,000,000 [[item:7629]]. The upgrade always works.
+### How to make
+
+{{recipe make=8773 needs=8769x50000,8771x5000,7629x10000000}}
 
 {{droppedby item=8773}}

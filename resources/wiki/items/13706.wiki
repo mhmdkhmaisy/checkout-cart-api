@@ -14,10 +14,16 @@ status: published
 
 ## Used to make
 
-- [[item:3882]] (1 needed)
-- [[item:9281]] (1 needed)
-- [[item:13999]] (1 needed)
-- [[item:15193]] (1 needed)
-- [[item:19732]] (1 needed)
-- [[item:19926]] (1 needed)
-- [[item:20950]] (1 needed)
+{{recipe make=20950 needs=13705,13706,13704 mark=13706}}
+
+{{recipe make=19926 needs=13706,20950,14818x10,7629x100000000 mark=13706}}
+
+{{recipe make=19732 needs=13706,15193,14818x10,7629x100000000 mark=13706}}
+
+{{recipe make=15193 needs=13705,13706,13704 mark=13706}}
+
+{{recipe make=13999 needs=13705,13706,13704 mark=13706}}
+
+{{recipe make=9281 needs=13705,13706,13704 mark=13706}}
+
+{{recipe make=3882 needs=13706,9281,14818x10,7629x100000000 mark=13706}}

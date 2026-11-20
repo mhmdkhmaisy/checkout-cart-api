@@ -10,5 +10,8 @@ status: published
 
 ## How to get it
 
-- Found in the [[item:16595]], 0.71% of rewards.
-- Made with the item upgrader from [[item:16569]], 2 [[item:11529]], 3 [[item:7042]], 3 [[item:16638]], 15,000,000 [[item:9258]], 3,000 [[item:14818]] and [[item:9355]]. The upgrade has a 80% chance of success. On a failure, the [[item:9355]] is lost; the rest is kept.
+- Can be found in the [[item:16595]].
+
+### How to make
+
+{{recipe make=16632 needs=16569,11529x2,7042x3,16638x3,9258x15000000,14818x3000,9355 lost=9355 rate=80}}
