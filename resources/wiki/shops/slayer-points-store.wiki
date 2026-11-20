@@ -4,7 +4,7 @@ category: Shops
 summary: What the Slayer Points Store sells and for how much.
 status: published
 ===
-The **Slayer Points Store** sells items for [[Slayer Points]]. Right-click **Vannaka** at home and open the Slayer Points store. See [[Slayer Points]].
+The **Slayer Points Store** sells items for [[Slayer Points]]. Right-click [[npc:1597|Vannaka]] at home and open the Slayer Points store. See [[Slayer Points]].
 
 ## Stock
 

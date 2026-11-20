@@ -1,0 +1,11 @@
+type: npc
+subject: 560
+category: Shopkeepers
+summary: Shopkeeper at home: Loyalty Points Store.
+status: published
+===
+**Loyalty Point Shop** is a shopkeeper at home.
+
+## Shops
+
+- [[Loyalty Points Store]]: Open the **Loyalty Point Shop** at home. See [[Loyalty Points]].

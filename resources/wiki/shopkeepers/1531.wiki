@@ -1,0 +1,11 @@
+type: npc
+subject: 1531
+category: Shopkeepers
+summary: Shopkeeper at home: Blood Point Store.
+status: published
+===
+**Blood Slayer Master** is a shopkeeper at home.
+
+## Shops
+
+- [[Blood Point Store]]: Right-click the **Blood Slayer Master** (Blood Imp) at home and open his shop. See [[Blood Slayer]].

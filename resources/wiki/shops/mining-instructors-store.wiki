@@ -4,7 +4,7 @@ category: Shops
 summary: What the Mining Instructors Store sells and for how much.
 status: published
 ===
-The **Mining Instructors Store** sells items for [[item:10835|Aragon Taxbags]]. Trade with the **Mining Instructor** in the skilling area (Skills teleports).
+The **Mining Instructors Store** sells items for [[item:10835|Aragon Taxbags]]. Trade with the [[npc:948|Mining Instructor]] in the skilling area (Skills teleports).
 
 ## Stock
 

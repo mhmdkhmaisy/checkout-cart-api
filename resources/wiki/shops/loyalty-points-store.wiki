@@ -4,7 +4,7 @@ category: Shops
 summary: What the Loyalty Points Store sells and for how much.
 status: published
 ===
-The **Loyalty Points Store** sells items for [[Loyalty Points]]. Open the **Loyalty Point Shop** at home. See [[Loyalty Points]].
+The **Loyalty Points Store** sells items for [[Loyalty Points]]. Open the [[npc:560|Loyalty Point Shop]] at home. See [[Loyalty Points]].
 
 ## Stock
 

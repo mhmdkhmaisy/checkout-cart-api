@@ -1,0 +1,11 @@
+type: npc
+subject: 273
+category: Shopkeepers
+summary: Shopkeeper at home: MOB Ticket Store.
+status: published
+===
+**Mob Tickets Shop** is a shopkeeper at home.
+
+## Shops
+
+- [[MOB Ticket Store]]: Open the **Mob Tickets Shop** at home.

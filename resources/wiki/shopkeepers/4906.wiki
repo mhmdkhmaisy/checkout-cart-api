@@ -1,0 +1,11 @@
+type: npc
+subject: 4906
+category: Shopkeepers
+summary: Shopkeeper in the skilling area (Skills teleports): Wilfred's Items.
+status: published
+===
+**Woodsman tutor** is a shopkeeper in the skilling area (Skills teleports).
+
+## Shops
+
+- [[Wilfred's Items]]: Trade with the **Woodsman tutor** in the skilling area (Skills teleports).

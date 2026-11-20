@@ -4,7 +4,7 @@ category: Shops
 summary: What the Event Token Store sells and for how much.
 status: published
 ===
-The **Event Token Store** sells items for **Event Token**. Trade with the **Event Shop** at home.
+The **Event Token Store** sells items for **Event Token**. Trade with the [[npc:3192|Event Shop]] at home.
 
 ## Stock
 

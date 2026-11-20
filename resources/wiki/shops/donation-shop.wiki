@@ -4,7 +4,7 @@ category: Shops
 summary: What the Donation Shop sells and for how much.
 status: published
 ===
-The **Donation Shop** sells items for [[Donation Points]]. Open the **Donation Store** at home, or the **Donator Shop** in the Super Donator Zone (`::szone`). See [[Donation Points]].
+The **Donation Shop** sells items for [[Donation Points]]. Open the [[npc:436|Donation Store]] at home, or the [[npc:212|Donator Shop]] in the Super Donator Zone (`::szone`). See [[Donation Points]].
 
 ## Stock
 

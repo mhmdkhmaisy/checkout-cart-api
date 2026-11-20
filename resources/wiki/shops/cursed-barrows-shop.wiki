@@ -4,7 +4,7 @@ category: Shops
 summary: What the Cursed Barrows Shop sells and for how much.
 status: published
 ===
-The **Cursed Barrows Shop** sells items for [[Barrows Points]]. Talk to the **crypt keeper** by the arrival in the [[Cursed Brothers]] crypt. See [[Barrows Points]].
+The **Cursed Barrows Shop** sells items for [[Barrows Points]]. Talk to the [[npc:5515|crypt keeper]] by the arrival in the [[Cursed Brothers]] crypt. See [[Barrows Points]].
 
 ## Stock
 

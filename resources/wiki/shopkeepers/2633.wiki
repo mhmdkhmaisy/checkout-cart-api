@@ -1,0 +1,11 @@
+type: npc
+subject: 2633
+category: Shopkeepers
+summary: Shopkeeper at home: Trivia Rewards Store.
+status: published
+===
+**Trivia Point Shop** is a shopkeeper at home.
+
+## Shops
+
+- [[Trivia Rewards Store]]: Open the **Trivia Point Shop** at home.

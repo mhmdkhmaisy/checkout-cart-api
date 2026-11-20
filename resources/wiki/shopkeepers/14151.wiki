@@ -1,0 +1,11 @@
+type: npc
+subject: 14151
+category: Shopkeepers
+summary: Shopkeeper at home: Wandering Merchant Shop.
+status: published
+===
+**Wandering Merchant** is a shopkeeper at home.
+
+## Shops
+
+- [[Wandering Merchant Shop]]: Right-click the **Wandering Merchant** at home and pick View Shop.

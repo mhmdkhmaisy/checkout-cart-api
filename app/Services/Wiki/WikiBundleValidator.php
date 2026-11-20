@@ -17,7 +17,7 @@ class WikiBundleValidator
 {
     public const MAX_ERRORS = 100;
 
-    public const NPC_CATEGORIES = ['MONSTERS', 'ZONES', 'BOSSES', 'GROUP_BOSSES', 'ELITE', 'GLOBAL'];
+    public const NPC_CATEGORIES = ['MONSTERS', 'ZONES', 'BOSSES', 'GROUP_BOSSES', 'ELITE', 'GLOBAL', 'SHOPKEEPERS'];
 
     /** npcs[].slayerTask values, in task order. */
     public const SLAYER_TASKS = ['Easy', 'Medium', 'Hard', 'Boss', 'Blood', 'Galactic'];

@@ -1,0 +1,11 @@
+type: npc
+subject: 948
+category: Shopkeepers
+summary: Shopkeeper in the skilling area (Skills teleports): Mining Instructors Store.
+status: published
+===
+**Mining Instructor** is a shopkeeper in the skilling area (Skills teleports).
+
+## Shops
+
+- [[Mining Instructors Store]]: Trade with the **Mining Instructor** in the skilling area (Skills teleports).

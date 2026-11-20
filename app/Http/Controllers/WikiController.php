@@ -25,6 +25,7 @@ class WikiController extends Controller
         'ELITE' => 'Elite zones',
         'ZONES' => 'Zones',
         'MONSTERS' => 'Monsters',
+        'SHOPKEEPERS' => 'Shopkeepers',
     ];
 
     public function __construct(private WikiData $data)
@@ -37,7 +38,8 @@ class WikiController extends Controller
         $groups = collect();
 
         if ($import) {
-            $npcs = WikiNpc::where('import_id', $import->id)->whereNotIn('npc_id', $this->data->hiddenIds('npc'))->orderBy('name')->get(['npc_id', 'name', 'combat', 'category', 'slayer_level', 'slayer_task']);
+            // Shopkeepers aren't monsters: they have their own list, not a group on the main page.
+            $npcs = WikiNpc::where('import_id', $import->id)->whereNotIn('npc_id', $this->data->hiddenIds('npc'))->where(fn ($q) => $q->whereNull('category')->orWhere('category', '!=', 'SHOPKEEPERS'))->orderBy('name')->get(['npc_id', 'name', 'combat', 'category', 'slayer_level', 'slayer_task']);
             $groups = $npcs->groupBy(fn ($n) => $n->category ?? 'OTHER')
                 ->sortBy(fn ($list, $key) => array_search($key, array_keys(self::CATEGORIES), true) === false ? 99 : array_search($key, array_keys(self::CATEGORIES), true));
         }
@@ -183,7 +185,7 @@ class WikiController extends Controller
                     'items' => $this->data->items($drops->pluck('item_id')->all()),
                 ];
                 $defaults['side'] = isset($placed["infobox:$key"]) ? null : view('wiki.blocks.npc-infobox', $vars)->render();
-                if (!isset($placed["drops:$key"])) {
+                if (!isset($placed["drops:$key"]) && !($subject->category === 'SHOPKEEPERS' && $drops->isEmpty())) {
                     $defaults['main'][] = view('wiki.blocks.drops', $vars)->render();
                 }
             }

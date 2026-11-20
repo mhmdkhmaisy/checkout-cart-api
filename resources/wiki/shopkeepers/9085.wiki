@@ -1,0 +1,12 @@
+type: npc
+subject: 9085
+category: Shopkeepers
+summary: Shopkeeper at the old Draynor home, where ::thanos takes you: Slayer Items, Slayer Points Store.
+status: published
+===
+**Kuradel** is a shopkeeper at the old Draynor home, where `::thanos` takes you.
+
+## Shops
+
+- [[Slayer Items]]: Right-click [[npc:1597|Vannaka]] at home and open his Slayer Items shop.
+- [[Slayer Points Store]]: Right-click [[npc:1597|Vannaka]] at home and open the Slayer Points store. See [[Slayer Points]].

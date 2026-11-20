@@ -1,0 +1,11 @@
+type: npc
+subject: 9285
+category: Shopkeepers
+summary: Shopkeeper at home: Useful Aragon Store.
+status: published
+===
+**Useful Items Store** is a shopkeeper at home.
+
+## Shops
+
+- [[Useful Aragon Store]]: Open the **Useful Items Store** at home.

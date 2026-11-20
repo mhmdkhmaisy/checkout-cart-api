@@ -1,0 +1,11 @@
+type: npc
+subject: 3294
+category: Shopkeepers
+summary: Shopkeeper in the old Donator Zone (the Miscellania teleport): VIP Store.
+status: published
+===
+**Dwarf** is a shopkeeper in the old Donator Zone (the Miscellania teleport).
+
+## Shops
+
+- [[VIP Store]]: Trade with the **Dwarf** in the old Donator Zone.

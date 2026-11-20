@@ -10,7 +10,7 @@ The **Spring Gem Shop** sells items for **Spring Gem**. Click a [[item:5561|Spri
 
 | Item | Price |
 |---|---|
-| Ravana the Spring Devil Pet | 12 |
+| [[item:9219]] | 12 |
 | Mushroom Mask | 3 |
 | Mushroom Platebody | 3 |
 | Mushroom Platelegs | 3 |

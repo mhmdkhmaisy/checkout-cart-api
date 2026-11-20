@@ -1,0 +1,11 @@
+type: npc
+subject: 308
+category: Shopkeepers
+summary: Shopkeeper in the skilling area (Skills teleports): Master Fisher's Items.
+status: published
+===
+**Master fisher** is a shopkeeper in the skilling area (Skills teleports).
+
+## Shops
+
+- [[Master Fisher's Items]]: Trade with the **Master fisher** in the skilling area (Skills teleports).

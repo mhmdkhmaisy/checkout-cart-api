@@ -4,7 +4,7 @@ category: Shops
 summary: What the Sir Kay's items sells and for how much.
 status: published
 ===
-The **Sir Kay's items** sells items for [[item:10835|Aragon Taxbags]]. Trade with **Sir Kay** in the old Donator Zone.
+The **Sir Kay's items** sells items for [[item:10835|Aragon Taxbags]]. Trade with [[npc:241|Sir Kay]] in the old Donator Zone.
 
 ## Stock
 

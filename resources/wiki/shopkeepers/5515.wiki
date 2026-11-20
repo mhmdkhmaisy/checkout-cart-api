@@ -1,0 +1,11 @@
+type: npc
+subject: 5515
+category: Shopkeepers
+summary: Shopkeeper in the Cursed Brothers crypt, by the arrival: Cursed Barrows Shop.
+status: published
+===
+**Crypt keeper** is a shopkeeper in the [[Cursed Brothers]] crypt, by the arrival.
+
+## Shops
+
+- [[Cursed Barrows Shop]]: Talk to the **crypt keeper** by the arrival in the [[Cursed Brothers]] crypt. See [[Barrows Points]].

@@ -4,7 +4,7 @@ category: Shops
 summary: What the Master Fisher's Items sells and for how much.
 status: published
 ===
-The **Master Fisher's Items** sells items for [[item:10835|Aragon Taxbags]]. Trade with the **Master fisher** in the skilling area (Skills teleports).
+The **Master Fisher's Items** sells items for [[item:10835|Aragon Taxbags]]. Trade with the [[npc:308|Master fisher]] in the skilling area (Skills teleports).
 
 ## Stock
 

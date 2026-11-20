@@ -1,0 +1,11 @@
+type: npc
+subject: 436
+category: Shopkeepers
+summary: Shopkeeper at home: Donation Shop.
+status: published
+===
+**Donation Store** is a shopkeeper at home.
+
+## Shops
+
+- [[Donation Shop]]: Open the **Donation Store** at home, or the [[npc:212|Donator Shop]] in the Super Donator Zone (`::szone`). See [[Donation Points]].

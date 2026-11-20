@@ -1,0 +1,11 @@
+type: npc
+subject: 965
+category: Shopkeepers
+summary: Shopkeeper at home: Starters store.
+status: published
+===
+**Starter Shop** is a shopkeeper at home.
+
+## Shops
+
+- [[Starters store]]: Open the **Starter Shop** at home, or click a [[item:19864|Starter Ticket]] in your inventory.

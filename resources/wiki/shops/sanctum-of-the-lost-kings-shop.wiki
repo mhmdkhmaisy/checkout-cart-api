@@ -4,7 +4,7 @@ category: Shops
 summary: What the Sanctum of the Lost Kings Shop sells and for how much.
 status: published
 ===
-The **Sanctum of the Lost Kings Shop** sells items for **Sanctum of the Lost King Points**. Right-click the **Raids Master** at home and open the Sanctum of the Lost Kings shop. See [[Sanctum of the Lost Kings]].
+The **Sanctum of the Lost Kings Shop** sells items for **Sanctum of the Lost King Points**. Right-click the [[npc:2358|Raids Master]] at home and open the Sanctum of the Lost Kings shop. See [[Sanctum of the Lost Kings]].
 
 ## Stock
 

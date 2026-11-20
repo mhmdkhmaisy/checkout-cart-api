@@ -4,7 +4,7 @@
 
 @section('wiki-title', $title)
 @if ($page->summary) @section('description', $page->summary) @endif
-@section('wiki-ns', ['article' => 'Page', 'npc' => 'Monster', 'item' => 'Item'][$page->type] ?? 'Page')
+@section('wiki-ns', $page->type === 'npc' && ($subject ?? null)?->category === 'SHOPKEEPERS' ? 'Shopkeeper' : (['article' => 'Page', 'npc' => 'Monster', 'item' => 'Item'][$page->type] ?? 'Page'))
 
 @section('wiki-views')
     @include('wiki.partials.tabs', ['tabs' => [

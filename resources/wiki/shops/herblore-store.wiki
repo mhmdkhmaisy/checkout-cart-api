@@ -4,7 +4,7 @@ category: Shops
 summary: What the Herblore Store sells and for how much.
 status: published
 ===
-The **Herblore Store** sells items for [[item:10835|Aragon Taxbags]]. Trade with the **Druid Spirit** in the skilling area (Skills teleports).
+The **Herblore Store** sells items for [[item:10835|Aragon Taxbags]]. Trade with the [[npc:8459|Druid Spirit]] in the skilling area (Skills teleports).
 
 ## Stock
 

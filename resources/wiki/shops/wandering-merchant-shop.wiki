@@ -4,7 +4,7 @@ category: Shops
 summary: What the Wandering Merchant Shop sells and for how much.
 status: published
 ===
-The **Wandering Merchant Shop** sells items for [[item:732|Wandering Merchant Token]]. Right-click the **Wandering Merchant** at home and pick View Shop.
+The **Wandering Merchant Shop** sells items for [[item:732|Wandering Merchant Token]]. Right-click the [[npc:14151|Wandering Merchant]] at home and pick View Shop.
 
 ## Stock
 

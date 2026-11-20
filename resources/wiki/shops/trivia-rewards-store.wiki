@@ -4,7 +4,7 @@ category: Shops
 summary: What the Trivia Rewards Store sells and for how much.
 status: published
 ===
-The **Trivia Rewards Store** sells items for **Trivia Points**. Open the **Trivia Point Shop** at home.
+The **Trivia Rewards Store** sells items for **Trivia Points**. Open the [[npc:2633|Trivia Point Shop]] at home.
 
 ## Stock
 

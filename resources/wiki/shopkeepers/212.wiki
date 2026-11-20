@@ -1,0 +1,11 @@
+type: npc
+subject: 212
+category: Shopkeepers
+summary: Shopkeeper in the Super Donator Zone (::szone) and the Ultra Donator Zone (::uzone): Donation Shop.
+status: published
+===
+**Donator Shop** is a shopkeeper in the Super Donator Zone (`::szone`) and the Ultra Donator Zone (`::uzone`).
+
+## Shops
+
+- [[Donation Shop]]: Open the [[npc:436|Donation Store]] at home, or the **Donator Shop** in the Super Donator Zone (`::szone`). See [[Donation Points]].

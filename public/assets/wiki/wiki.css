@@ -473,6 +473,10 @@ button.wk-ptab { font: inherit; font-size: 0.85rem; cursor: pointer; }
 .wk-wiki .wk-table td { padding: 0.35rem 0.65rem; border: 1px solid rgba(58, 42, 42, 0.85); }
 .wk-wiki .wk-table th:not(.wk-col-item), .wk-wiki .wk-table td:not(.wk-col-item) { text-align: center; }
 .wk-wiki .wk-table td.wk-pet-effects { text-align: left; }
+/* Item links in written tables: small sprite before the name (WikiMarkup::itemIcon) */
+.wk-iconlink { display: inline-flex; align-items: center; gap: 0.45rem; }
+.wk-linkicon { width: 24px; height: 24px; object-fit: contain; flex: none; }
+.wk-linkicon.is-sprite { width: 32px; height: 32px; image-rendering: pixelated; margin: -4px 0; }
 .wk-wiki .wk-table-text th, .wk-wiki .wk-table-text td { text-align: left !important; }
 .wk-wiki .wk-table .wk-actions { text-align: right !important; }
 .wk-wiki .wk-slot { width: 36px; height: 36px; border-radius: 3px; }

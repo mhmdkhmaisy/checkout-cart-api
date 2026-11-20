@@ -4,7 +4,7 @@ category: Shops
 summary: What the Consumables Store sells and for how much.
 status: published
 ===
-The **Consumables Store** sells items for [[item:10835|Aragon Taxbags]]. Trade with the **Healer** at home (Buy Consumables).
+The **Consumables Store** sells items for [[item:10835|Aragon Taxbags]]. Trade with the [[npc:961|Healer]] at home (Buy Consumables).
 
 ## Stock
 

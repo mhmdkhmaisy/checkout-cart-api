@@ -4,7 +4,7 @@ category: Shops
 summary: What the Starters store sells and for how much.
 status: published
 ===
-The **Starters store** sells items for [[item:19864|Starter Ticket]]. Open the **Starter Shop** at home, or click a [[item:19864|Starter Ticket]] in your inventory.
+The **Starters store** sells items for [[item:19864|Starter Ticket]]. Open the [[npc:965|Starter Shop]] at home, or click a [[item:19864|Starter Ticket]] in your inventory.
 
 ## Stock
 

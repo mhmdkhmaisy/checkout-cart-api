@@ -10,6 +10,9 @@
         @include('wiki.blocks.npc-infobox')
     </div>
     <div class="wk-main">
+        @if ($npc->category === 'SHOPKEEPERS')
+        <p class="wk-intro"><b>{{ $npc->name }}</b> is a <a href="{{ route('wiki.list', 'shopkeepers') }}">shopkeeper</a>.</p>
+        @else
         <p class="wk-intro">
             <b>{{ $npc->name }}</b> is a {{ $npc->attackable ? 'monster' : 'non-player character' }} with a combat level of {{ number_format($npc->combat) }}{{ $categoryLabel ? ',' : '.' }}
             @if ($categoryLabel)
@@ -19,6 +22,9 @@
             @if ($npc->slayer_task) It can be given as {{ in_array($npc->slayer_task, ['Easy']) ? 'an' : 'a' }} {{ $npc->slayer_task }} Slayer task. @endif
             @if ($dropCount) Its drop table has {{ $dropCount }} {{ $dropCount === 1 ? 'entry' : 'entries' }}. @endif
         </p>
-        @include('wiki.blocks.drops')
+        @endif
+        @unless ($npc->category === 'SHOPKEEPERS' && $drops->isEmpty())
+            @include('wiki.blocks.drops')
+        @endunless
     </div>
 </div>

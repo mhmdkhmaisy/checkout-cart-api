@@ -3,7 +3,7 @@
 {{-- An NPC's game data, when no page has been written about it (both designs). --}}
 
 @section('wiki-title', $npc->name)
-@section('wiki-ns', 'Monster')
+@section('wiki-ns', $npc->category === 'SHOPKEEPERS' ? 'Shopkeeper' : 'Monster')
 
 @section('wiki-views')
     @include('wiki.partials.tabs', ['tabs' => [

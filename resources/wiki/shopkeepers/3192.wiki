@@ -1,0 +1,11 @@
+type: npc
+subject: 3192
+category: Shopkeepers
+summary: Shopkeeper at home: Event Token Store.
+status: published
+===
+**Event Shop** is a shopkeeper at home.
+
+## Shops
+
+- [[Event Token Store]]: Trade with the **Event Shop** at home.

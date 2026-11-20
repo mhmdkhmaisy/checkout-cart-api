@@ -4,7 +4,7 @@ category: Shops
 summary: What the Tomb of Osiris Shop sells and for how much.
 status: published
 ===
-The **Tomb of Osiris Shop** sells items for **Tomb of Osiris Points**. Right-click the **Raids Master** at home and open the Tomb of Osiris shop. See [[Tombs of Osiris]].
+The **Tomb of Osiris Shop** sells items for **Tomb of Osiris Points**. Right-click the [[npc:2358|Raids Master]] at home and open the Tomb of Osiris shop. See [[Tombs of Osiris]].
 
 ## Stock
 

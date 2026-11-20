@@ -4,7 +4,7 @@ category: Shops
 summary: What the Crafting Items sells and for how much.
 status: published
 ===
-The **Crafting Items** sells items for [[item:10835|Aragon Taxbags]]. Trade with the **Master Crafter** in the skilling area (Skills teleports).
+The **Crafting Items** sells items for [[item:10835|Aragon Taxbags]]. Trade with the [[npc:805|Master Crafter]] in the skilling area (Skills teleports).
 
 ## Stock
 

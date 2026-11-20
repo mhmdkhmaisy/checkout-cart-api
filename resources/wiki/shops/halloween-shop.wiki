@@ -10,7 +10,7 @@ The **Halloween Shop** sells items for **Pumpkin Head**. Click a [[item:11651|Pu
 
 | Item | Price |
 |---|---|
-| Lil' Billy pet | 30 |
+| [[item:11652]] | 30 |
 | [[item:11564]] | 6 |
 | [[item:11565]] | 6 |
 | [[item:11566]] | 6 |

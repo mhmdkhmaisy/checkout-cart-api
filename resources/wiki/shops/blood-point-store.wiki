@@ -4,7 +4,7 @@ category: Shops
 summary: What the Blood Point Store sells and for how much.
 status: published
 ===
-The **Blood Point Store** sells items for [[Blood Slayer Points]]. Right-click the **Blood Slayer Master** (Blood Imp) at home and open his shop. See [[Blood Slayer]].
+The **Blood Point Store** sells items for [[Blood Slayer Points]]. Right-click the [[npc:1531|Blood Slayer Master]] (Blood Imp) at home and open his shop. See [[Blood Slayer]].
 
 ## Stock
 

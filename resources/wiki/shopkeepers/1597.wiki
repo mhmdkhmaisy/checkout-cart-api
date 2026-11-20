@@ -1,0 +1,12 @@
+type: npc
+subject: 1597
+category: Shopkeepers
+summary: Shopkeeper at home: Slayer Items, Slayer Points Store.
+status: published
+===
+**Vannaka** is a shopkeeper at home.
+
+## Shops
+
+- [[Slayer Items]]: Right-click **Vannaka** at home and open his Slayer Items shop.
+- [[Slayer Points Store]]: Right-click **Vannaka** at home and open the Slayer Points store. See [[Slayer Points]].

@@ -1,0 +1,11 @@
+type: npc
+subject: 4902
+category: Shopkeepers
+summary: Shopkeeper in the AFK area (::afk): Afk Shop.
+status: published
+===
+**Afk Miner** is a shopkeeper in the AFK area (`::afk`).
+
+## Shops
+
+- [[Afk Shop]]: Trade with **Sir Away** in the AFK area (`::afk`).

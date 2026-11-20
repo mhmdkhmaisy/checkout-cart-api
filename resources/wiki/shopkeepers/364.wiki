@@ -1,0 +1,11 @@
+type: npc
+subject: 364
+category: Shopkeepers
+summary: Shopkeeper at home: Voting Rewards Store.
+status: published
+===
+**King Lathas** is a shopkeeper at home.
+
+## Shops
+
+- [[Voting Rewards Store]]: Talk to **King Lathas** at home (Open Vote Rewards).

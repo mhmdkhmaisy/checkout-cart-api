@@ -4,7 +4,7 @@ category: Shops
 summary: What the Runecrafting Items sells and for how much.
 status: published
 ===
-The **Runecrafting Items** sells items for [[item:10835|Aragon Taxbags]]. Trade with the **Wizard** in the skilling area (Skills teleports).
+The **Runecrafting Items** sells items for [[item:10835|Aragon Taxbags]]. Trade with the [[npc:1263|Wizard]] in the skilling area (Skills teleports).
 
 ## Stock
 

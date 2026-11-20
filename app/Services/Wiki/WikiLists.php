@@ -23,6 +23,7 @@ class WikiLists
         'elite' => ['Elite zones', 'npcs', ['category' => 'ELITE'], 'Monsters of the Elite zones.'],
         'zones' => ['Zones', 'npcs', ['category' => 'ZONES'], 'Monsters of the teleport zones.'],
         'monsters' => ['Monsters', 'npcs', ['category' => 'MONSTERS'], 'Monsters with a monster teleport.'],
+        'shopkeepers' => ['Shopkeepers', 'npcs', ['category' => 'SHOPKEEPERS'], 'The NPCs that open a shop players can use.'],
         'slayer' => ['Slayer monsters', 'npcs', ['slayer' => true], 'Monsters Slayer masters give as tasks: normal, Boss, Blood and Galactic Slayer.'],
         'pets' => ['Pets', 'pets', ['pet' => true], 'Every pet in the game, with what it does while it follows you.'],
         'bonds' => ['Bonds', 'items', ['bond' => true], 'Bonds, and where they drop.'],
@@ -33,7 +34,7 @@ class WikiLists
     /** NPC teleport category => the list that shows that group */
     public const CATEGORY_LISTS = [
         'BOSSES' => 'bosses', 'GROUP_BOSSES' => 'group-bosses', 'GLOBAL' => 'global-bosses',
-        'ELITE' => 'elite', 'ZONES' => 'zones', 'MONSTERS' => 'monsters',
+        'ELITE' => 'elite', 'ZONES' => 'zones', 'MONSTERS' => 'monsters', 'SHOPKEEPERS' => 'shopkeepers',
     ];
 
     /** kind => [column key => [label, sortable]] */

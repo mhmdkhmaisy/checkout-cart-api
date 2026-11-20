@@ -4,7 +4,7 @@ category: Shops
 summary: What the VIP Store sells and for how much.
 status: published
 ===
-The **VIP Store** sells items for **VIP Points**. Trade with the **Dwarf** in the old Donator Zone.
+The **VIP Store** sells items for **VIP Points**. Trade with the [[npc:3294|Dwarf]] in the old Donator Zone.
 
 ## Stock
 

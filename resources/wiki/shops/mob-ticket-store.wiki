@@ -4,7 +4,7 @@ category: Shops
 summary: What the MOB Ticket Store sells and for how much.
 status: published
 ===
-The **MOB Ticket Store** sells items for [[item:7629|Mob ticket]]. Open the **Mob Tickets Shop** at home.
+The **MOB Ticket Store** sells items for [[item:7629|Mob ticket]]. Open the [[npc:273|Mob Tickets Shop]] at home.
 
 ## Stock
 

@@ -1,0 +1,11 @@
+type: npc
+subject: 2622
+category: Shopkeepers
+summary: Shopkeeper in the TzHaar city (an amulet of glory's fourth destination): Tzhaar Hur Lek's Store.
+status: published
+===
+**TzHaar-Hur-Lek** is a shopkeeper in the TzHaar city (an amulet of glory's fourth destination).
+
+## Shops
+
+- [[Tzhaar Hur Lek's Store]]: Trade with **TzHaar-Hur-Lek** in the TzHaar city (an amulet of glory's fourth destination).

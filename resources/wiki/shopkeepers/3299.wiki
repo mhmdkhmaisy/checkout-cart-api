@@ -1,0 +1,11 @@
+type: npc
+subject: 3299
+category: Shopkeepers
+summary: Shopkeeper in the skilling area (Skills teleports): Master Farmer's Items.
+status: published
+===
+**Martin the Master Gardener** is a shopkeeper in the skilling area (Skills teleports).
+
+## Shops
+
+- [[Master Farmer's Items]]: Trade with **Martin the Master Gardener** in the skilling area (Skills teleports).

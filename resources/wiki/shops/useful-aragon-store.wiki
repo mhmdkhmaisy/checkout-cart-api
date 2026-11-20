@@ -4,7 +4,7 @@ category: Shops
 summary: What the Useful Aragon Store sells and for how much.
 status: published
 ===
-The **Useful Aragon Store** sells items for [[item:10835|Aragon Taxbags]]. Open the **Useful Items Store** at home.
+The **Useful Aragon Store** sells items for [[item:10835|Aragon Taxbags]]. Open the [[npc:9285|Useful Items Store]] at home.
 
 ## Stock
 

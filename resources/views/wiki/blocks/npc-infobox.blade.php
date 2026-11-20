@@ -9,6 +9,7 @@
         <div class="wk-infobox-examine">&ldquo;{{ $npc->examine }}&rdquo;</div>
     @endif
     <dl>
+        @if ($npc->category !== 'SHOPKEEPERS' || $npc->attackable)
         <dt>Combat level</dt><dd>{{ number_format($npc->combat) }}</dd>
         <dt>Hitpoints</dt><dd>{{ number_format($npc->hitpoints) }}</dd>
         @if ($npc->armor > 0)
@@ -22,6 +23,7 @@
             <dt>Attackable</dt><dd>No</dd>
         @endunless
         <dt>Respawn</dt><dd>{{ $F::ticks($npc->respawn_ticks) }}</dd>
+        @endif
         @if ($npc->slayer_task)
             @php $slayerPage = ['Blood' => 'blood-slayer', 'Galactic' => 'galactic-slayer'][$npc->slayer_task] ?? 'slayer'; @endphp
             <dt>Slayer task</dt><dd><a href="{{ route('wiki.page', $slayerPage) }}">{{ $npc->slayer_task }}</a></dd>

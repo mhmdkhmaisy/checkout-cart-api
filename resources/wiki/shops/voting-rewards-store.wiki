@@ -4,7 +4,7 @@ category: Shops
 summary: What the Voting Rewards Store sells and for how much.
 status: published
 ===
-The **Voting Rewards Store** sells items for [[Voting Points]]. Talk to **King Lathas** at home (Open Vote Rewards).
+The **Voting Rewards Store** sells items for [[Voting Points]]. Talk to [[npc:364|King Lathas]] at home (Open Vote Rewards).
 
 ## Stock
 

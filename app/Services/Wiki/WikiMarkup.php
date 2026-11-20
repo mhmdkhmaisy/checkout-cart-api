@@ -32,6 +32,7 @@ class WikiMarkup
     private array $names = [];          // "npc:3224" => name from the published data
     private array $headingIds = [];
     private array $missing = [];        // [[link]] targets with no page, collected while rendering
+    private bool $inTable = false;      // item links in table cells get a small icon
 
     public function __construct(private WikiData $data, private WikiBlocks $blocks)
     {
@@ -210,13 +211,14 @@ class WikiMarkup
             $text = $label ?? $name ?? ucfirst($key);
             // A draft page (e.g. a stub) is linked through /wiki/npc|item/{id}, which shows the game data to readers
             // and redirects editors to the draft; linking the draft itself would be a 404 for readers after launch.
+            $icon = $this->inTable && $name && strtolower($m[1]) === 'item' ? $this->itemIcon((int) $m[2], $name) : '';
             if ($page && ($page->isPublished() || !$name)) {
-                return '<a href="' . e($page->url()) . '" class="wk-link' . ($page->isPublished() ? '' : ' is-draft') . '">' . e($text) . '</a>';
+                return '<a href="' . e($page->url()) . '" class="wk-link' . ($page->isPublished() ? '' : ' is-draft') . ($icon ? ' wk-iconlink' : '') . '">' . $icon . e($text) . '</a>';
             }
             if ($name) {
-                $route = $m[1] === 'npc' || strtolower($m[1]) === 'npc' ? 'wiki.npc' : 'wiki.item';
+                $route = strtolower($m[1]) === 'npc' ? 'wiki.npc' : 'wiki.item';
 
-                return '<a href="' . e(route($route, (int) $m[2])) . '" class="wk-link">' . e($text) . '</a>';
+                return '<a href="' . e(route($route, (int) $m[2])) . '" class="wk-link' . ($icon ? ' wk-iconlink' : '') . '">' . $icon . e($text) . '</a>';
             }
 
             return '<span class="wk-link-gone" title="Not in the published game data">' . e($text) . '</span>';
@@ -231,6 +233,15 @@ class WikiMarkup
         $this->missing[] = $target;
 
         return '<a href="' . e(route('wiki.manage.pages.create', ['title' => $target])) . '" class="wk-link-missing" title="No page yet: create it" rel="nofollow">' . e($text) . '</a>';
+    }
+
+    /** The item's 32px sprite (else its small render) shown before an item link in a table cell. */
+    private function itemIcon(int $itemId, string $name): string
+    {
+        $sprite = WikiFormat::icon($itemId);
+        $url = $sprite ?? WikiFormat::smallRender($itemId);
+
+        return $url ? '<img src="' . e($url) . '" alt="" class="wk-linkicon' . ($sprite ? ' is-sprite' : '') . '" width="24" height="24" loading="lazy" decoding="async">' : '';
     }
 
     /** Looks up every [[link]] target of the text in one go. */
@@ -321,6 +332,7 @@ class WikiMarkup
             $rows = array_slice($rows, 2);
         }
 
+        $this->inTable = true;
         $html = '<div class="wk-tablewrap"><table class="wk-table wk-table-text">';
         if ($head) {
             $html .= '<thead><tr>' . implode('', array_map(fn ($c) => '<th>' . $this->inline($c) . '</th>', $head)) . '</tr></thead>';
@@ -329,6 +341,7 @@ class WikiMarkup
         foreach ($rows as $row) {
             $html .= '<tr>' . implode('', array_map(fn ($c) => '<td>' . $this->inline($c) . '</td>', $cells($row))) . '</tr>';
         }
+        $this->inTable = false;
 
         return $html . '</tbody></table></div>';
     }

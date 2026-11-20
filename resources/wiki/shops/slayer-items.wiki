@@ -4,7 +4,7 @@ category: Shops
 summary: What the Slayer Items sells and for how much.
 status: published
 ===
-The **Slayer Items** sells items for [[item:10835|Aragon Taxbags]]. Right-click **Vannaka** at home and open his Slayer Items shop.
+The **Slayer Items** sells items for [[item:10835|Aragon Taxbags]]. Right-click [[npc:1597|Vannaka]] at home and open his Slayer Items shop.
 
 ## Stock
 

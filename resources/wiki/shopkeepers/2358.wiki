@@ -1,0 +1,13 @@
+type: npc
+subject: 2358
+category: Shopkeepers
+summary: Shopkeeper at home: Chamber of Aragon Shop, Sanctum of the Lost Kings Shop, Tomb of Osiris Shop.
+status: published
+===
+**Raids Master** is a shopkeeper at home.
+
+## Shops
+
+- [[Chamber of Aragon Shop]]: Right-click the **Raids Master** at home and open the Chamber of Aragon shop. See [[Chamber of Aragon]].
+- [[Sanctum of the Lost Kings Shop]]: Right-click the **Raids Master** at home and open the Sanctum of the Lost Kings shop. See [[Sanctum of the Lost Kings]].
+- [[Tomb of Osiris Shop]]: Right-click the **Raids Master** at home and open the Tomb of Osiris shop. See [[Tombs of Osiris]].
