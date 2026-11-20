@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Consumables Store.
 status: published
 ===
-**Shark** is an item. It is sold in the [[Consumables Store]] for 4 [[item:10835]].
+**Shark** is food: eat it to heal 200 life points. It is sold in the [[Consumables Store]] for 4 [[item:10835]].

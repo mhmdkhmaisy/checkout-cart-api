@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Halloween Activity Booster** is an item.
-
-## How to get it
+**Halloween Activity Booster** is a booster: click it to remove the hourly limit (200,000 an hour) on seasonal event currency drops for 1 hour.
 
 {{droppedby item=10477}}

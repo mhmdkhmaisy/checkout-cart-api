@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Cook's Items.
 status: published
 ===
-**Raw rocktail** is an item. It is sold in the **Cook's Items** for 5 [[item:10835]].
+**Raw rocktail** is a raw fish: cook it (Cooking level 92) for 9,375 Cooking XP to make a Rocktail, which heals 230 Constitution points. It is sold in the **Cook's Items** for 5 [[item:10835]].

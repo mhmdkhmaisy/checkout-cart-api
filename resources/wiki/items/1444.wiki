@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Water talisman** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Water talisman** is a Runecrafting talisman: its second option teleports you to the Water altar (Runecrafting 5 needed). It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

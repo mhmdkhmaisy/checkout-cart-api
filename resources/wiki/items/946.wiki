@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Wilfred's Items.
 status: published
 ===
-**Knife** is an item. It is sold in the [[Wilfred's Items]] for 1 [[item:10835]].
+**Knife** is a Fletching tool: use it on logs to fletch unstrung shortbows and longbows, or on Onyx Logs, Blood Logs and Space Logs to make 15 Onyx, Blood or Space arrows (Fletching 99, 108 and 115). It is sold in the [[Wilfred's Items]] for 1 [[item:10835]].

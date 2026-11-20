@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Slayer Store.
 status: published
 ===
-**Gracious Mystery box** is an item. No shop players can reach sells it today.
+**Gracious Mystery box** can't be opened today: it has no open option and no box contents are defined for it. No shop players can reach sells it today.

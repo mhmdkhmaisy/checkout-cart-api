@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**High-tier Tickets** is an item. Dissolve a [[item:18991]] (400 tickets), a [[item:9260]] (800) or a Galactic Slayer gear piece such as [[item:8810]] (150 each). You spend them at the High-Tier Tickets Shop.
+**High-tier Tickets** is a currency: spend it in the [[High-Tier Tickets Shop]]. Clicking the tickets opens that shop. Dissolve a [[item:18991]] (400 tickets), a [[item:9260]] (800) or a Galactic Slayer gear piece such as [[item:8810]] (150 each). You spend them at the High-Tier Tickets Shop.

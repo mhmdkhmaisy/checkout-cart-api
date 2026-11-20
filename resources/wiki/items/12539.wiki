@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Grenwall spikes** is an item. It is sold in the [[Herblore Store]] for 4 [[item:10835]].
+**Grenwall spikes** is a Herblore secondary: use 5 of them with a [[item:169]] (Herblore level 92) to make an [[item:15325]] for 12,000 Herblore XP. It is sold in the [[Herblore Store]] for 4 [[item:10835]].

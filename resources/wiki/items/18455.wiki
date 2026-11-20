@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Slayer Crest (Range)** is an item.
+**Slayer Crest (Range)** is an upgrade material: the item upgrader (::upgrade) takes all three Slayer Crests together in one recipe.
 
 ## How to get it
 

@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Eternal Desolation Scroll** is an item.
+**Eternal Desolation Scroll** is a prayer scroll: click it to unlock the Eternal Desolation prayer for good (Prayer level 95; +30% Ranged attack, strength and defence). The scroll is used up.
 
 ## How to get it
 

@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Bandos Trophy** is an item.
+**Bandos Trophy** is the ninth trophy, the keepsake you get when you claim it: click it to open the Trophies window. Claiming it gives +70% drop rate, +5,000 to all stats, +10% critical damage, +8% critical chance and +12% damage until you claim the next trophy; carrying the item adds nothing.
 
 ## How to get it
 

@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 3 monsters.
 status: published
 ===
-**5K Taxbags pack** is an item.
-
-## How to get it
+**5K Taxbags pack** is a pack of [[item:10835]]: click it to get 5,000 Taxbags. The third option opens every pack you carry.
 
 {{droppedby item=21107}}

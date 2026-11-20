@@ -4,7 +4,7 @@ category: Items
 summary: Item, sold in the Sanctum of the Lost Kings.
 status: published
 ===
-**Voidweaver's Soul** is an item. It is sold in the [[Sanctum of the Lost Kings Shop]] for 150 Sanctum of the Lost King Points.
+**Voidweaver's Soul** is an upgrade material: the item upgrader uses it in the recipes below. It is also one of the items of the Sanctum of the Lost Kings collection log. It is sold in the [[Sanctum of the Lost Kings Shop]] for 150 Sanctum of the Lost King Points.
 
 ## Used to make
 

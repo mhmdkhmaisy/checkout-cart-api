@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Hollowwing Membrane** is an item.
-
-## How to get it
+**Hollowwing Membrane** is a Revenant Caves (Elite II) part: it is one of the items of the Revenant Caves collection log (completing the log unlocks the next Elite zone) and an ingredient of the [[item:8834]]. A spare one can be dissolved (`::dissolve`) for 1,000,000 [[item:10835]].
 
 {{droppedby item=8833}}
 

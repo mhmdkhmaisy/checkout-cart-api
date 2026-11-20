@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Halloween Potion** is an item. A 2026 seasonal reward: found in the Spring, Summer and Halloween 2026 event chests and dropped by the seasonal global bosses. Those events have ended, so it can't be obtained right now.
+**Halloween Potion** is a potion: drink it for 10 minutes of +100% drop rate and x1.5 max hit (Melee, Ranged and Magic). Neither bonus adds on top of the Wanderer boosters ([[item:9149]], [[item:9150]]). A 2026 seasonal reward: found in the Spring, Summer and Halloween 2026 event chests and dropped by the seasonal global bosses. Those events have ended, so it can't be obtained right now.

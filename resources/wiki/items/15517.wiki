@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Kingly impling jar** is an item. It is caught with Hunter: a Kingly Impling (Hunter level 91) and a Deluxe Impling (Hunter level 98).
+**Kingly impling jar** is an impling jar: open it for a reward, such as [[item:10835]], a [[item:1464]], a piece of the royal outfit ([[item:15503]], [[item:15505]], [[item:15507]], [[item:15509]]), a [[item:16465]] or an uncut gem (Uncut Blood Zircon, Uncut Space Topaz, Uncut Onyx). It is caught with Hunter: a Kingly Impling (Hunter level 91) and a Deluxe Impling (Hunter level 98).

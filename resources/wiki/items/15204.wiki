@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Wolf pelt** is an item.
-
-## How to get it
+**Wolf pelt** is an Isle of Lost Souls upgrade material (Seasons 7 to 9): the item upgrader (::upgrade, Extras) takes one for each Divine Prophet accessory or armour piece.
 
 {{droppedby item=15204}}
 

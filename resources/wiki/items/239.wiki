@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**White berries** is an item. It is sold in the [[Herblore Store]] for 1 [[item:10835]].
+**White berries** is a Herblore secondary: add it to a Ranarr potion (unf) for a Defence potion (3) (Herblore 9, 1,600 XP), or to a Cadantine potion (unf) for a [[item:163]] (Herblore 66, 6,000 XP). It is sold in the [[Herblore Store]] for 1 [[item:10835]].

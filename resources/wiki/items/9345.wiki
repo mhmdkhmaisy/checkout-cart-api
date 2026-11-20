@@ -10,6 +10,4 @@ status: published
 
 - 5% chance of one extra common drop from Orc Brutes
 
-## How to get it
-
 {{droppedby item=9345}}

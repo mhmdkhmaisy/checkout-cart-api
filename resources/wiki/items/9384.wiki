@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Galactic Skull** is an item.
-
-## How to get it
+**Galactic Skull** is an upgrade material: the item upgrader uses it in the recipes below. It has no other use.
 
 {{droppedby item=9384}}
 

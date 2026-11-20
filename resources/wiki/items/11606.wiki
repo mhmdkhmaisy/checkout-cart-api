@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 2 monsters.
 status: published
 ===
-**Unholy Goodiebag** is an item.
-
-## How to get it
+**Unholy Goodiebag** is a goodiebag: click it and pick one of 20 hidden slots for your reward. It holds prizes such as an [[item:11604]], an [[item:16638]], an [[item:11600]], an [[item:11585]], a [[item:16595]], a [[item:11322]], [[item:6503]]es and 1B [[item:7629]]s.
 
 {{droppedby item=11606}}

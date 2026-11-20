@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Dragon Trophy** is an item.
+**Dragon Trophy** is the eighth trophy, the keepsake you get when you claim it: click it to open the Trophies window. Claiming it gives +60% drop rate, +4,000 to all stats, +9% critical damage, +7% critical chance and +10% damage until you claim the next trophy; carrying the item adds nothing.
 
 ## How to get it
 

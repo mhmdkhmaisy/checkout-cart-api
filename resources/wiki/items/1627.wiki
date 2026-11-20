@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Crafting Items.
 status: published
 ===
-**Uncut jade** is an item. It is sold in the [[Crafting Items]] for 1 [[item:10835]].
+**Uncut jade** is an uncut gem: use a [[item:1755]] on it to cut it into a Jade (Crafting 13, 1,500 XP). It is sold in the [[Crafting Items]] for 1 [[item:10835]].

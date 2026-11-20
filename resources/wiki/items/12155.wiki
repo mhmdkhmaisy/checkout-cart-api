@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials I.
 status: published
 ===
-**Pouch** is an item. It is sold in the **Pikkupstix's Materials I** for 2 [[item:10835]].
+**Pouch** is the empty pouch every Summoning pouch is made from, but Summoning is switched off in the game today (the obelisk says it is disabled), so it has no use. It is sold in the **Pikkupstix's Materials I** for 2 [[item:10835]].

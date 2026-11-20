@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 3 monsters.
 status: published
 ===
-**Thanksgiving essence** is an item.
-
-## How to get it
+**Thanksgiving essence** is the second Thanksgiving turkey hunt currency: the Pilgrim Elder (Pilgrim Elder) takes it with [[item:8769]] to upgrade your Turkey Slayer: 10,000 essence for [[item:8761]], 25,000 for [[item:8763]], 50,000 for [[item:8765]] and 100,000 for [[item:8767]].
 
 {{droppedby item=8771}}
 

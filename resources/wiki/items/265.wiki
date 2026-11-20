@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean cadantine** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].
+**Clean cadantine** is a herb for Herblore: use it on a Vial of water to make a Cadantine potion (unf) (Herblore 66), the base of the Super defence. It is sold in the [[Herblore Store]] for 2 [[item:10835]].

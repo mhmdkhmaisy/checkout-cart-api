@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Cook's Items.
 status: published
 ===
-**Raw monkfish** is an item. It is sold in the **Cook's Items** for 1 [[item:10835]].
+**Raw monkfish** is a raw fish: use it on a range to cook it into a Monkfish (Cooking level 62, 5,625 base Cooking XP). It is sold in the **Cook's Items** for 1 [[item:10835]].

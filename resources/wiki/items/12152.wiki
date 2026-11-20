@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Rimed Carapace** is an item.
-
-## How to get it
+**Rimed Carapace** is an Araxxi Lair part: 2 of them go into the [[item:16574]]. You can also dissolve it (::dissolve) for 1,250,000 [[item:10835]], one at a time (Dissolve All skips it).
 
 {{droppedby item=12152}}
 

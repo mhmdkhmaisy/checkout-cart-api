@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Cook's Items.
 status: published
 ===
-**Raw manta ray** is an item. It is sold in the **Cook's Items** for 3 [[item:10835]].
+**Raw manta ray** is raw fish: cook it on a fire or range to get a [[item:391]] (Cooking 91, 8,375 XP). You never burn it. It is sold in the **Cook's Items** for 3 [[item:10835]].

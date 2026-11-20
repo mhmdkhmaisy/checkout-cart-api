@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials I.
 status: published
 ===
-**Raw rat meat** is an item. It is sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].
+**Raw rat meat** has no use in the game today: it was a Summoning pouch ingredient, and Summoning is switched off. It is sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean wergali** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].
+**Clean wergali** is a herb: use it on a Vial of water (Herblore level 1) to make a Wergali potion (unf), but no potion can be finished from that today. It is sold in the [[Herblore Store]] for 2 [[item:10835]].

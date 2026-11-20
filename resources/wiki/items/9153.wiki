@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Eternal Affliction Shard** is an item.
-
-## How to get it
+**Eternal Affliction Shard** is the shard for the Eternal Affliction prayer: the item upgrader turns it into the [[item:9109]], which unlocks that prayer. It has no other use.
 
 {{droppedby item=9153}}
 

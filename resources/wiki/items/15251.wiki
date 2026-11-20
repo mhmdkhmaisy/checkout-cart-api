@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Ember stone** is an item.
-
-## How to get it
+**Ember stone** is an upgrade material used in many item upgrader (::upgrade) recipes.
 
 {{droppedby item=15251}}
 

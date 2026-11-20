@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 8 monsters and found in the Diamond Casket, Mythical Casket and more.
 status: published
 ===
-**Owner Jewelry goodiebag** is an item.
+**Owner Jewelry goodiebag** is a goodiebag: click it and pick one of 20 hidden slots for your reward: an [[item:11085]], an [[item:5238]], an [[item:5239]] or a [[item:16455]]. The third option opens every bag you carry at once.
 
 ## How to get it
 

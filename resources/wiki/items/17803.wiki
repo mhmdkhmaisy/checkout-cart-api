@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Raw giant flatfish** is an item. No shop players can reach sells it today.
+**Raw giant flatfish** is a raw fish: cook it (Cooking level 15) for 90 Cooking XP to make a Giant flatfish, which heals 100 Constitution points. No shop players can reach sells it today.

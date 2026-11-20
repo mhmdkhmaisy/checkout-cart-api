@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Adamant Trophy** is an item.
+**Adamant Trophy** is the 6th of the ten trophies, claimed at the Trophy interface once you meet its requirements. While it is your latest claimed trophy you get +40% drop rate, +7% damage, +5% critical damage, +2% critical chance and +2,000 to all stats; the bonus comes from the claim, so you don't need to carry the item. Click it to open the Trophy interface.
 
 ## How to get it
 

@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader and sold in the Sanctum of the Lost Kings.
 status: published
 ===
-**Voidweaver Crystal** is an item.
+**Voidweaver Crystal** is an upgrade material: the item upgrader uses it in the recipes below. It is also one of the items of the Sanctum of the Lost Kings collection log.
 
 ## How to get it
 

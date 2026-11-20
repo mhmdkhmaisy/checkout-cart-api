@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Fly fishing rod** is an item. It is sold in the [[Master Fisher's Items]] for 5 [[item:10835]].
+**Fly fishing rod** is a fishing tool: with it and some [[item:25]] in your inventory, click a rocktail fishing spot to catch [[item:15270]] (Fishing 91, 7,750 XP). It is sold in the [[Master Fisher's Items]] for 5 [[item:10835]].

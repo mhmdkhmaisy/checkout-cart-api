@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Small fishing net** is an item. It is sold in the [[Master Fisher's Items]] for 1 [[item:10835]].
+**Small fishing net** is a fishing tool: with it in your inventory, the Net option of a small-net fishing spot catches [[item:317]] (Fishing 1, 1,125 XP) and, from Fishing 15, the odd Raw anchovies (1,600 XP). It is sold in the [[Master Fisher's Items]] for 1 [[item:10835]].

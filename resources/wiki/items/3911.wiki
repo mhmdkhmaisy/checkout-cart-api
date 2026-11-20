@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 4 monsters and made with the item upgrader.
 status: published
 ===
-**Valkyrie Staff** is an item.
+**Valkyrie Staff** is a magic weapon: wield it and your attacks cast its own built-in spell, which needs no runes or autocast and also hits targets up to 4 tiles around the one you attack.
 
 ## How to get it
 

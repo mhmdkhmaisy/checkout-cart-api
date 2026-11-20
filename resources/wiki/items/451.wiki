@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Runite ore** is an item. It is sold in the [[Tzhaar Hur Lek's Store]] for 250 Tokkul.
+**Runite ore** is an ore for Smithing. Smelt it with 8 [[item:453]] at a furnace into a Rune bar (Smithing 85, 1,250 XP). It is sold in the [[Tzhaar Hur Lek's Store]] for 250 Tokkul.

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Pengatrice egg** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Pengatrice egg** is the Summoning ingredient of the Spirit pengatrice pouch, but Summoning is switched off in the game today (the obelisk says it is disabled), so it has no use. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

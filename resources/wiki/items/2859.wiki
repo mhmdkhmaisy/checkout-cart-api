@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials I.
 status: published
 ===
-**Wolf bones** is an item. It is sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].
+**Wolf bones** is a Prayer bone: bury it for 655 Prayer XP, or use it on an altar for 1.5 times that (982 XP). It is sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].

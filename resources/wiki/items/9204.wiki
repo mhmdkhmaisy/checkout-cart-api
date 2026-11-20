@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Prophet Stamp** is an item. Isle of Lost Souls (`::isle`) Seasons 3, 4 and 6 give Prophet Stamps for exchanges of 7,500 [[item:21155]]. Use one on Prophet armour or accessories to make the (i) version, or on an [[item:9221]] to make a [[item:9318]].
+**Prophet Stamp** is an imbue stamp for the Isle of Lost Souls Prophet gear. Isle of Lost Souls (`::isle`) Seasons 3, 4 and 6 give Prophet Stamps for exchanges of 7,500 [[item:21155]]. Use one on Prophet armour or accessories to make the (i) version, or on an [[item:9221]] to make a [[item:9318]].

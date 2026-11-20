@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Logs** is an item. No shop players can reach sells it today.
+**Logs** is a log: use a [[item:946]] on it to fletch a Shortbow (u) (Fletching 1) or a Longbow (u) (Fletching 5), or light it with a [[item:590]] for 1,000 Firemaking XP. No shop players can reach sells it today.

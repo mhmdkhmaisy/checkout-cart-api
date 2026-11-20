@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Cook's Items.
 status: published
 ===
-**Raw sea turtle** is an item. It is sold in the **Cook's Items** for 3 [[item:10835]].
+**Raw sea turtle** is raw fish: cook it on a fire or range to get a Sea turtle (Cooking 82, 6,400 XP). You never burn it. It is sold in the **Cook's Items** for 3 [[item:10835]].

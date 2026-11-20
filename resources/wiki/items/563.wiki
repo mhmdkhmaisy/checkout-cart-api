@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Runes Store and Magic Equipment Store.
 status: published
 ===
-**Law rune** is an item. No shop players can reach sells it today.
+**Law rune** is a rune: spells use it up when you cast them. Law runes pay for Telekinetic Grab and Teleblock. No shop players can reach sells it today.

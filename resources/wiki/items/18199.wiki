@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Merchant's Store.
 status: published
 ===
-**Banana** is an item. No shop players can reach sells it today.
+**Banana** is food: eat it to heal 20 Constitution points. No shop players can reach sells it today.

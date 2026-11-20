@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Magic potion (3)** is an item. No shop players can reach sells it today.
+**Magic potion (3)** is a potion: each dose raises your Magic by 13% of your Magic level, plus 1. 3 doses. Use a [[item:9594]] on it to make an [[item:15321]] (Herblore 91). No shop players can reach sells it today.

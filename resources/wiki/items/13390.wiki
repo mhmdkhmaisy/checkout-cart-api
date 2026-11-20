@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 10 monsters.
 status: published
 ===
-**Hellfire Attachment** is an item.
-
-## How to get it
+**Hellfire Attachment** is the [[npc:12801]]'s upgrade material: the item upgrader (::upgrade) uses it to upgrade the Hellfire weapons and to make the boss's pet.
 
 {{droppedby item=13390}}
 

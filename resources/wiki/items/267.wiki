@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean dwarf weed** is an item. It is sold in the [[Herblore Store]] for 3 [[item:10835]].
+**Clean dwarf weed** is a herb for Herblore: use it on a Vial of water to make a Dwarf weed potion (unf) (Herblore 72), the base of the Ranging potion. It is also mixed with a [[item:157]] into an [[item:15313]] (Herblore 89). It is sold in the [[Herblore Store]] for 3 [[item:10835]].

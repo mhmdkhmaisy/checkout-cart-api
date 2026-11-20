@@ -11,8 +11,6 @@ status: published
 - +10% damage against Cerberax
 - 15% chance to double the loot from a Cerberax kill
 
-## How to get it
-
 {{droppedby item=11653}}
 
 ## Used to make

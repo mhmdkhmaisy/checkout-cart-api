@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 10 monsters and found in the Gold Casket, Diamond Casket and more.
 status: published
 ===
-**Owner Cape goodiebag** is an item.
+**Owner Cape goodiebag** is a goodiebag: click it and pick one of 20 hidden slots for your reward: an [[item:15566]] or a [[item:16455]]. The third option opens every bag you carry at once.
 
 ## How to get it
 

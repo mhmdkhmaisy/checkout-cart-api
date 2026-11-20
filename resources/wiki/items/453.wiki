@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Coal** is an item. It is sold in the [[Tzhaar Hur Lek's Store]] for 30 Tokkul.
+**Coal** is fuel for Smithing: smelting a steel bar takes 2 coal with the iron ore, a mithril bar 4, an adamant bar 6 and a rune bar 8. It is sold in the [[Tzhaar Hur Lek's Store]] for 30 Tokkul.

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Mort myre fungus** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].
+**Mort myre fungus** is a Herblore secondary: add it to a Avantoe potion (unf) for a Super energy (3) (Herblore 52, 4,400 XP). It is sold in the [[Herblore Store]] for 2 [[item:10835]].

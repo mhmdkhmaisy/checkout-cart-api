@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean avantoe** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].
+**Clean avantoe** is a herb for Herblore: use it on a Vial of water to make a Avantoe potion (unf) (Herblore 50), the base of the Super energy. It is also mixed with a [[item:145]] into an [[item:15309]] (Herblore 88). It is sold in the [[Herblore Store]] for 2 [[item:10835]].

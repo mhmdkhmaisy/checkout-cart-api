@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Halloween tokens** is an item.
-
-## How to get it
+**Halloween tokens** is the Halloween event currency: it pays for rolls at the Halloween Event Chest. Click it to put all of them in your currency pouch.
 
 {{droppedby item=8851}}
 

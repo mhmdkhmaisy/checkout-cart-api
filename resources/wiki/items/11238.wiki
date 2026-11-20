@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Baby impling jar** is an item. It is caught with Hunter: a Baby Impling (Hunter level 1).
+**Baby impling jar** is a jar with a caught impling: loot it (third option) for one reward and an empty Impling jar; you need 2 free inventory spaces. It is caught with Hunter: a Baby Impling (Hunter level 1).

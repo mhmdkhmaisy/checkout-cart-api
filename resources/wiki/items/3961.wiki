@@ -4,7 +4,7 @@ category: Items
 summary: Item, sold in the Voting Rewards Store and Donation Shop.
 status: published
 ===
-**Eternal Potion** is an item. It is sold in the [[Donation Shop]] for 100 Donation Points. It is sold in the [[Voting Rewards Store]] for 20 Voting Points.
+**Eternal Potion** is a timed combat potion: click it to hold your Attack, Strength, Defence, Ranged and Magic at 160 for 5 minutes. It isn't used up, so drink it again when the timer runs out; it can't be drunk while an [[item:18483]] is running. It is sold in the [[Donation Shop]] for 100 Donation Points. It is sold in the [[Voting Rewards Store]] for 20 Voting Points.
 
 ## Used to make
 

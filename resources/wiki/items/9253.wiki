@@ -10,8 +10,6 @@ status: published
 
 - 5% chance to double each drop
 
-## How to get it
-
 {{droppedby item=9253}}
 
 ## Used to make

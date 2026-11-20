@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 12 monsters and found in the Solaris Casket, Toolkit and more.
 status: published
 ===
-**Gold Battlepass** is an item.
+**Gold Battlepass** is a battle pass: click it to unlock the Gold pass of the current battle pass season. You need it before a [[item:10946]] can be used.
 
 ## How to get it
 

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Goat horn dust** is an item. It is sold in the [[Herblore Store]] for 1 [[item:10835]].
+**Goat horn dust** is a Herblore secondary: use it on a Harralander potion (unf) to make a Combat potion (3) (Herblore level 36, 3,200 base Herblore XP). It is sold in the [[Herblore Store]] for 1 [[item:10835]].

@@ -10,8 +10,6 @@ status: published
 
 - 10% chance not to use up the Shadow Reaper Spawn when you start a Shadow Reaper instance
 
-## How to get it
-
 {{droppedby item=16640}}
 
 ## Used to make

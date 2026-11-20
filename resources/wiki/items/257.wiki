@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean ranarr** is an item. It is sold in the [[Herblore Store]] for 1 [[item:10835]].
+**Clean ranarr** is a herb for Herblore: use it on a Vial of water to make a Ranarr potion (unf) (Herblore 30), the base of the Defence and Prayer potions. It is sold in the [[Herblore Store]] for 1 [[item:10835]].

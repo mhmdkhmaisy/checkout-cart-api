@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Bronze Trophy** is an item.
+**Bronze Trophy** is the first of the ten trophies, claimed at the Trophy interface once you meet its requirements. While it is your latest claimed trophy you get +10% drop rate and +100 to all stats; the bonus comes from the claim, so you don't need to carry the item. Click it to open the Trophy interface.
 
 ## How to get it
 

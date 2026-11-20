@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Raw red-eye** is an item. No shop players can reach sells it today.
+**Raw red-eye** is a raw fish: cook it (Cooking level 10) for 75 Cooking XP to make a Red-eye, which heals 50 Constitution points. No shop players can reach sells it today.

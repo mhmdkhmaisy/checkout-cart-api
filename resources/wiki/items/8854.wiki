@@ -10,6 +10,4 @@ status: published
 
 - 5% chance of one extra common drop from Revenant Demons
 
-## How to get it
-
 {{droppedby item=8854}}

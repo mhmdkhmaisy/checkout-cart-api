@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Papaya fruit** is an item. It is sold in the [[Herblore Store]] for 3 [[item:10835]].
+**Papaya fruit** is a Herblore secondary: add it to a Super energy (3) for a [[item:15301]] (Herblore 84, 8,000 XP). It is sold in the [[Herblore Store]] for 3 [[item:10835]].

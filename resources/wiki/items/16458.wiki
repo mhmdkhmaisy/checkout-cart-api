@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Unique Box** is an item.
-
-## How to get it
+**Unique Box** cannot be opened in the game today: clicking it does nothing.
 
 {{droppedby item=16458}}

@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Torva Trophy** is an item.
+**Torva Trophy** is the last of the ten trophies, claimed at the Trophy interface once you meet its requirements. While it is your latest claimed trophy you get +100% drop rate, +15% damage, +15% critical damage, +10% critical chance and +10,000 to all stats; the bonus comes from the claim, so you don't need to carry the item.
 
 ## How to get it
 

@@ -10,6 +10,4 @@ status: published
 
 {{loot item=16595}}
 
-## How to get it
-
 {{droppedby item=16595}}

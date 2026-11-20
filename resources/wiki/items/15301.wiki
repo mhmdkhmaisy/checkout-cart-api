@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Sir Kay's items.
 status: published
 ===
-**Recover special (3)** is an item. It is sold in the [[Sir Kay's items]] for 1 [[item:10835]].
+**Recover special (3)** is a potion with 3 doses: each sip restores 25% of your special attack energy. You can drink it once every 30 minutes, and not in the Wilderness. It is sold in the [[Sir Kay's items]] for 1 [[item:10835]].

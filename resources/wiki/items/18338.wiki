@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 8 monsters and found in the Diamond Casket and Mythical Casket.
 status: published
 ===
-**Owner Weapon goodiebag** is an item.
+**Owner Weapon goodiebag** is a goodiebag: click it and pick one of 20 hidden slots for your reward: an [[item:3920]], an [[item:6499]], an [[item:5263]] or a [[item:16455]]. The third option opens every bag you carry at once.
 
 ## How to get it
 

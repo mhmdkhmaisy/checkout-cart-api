@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Raw heim crab** is an item. No shop players can reach sells it today.
+**Raw heim crab** is a raw fish: cook it (Cooking level 5) for 50 Cooking XP to make a Heim crab, which heals 20 Constitution points. No shop players can reach sells it today.

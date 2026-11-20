@@ -6,6 +6,4 @@ status: published
 ===
 **Osiris Letter** unlocks the [[Tombs of Osiris]] for good: sacrifice it once, after 500 Elite [[Sanctum of the Lost Kings]] runs.
 
-## How to get it
-
 {{droppedby item=13292}}

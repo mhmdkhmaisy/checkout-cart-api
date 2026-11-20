@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Banana** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Banana** is food: eat it to heal 20 life points. Nothing else uses it today (it was a Summoning pouch ingredient, and Summoning is switched off). It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

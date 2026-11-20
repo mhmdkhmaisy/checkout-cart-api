@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials I and Herblore Store.
 status: published
 ===
-**Potato cactus** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]]. It is sold in the **Pikkupstix's Materials I** for 2 [[item:10835]].
+**Potato cactus** is a Herblore secondary: add it to a Lantadyme potion (unf) for a [[item:3042]] (Herblore 76, 6,640 XP). It is sold in the [[Herblore Store]] for 2 [[item:10835]]. It is sold in the **Pikkupstix's Materials I** for 2 [[item:10835]].

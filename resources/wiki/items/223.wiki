@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Red spiders' eggs** is an item. It is sold in the [[Herblore Store]] for 1 [[item:10835]].
+**Red spiders' eggs** is a Herblore secondary: add it to a Harralander potion (unf) for a Restore potion (3) (Herblore 22, 2,400 XP), or to a Snapdragon potion (unf) for a Super restore (3) (Herblore 63, 5,600 XP). It is sold in the [[Herblore Store]] for 1 [[item:10835]].

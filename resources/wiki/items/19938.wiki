@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 26 monsters and found in the Gold Casket.
 status: published
 ===
-**$50 Bond** is an item.
+**$50 Bond** is a bond: click it to add $50 to your total donated and get 50 Donation Points, which can raise your donator rank. The third option redeems the whole stack.
 
 ## How to get it
 

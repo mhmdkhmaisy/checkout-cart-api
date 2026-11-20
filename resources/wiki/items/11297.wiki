@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Divine Desolation Scroll** is an item.
+**Divine Desolation Scroll** is a prayer scroll: click it to unlock the Divine Desolation prayer for good (Prayer level 95; +40% Ranged attack, strength and defence). The scroll is used up.
 
 ## How to get it
 

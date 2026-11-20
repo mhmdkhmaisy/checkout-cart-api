@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Wilfred's Items, Ignatius Vulcan's Items and more.
 status: published
 ===
-**Tinderbox** is an item. It is sold in the [[Ignatius Vulcan's Items]] for 1 [[item:10835]]. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]]. It is sold in the [[Wilfred's Items]] for 1 [[item:10835]].
+**Tinderbox** is a Firemaking tool: use it on logs to light a fire. You can cook raw fish on the fire. It is sold in the [[Ignatius Vulcan's Items]] for 1 [[item:10835]]. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]]. It is sold in the [[Wilfred's Items]] for 1 [[item:10835]].

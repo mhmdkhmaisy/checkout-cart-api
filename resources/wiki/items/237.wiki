@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Unicorn horn** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Unicorn horn** has no use in the game today: it was a Summoning pouch ingredient, and Summoning is switched off. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

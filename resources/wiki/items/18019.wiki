@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 10 monsters.
 status: published
 ===
-**Dark Angel Attachment** is an item.
-
-## How to get it
+**Dark Angel Attachment** is the [[npc:12836]]'s upgrade material: the item upgrader (::upgrade) uses it to upgrade the Dark Angel weapons and to make the boss's pet.
 
 {{droppedby item=18019}}
 

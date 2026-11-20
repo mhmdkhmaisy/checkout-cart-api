@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Raw bird meat** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Raw bird meat** has no use in the game today: no Cooking recipe takes it, and its other use, the Spirit terrorbird pouch, belongs to the disabled Summoning skill. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Merchant's Store.
 status: published
 ===
-**Scimitar** is an item. No shop players can reach sells it today.
+**Scimitar** has no use in the game today: it can't be wielded and nothing in the game uses it. No shop players can reach sells it today.

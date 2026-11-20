@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 4 monsters.
 status: published
 ===
-**Supreme Bones** is an item.
-
-## How to get it
+**Supreme Bones** is a Prayer bone: bury it for 19,500 Prayer XP, or offer it on an altar for 1.5 times that.
 
 {{droppedby item=19080}}

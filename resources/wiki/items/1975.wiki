@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Chocolate dust** is an item. It is sold in the [[Herblore Store]] for 1 [[item:10835]].
+**Chocolate dust** is a Herblore secondary: add it to a Harralander potion (unf) for a Energy potion (3) (Herblore 26, 2,800 XP). It is sold in the [[Herblore Store]] for 1 [[item:10835]].

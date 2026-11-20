@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean lantadyme** is an item. It is sold in the [[Herblore Store]] for 3 [[item:10835]].
+**Clean lantadyme** is a herb for Herblore: use it on a Vial of water to make a Lantadyme potion (unf) (Herblore 69), the base of the Antifire and the Magic potion. It is also mixed with a [[item:163]] into an [[item:15317]] (Herblore 90). It is sold in the [[Herblore Store]] for 3 [[item:10835]].

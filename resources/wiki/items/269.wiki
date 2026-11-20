@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean torstol** is an item. It is sold in the [[Herblore Store]] for 10 [[item:10835]].
+**Clean torstol** is a herb for Herblore: use it on a Vial of water to make a Torstol potion (unf) (Herblore 78), the base of the Zamorak brew. It is also the last ingredient of the [[item:15333]]: use it on an Extreme potion while you carry all five (Herblore 96). It is sold in the [[Herblore Store]] for 10 [[item:10835]].

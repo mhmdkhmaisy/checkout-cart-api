@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Galactic Slayer Token** is an item. Given on every kill of your Slayer task monster on a Galactic Slayer task: 4 to 9 tokens per kill (doubled by the Well of Goodwill Double Drop Rate perk). One-time Expert Adventure task reward: 5,000 tokens (plus 500,000 [[item:7629]] and 5,000 [[item:20983]]) for 25 Galactic Slayer tasks. Break a [[item:8826]] at the Break Anvil for 1,500 tokens.
+**Galactic Slayer Token** is a Galactic Slayer reward token: the item upgrader uses it in the recipes below. It is not a shop currency and has no other use. Given on every kill of your Slayer task monster on a Galactic Slayer task: 4 to 9 tokens per kill (doubled by the Well of Goodwill Double Drop Rate perk). One-time Expert Adventure task reward: 5,000 tokens (plus 500,000 [[item:7629]] and 5,000 [[item:20983]]) for 25 Galactic Slayer tasks. Break a [[item:8826]] at the Break Anvil for 1,500 tokens.
 
 ## Used to make
 

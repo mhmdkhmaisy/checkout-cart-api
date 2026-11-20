@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Jangerberries** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].
+**Jangerberries** is a Herblore secondary: add it to a Torstol potion (unf) for a Zamorak brew (3) (Herblore 78, 6,800 XP). You can also eat it to heal 20 life points. It is sold in the [[Herblore Store]] for 2 [[item:10835]].

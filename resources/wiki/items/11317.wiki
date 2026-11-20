@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Spiked Warplate** is an item.
-
-## How to get it
+**Spiked Warplate** is an Orc Stronghold (Elite I) part: it is one of the items of the Orc Stronghold collection log (completing the log unlocks the next Elite zone) and an ingredient of the [[item:11318]]. A spare one can be dissolved (`::dissolve`) for 750,000 [[item:10835]].
 
 {{droppedby item=11317}}
 

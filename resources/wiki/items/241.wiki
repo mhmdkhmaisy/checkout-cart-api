@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Dragon scale dust** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].
+**Dragon scale dust** is a Herblore secondary: add it to a Lantadyme potion (unf) for a Antifire (3) (Herblore 69, 6,240 XP). It is sold in the [[Herblore Store]] for 2 [[item:10835]].

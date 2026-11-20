@@ -6,8 +6,6 @@ status: published
 ===
 **Ignarok, the Ember Giant Pet** is a pet. It follows you around and gives no bonuses: it is for looks only.
 
-## How to get it
-
 {{droppedby item=9331}}
 
 ## Used to make

@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Advanced Progression Book** is an item. You receive it when you have claimed every Beginner task in the Adventure Book ([[item:4767]]). If you lose it, `::progression` gives it back once the Beginner chapter is done.
+**Advanced Progression Book** is the Advanced chapter of the Adventure Book: click it to open the Advanced Adventure tasks. You receive it when you have claimed every Beginner task in the Adventure Book ([[item:4767]]). If you lose it, `::progression` gives it back once the Beginner chapter is done.

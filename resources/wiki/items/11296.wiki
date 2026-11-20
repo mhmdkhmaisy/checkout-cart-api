@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Divine Malevolence Scroll** is an item.
+**Divine Malevolence Scroll** is a prayer scroll: click it to unlock the Divine Malevolence prayer for good (Prayer level 92; +40% Melee attack, strength and defence). The scroll is used up.
 
 ## How to get it
 

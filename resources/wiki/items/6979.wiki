@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Granite (500g)** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Granite (500g)** has no use in the game today: it is the ingredient of the Granite lobster pouch, but Summoning is disabled. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

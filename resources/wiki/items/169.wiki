@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Ranging potion (3)** is an item. No shop players can reach sells it today.
+**Ranging potion (3)** is a potion: each dose raises your Ranged by 13% of your Ranged level, plus 1. 3 doses. Use 5 [[item:12539]] on it to make an [[item:15325]] (Herblore 92). No shop players can reach sells it today.

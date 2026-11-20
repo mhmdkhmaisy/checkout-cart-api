@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Slayer Store.
 status: published
 ===
-**Bond Casket** is an item. No shop players can reach sells it today.
+**Bond Casket** cannot be opened in the game today: clicking it does nothing. No shop players can reach sells it today.

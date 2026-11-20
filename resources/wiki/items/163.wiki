@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Super defence (3)** is an item. No shop players can reach sells it today.
+**Super defence (3)** is a potion: each dose raises your Defence by 20% of your Defence level. 3 doses. Use a [[item:2481]] on it to make an [[item:15317]] (Herblore 90). No shop players can reach sells it today.

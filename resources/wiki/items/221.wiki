@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Eye of newt** is an item. It is sold in the [[Herblore Store]] for 1 [[item:10835]].
+**Eye of newt** is a Herblore secondary: add it to a Guam potion (unf) for a Attack potion (3) (Herblore 1, 1,040 XP), or to a Irit potion (unf) for a [[item:145]] (Herblore 45, 4,000 XP). It is sold in the [[Herblore Store]] for 1 [[item:10835]].

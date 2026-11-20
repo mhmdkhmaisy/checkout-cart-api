@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Eternal Precision Scroll** is an item.
+**Eternal Precision Scroll** is a prayer scroll: click it to unlock the Eternal Precision prayer for good (Prayer level 65; +10% critical damage and +10% critical strike chance). The scroll is used up.
 
 ## How to get it
 

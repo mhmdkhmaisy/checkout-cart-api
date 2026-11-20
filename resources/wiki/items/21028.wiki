@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 12 monsters.
 status: published
 ===
-**Global Boss Token** is an item.
-
-## How to get it
+**Global Boss Token** is the Global Boss currency, spent in the Global Boss Shop and the Heroic store. Click it to open the Global Boss Shop.
 
 {{droppedby item=21028}}

@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Dark Totem Top (Range)** is an item.
-
-## How to get it
+**Dark Totem Top (Range)** is one of the three Dark Totem (Range) parts: with all three ([[item:9160]], [[item:9161]], [[item:9162]]) in your inventory, click any of them to combine them into a [[item:9158]].
 
 {{droppedby item=9162}}

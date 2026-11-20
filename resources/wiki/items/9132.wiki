@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Godly Dust** is an item. Break a [[item:9159]] at the Break Anvil for 1 Godly Dust (one key per dust).
+**Godly Dust** is an upgrade material: the item upgrader uses it in the recipes below. An Elite Wandering task can also ask you to hand in 150 to 250. Break a [[item:9159]] at the Break Anvil for 1 Godly Dust (one key per dust).
 
 ## Used to make
 

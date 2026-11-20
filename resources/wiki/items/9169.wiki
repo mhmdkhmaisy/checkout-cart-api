@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Dark Totem Base (Magic)** is an item.
-
-## How to get it
+**Dark Totem Base (Magic)** is one of the three Dark Totem (Magic) parts: with all three ([[item:9169]], [[item:9170]], [[item:9171]]) in your inventory, click any of them to combine them into a [[item:9163]].
 
 {{droppedby item=9169}}

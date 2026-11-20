@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 13 monsters and sold in the Voting Rewards Store and Donation Shop.
 status: published
 ===
-**Keepsake Key** is an item.
+**Keepsake Key** turns gear into a keepsake: use it on any item you can wear and confirm, and the item and the key are used up and the item is added to your Keepsake wardrobe. From the wardrobe you can show a keepsaked item's look over the matching slot and, in the "with bonuses + effects" wardrobe, get 10% of its stats. Taking an item back out costs another key.
 
 ## How to get it
 

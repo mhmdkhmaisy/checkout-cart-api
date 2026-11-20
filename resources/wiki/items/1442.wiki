@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Fire talisman** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Fire talisman** is a Runecrafting talisman: its second option teleports you to the Fire altar (Runecrafting 14 needed). It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

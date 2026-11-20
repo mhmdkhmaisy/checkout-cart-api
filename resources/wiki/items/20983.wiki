@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 6 monsters.
 status: published
 ===
-**Cosmic Shard** is an item.
-
-## How to get it
+**Cosmic Shard** is the Galactic Slayer currency: click it to turn 10,000 shards into a [[item:9383]] (or convert them all at once). The item upgrader also takes it.
 
 {{droppedby item=20983}}
 

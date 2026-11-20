@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 3 monsters.
 status: published
 ===
-**Slayer Crest Part 3** is an item.
-
-## How to get it
+**Slayer Crest Part 3** is one of the three Slayer Crest parts: with [[item:779]], [[item:780]] and [[item:781]] all in your inventory, click any of them to combine them into a [[item:782]].
 
 {{droppedby item=781}}

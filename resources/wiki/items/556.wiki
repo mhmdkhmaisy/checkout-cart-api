@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Runes Store, Magic Equipment Store and more.
 status: published
 ===
-**Air rune** is an item. No shop players can reach sells it today.
+**Air rune** is a rune: spells use it up when you cast them. Air runes are part of the cost of the Wind spells and most other standard combat spells (Strike, Bolt, Blast and Wave). No shop players can reach sells it today.

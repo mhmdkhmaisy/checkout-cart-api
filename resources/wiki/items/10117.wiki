@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Polar kebbit fur** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Polar kebbit fur** has no use in the game today: it is the ingredient of the Arctic bear pouch, but Summoning is disabled. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

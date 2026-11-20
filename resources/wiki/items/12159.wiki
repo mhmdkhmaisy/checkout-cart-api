@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 10 monsters.
 status: published
 ===
-**Verdant Attachment** is an item.
-
-## How to get it
+**Verdant Attachment** is the [[npc:4972]]'s upgrade material: the item upgrader (::upgrade) uses it to upgrade the boss's weapons and to make its pet.
 
 {{droppedby item=12159}}
 

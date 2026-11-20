@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials I.
 status: published
 ===
-**Spirit shard pack** is an item. It is sold in the **Pikkupstix's Materials I** for 50 [[item:10835]].
+**Spirit shard pack** is a pack of [[item:18016]]: click it to get 10,000 of them (the third option opens every pack you carry). Spirit shards have no use today, as Summoning is switched off. It is sold in the **Pikkupstix's Materials I** for 50 [[item:10835]].

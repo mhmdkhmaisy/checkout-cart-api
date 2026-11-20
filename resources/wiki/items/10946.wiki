@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 8 monsters and made with the item upgrader.
 status: published
 ===
-**Platinum Battlepass** is an item.
+**Platinum Battlepass** is a battle pass: click it to unlock the Platinum tier of the current battle pass season. You need the Gold pass first. You can also break it at the Break Anvil for 2 [[item:13691]].
 
 ## How to get it
 

@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 6 monsters.
 status: published
 ===
-**Galactic Crest (Part 3)** is an item.
-
-## How to get it
+**Galactic Crest (Part 3)** is one of the three Galactic Crest parts: with all three ([[item:8823]], [[item:8824]], [[item:8825]]) in your inventory, click any of them to combine them into a [[item:8826]].
 
 {{droppedby item=8825}}

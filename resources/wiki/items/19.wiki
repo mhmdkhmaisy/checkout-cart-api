@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster and found in the Celestial Casket.
 status: published
 ===
-**Holy grail** is an item.
+**Holy grail** is a bonus item you keep in your inventory: while you carry it you get +100% drop rate, +10,000 to every attack and defence bonus, 4.5% higher max hits (melee, ranged and magic), +5% crit chance and +5% crit damage. An [[item:11604]] replaces these bonuses; the two don't stack.
 
 ## How to get it
 

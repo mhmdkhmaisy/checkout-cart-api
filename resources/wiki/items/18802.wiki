@@ -6,6 +6,4 @@ status: published
 ===
 **Affliction Prayer Scroll** unlocks the [[Anubis Trials]]: sacrifice it at the Anubis Trial teleport. Ten prayer scrolls in total (any mix of the four kinds), after completing the Heroes Guild log, unlock the Trials for good.
 
-## How to get it
-
 {{droppedby item=18802}}

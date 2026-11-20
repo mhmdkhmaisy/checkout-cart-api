@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Mystic bones** is an item.
-
-## How to get it
+**Mystic bones** is a Prayer bone: bury it for 12,000 Prayer XP, or offer it on an altar for 18,000 (1.5 times), before XP bonuses.
 
 {{droppedby item=10855}}

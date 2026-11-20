@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Halloween DR Booster** is an item.
-
-## How to get it
+**Halloween DR Booster** is a booster: click it for +100% drop rate for 10 minutes. It does not add on top of the [[item:9149]].
 
 {{droppedby item=10480}}

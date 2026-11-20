@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean marrentill** is an item. It is sold in the [[Herblore Store]] for 1 [[item:10835]].
+**Clean marrentill** is a herb for Herblore: use it on a Vial of water to make a Marrentill potion (unf) (Herblore 5), the base of the Antipoison. It is sold in the [[Herblore Store]] for 1 [[item:10835]].

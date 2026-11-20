@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Runes Store and Magic Equipment Store.
 status: published
 ===
-**Death rune** is an item. No shop players can reach sells it today.
+**Death rune** is a rune: spells use it up when you cast them. Death runes pay for the Blast spells, the Ancient Magicks spells (Rush, Burst, Blitz, Barrage), Magic Dart, Teleblock and Vengeance. No shop players can reach sells it today.

@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Unholy Grail** is an item.
+**Unholy Grail** is a grail you carry in your inventory: while you hold it you get +250% drop rate, x1.15 damage, +10% critical chance, +10% critical damage and +25,000 to all stats. It replaces the [[item:19]]'s bonus; the two don't stack.
 
 ## How to get it
 

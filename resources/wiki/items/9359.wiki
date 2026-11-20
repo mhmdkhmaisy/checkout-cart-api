@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Elderblood Stone (Crimson)** is an item.
-
-## How to get it
+**Elderblood Stone (Crimson)** is an upgrade material: the item upgrader uses it in the recipes below. It has no other use.
 
 {{droppedby item=9359}}
 

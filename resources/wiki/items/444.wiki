@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Gold ore** is an item. It is sold in the [[Tzhaar Hur Lek's Store]] for 40 Tokkul.
+**Gold ore** is an ore for Smithing. Smelt it at a furnace into a Gold bar (Smithing 40, 600 XP). It is sold in the [[Tzhaar Hur Lek's Store]] for 40 Tokkul.

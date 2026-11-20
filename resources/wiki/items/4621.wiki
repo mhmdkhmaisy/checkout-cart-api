@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Phoenix feather** is an item. It is sold in the [[Herblore Store]] for 3 [[item:10835]].
+**Phoenix feather** is a Herblore secondary: add it to a Antifire (3) for a Super antifire (3) (Herblore 85, 8,800 XP). It is sold in the [[Herblore Store]] for 3 [[item:10835]].

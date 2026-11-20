@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Perk Point Token** is an item. The Advanced task "Complete 10 Perk Tasks" gives 25. Click a token to turn it into a Perk Point.
+**Perk Point Token** is a Perk Point: click it to turn it into 1 Perk Point (the third option turns the whole stack at once). The Advanced task "Complete 10 Perk Tasks" gives 25. Click a token to turn it into a Perk Point.

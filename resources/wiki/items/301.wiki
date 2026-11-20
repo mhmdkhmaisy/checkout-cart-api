@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Lobster pot** is an item. It is sold in the [[Master Fisher's Items]] for 5 [[item:10835]].
+**Lobster pot** is a fishing tool: with it in your inventory, the Cage option of a fishing spot catches [[item:377]] (Fishing 40, 2,875 XP). It is sold in the [[Master Fisher's Items]] for 5 [[item:10835]].

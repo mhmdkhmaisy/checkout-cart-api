@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader and found in the Mystery Easter Egg, Mythical Casket and more.
 status: published
 ===
-**1.5 DR Booster** is an item.
+**1.5 DR Booster** is a drop-rate booster you carry in your inventory: while you hold it the drop-rate bonus of your equipment counts 1.5 times. It doesn't stack with the [[item:3817]] or the [[item:9254]], which take over. You can also break it at the Break Anvil for a [[item:10506]].
 
 ## How to get it
 

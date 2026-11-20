@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 9 monsters.
 status: published
 ===
-**Bloodbag** is an item.
-
-## How to get it
+**Bloodbag** is the Blood Slayer currency: click it to turn 10,000 Bloodbags into a [[item:5205]] (or convert them all at once).
 
 {{droppedby item=17750}}

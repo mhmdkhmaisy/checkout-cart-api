@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 8 monsters.
 status: published
 ===
-**Enchantra Shard** is an item.
-
-## How to get it
+**Enchantra Shard** is the Enchantra's upgrade material: the item upgrader (::upgrade) uses it to upgrade the Astral gear and to make the [[item:18497]].
 
 {{droppedby item=21136}}
 

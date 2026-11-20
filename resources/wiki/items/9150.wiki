@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Wandering Merchant Shop.
 status: published
 ===
-**Wanderer DMG Booster** is an item. It is sold in the [[Wandering Merchant Shop]] for 1,000 [[item:732]].
+**Wanderer DMG Booster** is a booster: click it for 30 minutes of higher max hit: x1.5 for Melee and Ranged, x1.48 for Magic. While it runs, the [[item:10481]], [[item:9905]] and Lover potion damage bonuses don't add on top. It is sold in the [[Wandering Merchant Shop]] for 1,000 [[item:732]].

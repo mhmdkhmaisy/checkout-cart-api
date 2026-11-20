@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Wandering Merchant Shop.
 status: published
 ===
-**Wanderer DR Booster** is an item. It is sold in the [[Wandering Merchant Shop]] for 1,000 [[item:732]].
+**Wanderer DR Booster** is a booster: click it for +100% drop rate for 30 minutes. While it runs, the [[item:10480]], [[item:9905]] and Lover potion drop rate bonuses don't add on top. It is sold in the [[Wandering Merchant Shop]] for 1,000 [[item:732]].

@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Godly Potion (i)** is an item.
+**Godly Potion (i)** is a reusable combat potion: click it to set your Attack, Strength, Defence, Ranged and Magic to 300 for 15 minutes. It is not used up, and it replaces an active [[item:9197]] effect.
 
 ## How to get it
 

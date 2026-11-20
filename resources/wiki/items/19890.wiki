@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Slayer Store.
 status: published
 ===
-**2h double drops scroll** is an item. No shop players can reach sells it today.
+**2h double drops scroll** has no use in the game today: despite its name, nothing happens when you click it. No shop players can reach sells it today.

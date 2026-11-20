@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 2 monsters and made with the item upgrader.
 status: published
 ===
-**Diamond Battlepass** is an item.
+**Diamond Battlepass** is a battle pass: click it to unlock the Diamond tier of the current battle pass season. You need the Platinum pass ([[item:10946]]) first.
 
 ## How to get it
 

@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Expert Progression Book** is an item. You receive it when you have claimed every Advanced task ([[item:9391]]). If you lose it, `::progression` gives it back once the Advanced chapter is done.
+**Expert Progression Book** is the Expert chapter of the Adventure Book: click it to open the Expert Adventure tasks. You receive it when you have claimed every Advanced task ([[item:9391]]). If you lose it, `::progression` gives it back once the Advanced chapter is done.

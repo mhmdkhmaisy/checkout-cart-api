@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Living minerals** is an item. It is sold in the [[Master Fisher's Items]] for 1 [[item:10835]].
+**Living minerals** has no use in the game today. It is sold in the [[Master Fisher's Items]] for 1 [[item:10835]].

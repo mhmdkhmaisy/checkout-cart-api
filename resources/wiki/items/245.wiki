@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Wine of zamorak** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].
+**Wine of zamorak** is a Herblore secondary: add it to a Dwarf weed potion (unf) for a [[item:169]] (Herblore 72, 6,400 XP). It is sold in the [[Herblore Store]] for 2 [[item:10835]].

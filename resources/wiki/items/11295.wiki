@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Divine Precision Scroll** is an item.
+**Divine Precision Scroll** is a prayer scroll: click it to unlock the Divine Precision prayer for good (Prayer level 65; +15% critical damage and +12% critical strike chance). The scroll is used up.
 
 ## How to get it
 

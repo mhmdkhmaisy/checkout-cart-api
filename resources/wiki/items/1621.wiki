@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Crafting Items and Tzhaar Hur Lek's Store.
 status: published
 ===
-**Uncut emerald** is an item. It is sold in the [[Crafting Items]] for 2 [[item:10835]]. It is sold in the [[Tzhaar Hur Lek's Store]] for 40 Tokkul.
+**Uncut emerald** is an uncut gem: use a [[item:1755]] on it to cut it into a Emerald (Crafting 27, 2,750 XP). It is sold in the [[Crafting Items]] for 2 [[item:10835]]. It is sold in the [[Tzhaar Hur Lek's Store]] for 40 Tokkul.

@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 6 monsters and sold in the Starters store.
 status: published
 ===
-**Starter bones** is an item.
+**Starter bones** is a Prayer bone: bury it for 5,250 Prayer XP, or offer it on an altar for 7,875 (1.5 times), before XP bonuses.
 
 ## How to get it
 

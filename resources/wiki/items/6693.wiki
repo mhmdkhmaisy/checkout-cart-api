@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Crushed nest** is an item. It is sold in the [[Herblore Store]] for 3 [[item:10835]].
+**Crushed nest** is a Herblore secondary: add it to a Toadflax potion (unf) for a Saradomin brew (3) (Herblore 81, 7,200 XP). It is sold in the [[Herblore Store]] for 3 [[item:10835]].

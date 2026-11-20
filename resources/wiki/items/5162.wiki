@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Claw Token Shop.
 status: published
 ===
-**Pet Charizard** is an item. No shop players can reach sells it today.
+**Pet Charizard** has no use in the game today: it isn't set up as a pet, so it can't be summoned. No shop players can reach sells it today.

@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Divine Precision Shard** is an item. A rare from the Vorthar Chest (object 35470, opened with a [[item:11304]]).
+**Divine Precision Shard** is the shard for the Divine Precision prayer: the item upgrader turns it into the [[item:11295]], which unlocks that prayer. It has no other use. A rare from the Vorthar Chest (object 35470, opened with a [[item:11304]]).
 
 ## Used to make
 

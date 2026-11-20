@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Raw web snipper** is an item. No shop players can reach sells it today.
+**Raw web snipper** is a raw fish: cook it (Cooking level 30) for 211 Cooking XP to make a Web snipper, which heals 150 Constitution points. No shop players can reach sells it today.

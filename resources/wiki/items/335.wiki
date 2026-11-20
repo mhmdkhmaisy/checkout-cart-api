@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Cook's Items.
 status: published
 ===
-**Raw trout** is an item. It is sold in the **Cook's Items** for 1 [[item:10835]].
+**Raw trout** is raw fish: cook it on a fire or range to get a Trout (Cooking 15, 1,500 XP). You never burn it. It is sold in the **Cook's Items** for 1 [[item:10835]].

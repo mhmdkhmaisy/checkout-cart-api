@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Ground mud runes** is an item. It is sold in the [[Herblore Store]] for 4 [[item:10835]].
+**Ground mud runes** is a Herblore secondary: use it on a [[item:3042]] to make an [[item:15321]] (Herblore level 91, 11,900 base Herblore XP). It is sold in the [[Herblore Store]] for 4 [[item:10835]].

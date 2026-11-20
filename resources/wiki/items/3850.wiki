@@ -8,6 +8,4 @@ status: published
 
 {{stats item=3850}}
 
-## How to get it
-
 {{droppedby item=3850}}

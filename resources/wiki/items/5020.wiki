@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 22 monsters and found in the Legendary Pet Mystery Box, Diamond Casket and more.
 status: published
 ===
-**$100 Bond** is an item.
+**$100 Bond** is a bond worth $100: click it to claim it (another option claims the whole stack). Claiming adds $100 to your donated total, which sets your [[Donator Ranks|donator rank]], and gives 100 [[Donation Points|donation points]]. See [[Bonds]].
 
 ## How to get it
 

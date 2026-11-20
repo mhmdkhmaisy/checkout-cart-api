@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster and found in the Skilling Box.
 status: published
 ===
-**Ichigo Katana** is an item.
+**Ichigo Katana** is a melee weapon with no special effect of its own: wield it for the stats shown below.
 
 ## How to get it
 

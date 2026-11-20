@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Owner Potion (i)** is an item.
+**Owner Potion (i)** is a potion: click it to hold your Attack, Strength, Defence, Ranged and Magic at 240 for 15 minutes. It is not used up, and it ends an active [[item:3961]].
 
 ## How to get it
 

@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Eternal Precision Shard** is an item.
-
-## How to get it
+**Eternal Precision Shard** is the shard for the Eternal Precision prayer: the item upgrader turns it into the [[item:9146]], which unlocks that prayer. It has no other use.
 
 {{droppedby item=9155}}
 

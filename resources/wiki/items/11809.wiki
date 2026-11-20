@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 2 monsters and sold in the Event Token Store, Valentine Shop and more.
 status: published
 ===
-**Aggressive potion (4)** is an item.
+**Aggressive potion (4)** is an aggression potion with 4 doses: each sip makes monsters attack you on their own for 5 minutes (not in the Elite zones).
 
 ## How to get it
 

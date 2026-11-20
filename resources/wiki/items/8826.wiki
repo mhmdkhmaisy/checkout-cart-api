@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Galactic Crest** is an item. Made by clicking any of the three Galactic Crest parts ([[item:8823]], [[item:8824]], [[item:8825]]) while all three are in the inventory; the parts (dropped by the Galactic Slayer Dungeon monsters such as [[npc:14160]]) are used up and give 1 Galactic Crest.
+**Galactic Crest** is an upgrade material: the item upgrader uses it in the recipes below. You can also break it at the Break Anvil for 1,500 [[item:8822]]. Made by clicking any of the three Galactic Crest parts ([[item:8823]], [[item:8824]], [[item:8825]]) while all three are in the inventory; the parts (dropped by the Galactic Slayer Dungeon monsters such as [[npc:14160]]) are used up and give 1 Galactic Crest.
 
 ## Used to make
 

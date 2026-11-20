@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster and sold in the Georgies Halloween Store.
 status: published
 ===
-**Pumpkin** is an item.
-
-## How to get it
+**Pumpkin** is the Halloween event's upgrade material: the Witch Wand upgrades from Sanfew at home cost Pumpkins (150, 1,000, 2,000 and 7,500 for tiers II to V). Once you have claimed the Witch Wand (V), click a Pumpkin to crush it for 50 to 150 [[item:8851]], or crush them all at once.
 
 {{droppedby item=1959}}
 

@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Vote scroll** is an item.
-
-## How to get it
+**Vote scroll** is a scroll: click it for 1 Voting Point and 15 minutes of +50% drop rate and x1.5 damage; more scrolls add to the time. The third option claims every scroll you carry.
 
 {{droppedby item=19670}}

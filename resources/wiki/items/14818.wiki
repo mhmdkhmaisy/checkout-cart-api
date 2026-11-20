@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster and sold in the MOB Ticket Store.
 status: published
 ===
-**Diamond Taxbag** is an item.
+**Diamond Taxbag** is worth 1,000,000,000 [[item:10835]]: click it to put your Diamond Taxbags into your currency pouch. Many item upgrader recipes also take it.
 
 ## How to get it
 

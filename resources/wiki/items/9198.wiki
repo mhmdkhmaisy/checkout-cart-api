@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Booster Shards (i)** is an item.
+**Booster Shards (i)** is an upgrade material: the item upgrader uses it in the recipes below. A Hard Wandering task can also ask you to hand one in.
 
 ## How to get it
 

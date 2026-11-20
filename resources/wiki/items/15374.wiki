@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Slayer Store.
 status: published
 ===
-**Elemental Mystery Box** is an item. No shop players can reach sells it today.
+**Elemental Mystery Box** cannot be opened in the game today: clicking it does nothing. No shop players can reach sells it today.

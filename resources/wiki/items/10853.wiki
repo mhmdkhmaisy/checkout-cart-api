@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 12 monsters and an Adventure task reward.
 status: published
 ===
-**Sirenic bones** is an item.
+**Sirenic bones** is a Prayer bone: bury it for 7,500 Prayer XP, or offer it on an altar for 11,250 (1.5 times), before XP bonuses.
 
 ## How to get it
 

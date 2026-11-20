@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Runes Store, Magic Equipment Store and more.
 status: published
 ===
-**Mind rune** is an item. No shop players can reach sells it today.
+**Mind rune** is a rune: spells use it up when you cast them. Mind runes pay for the Strike spells and Magic Dart. No shop players can reach sells it today.

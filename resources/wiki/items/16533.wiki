@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 16 monsters.
 status: published
 ===
-**Incredible Bones** is an item.
-
-## How to get it
+**Incredible Bones** is a Prayer bone: bury it for 25,400 Prayer XP, or offer it on an altar for 1.5 times that.
 
 {{droppedby item=16533}}

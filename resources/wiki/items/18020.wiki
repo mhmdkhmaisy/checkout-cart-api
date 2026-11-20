@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 10 monsters.
 status: published
 ===
-**Jinni Attachment** is an item.
-
-## How to get it
+**Jinni Attachment** is the Jinni's upgrade material: the item upgrader (::upgrade) uses it to upgrade the Jinni gear and to make the [[item:18498]].
 
 {{droppedby item=18020}}
 

@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 2 monsters and found in the Omni Casket.
 status: published
 ===
-**Solaris Goodiebag** is an item.
+**Solaris Goodiebag** is a goodiebag: click it to open a board of 20 hidden rewards and pick one. The board holds four [[item:11585]], the [[item:19]], a [[item:18991]], an [[item:9405]], the Solaris armour ([[item:19812]], [[item:19813]], [[item:19815]], [[item:19816]], [[item:19817]]), the [[item:9250]] pet, two [[item:11322]], the [[item:16568]], [[item:16569]] and [[item:16570]], and two [[item:10946]].
 
 ## How to get it
 

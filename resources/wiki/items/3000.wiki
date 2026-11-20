@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean snapdragon** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].
+**Clean snapdragon** is a herb for Herblore: use it on a Vial of water to make a Snapdragon potion (unf) (Herblore 63), the base of the Super restore. It is sold in the [[Herblore Store]] for 2 [[item:10835]].

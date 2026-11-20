@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 2 monsters.
 status: published
 ===
-**Turkey AFK Potion** is an item.
-
-## How to get it
+**Turkey AFK Potion** is a one-sip potion: drink it to make the Harvest Hollow turkeys attack you for 5 minutes. It is the only way to make turkeys aggressive, and it makes no other monster aggressive.
 
 {{droppedby item=8775}}

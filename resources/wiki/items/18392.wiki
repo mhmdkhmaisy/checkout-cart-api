@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Claw Token Shop.
 status: published
 ===
-**2% Lucky DR Charm** is an item. No shop players can reach sells it today.
+**2% Lucky DR Charm** has no effect in the game today: despite its name and examine text, it gives no drop-rate bonus. No shop players can reach sells it today.

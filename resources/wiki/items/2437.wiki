@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Consumables Store and part of the starting kit.
 status: published
 ===
-**Super attack (4)** is an item. It is sold in the [[Consumables Store]] for 1 [[item:10835]]. It is part of the [[Getting Started|starting kit]] every new account gets (25 of them).
+**Super attack (4)** is the noted form of the 4-dose Super attack (4) (each dose raises Attack by 20% of your Attack level). Noted potions can't be drunk: put them in your bank and take them out as potions. It is sold in the [[Consumables Store]] for 1 [[item:10835]]. It is part of the [[Getting Started|starting kit]] every new account gets (25 of them).

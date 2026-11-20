@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Challenger Bones** is an item.
-
-## How to get it
+**Challenger Bones** is a Prayer bone: bury it for 30,000 Prayer XP, or offer it on an altar for 1.5 times that.
 
 {{droppedby item=16534}}

@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Nexus Blood** is an item.
-
-## How to get it
+**Nexus Blood** is an upgrade material: the item upgrader uses it in the recipes below. It has no other use.
 
 {{droppedby item=9148}}
 

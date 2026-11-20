@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Astral Crystal** is an item.
-
-## How to get it
+**Astral Crystal** is a Kerberos crystal, an upgrade material for the item upgrader (::upgrade). You can also break it at the Break Anvil for a [[item:9280]].
 
 {{droppedby item=11562}}
 

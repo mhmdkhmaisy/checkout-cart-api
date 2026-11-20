@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Eternal Malevolence Shard** is an item.
-
-## How to get it
+**Eternal Malevolence Shard** is the shard for the Eternal Malevolence prayer: the item upgrader turns it into the [[item:9138]], which unlocks that prayer. It has no other use.
 
 {{droppedby item=9154}}
 

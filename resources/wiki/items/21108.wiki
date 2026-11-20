@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 27 monsters and found in the Godly Casket, Gold Casket and more.
 status: published
 ===
-**25K Taxbags pack** is an item.
+**25K Taxbags pack** is a pack of [[item:10835]]: click it to get 25,000 Taxbags. The third option opens every pack you carry and puts the Taxbags straight into your currency pouch.
 
 ## How to get it
 

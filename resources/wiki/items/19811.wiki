@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 8 monsters and sold in the Trivia Rewards Store and MOB Ticket Store.
 status: published
 ===
-**Deathtouch Dart** is an item.
+**Deathtouch Dart** is a throwing dart: wield it and each throw kills a monster outright, using up one dart. It never deals critical hits, and it doesn't work on the Global Boss and some other bosses.
 
 ## How to get it
 

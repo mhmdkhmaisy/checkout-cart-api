@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Infinite Supremacy Scroll** is an item.
+**Infinite Supremacy Scroll** is a prayer scroll: click it to unlock the Infinite Supremacy prayer for good (Prayer level 99; +42% Melee, Ranged and Magic attack, strength and defence). The scroll is used up.
 
 ## How to get it
 

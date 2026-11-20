@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials I.
 status: published
 ===
-**Bagged plant 1** is an item. It is sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].
+**Bagged plant 1** has no use in the game today: it was a Summoning pouch ingredient and a Construction garden plant, and both skills are disabled. It is sold in the **Pikkupstix's Materials I** for 1 [[item:10835]].

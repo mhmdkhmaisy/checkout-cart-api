@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**1.75 Booster** is an item.
+**1.75 Booster** is a booster you keep in your inventory: it multiplies your max hits (melee, ranged and magic) by 1.75 and raises the drop rate from your worn equipment by 75%. Only your best booster counts, so a [[item:9254]] replaces it.
 
 ## How to get it
 

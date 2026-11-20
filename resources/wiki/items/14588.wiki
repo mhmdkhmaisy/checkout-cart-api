@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Mithril Trophy** is an item.
+**Mithril Trophy** is the 5th of the ten trophies, claimed at the Trophy interface once you meet its requirements. While it is your latest claimed trophy you get +30% drop rate, +5% damage, +5% critical damage and +1,500 to all stats; the bonus comes from the claim, so you don't need to carry the item. Click it to open the Trophy interface.
 
 ## How to get it
 

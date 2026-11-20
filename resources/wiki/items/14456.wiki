@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Steel Trophy** is an item.
+**Steel Trophy** is the 3rd of the ten trophies, claimed at the Trophy interface once you meet its requirements. While it is your latest claimed trophy you get +20% drop rate and +500 to all stats; the bonus comes from the claim, so you don't need to carry the item. Click it to open the Trophy interface.
 
 ## How to get it
 

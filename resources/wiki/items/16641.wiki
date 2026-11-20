@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Mystery Massacre Key** is an item.
-
-## How to get it
+**Mystery Massacre Key** has no use in the game today: no chest or door takes it.
 
 {{droppedby item=16641}}

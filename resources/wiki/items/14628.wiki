@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Rune Trophy** is an item.
+**Rune Trophy** is the 7th of the ten trophies, claimed at the Trophy interface once you meet its requirements. While it is your latest claimed trophy you get +50% drop rate, +8% damage, +7% critical damage, +5% critical chance and +3,000 to all stats; the bonus comes from the claim, so you don't need to carry the item. Click it to open the Trophy interface.
 
 ## How to get it
 

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Sir Kay's items.
 status: published
 ===
-**Extreme attack (3)** is an item. It is sold in the [[Sir Kay's items]] for 1 [[item:10835]].
+**Extreme attack (3)** is a potion with 3 doses: each sip raises your Attack level by a quarter of your base level, plus 1. It can't be drunk in the Wilderness, and it is one of the five extremes that go into an [[item:15333]]. It is sold in the [[Sir Kay's items]] for 1 [[item:10835]].

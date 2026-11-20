@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Slayer Crest** is an item. Made by clicking any of the three Slayer Crest parts ([[item:779]], [[item:780]], [[item:781]]) while all three are in the inventory; the three parts are used up and give 1 Slayer Crest.
+**Slayer Crest** has no click use of its own: it is the base of the [[item:18453]], [[item:18455]] and [[item:18461]], made in the [[Item Upgrader]] (recipes below). Made by clicking any of the three Slayer Crest parts ([[item:779]], [[item:780]], [[item:781]]) while all three are in the inventory; the three parts are used up and give 1 Slayer Crest.
 
 ## Used to make
 

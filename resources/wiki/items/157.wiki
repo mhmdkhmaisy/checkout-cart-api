@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Super strength (3)** is an item. No shop players can reach sells it today.
+**Super strength (3)** is a potion: each dose raises your Strength by 20% of your Strength level. 3 doses. Use a [[item:267]] on it to make an [[item:15313]] (Herblore 89). No shop players can reach sells it today.

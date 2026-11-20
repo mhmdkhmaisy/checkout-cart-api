@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 4 monsters.
 status: published
 ===
-**Broodcall Gland** is an item.
-
-## How to get it
+**Broodcall Gland** is the Araxxi Lair boss resource: 12,500 of them go into the [[item:16574]].
 
 {{droppedby item=16576}}
 

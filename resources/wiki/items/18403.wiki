@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Titanforged Crystal** is an item. 150 per completed Rift of the Titans run. A common from the Rift of the Titans chest (object 8439, opened with a [[item:5232]]): 100 crystals. Sacrificing [[item:18403]] at the chest makes its rares more likely. Break a Titanforged medallion ([[item:16599]], [[item:16600]], [[item:9406]] or [[item:16608]]) at the Break Anvil for 10,000.
+**Titanforged Crystal** is the Rift of the Titans currency: click it to turn 1,000 crystals into a [[item:5232]] (or convert them all at once). The item upgrader also takes 50,000 for each Titanforged weapon. 150 per completed Rift of the Titans run. A common from the Rift of the Titans chest (object 8439, opened with a [[item:5232]]): 100 crystals. Sacrificing [[item:18403]] at the chest makes its rares more likely. Break a Titanforged medallion ([[item:16599]], [[item:16600]], [[item:9406]] or [[item:16608]]) at the Break Anvil for 10,000.
 
 ## Used to make
 

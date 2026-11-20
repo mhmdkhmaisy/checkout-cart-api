@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Big fishing net** is an item. It is sold in the [[Master Fisher's Items]] for 3 [[item:10835]].
+**Big fishing net** is a fishing tool: with it in your inventory, the Net option of a fishing spot catches Raw bass (Fishing 16, 2,875 XP), or [[item:7944]] (Fishing 62, 4,750 XP) and now and then a [[item:389]] (Fishing 81, 6,625 XP) at the monkfish spots. It is sold in the [[Master Fisher's Items]] for 3 [[item:10835]].

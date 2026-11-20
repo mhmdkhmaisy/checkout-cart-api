@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Super attack (3)** is an item. No shop players can reach sells it today.
+**Super attack (3)** is a potion: each dose raises your Attack by 20% of your Attack level. 3 doses. Use a [[item:261]] on it to make an [[item:15309]] (Herblore 88). No shop players can reach sells it today.

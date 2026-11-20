@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Prayer potion (3)** is an item. No shop players can reach sells it today.
+**Prayer potion (3)** is a potion: each dose restores a third (33%) of your maximum Prayer. 3 doses. No shop players can reach sells it today.

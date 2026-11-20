@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Donation Shop.
 status: published
 ===
-**Wanderer Tasks Reset Scroll** is an item. It is sold in the [[Donation Shop]] for 10,000 Donation Points.
+**Wanderer Tasks Reset Scroll** is a scroll: click it to reset all your Wanderer task progress and get new tasks. It works once a week. It is sold in the [[Donation Shop]] for 10,000 Donation Points.

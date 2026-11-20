@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Toolbox** is an item. Hall of the Quiver: each boss kill has about a 1 in 83 chance (1.2%) of a Toolbox, and each finished run another 1 in 83 (both x1.5 with the Well of Goodwill drop-rate boost; 2 instead of 1 with the Double Drop Rate perk). Click any of the four essences ([[item:18654]], [[item:18655]], [[item:18656]], [[item:18657]]) to combine them into a Toolbox; as coded it takes 2,500 Crimson, 5,000 Azure and 2,500 Solar Essence (a typo leaves Verdant out).
+**Toolbox** is an upgrade material: the item upgrader (::upgrade) takes it in the Hall of the Quiver and other recipes. It has no click option of its own. Hall of the Quiver: each boss kill has about a 1 in 83 chance (1.2%) of a Toolbox, and each finished run another 1 in 83 (both x1.5 with the Well of Goodwill drop-rate boost; 2 instead of 1 with the Double Drop Rate perk). Click any of the four essences ([[item:18654]], [[item:18655]], [[item:18656]], [[item:18657]]) to combine them into a Toolbox; it takes 2,500 of each of the four.
 
 ## Used to make
 

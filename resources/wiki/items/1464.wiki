@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 35 monsters and found in the Poke Raid Box.
 status: published
 ===
-**$1 Bond** is an item.
+**$1 Bond** is a bond worth $1: click it to claim it (another option claims the whole stack). Claiming adds $1 to your donated total, which sets your [[Donator Ranks|donator rank]], and gives 1 [[Donation Points|donation point]]. See [[Bonds]].
 
 ## How to get it
 

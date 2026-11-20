@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 3 monsters.
 status: published
 ===
-**Turkey feather** is an item.
-
-## How to get it
+**Turkey feather** is the Thanksgiving turkey hunt currency: the Pilgrim Elder (Pilgrim Elder) takes turkey feathers and [[item:8771]] to upgrade your Turkey Slayer: 100,000 feathers for [[item:8761]], 250,000 for [[item:8763]], 500,000 for [[item:8765]] and 1,000,000 for [[item:8767]].
 
 {{droppedby item=8769}}
 

@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 19 monsters and sold in the Valentine Shop.
 status: published
 ===
-**$25 Bond** is an item.
+**$25 Bond** is a bond: click it to add $25 to your total donated and get 25 Donation Points, which can raise your donator rank. The third option redeems the whole stack.
 
 ## How to get it
 

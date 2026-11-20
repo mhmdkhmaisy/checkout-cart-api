@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Omnyx** is an item.
+**Omnyx** is an upgrade material used in the item upgrader (::upgrade).
 
 ## How to get it
 

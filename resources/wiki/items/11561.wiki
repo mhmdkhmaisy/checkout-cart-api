@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Primordial Crystal** is an item.
-
-## How to get it
+**Primordial Crystal** is an upgrade material: the item upgrader uses it in the recipes below. You can also break it at the Break Anvil for 1 [[item:9280]].
 
 {{droppedby item=11561}}
 

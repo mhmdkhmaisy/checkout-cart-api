@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Raw dusk eel** is an item. No shop players can reach sells it today.
+**Raw dusk eel** is a raw fish: cook it (Cooking level 12) for 82 Cooking XP to make a Dusk eel, which heals 70 Constitution points. No shop players can reach sells it today.

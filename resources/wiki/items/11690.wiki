@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Prophet's Hilt** is an item. Isle of Lost Souls (`::isle`) Season 5: one of the exchange rewards for 7,500 [[item:21155]]. Use an [[item:9221]] on it to make a [[item:18989]].
+**Prophet's Hilt** is one of the three Prophet weapon components, with the [[item:6038]] and the [[item:9222]]. Isle of Lost Souls (`::isle`) Season 5: one of the exchange rewards for 7,500 [[item:21155]]. Use an [[item:9221]] on it to make a [[item:18989]].

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Mining Instructors Store.
 status: published
 ===
-**Hammer** is an item. It is sold in the [[Mining Instructors Store]] for 1 [[item:10835]].
+**Hammer** is a Smithing tool: keep it in your inventory to smith bars into items at an anvil. It is sold in the [[Mining Instructors Store]] for 1 [[item:10835]].

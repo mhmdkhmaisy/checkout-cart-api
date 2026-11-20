@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Cook's Items.
 status: published
 ===
-**Raw lobster** is an item. It is sold in the **Cook's Items** for 1 [[item:10835]].
+**Raw lobster** is raw fish: cook it on a fire or range to get a Lobster (Cooking 40, 3,750 XP). You never burn it. It is sold in the **Cook's Items** for 1 [[item:10835]].

@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader and sold in the Sanctum of the Lost Kings.
 status: published
 ===
-**Hermes hide** is an item.
+**Hermes hide** is a Sanctum of the Lost Kings material used in the item upgrader (::upgrade).
 
 ## How to get it
 

@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader and sold in the Sanctum of the Lost Kings.
 status: published
 ===
-**Emperor Bar** is an item.
+**Emperor Bar** is a Sanctum of the Lost Kings material used in the item upgrader (::upgrade).
 
 ## How to get it
 

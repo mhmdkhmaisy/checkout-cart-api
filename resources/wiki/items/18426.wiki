@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Godly's Shard** is an item.
-
-## How to get it
+**Godly's Shard** has no use in the game today: the forge it was made for is switched off.
 
 {{droppedby item=18426}}

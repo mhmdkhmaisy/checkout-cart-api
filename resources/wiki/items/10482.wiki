@@ -4,8 +4,6 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Halloween Superior Booster** is an item.
-
-## How to get it
+**Halloween Superior Booster** is a booster: click it to make the event superior monster appear more often for 30 minutes during the Spring and Summer events.
 
 {{droppedby item=10482}}

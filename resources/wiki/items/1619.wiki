@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Crafting Items and Tzhaar Hur Lek's Store.
 status: published
 ===
-**Uncut ruby** is an item. It is sold in the [[Crafting Items]] for 3 [[item:10835]]. It is sold in the [[Tzhaar Hur Lek's Store]] for 70 Tokkul.
+**Uncut ruby** is an uncut gem: use a [[item:1755]] on it to cut it into a Ruby (Crafting 34, 3,750 XP). It is sold in the [[Crafting Items]] for 3 [[item:10835]]. It is sold in the [[Tzhaar Hur Lek's Store]] for 70 Tokkul.

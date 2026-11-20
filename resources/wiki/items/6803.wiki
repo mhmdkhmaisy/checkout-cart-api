@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 2 monsters and sold in the Slayer Points Store.
 status: published
 ===
-**Slayer Imbue Scroll** is an item.
+**Slayer Imbue Scroll** has no click use of its own: it is the scroll that imbues a [[item:15376]] into a [[item:6932]] in the [[Item Upgrader]] (recipe below).
 
 ## How to get it
 

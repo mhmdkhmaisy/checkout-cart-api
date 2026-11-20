@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Claw Token Shop.
 status: published
 ===
-**Blazed Scimitar** is an item. No shop players can reach sells it today.
+**Blazed Scimitar** is a melee weapon with no special effect of its own: wield it for the stats shown below. No shop players can reach sells it today.

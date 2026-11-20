@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Agression potion** is an item.
+**Agression potion** is a reusable aggression potion: click it to make monsters attack you on sight for 5 minutes. It is not used up. It can't be used while a normal [[item:11809]] is active.
 
 ## How to get it
 

@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster and found in the Apex Casket and Eternal Casket.
 status: published
 ===
-**Valkyrie Imbue Scroll** is an item.
+**Valkyrie Imbue Scroll** is an upgrade material: the item upgrader uses it to turn Forgotten gear into Valkyrie gear (the recipes below). It has no other use.
 
 ## How to get it
 

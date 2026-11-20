@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Crafting Items.
 status: published
 ===
-**Chisel** is an item. It is sold in the [[Crafting Items]] for 1 [[item:10835]].
+**Chisel** is a Crafting tool: use it on an uncut gem to cut it. It is sold in the [[Crafting Items]] for 1 [[item:10835]].

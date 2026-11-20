@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Raw bouldabass** is an item. No shop players can reach sells it today.
+**Raw bouldabass** is a raw fish: cook it (Cooking level 40) for 288 Cooking XP to make a Bouldabass, which heals 170 Constitution points. No shop players can reach sells it today.

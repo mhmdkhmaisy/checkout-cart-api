@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Eternal Affliction Scroll** is an item.
+**Eternal Affliction Scroll** is a prayer scroll: click it to unlock the Eternal Affliction prayer for good (Prayer level 95; +30% Magic attack, strength and defence). The scroll is used up.
 
 ## How to get it
 

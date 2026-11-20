@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Magic Equipment Store.
 status: published
 ===
-**Nature rune** is an item. No shop players can reach sells it today.
+**Nature rune** is a rune: spells use it up when you cast them. Nature runes pay for Low and High Alchemy, Superheat Item, Bones to Bananas, Bones to Peaches, Bind, Snare and Entangle. No shop players can reach sells it today.

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Silver ore** is an item. It is sold in the [[Tzhaar Hur Lek's Store]] for 30 Tokkul.
+**Silver ore** is an ore for Smithing. Smelt it at a furnace into a Silver bar (Smithing 20, 600 XP). It is sold in the [[Tzhaar Hur Lek's Store]] for 30 Tokkul.

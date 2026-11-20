@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Pikkupstix's Materials II.
 status: published
 ===
-**Earth talisman** is an item. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Earth talisman** is a Runecrafting talisman: its second option teleports you to the Earth altar (Runecrafting 9 needed). It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].

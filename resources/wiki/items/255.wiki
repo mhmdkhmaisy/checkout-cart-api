@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean harralander** is an item. It is sold in the [[Herblore Store]] for 1 [[item:10835]].
+**Clean harralander** is a herb for Herblore: use it on a Vial of water to make a Harralander potion (unf) (Herblore 22), the base of the Restore, Energy and Combat potions. It is sold in the [[Herblore Store]] for 1 [[item:10835]].

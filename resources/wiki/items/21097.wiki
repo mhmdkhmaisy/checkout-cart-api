@@ -4,9 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Anubis Soul** is an item.
-
-## How to get it
+**Anubis Soul** is an upgrade material, and the way to Grand Priest Kharos: click it to combine 5,000 souls into a [[item:9151]].
 
 {{droppedby item=21097}}
 

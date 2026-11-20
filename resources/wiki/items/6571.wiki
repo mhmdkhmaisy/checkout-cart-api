@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Uncut onyx** is an item. It is sold in the [[Tzhaar Hur Lek's Store]] for 50,000 Tokkul.
+**Uncut onyx** has no use in the game today: it can't be cut (onyx cutting is switched off). It is sold in the [[Tzhaar Hur Lek's Store]] for 50,000 Tokkul.
