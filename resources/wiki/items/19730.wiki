@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, made with the item upgrader.
 status: published
 ===
-**Hermes Helmet** is an item worn in the head slot.
+**Hermes Helmet** is an item worn in the head slot. It is part of the [[Hermes Set]].
 
 {{stats item=19730}}
 

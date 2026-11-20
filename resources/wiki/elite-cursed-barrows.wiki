@@ -12,7 +12,7 @@ A **one-time unlock** of:
 - **250,000,000 [[item:10835|Aragon Taxbags]]**, and
 - **500 [[item:21029|Barrows Point Tokens]]**,
 
-both in your inventory. The tokens cost 1 Barrows Point each in the [[Cursed Brothers]] crypt keeper's shop (see [[Barrows Points]]), so the unlock takes 500 Cursed Brothers runs' worth of points, or tokens bought from other players. You're asked for it when you use the teleport. Once paid, the encounter is yours for good.
+both in your inventory. The tokens cost 1 Barrows Point each in the [[Cursed Brothers]] [[Cursed Barrows Shop|crypt keeper's shop]] (see [[Barrows Points]]), so the unlock takes 500 Cursed Brothers runs' worth of points, or tokens bought from other players. You're asked for it when you use the teleport. Once paid, the encounter is yours for good.
 
 ## Getting in
 
@@ -27,12 +27,12 @@ All six appear together in one wave. Kill all of them to finish the run.
 
 | Brother | HP | Max hit |
 |---|---|---|
-| Verac the Vile | 4,000,000 | 140 |
-| Ahrim the Malefic | 1,500,000 | 125 |
-| Karil the Blighted | 1,500,000 | 130 |
-| Dharok the Cursed | 1,500,000 | 200 |
-| Torag the Forsaken | 1,500,000 | 140 |
-| Guthan the Devoured | 1,500,000 | 130 |
+| [[npc:7484|Verac the Vile]] | 4,000,000 | 140 |
+| [[npc:7485|Ahrim the Malefic]] | 1,500,000 | 125 |
+| [[npc:7486|Karil the Blighted]] | 1,500,000 | 130 |
+| [[npc:7487|Dharok the Cursed]] | 1,500,000 | 200 |
+| [[npc:7488|Torag the Forsaken]] | 1,500,000 | 140 |
+| [[npc:7489|Guthan the Devoured]] | 1,500,000 | 130 |
 
 > [!warning] A [[item:19811|Deathtouch Dart]] does not work on these brothers.
 
@@ -70,4 +70,4 @@ The **Elite Cursed Barrows** log holds every chest reward. Completing it pays 2 
 
 - A brother pet pays for itself: it adds a key to every run.
 - Bring a partner: each player in the run gets the full key reward.
-- Verac the Vile has more than twice the HP of any other brother. Killing the five smaller ones first means fewer brothers hitting you sooner.
+- [[npc:7484|Verac the Vile]] has more than twice the HP of any other brother. Killing the five smaller ones first means fewer brothers hitting you sooner.

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Clean cadantine** is an item. It is sold in the **Herblore Store** for 2 [[item:10835]].
+**Clean cadantine** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].

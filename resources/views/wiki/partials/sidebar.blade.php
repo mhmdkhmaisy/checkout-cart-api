@@ -31,6 +31,8 @@
             ['Bonds', 'wiki.list', ['bonds']],
             ['Rare drops', 'wiki.list', ['rare-drops']],
             ['Elite zone drops', 'wiki.list', ['elite-drops']],
+            ['Armour sets', 'wiki.category', ['sets']],
+            ['Shops', 'wiki.category', ['shops']],
         ],
     ];
 @endphp

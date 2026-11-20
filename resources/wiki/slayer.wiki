@@ -23,7 +23,7 @@ Open the **Slayer window** from the info tab. It shows your task, how many kills
 
 Talk to **Vannaka** at home. With no task he asks which kind you want: **Easy**, **Medium**, **Hard** or **Boss** (Boss shows "Locked" until you unlock it). With a task, he tells you what it is. You can only hold one normal task at a time; a [[Blood Slayer]] task is separate, so you can have one of each.
 
-You can also check or get tasks with a gem. The gems cost 1 [[item:10835|Taxbag]] each in Vannaka's **Slayer Items** shop. A gem's options let you check your task, teleport to it, or get a new one.
+You can also check or get tasks with a gem. The gems cost 1 [[item:10835|Taxbag]] each in Vannaka's **[[Slayer Items]]** shop. A gem's options let you check your task, teleport to it, or get a new one.
 
 | Gem | Use |
 |---|---|
@@ -110,7 +110,7 @@ Finished tasks also count towards [[Adventure Tasks]].
 
 ### The Slayer Points store
 
-Slayer Points are spent in the Slayer Points store (one of Vannaka's right-click options). A few things it sells:
+Slayer Points are spent in the [[Slayer Points Store|Slayer Points store]] (one of Vannaka's right-click options). A few things it sells:
 
 | Item | Points |
 |---|---|

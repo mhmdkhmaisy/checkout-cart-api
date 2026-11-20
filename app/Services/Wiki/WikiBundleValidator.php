@@ -10,7 +10,7 @@ use App\Models\WikiItem;
  * Checks a decoded wiki data bundle against the export spec (schema version 1, in the remaster repo at
  * docs/wiki/api/wiki-data-export.md). Unknown extra fields are ignored so the exporter can add fields first.
  *
- * Optional fields this site already reads: npcs[].category, npcs[].teleports, npcs[].killRequirements, items[].isBond
+ * Optional fields this site already reads: npcs[].category, npcs[].teleports, npcs[].killRequirements, npcs[].slayerTask, items[].isBond
  * (docs/wiki-plan.md, section 3a).
  */
 class WikiBundleValidator
@@ -18,6 +18,9 @@ class WikiBundleValidator
     public const MAX_ERRORS = 100;
 
     public const NPC_CATEGORIES = ['MONSTERS', 'ZONES', 'BOSSES', 'GROUP_BOSSES', 'ELITE', 'GLOBAL'];
+
+    /** npcs[].slayerTask values, in task order. */
+    public const SLAYER_TASKS = ['Easy', 'Medium', 'Hard', 'Boss', 'Blood', 'Galactic'];
 
     private array $errors = [];
 
@@ -177,6 +180,9 @@ class WikiBundleValidator
                         $this->int($k['amount'] ?? null, "$p.killRequirements[$j].amount");
                     }
                 }
+            }
+            if (isset($npc['slayerTask']) && !in_array($npc['slayerTask'], self::SLAYER_TASKS, true)) {
+                $this->error("$p.slayerTask " . json_encode($npc['slayerTask']) . ' must be one of ' . implode(', ', self::SLAYER_TASKS) . '.');
             }
         }
 

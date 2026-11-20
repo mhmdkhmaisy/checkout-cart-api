@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **Donation Shop** for 200 Donation Points.
-- Sold in the **Voting Rewards Store** for 20 Voting Points.
+- Sold in the [[Donation Shop]] for 200 Donation Points.
+- Sold in the [[Voting Rewards Store]] for 20 Voting Points.
 
 {{droppedby item=298}}

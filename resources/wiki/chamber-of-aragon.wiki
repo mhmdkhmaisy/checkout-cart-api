@@ -58,7 +58,7 @@ The Chamber Chest stands in the chest area at home (`::chests`). Use your keys o
 
 ## The Chamber of Aragon Shop
 
-Talk to **Georgie**, the raid master at home, and choose the Chamber of Aragon Shop to spend your points:
+Talk to **Georgie**, the raid master at home, and choose the [[Chamber of Aragon Shop]] to spend your points:
 
 | Item | Points |
 |---|---|

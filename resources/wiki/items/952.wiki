@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Explorer Jack's Items.
 status: published
 ===
-**Spade** is an item. It is sold in the **Explorer Jack's Items** for 1 [[item:10835]].
+**Spade** is an item. No shop players can reach sells it today.

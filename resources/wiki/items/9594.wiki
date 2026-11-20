@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Ground mud runes** is an item. It is sold in the **Herblore Store** for 4 [[item:10835]].
+**Ground mud runes** is an item. It is sold in the [[Herblore Store]] for 4 [[item:10835]].

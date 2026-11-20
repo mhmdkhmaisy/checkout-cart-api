@@ -1,0 +1,24 @@
+title: Tomb of Osiris Shop
+slug: tomb-of-osiris-shop
+category: Shops
+summary: What the Tomb of Osiris Shop sells and for how much.
+status: published
+===
+The **Tomb of Osiris Shop** sells items for **Tomb of Osiris Points**. Right-click the **Raids Master** at home and open the Tomb of Osiris shop. See [[Tombs of Osiris]].
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:9710]] | 150 |
+| [[item:7039]] | 150 |
+| [[item:7619]] | 150 |
+| [[item:7621]] | 150 |
+| [[item:7670]] | 150 |
+| [[item:16559]] | 250 |
+| [[item:16560]] | 250 |
+| [[item:16561]] | 250 |
+| [[item:7049]] | 200 |
+| [[item:7042]] | 400 |
+
+Prices are in **Tomb of Osiris Points**. See [[Currencies]] for where each currency comes from.

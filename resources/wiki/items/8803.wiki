@@ -4,7 +4,7 @@ category: Items
 summary: Item, found in the Mythical Pet Box, Legendary Pet Mystery Box and more and sold in the Wandering Merchant Shop and Beach Ball Store.
 status: published
 ===
-**Summer Titan Pet** is an item. It is sold in the **Beach Ball Store** for 35 Beach Ball. It is sold in the **Wandering Merchant Shop** for 20,000 [[item:732]]. It can be found in the [[item:9323]], **Mythical Pet Box** and [[item:9403]].
+**Summer Titan Pet** is an item. It is sold in the [[Beach Ball Store]] for 35 Beach Ball. It is sold in the [[Wandering Merchant Shop]] for 20,000 [[item:732]]. It can be found in the [[item:9323]], **Mythical Pet Box** and [[item:9403]].
 
 ## Used to make
 

@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, made with the item upgrader.
 status: published
 ===
-**Vanquisher Platebody** is an item worn in the body slot.
+**Vanquisher Platebody** is an item worn in the body slot. It is part of the [[Vanquisher Set]].
 
 {{stats item=5229}}
 

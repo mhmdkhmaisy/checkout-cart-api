@@ -4,7 +4,7 @@ category: Guides
 summary: Donation points: one per dollar of bonds you claim, spent in the Donation Store at home.
 status: published
 ===
-**Donation points** come from claiming [[Bonds]]. You spend them in the **Donation Store**, run by the **Fallen Man** at home. Your balance is shown in the Points section of the info tab, and in your chat when you open the store.
+**Donation points** come from claiming [[Bonds]]. You spend them in the **[[Donation Shop|Donation Store]]**, run by the **Fallen Man** at home. Your balance is shown in the Points section of the info tab, and in your chat when you open the store.
 
 ## Earning points
 
@@ -51,7 +51,7 @@ Some of these items also sell for other points, often far cheaper:
 | [[item:11809|Aggressive potion (4)]] | 50 | 250 [[Slayer Points]] |
 | [[item:18810|Goodiebag Island]] | 2,000 | 2,000 [[Slayer Points]] |
 
-> [!tip] Points from the Voting Rewards Store and the Slayer Points store are much easier to earn. Save donation points for what only this store sells, like the [[item:17880|Apex Casket]] and the [[item:7036|Charitable Aragonite]].
+> [!tip] Points from the [[Voting Rewards Store]] and the [[Slayer Points Store|Slayer Points store]] are much easier to earn. Save donation points for what only this store sells, like the [[item:17880|Apex Casket]] and the [[item:7036|Charitable Aragonite]].
 
 ## See also
 

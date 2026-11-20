@@ -4,6 +4,6 @@ category: Items
 summary: Body armour, sold in the Prestige Points Store.
 status: published
 ===
-**Investigator's coat** is an item worn in the body slot. It is sold in the **Prestige Points Store** for 2,000 Prestige Points.
+**Investigator's coat** is an item worn in the body slot. No shop players can reach sells it today.
 
 {{stats item=19706}}

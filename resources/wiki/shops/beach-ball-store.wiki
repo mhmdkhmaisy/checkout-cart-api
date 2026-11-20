@@ -1,0 +1,21 @@
+title: Beach Ball Store
+slug: beach-ball-store
+category: Shops
+summary: What the Beach Ball Store sells and for how much.
+status: published
+===
+The **Beach Ball Store** sells items for **Beach Ball**. Click a [[item:9663|Beach Ball]] in your inventory.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| Summer crab helmet | 6 |
+| Summer crab body | 6 |
+| Summer crab legs | 6 |
+| Summer crab gloves | 6 |
+| Summer crab boots | 6 |
+| [[item:8803]] | 35 |
+| [[item:9403]] | 6 |
+
+Prices are in **Beach Ball**. See [[Currencies]] for where each currency comes from.

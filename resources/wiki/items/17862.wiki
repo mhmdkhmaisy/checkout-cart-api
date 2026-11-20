@@ -4,7 +4,7 @@ category: Items
 summary: Aura, made with the item upgrader.
 status: published
 ===
-**Divine Prophet Aura** is an item worn in the aura slot.
+**Divine Prophet Aura** is an item worn in the aura slot. It is part of the [[Divine Prophet Accessory Set]].
 
 {{stats item=17862}}
 

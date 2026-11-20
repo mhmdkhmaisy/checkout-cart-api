@@ -39,7 +39,7 @@ Open `::pouch` and right-click the currency: **Withdraw-1**, **Withdraw-5**, **W
 | upgrade recipes ([[Item Upgrader]]) | shops priced in Taxbags |
 | [[Well of Goodwill]] donations | the [[npc:9994|Jinni]] unlock (50M Taxbags) |
 | the [[npc:254|Mystery Man]] sacrifice (50M Mob tickets) | the [[npc:12846|Enchantra]] unlock (100M Taxbags) |
-| the MOB Ticket Store | the Elite zone unlocks (pouch and inventory together; see [[item:7629|Mob Tickets]]) |
+| the [[MOB Ticket Store]] | the Elite zone unlocks (pouch and inventory together; see [[item:7629|Mob Tickets]]) |
 
 Your bank never counts for any of them.
 

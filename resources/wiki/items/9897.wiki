@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, made with the item upgrader.
 status: published
 ===
-**Blood Slayer Ranged Helm** is an item worn in the head slot.
+**Blood Slayer Ranged Helm** is an item worn in the head slot. It is part of the [[Blood Slayer Ranged Armour Set]].
 
 {{stats item=9897}}
 

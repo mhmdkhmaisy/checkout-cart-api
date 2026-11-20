@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, dropped by 5 monsters.
 status: published
 ===
-**Forgotten robetop** is an item worn in the body slot.
+**Forgotten robetop** is an item worn in the body slot. It is part of the [[Forgotten Set]].
 
 {{stats item=3966}}
 

@@ -4,7 +4,7 @@ category: Items
 summary: Aura, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
 status: published
 ===
-**Apex Aura** is an item worn in the aura slot.
+**Apex Aura** is an item worn in the aura slot. It is part of the [[Apex Set]].
 
 {{stats item=9357}}
 

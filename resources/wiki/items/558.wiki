@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Runes Store, Magic Equipment Store and more.
 status: published
 ===
-**Mind rune** is an item. It is sold in the **Magic Equipment Store** for 1 [[item:10835]]. It is sold in the **Runes Store** for 1 [[item:10835]]. It is sold in the **Smuggler's Items** for 1 [[item:10835]].
+**Mind rune** is an item. No shop players can reach sells it today.

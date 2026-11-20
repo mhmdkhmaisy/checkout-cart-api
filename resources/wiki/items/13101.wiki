@@ -4,6 +4,6 @@ category: Items
 summary: Headgear, sold in the Loyalty Points Store.
 status: published
 ===
-**Top hat** is an item worn in the head slot. It is sold in the **Loyalty Points Store** for 100,000 Loyalty Points.
+**Top hat** is an item worn in the head slot. It is sold in the [[Loyalty Points Store]] for 100,000 Loyalty Points.
 
 {{stats item=13101}}

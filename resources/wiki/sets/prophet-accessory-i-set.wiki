@@ -1,0 +1,21 @@
+title: Prophet Accessory (i) Set
+slug: prophet-accessory-i-set
+category: Sets
+summary: The 5 pieces of the Prophet Accessory (i) Set and what wearing all of them gives.
+status: published
+===
+The **Prophet Accessory (i) Set** is a cosmetic set of 5 pieces. Wearing all of them gives **x1.4 damage** on top of each piece's own stats. As a cosmetic set it counts from your cosmetic override slots, not from the gear you wear. See [[Set Effects]] for how sets work.
+
+![The full Prophet Accessory (i) Set, worn](/assets/wiki/images/sets/prophet-accessory-i-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:8985]] | cape |
+| [[item:9060]] | amulet |
+| [[item:9107]] | shield |
+| [[item:9061]] | ring |
+| [[item:9063]] | aura |
+
+Each piece's page says where it comes from.

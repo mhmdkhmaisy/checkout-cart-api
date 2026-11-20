@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 5 monsters.
 status: published
 ===
-**Forgotten Boots** is an item worn in the feet slot.
+**Forgotten Boots** is an item worn in the feet slot. It is part of the [[Forgotten Set]].
 
 {{stats item=3970}}
 

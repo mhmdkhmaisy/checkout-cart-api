@@ -4,6 +4,6 @@ category: Items
 summary: Boots, part of the starting kit.
 status: published
 ===
-**Beginner Boots** is an item worn in the feet slot. It is part of the [[Getting Started|starting kit]] every new account gets.
+**Beginner Boots** is an item worn in the feet slot. It is part of the [[Beginner Set]]. It is part of the [[Getting Started|starting kit]] every new account gets.
 
 {{stats item=15661}}

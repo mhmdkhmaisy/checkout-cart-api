@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **MOB Ticket Store** for 25,000 [[item:7629]].
-- Sold in the **Trivia Rewards Store** for 10 Trivia Points.
+- Sold in the [[MOB Ticket Store]] for 25,000 [[item:7629]].
+- Sold in the [[Trivia Rewards Store]] for 10 Trivia Points.
 
 {{droppedby item=19811}}

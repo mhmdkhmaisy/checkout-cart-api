@@ -1,0 +1,15 @@
+title: Ignatius Vulcan's Items
+slug: ignatius-vulcans-items
+category: Shops
+summary: What the Ignatius Vulcan's Items sells and for how much.
+status: published
+===
+The **Ignatius Vulcan's Items** sells items for [[item:10835|Aragon Taxbags]]. Trade with **Ignatius Vulcan** at the old Draynor home, where `::thanos` takes you.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:590]] | 1 |
+
+Prices are in [[item:10835|Aragon Taxbags]]. See [[Currencies]] for where each currency comes from.

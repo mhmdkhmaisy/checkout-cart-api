@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Claw Token Shop.
 status: published
 ===
-**2% Lucky DR Charm** is an item. It is sold in the **Claw Token Shop** for 5 Claws Tokens.
+**2% Lucky DR Charm** is an item. No shop players can reach sells it today.

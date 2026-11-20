@@ -10,6 +10,4 @@ status: published
 
 ## How to get it
 
-- Sold in the **Tax Bag Shop** for 8,000 [[item:10835]].
-
 {{droppedby item=18865}}

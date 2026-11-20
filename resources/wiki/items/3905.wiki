@@ -4,6 +4,6 @@ category: Items
 summary: Cape.
 status: published
 ===
-**Elite Cursed Cape** is an item worn in the cape slot. It can be found in the Elite Cursed chest, which you open with a [[item:18473]].
+**Elite Cursed Cape** is an item worn in the cape slot. It is part of the [[Elite Cursed Set]]. It can be found in the Elite Cursed chest, which you open with a [[item:18473]].
 
 {{stats item=3905}}

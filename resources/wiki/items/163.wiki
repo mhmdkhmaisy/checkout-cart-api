@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Super defence (3)** is an item. It is sold in the **Smuggler's Items** for 2,624 [[item:10835]].
+**Super defence (3)** is an item. No shop players can reach sells it today.

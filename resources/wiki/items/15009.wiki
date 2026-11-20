@@ -4,6 +4,6 @@ category: Items
 summary: Weapon, sold in the Merchant's Store.
 status: published
 ===
-**Pumpkin Staff** is a weapon. It is sold in the **Merchant's Store** for 1 [[item:10835]].
+**Pumpkin Staff** is a weapon. No shop players can reach sells it today.
 
 {{stats item=15009}}

@@ -4,7 +4,7 @@ category: Items
 summary: Cape, made with the item upgrader.
 status: published
 ===
-**Divine Prophet Wings** is an item worn in the cape slot.
+**Divine Prophet Wings** is an item worn in the cape slot. It is part of the [[Divine Prophet Accessory Set]].
 
 {{stats item=17859}}
 

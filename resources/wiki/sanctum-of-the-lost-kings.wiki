@@ -68,7 +68,7 @@ The **SOLK Chest Lover** account perk improves the chest's rare rewards. The San
 
 ## The Sanctum shop
 
-Talk to **Georgie**, the raid master at home, and choose the Sanctum of the Lost Kings Shop:
+Talk to **Georgie**, the raid master at home, and choose the [[Sanctum of the Lost Kings Shop]]:
 
 | Item | Points |
 |---|---|

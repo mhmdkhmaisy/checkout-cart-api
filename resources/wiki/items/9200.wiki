@@ -4,7 +4,7 @@ category: Items
 summary: Body armour.
 status: published
 ===
-**Prophet Platebody (i)** is an item worn in the body slot. Use a [[item:9204]] on the [[item:19933]]: both are used up and you get the (i) platebody. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each).
+**Prophet Platebody (i)** is an item worn in the body slot. It is part of the [[Prophet (i) Set]]. Use a [[item:9204]] on the [[item:19933]]: both are used up and you get the (i) platebody. Stamps come from Isle of Lost Souls Season 3 exchanges (7,500 [[item:21155]] each).
 
 {{stats item=9200}}
 

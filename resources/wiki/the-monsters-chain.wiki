@@ -148,7 +148,7 @@ Open a [[item:16465|PvM Box]] from your inventory. It gives one item:
 
 So about one box in six gives a [[item:5201|Bluefire Chain]] or an [[item:15019|Infernal ring]], the best items of the chain. The [[item:5192|Morphing platelegs]] are not in the box.
 
-Other places to get PvM Boxes: the Loyalty Points store (10,000 points each), achievements, the battle pass, some chest commons, and Wandering Merchant tasks.
+Other places to get PvM Boxes: the [[Loyalty Points Store|Loyalty Points store]] (10,000 points each), achievements, the battle pass, some chest commons, and Wandering Merchant tasks.
 
 ## Collection logs
 

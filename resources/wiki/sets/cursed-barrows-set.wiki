@@ -1,0 +1,27 @@
+title: Cursed Barrows Set
+slug: cursed-barrows-set
+category: Sets
+summary: The 5 pieces of the Cursed Barrows Set and what wearing all of them gives.
+status: published
+===
+The **Cursed Barrows Set** is an armour set of 5 pieces. Wearing all of them gives **+20% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Cursed Barrows Set, worn](/assets/wiki/images/sets/cursed-barrows-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:16558]] | full helmet |
+| [[item:16551]] | platebody |
+| [[item:16549]] | legs |
+| [[item:16553]] | boots |
+| [[item:16556]] | gloves |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:11085]]
+
+Each piece's page says where it comes from.

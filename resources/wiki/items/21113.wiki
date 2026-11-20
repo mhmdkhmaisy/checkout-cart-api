@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, made with the item upgrader and found in the Mythical Casket.
 status: published
 ===
-**Jinni Gloves** is an item worn in the hands slot.
+**Jinni Gloves** is an item worn in the hands slot. It is part of the [[Jinni Set]].
 
 {{stats item=21113}}
 

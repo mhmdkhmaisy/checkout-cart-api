@@ -1,0 +1,21 @@
+title: Adventure Set
+slug: adventure-set
+category: Sets
+summary: The 5 pieces of the Adventure Set and what wearing all of them gives.
+status: published
+===
+The **Adventure Set** is an armour set of 5 pieces. Wearing all of them gives **+20% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Adventure Set, worn](/assets/wiki/images/sets/adventure-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:16489]] | full helmet |
+| [[item:16490]] | platebody |
+| [[item:16491]] | legs |
+| [[item:16493]] | gloves |
+| [[item:16494]] | boots |
+
+Each piece's page says where it comes from.

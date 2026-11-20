@@ -11,7 +11,7 @@ Aragon has two main currencies, [[item:10835|Aragon Taxbags]] and [[item:7629|Mo
 | Currency | What it is |
 |---|---|
 | [[item:10835|Aragon Taxbags]] | The everyday money. Every monster drops them; upgrades, unlocks and the well are paid in them. A [[item:14818|Diamond Taxbag]] is 1B. |
-| [[item:7629|Mob Tickets]] | The second currency. Every monster drops them at 1 in 6; they pay for the MOB Ticket Store, recipes and the Elite zones. A [[item:9258|Platinum Mob ticket]] is 1,000. |
+| [[item:7629|Mob Tickets]] | The second currency. Every monster drops them at 1 in 6; they pay for the [[MOB Ticket Store]], recipes and the Elite zones. A [[item:9258|Platinum Mob ticket]] is 1,000. |
 | [[Currency Pouch]] | `::pouch`: holds Taxbags, Mob tickets and tokens with no space used. Drops go straight in. |
 | [[Bonds]] | Click to claim: adds to your donated total (your donator rank) and gives donation points. |
 
@@ -21,13 +21,13 @@ Aragon has two main currencies, [[item:10835|Aragon Taxbags]] and [[item:7629|Mo
 
 | Currency | Earned from | Spent at |
 |---|---|---|
-| [[item:19864|Starter Tickets]] | Starter Zone monsters, Baby and Young impling jars | the Starters store |
-| [[Slayer Points]] | Slayer tasks | the Slayer Points store (Vannaka), resets, blocks, the Blood and Galactic unlocks |
+| [[item:19864|Starter Tickets]] | Starter Zone monsters, Baby and Young impling jars | the [[Starters store]] |
+| [[Slayer Points]] | Slayer tasks | the [[Slayer Points Store|Slayer Points store]] (Vannaka), resets, blocks, the Blood and Galactic unlocks |
 | [[Blood Slayer Points]] | Blood tasks | the Blood Tree, the Boss Slayer unlock, the Blood Point Store (Blood Imp) |
-| [[Barrows Points]] | each Cursed Brothers run | the Cursed Barrows shop (crypt keeper) |
-| [[Voting Points]] | [[item:19670|Vote scrolls]] | the Voting Rewards Store (King Lathas) |
-| [[Donation Points]] | claiming bonds | the Donation Store (Fallen Man) |
-| [[Loyalty Points]] | being logged in, about 1,000 an hour | the Loyalty Points store (Jiminua) |
+| [[Barrows Points]] | each Cursed Brothers run | the [[Cursed Barrows Shop|Cursed Barrows shop]] (crypt keeper) |
+| [[Voting Points]] | [[item:19670|Vote scrolls]] | the [[Voting Rewards Store]] (King Lathas) |
+| [[Donation Points]] | claiming bonds | the [[Donation Shop|Donation Store]] (Fallen Man) |
+| [[Loyalty Points]] | being logged in, about 1,000 an hour | the [[Loyalty Points Store|Loyalty Points store]] (Jiminua) |
 | [[item:8800|Slayer Tokens]] (four kinds) | every kill on a Slayer task | Slayer gear recipes; see [[Slayer]] |
 | Account perk points | Perk Contracts, [[item:9284|Perk Point Tokens]] | `::perks`; see [[Account Perks]] |
 

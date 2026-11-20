@@ -4,12 +4,12 @@ category: Items
 summary: Helmet, dropped by 1 monster and sold in the Halloween Shop.
 status: published
 ===
-**Halloween Helmet** is an item worn in the head slot.
+**Halloween Helmet** is an item worn in the head slot. It is part of the [[Halloween Set]].
 
 {{stats item=11564}}
 
 ## How to get it
 
-- Sold in the **Halloween Shop** for 6 Pumpkin Head.
+- Sold in the [[Halloween Shop]] for 6 Pumpkin Head.
 
 {{droppedby item=11564}}

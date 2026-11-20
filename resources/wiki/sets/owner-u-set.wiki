@@ -1,0 +1,31 @@
+title: Owner (U) Set
+slug: owner-u-set
+category: Sets
+summary: The 5 pieces of the Owner (U) Set and what wearing all of them gives.
+status: published
+===
+The **Owner (U) Set** is an armour set of 5 pieces. Wearing all of them gives **+30% drop rate and +6% crit damage** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Owner (U) Set, worn](/assets/wiki/images/sets/owner-u-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:21012]] | full helmet |
+| [[item:21013]] | platebody |
+| [[item:21014]] | legs |
+| [[item:21018]] | boots |
+| [[item:21019]] | gloves |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

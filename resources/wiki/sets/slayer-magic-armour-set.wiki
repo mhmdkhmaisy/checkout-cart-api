@@ -1,0 +1,19 @@
+title: Slayer Magic Armour Set
+slug: slayer-magic-armour-set
+category: Sets
+summary: The 3 pieces of the Slayer Magic Armour Set and what wearing all of them gives.
+status: published
+===
+The **Slayer Magic Armour Set** is a Slayer armour set of 3 pieces. Wearing all of them gives **+20% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Slayer Magic Armour Set, worn](/assets/wiki/images/sets/slayer-magic-armour-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9214]] | full helmet |
+| [[item:9215]] | platebody |
+| [[item:9255]] | legs |
+
+Each piece's page says where it comes from.

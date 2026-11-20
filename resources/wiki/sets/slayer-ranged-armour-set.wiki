@@ -1,0 +1,19 @@
+title: Slayer Ranged Armour Set
+slug: slayer-ranged-armour-set
+category: Sets
+summary: The 3 pieces of the Slayer Ranged Armour Set and what wearing all of them gives.
+status: published
+===
+The **Slayer Ranged Armour Set** is a Slayer armour set of 3 pieces. Wearing all of them gives **+20% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Slayer Ranged Armour Set, worn](/assets/wiki/images/sets/slayer-ranged-armour-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9270]] | full helmet |
+| [[item:9271]] | platebody |
+| [[item:9272]] | legs |
+
+Each piece's page says where it comes from.

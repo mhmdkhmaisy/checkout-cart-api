@@ -8,6 +8,4 @@ status: published
 
 ## How to get it
 
-- Sold in the **Georgies Halloween Store** for 500 Halloween Ticket.
-
 {{droppedby item=1959}}

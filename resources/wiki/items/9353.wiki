@@ -4,7 +4,7 @@ category: Items
 summary: Cape, made with the item upgrader and found in the Celestial Casket, Omni Casket and more.
 status: published
 ===
-**Apex Cape** is an item worn in the cape slot.
+**Apex Cape** is an item worn in the cape slot. It is part of the [[Apex Set]].
 
 {{stats item=9353}}
 

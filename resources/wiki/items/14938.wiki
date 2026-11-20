@@ -4,6 +4,6 @@ category: Items
 summary: Leg armour, sold in the Agility Ticket Exchange.
 status: published
 ===
-**Ash's legs** is an item worn in the legs slot. It is sold in the **Agility Ticket Exchange** for 60 Agility Tickets.
+**Ash's legs** is an item worn in the legs slot. It is sold in the [[Agility Ticket Exchange]] for 60 Agility Tickets.
 
 {{stats item=14938}}

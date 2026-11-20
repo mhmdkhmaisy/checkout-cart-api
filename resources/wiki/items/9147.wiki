@@ -4,7 +4,7 @@ category: Items
 summary: Item, sold in the Wandering Merchant Shop.
 status: published
 ===
-**Wandering Merchant Pet ** is an item. It is sold in the **Wandering Merchant Shop** for 25,000 [[item:732]].
+**Wandering Merchant Pet ** is an item. It is sold in the [[Wandering Merchant Shop]] for 25,000 [[item:732]].
 
 ## Used to make
 

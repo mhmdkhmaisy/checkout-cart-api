@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, made with the item upgrader.
 status: published
 ===
-**Slayer Magic Helm** is an item worn in the head slot.
+**Slayer Magic Helm** is an item worn in the head slot. It is part of the [[Slayer Magic Armour Set]].
 
 {{stats item=9214}}
 

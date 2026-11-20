@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Voting Rewards Store.
 status: published
 ===
-**Borudum Jr. (2xVote)** is an item. It is sold in the **Voting Rewards Store** for 300 Voting Points.
+**Borudum Jr. (2xVote)** is an item. It is sold in the [[Voting Rewards Store]] for 300 Voting Points.

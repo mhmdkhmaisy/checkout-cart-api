@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, found in the Solaris Casket, Omni Casket and more.
 status: published
 ===
-**Godly Platebody** is an item worn in the body slot. It can be found in the [[item:11585]], [[item:9402]], [[item:9403]] and [[item:9265]].
+**Godly Platebody** is an item worn in the body slot. It is part of the [[Godly (i) Set]]. It can be found in the [[item:11585]], [[item:9402]], [[item:9403]] and [[item:9265]].
 
 {{stats item=3293}}
 

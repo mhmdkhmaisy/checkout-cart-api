@@ -4,6 +4,6 @@ category: Items
 summary: Boots, sold in the Claw Token Shop.
 status: published
 ===
-**Fighting boots** is an item worn in the feet slot. It is sold in the **Claw Token Shop** for 3 Claws Tokens.
+**Fighting boots** is an item worn in the feet slot. No shop players can reach sells it today.
 
 {{stats item=9006}}

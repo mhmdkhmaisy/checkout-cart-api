@@ -8,6 +8,6 @@ status: published
 
 ## How to get it
 
-- Sold in the **High-Tier Tickets Shop** for 75 [[item:6532]].
+- Sold in the [[High-Tier Tickets Shop]] for 75 [[item:6532]].
 
 {{droppedby item=9265}}

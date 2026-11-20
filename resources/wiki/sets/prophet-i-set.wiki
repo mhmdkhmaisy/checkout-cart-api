@@ -1,0 +1,33 @@
+title: Prophet (i) Set
+slug: prophet-i-set
+category: Sets
+summary: The 5 pieces of the Prophet (i) Set and what wearing all of them gives.
+status: published
+===
+The **Prophet (i) Set** is a cosmetic set of 5 pieces. Wearing all of them gives **x1.4 damage** on top of each piece's own stats. As a cosmetic set it counts from your cosmetic override slots, not from the gear you wear. See [[Set Effects]] for how sets work.
+
+![The full Prophet (i) Set, worn](/assets/wiki/images/sets/prophet-i-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9199]] | full helmet |
+| [[item:9200]] | platebody |
+| [[item:9201]] | legs |
+| [[item:9202]] | boots |
+| [[item:9203]] | gloves |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:17888]]
+- [[item:16598]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

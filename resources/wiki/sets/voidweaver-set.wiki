@@ -1,0 +1,33 @@
+title: Voidweaver Set
+slug: voidweaver-set
+category: Sets
+summary: The 5 pieces of the Voidweaver Set and what wearing all of them gives.
+status: published
+===
+The **Voidweaver Set** is an armour set of 5 pieces. Wearing all of them gives **+35% drop rate and +7% crit damage** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Voidweaver Set, worn](/assets/wiki/images/sets/voidweaver-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:3881]] | full helmet |
+| [[item:3882]] | platebody |
+| [[item:3883]] | legs |
+| [[item:9278]] | boots |
+| [[item:9279]] | gloves |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:17888]]
+- [[item:16598]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

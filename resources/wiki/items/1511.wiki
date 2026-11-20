@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Logs** is an item. It is sold in the **Smuggler's Items** for 455 [[item:10835]].
+**Logs** is an item. No shop players can reach sells it today.

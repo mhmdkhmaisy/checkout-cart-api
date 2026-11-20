@@ -4,6 +4,6 @@ category: Items
 summary: Cape, sold in the Pk Points Store.
 status: published
 ===
-**Fire cape** is an item worn in the cape slot. It is sold in the **Pk Points Store** for 1,000,001 [[item:10835]].
+**Fire cape** is an item worn in the cape slot. No shop players can reach sells it today.
 
 {{stats item=6570}}

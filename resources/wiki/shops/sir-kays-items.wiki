@@ -1,0 +1,24 @@
+title: Sir Kay's items
+slug: sir-kays-items
+category: Shops
+summary: What the Sir Kay's items sells and for how much.
+status: published
+===
+The **Sir Kay's items** sells items for [[item:10835|Aragon Taxbags]]. Trade with **Sir Kay** in the old Donator Zone.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:15313]] | 1 |
+| [[item:15317]] | 1 |
+| [[item:15309]] | 1 |
+| [[item:15325]] | 1 |
+| [[item:15321]] | 1 |
+| [[item:15333]] | 1 |
+| [[item:15301]] | 1 |
+| [[item:4045]] | 1 |
+| Rocktail | 1 |
+| [[item:2572]] | 1 |
+
+Prices are in [[item:10835|Aragon Taxbags]]. See [[Currencies]] for where each currency comes from.

@@ -42,7 +42,7 @@ When a run ends, a small panel offers **Start again** with the same monster, if 
 
 ## Getting vouchers
 
-- [[item:5606|Instance vouchers]] come from the [[Daily Login Streak]] (500 to 1,500 a day), the Vote Chest, and the MOB Ticket Store (10,000 [[item:7629|Mob tickets]] each). See [[Daily Routine]] and [[Currencies]].
+- [[item:5606|Instance vouchers]] come from the [[Daily Login Streak]] (500 to 1,500 a day), the Vote Chest, and the [[MOB Ticket Store]] (10,000 [[item:7629|Mob tickets]] each). See [[Daily Routine]] and [[Currencies]].
 - [[item:3816|Golden Instance Vouchers]] are made in the [[Item Upgrader]] (Extras tab) from 500 Instance vouchers, at 100%. The [[npc:54|Relinquished]] also drops them.
 
 > [!tip] An instance doesn't give area damage: that comes from your weapon, and it works in any multi-combat area.

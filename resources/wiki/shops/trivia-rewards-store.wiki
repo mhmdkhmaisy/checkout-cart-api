@@ -1,0 +1,19 @@
+title: Trivia Rewards Store
+slug: trivia-rewards-store
+category: Shops
+summary: What the Trivia Rewards Store sells and for how much.
+status: published
+===
+The **Trivia Rewards Store** sells items for **Trivia Points**. Open the **Trivia Point Shop** at home.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:19935]] | 25 |
+| [[item:19936]] | 45 |
+| [[item:19938]] | 210 |
+| [[item:14025]] | 1,000 |
+| [[item:19811]] | 10 |
+
+Prices are in **Trivia Points**. See [[Currencies]] for where each currency comes from.

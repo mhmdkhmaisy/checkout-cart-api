@@ -4,6 +4,6 @@ category: Items
 summary: Body armour, sold in the Cosmetic Store and Loyalty Points Store.
 status: published
 ===
-**Lord marshal top** is an item worn in the body slot. It is sold in the **Cosmetic Store** for 500,000,000 [[item:10835]]. It is sold in the **Loyalty Points Store** for 50,000 Loyalty Points.
+**Lord marshal top** is an item worn in the body slot. It is sold in the **Cosmetic Store** for 500,000,000 [[item:10835]]. It is sold in the [[Loyalty Points Store]] for 50,000 Loyalty Points.
 
 {{stats item=15040}}

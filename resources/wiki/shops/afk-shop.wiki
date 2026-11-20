@@ -1,0 +1,17 @@
+title: Afk Shop
+slug: afk-shop
+category: Shops
+summary: What the Afk Shop sells and for how much.
+status: published
+===
+The **Afk Shop** sells items for [[item:21033|Afk Ticket]]. Trade with **Sir Away** in the AFK area (`::afk`).
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:19936]] | 10,000 |
+| [[item:14025]] | 100,000 |
+| [[item:18810]] | 300,000 |
+
+Prices are in [[item:21033|Afk Ticket]]. See [[Currencies]] for where each currency comes from.

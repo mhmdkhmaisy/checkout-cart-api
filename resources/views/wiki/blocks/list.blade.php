@@ -46,7 +46,7 @@
                                 <td>{{ number_format($row->combat) }}</td>
                                 <td>{{ number_format($row->hitpoints) }}</td>
                                 <td>{{ number_format($row->max_hit) }}</td>
-                                <td>{{ $row->slayer_level > 0 ? $row->slayer_level : '–' }}</td>
+                                <td>{{ $row->slayer_task ?? '–' }}</td>
                             </tr>
                         @elseif ($list['kind'] === 'items')
                             <tr>

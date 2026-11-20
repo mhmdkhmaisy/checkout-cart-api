@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, made with the item upgrader.
 status: published
 ===
-**Boss Slayer Ranged Platebody** is an item worn in the body slot.
+**Boss Slayer Ranged Platebody** is an item worn in the body slot. It is part of the [[Boss Slayer Ranged Armour Set]].
 
 {{stats item=9224}}
 

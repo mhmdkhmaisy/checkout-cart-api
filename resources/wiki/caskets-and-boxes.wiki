@@ -36,7 +36,7 @@ A few boxes use the **Chest Opener** window instead: the [[item:11543|Aragon Cak
 
 - **Streaks:** the [[Daily Login Streak]] gives Silver, Gold and Eternal Caskets; the [[Vote Streak]] gives Mythical, Eternal, Apex, Hydrix, Solaris and Omni Caskets.
 - **Chests:** the Vote Chest and the Godly Chest both give caskets. See [[Chests]].
-- **Shops:** the Voting Rewards Store sells Silver (5 points), Gold (10), Diamond (15), Mythical (20) and Eternal (50) Caskets; see [[Voting Points]]. The Donation Store sells caskets up to the Apex Casket; see [[Donation Points]].
+- **Shops:** the [[Voting Rewards Store]] sells Silver (5 points), Gold (10), Diamond (15), Mythical (20) and Eternal (50) Caskets; see [[Voting Points]]. The [[Donation Shop|Donation Store]] sells caskets up to the Apex Casket; see [[Donation Points]].
 - **Collection log milestones** give Diamond, Mythical, Apex, Hydrix and Solaris Caskets. See [[Collection Logs]].
 - **Monsters and bosses:** many drop caskets. Each casket's page lists who drops it.
 

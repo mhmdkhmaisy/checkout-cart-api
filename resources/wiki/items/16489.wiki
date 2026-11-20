@@ -4,6 +4,6 @@ category: Items
 summary: Helmet, an Adventure task reward.
 status: published
 ===
-**Adventure Helmet** is an item worn in the head slot. It is a reward for the Adventure task *Complete 3 Collection Logs*.
+**Adventure Helmet** is an item worn in the head slot. It is part of the [[Adventure Set]]. It is a reward for the Adventure task *Complete 3 Collection Logs*.
 
 {{stats item=16489}}

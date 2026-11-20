@@ -1,0 +1,31 @@
+title: Forgotten Set
+slug: forgotten-set
+category: Sets
+summary: The 5 pieces of the Forgotten Set and what wearing all of them gives.
+status: published
+===
+The **Forgotten Set** is an armour set of 5 pieces. Wearing all of them gives **+20% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Forgotten Set, worn](/assets/wiki/images/sets/forgotten-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:3968]] | full helmet |
+| [[item:3966]] | platebody |
+| [[item:3967]] | legs |
+| [[item:3969]] | gloves |
+| [[item:3970]] | boots |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

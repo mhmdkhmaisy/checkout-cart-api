@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, made with the item upgrader.
 status: published
 ===
-**Voidweaver robe top** is an item worn in the body slot.
+**Voidweaver robe top** is an item worn in the body slot. It is part of the [[Voidweaver Set]].
 
 {{stats item=3882}}
 

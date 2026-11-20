@@ -1,0 +1,33 @@
+title: Hermes Set
+slug: hermes-set
+category: Sets
+summary: The 5 pieces of the Hermes Set and what wearing all of them gives.
+status: published
+===
+The **Hermes Set** is an armour set of 5 pieces. Wearing all of them gives **+35% drop rate and +7% crit damage** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Hermes Set, worn](/assets/wiki/images/sets/hermes-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:19730]] | full helmet |
+| [[item:19732]] | platebody |
+| [[item:19731]] | legs |
+| [[item:9278]] | boots |
+| [[item:9279]] | gloves |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:17888]]
+- [[item:16598]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

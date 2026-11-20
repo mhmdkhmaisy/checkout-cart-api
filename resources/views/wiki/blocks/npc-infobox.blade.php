@@ -22,6 +22,10 @@
             <dt>Attackable</dt><dd>No</dd>
         @endunless
         <dt>Respawn</dt><dd>{{ $F::ticks($npc->respawn_ticks) }}</dd>
+        @if ($npc->slayer_task)
+            @php $slayerPage = ['Blood' => 'blood-slayer', 'Galactic' => 'galactic-slayer'][$npc->slayer_task] ?? 'slayer'; @endphp
+            <dt>Slayer task</dt><dd><a href="{{ route('wiki.page', $slayerPage) }}">{{ $npc->slayer_task }}</a></dd>
+        @endif
         @if ($npc->slayer_level > 0)
             <dt>Slayer level</dt><dd>{{ $npc->slayer_level }}</dd>
         @endif

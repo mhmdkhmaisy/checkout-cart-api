@@ -1,0 +1,25 @@
+type: npc
+subject: 2026
+category: Monsters
+summary: The hardest hitter of the Cursed Brothers: a melee brother whose max hit grows as he loses HP. 150,000 HP in the Cursed Crypt.
+status: published
+===
+**Dharok the Wretched** is one of the six brothers of the [[Cursed Brothers]] minigame. He fights with a greataxe, and the more you hurt him, the harder he hits. You raise him from his sarcophagus in the Cursed Crypt and must kill him, with his five brothers, before the chest pays out.
+
+## Where
+- Ctrl+T (or `::teleport`), then **Minigames > Cursed Brothers**.
+- His sarcophagus is at the end of the **north-east corridor**. Click it to raise him ("You dare disturb my rest!"); he attacks you straight away.
+- Every player has their own copy of the crypt, so he only ever fights you.
+- He may also be the run's hidden guardian: if you open the chest before he is dead, he rises there instead.
+
+## Combat
+- Combat level 115, **150,000 HP** in the crypt.
+- **Melee** only, one swing every 4.2 seconds.
+- His max hit starts at **200** and grows by a fifth of the damage he has taken, so near the end of the fight he hits far harder than at the start.
+- His defence is lowest against magic.
+- **Dampen Melee** cuts his hits (see [[Prayers]]).
+
+> [!warning] Bring plenty of food and finish him quickly once he is low: that is when he hits hardest.
+
+## Rewards
+He drops nothing himself. Once all six brothers of the run are dead, the crypt's chest gives **1 [[Barrows Points|Barrows Point]]** and sometimes a Cursed weapon or armour piece, such as the [[item:18925|Cursed swords]]. See [[Cursed Brothers]] for the full list and the [[Cursed Barrows Shop|crypt keeper's shop]].

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Magic Equipment Store.
 status: published
 ===
-**Nature rune** is an item. It is sold in the **Magic Equipment Store** for 1 [[item:10835]].
+**Nature rune** is an item. No shop players can reach sells it today.

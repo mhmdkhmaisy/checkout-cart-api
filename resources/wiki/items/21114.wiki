@@ -4,7 +4,7 @@ category: Items
 summary: Boots, made with the item upgrader and found in the Mythical Casket.
 status: published
 ===
-**Jinni Boots** is an item worn in the feet slot.
+**Jinni Boots** is an item worn in the feet slot. It is part of the [[Jinni Set]].
 
 {{stats item=21114}}
 

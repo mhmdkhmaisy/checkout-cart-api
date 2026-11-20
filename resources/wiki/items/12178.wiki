@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, found in the Poke Raid Box.
 status: published
 ===
-**Voltstrike Helmet** is an item worn in the head slot. It can be found in the [[item:4556]].
+**Voltstrike Helmet** is an item worn in the head slot. It is part of the [[Voltstrike Set]]. It can be found in the [[item:4556]].
 
 {{stats item=12178}}
 

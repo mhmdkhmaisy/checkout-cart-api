@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Red vine worm** is an item. It is sold in the **Master Fisher's Items** for 1 [[item:10835]].
+**Red vine worm** is an item. It is sold in the [[Master Fisher's Items]] for 1 [[item:10835]].

@@ -4,6 +4,6 @@ category: Items
 summary: Quiver, sold in the Ammunition Store and Range shop.
 status: published
 ===
-**Steel arrow** is an item worn in the ammo slot. It is sold in the **Ammunition Store** for 1 [[item:10835]]. It is sold in the **Range shop** for 1 [[item:10835]].
+**Steel arrow** is an item worn in the ammo slot. No shop players can reach sells it today.
 
 {{stats item=886}}

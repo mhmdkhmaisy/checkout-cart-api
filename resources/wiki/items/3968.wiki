@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 5 monsters.
 status: published
 ===
-**Mask of the Forgotten** is an item worn in the head slot.
+**Mask of the Forgotten** is an item worn in the head slot. It is part of the [[Forgotten Set]].
 
 {{stats item=3968}}
 

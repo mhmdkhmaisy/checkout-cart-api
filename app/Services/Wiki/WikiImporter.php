@@ -145,6 +145,7 @@ class WikiImporter
                 'category' => $n['category'] ?? null,
                 'teleports' => !empty($n['teleports']) ? json_encode($n['teleports']) : null,
                 'kill_requirements' => !empty($n['killRequirements']) ? json_encode($n['killRequirements']) : null,
+                'slayer_task' => $n['slayerTask'] ?? null,
             ];
         }
         $this->insert('wiki_npcs', $rows);

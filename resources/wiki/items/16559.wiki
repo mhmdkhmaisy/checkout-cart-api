@@ -4,7 +4,7 @@ category: Items
 summary: Weapon, sold in the Tomb of Osiris Shop.
 status: published
 ===
-**Osirian Greataxe** is a weapon. It is sold in the **Tomb of Osiris Shop** for 250 Tomb of Osiris Points.
+**Osirian Greataxe** is a weapon. It is sold in the [[Tomb of Osiris Shop]] for 250 Tomb of Osiris Points.
 
 {{stats item=16559}}
 

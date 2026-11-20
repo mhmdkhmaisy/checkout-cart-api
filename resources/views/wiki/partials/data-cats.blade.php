@@ -8,7 +8,7 @@
             $key = $L::CATEGORY_LISTS[$npc->category];
             $links[$L::LISTS[$key][0]] = route('wiki.list', $key);
         }
-        if ($npc->slayer_level > 0) {
+        if ($npc->slayer_task) {
             $links['Slayer monsters'] = route('wiki.list', 'slayer');
         }
         if (!$links) {

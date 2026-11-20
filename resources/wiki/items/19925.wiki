@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster and made with the item upgrader.
 status: published
 ===
-**Emperor's Helmet** is an item worn in the head slot.
+**Emperor's Helmet** is an item worn in the head slot. It is part of the [[Emperor Set]].
 
 {{stats item=19925}}
 

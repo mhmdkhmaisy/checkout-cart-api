@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Slayer Store.
 status: published
 ===
-**Elemental Mystery Box** is an item. It is sold in the **Slayer Store** for 1 Slayer Points.
+**Elemental Mystery Box** is an item. No shop players can reach sells it today.

@@ -16,7 +16,7 @@
                 listed with the <a href="{{ route('wiki.list', \App\Services\Wiki\WikiLists::CATEGORY_LISTS[$npc->category] ?? 'monsters') }}">{{ strtolower($categoryLabel) }}</a> teleports.
             @endif
             It has {{ number_format($npc->hitpoints) }} hitpoints and hits up to {{ number_format($npc->max_hit) }}.
-            @if ($npc->slayer_level > 0) Players need level {{ $npc->slayer_level }} Slayer to fight it. @endif
+            @if ($npc->slayer_task) It can be given as {{ in_array($npc->slayer_task, ['Easy']) ? 'an' : 'a' }} {{ $npc->slayer_task }} Slayer task. @endif
             @if ($dropCount) Its drop table has {{ $dropCount }} {{ $dropCount === 1 ? 'entry' : 'entries' }}. @endif
         </p>
         @include('wiki.blocks.drops')

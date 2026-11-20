@@ -4,6 +4,6 @@ category: Items
 summary: Ring, sold in the Jewelries Store and Pikkupstix's Materials II.
 status: published
 ===
-**Gold ring** is an item worn in the ring slot. It is sold in the **Jewelries Store** for 1 [[item:10835]]. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
+**Gold ring** is an item worn in the ring slot. It is sold in the **Pikkupstix's Materials II** for 1 [[item:10835]].
 
 {{stats item=1635}}

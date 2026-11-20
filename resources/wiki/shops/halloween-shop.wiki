@@ -1,0 +1,21 @@
+title: Halloween Shop
+slug: halloween-shop
+category: Shops
+summary: What the Halloween Shop sells and for how much.
+status: published
+===
+The **Halloween Shop** sells items for **Pumpkin Head**. Click a [[item:11651|Pumpkin Head]] in your inventory.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| Lil' Billy pet | 30 |
+| [[item:11564]] | 6 |
+| [[item:11565]] | 6 |
+| [[item:11566]] | 6 |
+| [[item:11567]] | 6 |
+| [[item:11568]] | 10 |
+| [[item:9402]] | 10 |
+
+Prices are in **Pumpkin Head**. See [[Currencies]] for where each currency comes from.

@@ -4,6 +4,6 @@ category: Items
 summary: Cape, sold in the Skillcape Store.
 status: published
 ===
-**Slayer cape** is an item worn in the cape slot. It is sold in the **Skillcape Store** for 99,000 [[item:10835]].
+**Slayer cape** is an item worn in the cape slot. No shop players can reach sells it today.
 
 {{stats item=9786}}

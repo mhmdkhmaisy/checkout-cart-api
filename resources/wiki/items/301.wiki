@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Lobster pot** is an item. It is sold in the **Master Fisher's Items** for 5 [[item:10835]].
+**Lobster pot** is an item. It is sold in the [[Master Fisher's Items]] for 5 [[item:10835]].

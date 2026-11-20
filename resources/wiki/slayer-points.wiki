@@ -4,7 +4,7 @@ category: Guides
 summary: Slayer Points: how many each task pays, the 10-task streak bonus, and what you spend them on.
 status: published
 ===
-**Slayer Points** are paid each time you finish a Slayer task. You spend them in the **Slayer Points store**, on task resets and blocks, and on the Blood and Galactic Slayer unlocks. Your balance is shown in the Points section of the info tab and in the Slayer window. For tasks and masters, see [[Slayer]].
+**Slayer Points** are paid each time you finish a Slayer task. You spend them in the **[[Slayer Points Store|Slayer Points store]]**, on task resets and blocks, and on the Blood and Galactic Slayer unlocks. Your balance is shown in the Points section of the info tab and in the Slayer window. For tasks and masters, see [[Slayer]].
 
 ## Earning points
 

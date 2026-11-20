@@ -4,7 +4,7 @@ category: Items
 summary: Aura, made with the item upgrader.
 status: published
 ===
-**Vanquisher Aura** is an item worn in the aura slot.
+**Vanquisher Aura** is an item worn in the aura slot. It is part of the [[Vanquisher Set]].
 
 {{stats item=21041}}
 

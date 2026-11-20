@@ -1,0 +1,23 @@
+title: Wilfred's Items
+slug: wilfreds-items
+category: Shops
+summary: What the Wilfred's Items sells and for how much.
+status: published
+===
+The **Wilfred's Items** sells items for [[item:10835|Aragon Taxbags]]. Trade with the **Woodsman tutor** in the skilling area (Skills teleports).
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:1351]] | 1 |
+| [[item:1349]] | 1 |
+| [[item:1353]] | 1 |
+| [[item:1355]] | 1 |
+| [[item:1357]] | 1 |
+| [[item:1359]] | 5 |
+| [[item:6739]] | 300 |
+| [[item:946]] | 1 |
+| [[item:590]] | 1 |
+
+Prices are in [[item:10835|Aragon Taxbags]]. See [[Currencies]] for where each currency comes from.

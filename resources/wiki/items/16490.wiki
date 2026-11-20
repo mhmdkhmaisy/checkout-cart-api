@@ -4,6 +4,6 @@ category: Items
 summary: Body armour, an Adventure task reward.
 status: published
 ===
-**Adventure Platebody** is an item worn in the body slot. It is a reward for the Adventure task *Complete 10 Achievements*.
+**Adventure Platebody** is an item worn in the body slot. It is part of the [[Adventure Set]]. It is a reward for the Adventure task *Complete 10 Achievements*.
 
 {{stats item=16490}}

@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, made with the item upgrader and found in the Solaris Casket and Omni Casket.
 status: published
 ===
-**Galactic Slayer Platebody** is an item worn in the body slot.
+**Galactic Slayer Platebody** is an item worn in the body slot. It is part of the [[Galactic Slayer Armour Set]].
 
 {{stats item=9247}}
 

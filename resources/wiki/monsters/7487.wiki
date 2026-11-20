@@ -1,0 +1,23 @@
+type: npc
+subject: 7487
+category: Monsters
+summary: A melee brother of Elite Cursed Barrows: 1,500,000 HP, and every sixth attack a flurry of four axe hits of up to 200 each.
+status: published
+===
+**Dharok the Cursed** is one of the six enraged brothers of [[Elite Cursed Barrows]]. He fights with a greataxe and has the biggest hits of the six. All six fight you at once in the Cursed Vault.
+
+## Where
+- Ctrl+T (or `::teleport`), then **Minigames > Elite Cursed Barrows**, after the one-time unlock (see [[Elite Cursed Barrows]]).
+- The run is an instance for 1 or 2 players. Dharok and his five brothers appear together as soon as it starts, and all of them attack you.
+
+## Combat
+- Combat level 115, **1,500,000 HP**, 3 tiles big.
+- **Melee**, from up to 3 tiles away, one attack every 2.4 seconds.
+- His normal hits always land for 10 to 60, and prayer does not lower them.
+- **Every sixth attack** he swings four times in quick succession, up to **200** a hit. Prayer does not lower these either, so keep your HP high.
+- A [[item:19811|Deathtouch Dart]] does not work on him.
+
+## Rewards
+He drops nothing himself. When all six brothers are dead, every player in the run gets a [[item:18473|Cursed Key]] (more with a brother pet, the Elite Brothers perk or double raid loot). Keys open the Elite Cursed Chest for Elite Cursed armour, weapons, Hardened Barrows Blood and supplies. See [[Elite Cursed Barrows]].
+
+His pet, the [[item:18838|Dharok the Cursed Pet]], is made in the Upgrade window from Hardened Barrows Blood and Taxbags (see [[Item Upgrader]]). While it follows you, every run gives one more key.

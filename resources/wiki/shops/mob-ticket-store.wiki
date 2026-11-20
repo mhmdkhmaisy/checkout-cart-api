@@ -1,0 +1,20 @@
+title: MOB Ticket Store
+slug: mob-ticket-store
+category: Shops
+summary: What the MOB Ticket Store sells and for how much.
+status: published
+===
+The **MOB Ticket Store** sells items for [[item:7629|Mob ticket]]. Open the **Mob Tickets Shop** at home.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:19811]] | 25,000 |
+| [[item:19935]] | 50,000 |
+| [[item:19936]] | 100,000 |
+| [[item:14025]] | 400,000 |
+| [[item:5606]] | 10,000 |
+| [[item:14818]] | 3,000,000 |
+
+Prices are in [[item:7629|Mob ticket]]. See [[Currencies]] for where each currency comes from.

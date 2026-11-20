@@ -23,7 +23,7 @@ class WikiLists
         'elite' => ['Elite zones', 'npcs', ['category' => 'ELITE'], 'Monsters of the Elite zones.'],
         'zones' => ['Zones', 'npcs', ['category' => 'ZONES'], 'Monsters of the teleport zones.'],
         'monsters' => ['Monsters', 'npcs', ['category' => 'MONSTERS'], 'Monsters with a monster teleport.'],
-        'slayer' => ['Slayer monsters', 'npcs', ['slayer' => true], 'Monsters that need a Slayer level.'],
+        'slayer' => ['Slayer monsters', 'npcs', ['slayer' => true], 'Monsters Slayer masters give as tasks: normal, Boss, Blood and Galactic Slayer.'],
         'pets' => ['Pets', 'items', ['slot' => 'PET'], 'Every pet in the game data.'],
         'bonds' => ['Bonds', 'items', ['bond' => true], 'Bonds, and where they drop.'],
         'rare-drops' => ['Rare drops', 'drops', ['rare' => true], 'Every drop marked rare, with the monster and the odds.'],
@@ -38,13 +38,13 @@ class WikiLists
 
     /** kind => [column key => [label, sortable]] */
     public const COLUMNS = [
-        'npcs' => ['name' => 'Monster', 'combat' => 'Combat', 'hitpoints' => 'Hitpoints', 'max_hit' => 'Max hit', 'slayer_level' => 'Slayer'],
+        'npcs' => ['name' => 'Monster', 'combat' => 'Combat', 'hitpoints' => 'Hitpoints', 'max_hit' => 'Max hit', 'slayer_task' => 'Slayer task'],
         'items' => ['name' => 'Item', 'slot' => 'Slot', 'strength' => 'Str', 'ranged_strength' => 'Rng str', 'magic_damage' => 'Mag dmg', 'prayer' => 'Prayer', 'droppers' => 'Dropped by'],
         'drops' => ['item' => 'Item', 'npc' => 'Monster', 'quantity' => 'Quantity', 'odds' => 'Rarity'],
     ];
 
     private const SORTABLE = [
-        'npcs' => ['name', 'combat', 'hitpoints', 'max_hit', 'slayer_level'],
+        'npcs' => ['name', 'combat', 'hitpoints', 'max_hit', 'slayer_task'],
         'items' => ['name', 'slot', 'strength', 'ranged_strength', 'magic_damage', 'prayer'],
         'drops' => ['item', 'npc', 'odds'],
     ];
@@ -98,8 +98,11 @@ class WikiLists
             $rows = WikiNpc::where('import_id', $importId)
                 ->whereNotIn('npc_id', $this->data->hiddenIds('npc'))
                 ->when(isset($filter['category']), fn ($q) => $q->where('category', $filter['category']))
-                ->when(isset($filter['slayer']), fn ($q) => $q->where('slayer_level', '>', 0))
-                ->orderBy($sort, $dir)->orderBy('name')->orderBy('npc_id')
+                ->when(isset($filter['slayer']), fn ($q) => $q->whereNotNull('slayer_task'))
+                // Slayer tiers sort in task order (Easy ... Galactic), not alphabetically.
+                ->when($sort === 'slayer_task', fn ($q) => $q->orderByRaw("FIELD(slayer_task, '" . implode("', '", WikiBundleValidator::SLAYER_TASKS) . "') $dir"),
+                    fn ($q) => $q->orderBy($sort, $dir))
+                ->orderBy('name')->orderBy('npc_id')
                 ->paginate($perPage, ['*'], 'page', $page);
         } elseif ($kind === 'items') {
             $rows = WikiItem::where('import_id', $importId)

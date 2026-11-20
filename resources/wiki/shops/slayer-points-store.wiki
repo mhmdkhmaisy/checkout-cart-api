@@ -1,0 +1,26 @@
+title: Slayer Points Store
+slug: slayer-points-store
+category: Shops
+summary: What the Slayer Points Store sells and for how much.
+status: published
+===
+The **Slayer Points Store** sells items for [[Slayer Points]]. Right-click **Vannaka** at home and open the Slayer Points store. See [[Slayer Points]].
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:19106]] | 10 |
+| [[item:13263]] | 100 |
+| [[item:11809]] | 250 |
+| [[item:19936]] | 175 |
+| [[item:19935]] | 100 |
+| [[item:6803]] | 3,000 |
+| [[item:13233]] | 100 |
+| [[item:14025]] | 50 |
+| [[item:14024]] | 100 |
+| [[item:14023]] | 500 |
+| [[item:13996]] | 1,000 |
+| [[item:18810]] | 2,000 |
+
+Prices are in [[Slayer Points]]. See [[Currencies]] for where each currency comes from.

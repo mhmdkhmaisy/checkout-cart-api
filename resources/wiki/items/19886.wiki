@@ -4,6 +4,6 @@ category: Items
 summary: Necklace, sold in the Tax Bag Shop and a Starter Zone reward.
 status: published
 ===
-**Collectors Necklace** is an item worn in the neck slot. It is sold in the **Tax Bag Shop** for 5,000 [[item:10835]]. It is a reward for stage 6 of the [[Getting Started|Starter Zone]], for 50 [[npc:11380]] kills. It can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].
+**Collectors Necklace** is an item worn in the neck slot. It is a reward for stage 6 of the [[Getting Started|Starter Zone]], for 50 [[npc:11380]] kills. It can come out of the Starter Chest at home (uncommon loot), opened with a [[item:13073]].
 
 {{stats item=19886}}

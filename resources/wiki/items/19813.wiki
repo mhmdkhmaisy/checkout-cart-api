@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, made with the item upgrader and found in the Celestial Casket and Omni Casket.
 status: published
 ===
-**Solaris Platebody** is an item worn in the body slot.
+**Solaris Platebody** is an item worn in the body slot. It is part of the [[Solaris Set]].
 
 {{stats item=19813}}
 

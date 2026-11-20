@@ -68,7 +68,7 @@ The Tombs of Osiris collection log holds these rare rewards; completing it gives
 
 ## The Tomb of Osiris Shop
 
-Talk to **Georgie**, the raid master at home, and choose the Tomb of Osiris Shop:
+Talk to **Georgie**, the raid master at home, and choose the [[Tomb of Osiris Shop]]:
 
 | Item | Points |
 |---|---|

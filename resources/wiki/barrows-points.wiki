@@ -4,7 +4,7 @@ category: Guides
 summary: Barrows Points: one per Cursed Brothers run, spent in the crypt keeper's Cursed Barrows shop on Cursed gear and Barrows Point Tokens.
 status: published
 ===
-**Barrows Points** come from the **Cursed Brothers** minigame in the Cursed Crypt. You spend them in the **Cursed Barrows shop**, which the **crypt keeper** runs inside the crypt. Type `::barrowspts` to see how many you have. For the minigame itself, see [[Early Bosses]].
+**Barrows Points** come from the **Cursed Brothers** minigame in the Cursed Crypt. You spend them in the **[[Cursed Barrows Shop|Cursed Barrows shop]]**, which the **crypt keeper** runs inside the crypt. Type `::barrowspts` to see how many you have. For the minigame itself, see [[Early Bosses]].
 
 ## Earning points
 

@@ -1,0 +1,32 @@
+title: Elite Cursed Set
+slug: elite-cursed-set
+category: Sets
+summary: The 6 pieces of the Elite Cursed Set and what wearing all of them gives.
+status: published
+===
+The **Elite Cursed Set** is an armour set of 6 pieces. Wearing all of them gives **+20% drop rate and +5% crit damage** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Elite Cursed Set, worn](/assets/wiki/images/sets/elite-cursed-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:4761]] | full helmet |
+| [[item:3905]] | cape |
+| [[item:4762]] | platebody |
+| [[item:4763]] | legs |
+| [[item:4764]] | gloves |
+| [[item:4765]] | boots |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

@@ -4,7 +4,7 @@ category: Guides
 summary: Voting points: one per Vote scroll you click, spent in King Lathas's Voting Rewards Store at home.
 status: published
 ===
-**Voting points** come from [[item:19670|Vote scrolls]], which you get by voting for the server. You spend them in the **Voting Rewards Store**, run by **King Lathas** at home. Your balance is shown in the Points section of the info tab, and in your chat when you open the store. For how to vote, see [[Voting]].
+**Voting points** come from [[item:19670|Vote scrolls]], which you get by voting for the server. You spend them in the **[[Voting Rewards Store]]**, run by **King Lathas** at home. Your balance is shown in the Points section of the info tab, and in your chat when you open the store. For how to vote, see [[Voting]].
 
 ## Earning points
 
@@ -42,7 +42,7 @@ The store doesn't buy items back.
 ## What to buy first
 
 - [[item:3961|Eternal Potions]] (20) work in the Elite zones, where the Aggressive potion doesn't. See [[Potions]].
-- Several things here also sell in the Donation Store for far more [[Donation Points]]: the Eternal Potion is 100 there, the [[item:12446|Venomous Spider Pet]] 300 and the [[item:17878|Eternal Casket]] 4,000.
+- Several things here also sell in the [[Donation Shop|Donation Store]] for far more [[Donation Points]]: the Eternal Potion is 100 there, the [[item:12446|Venomous Spider Pet]] 300 and the [[item:17878|Eternal Casket]] 4,000.
 - [[item:20979|Borudum Jr.]] (300) gives 1 more scroll per `::claim`, so it's only worth it if you vote often.
 
 ## See also

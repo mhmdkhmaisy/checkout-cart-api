@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, made with the item upgrader.
 status: published
 ===
-**Galactic Slayer Ranged Platebody** is an item worn in the body slot.
+**Galactic Slayer Ranged Platebody** is an item worn in the body slot. It is part of the [[Galactic Slayer Ranged Armour Set]].
 
 {{stats item=8819}}
 

@@ -4,7 +4,7 @@ category: Items
 summary: Necklace, made with the item upgrader.
 status: published
 ===
-**Divine Prophet Necklace** is an item worn in the neck slot.
+**Divine Prophet Necklace** is an item worn in the neck slot. It is part of the [[Divine Prophet Accessory Set]].
 
 {{stats item=17860}}
 

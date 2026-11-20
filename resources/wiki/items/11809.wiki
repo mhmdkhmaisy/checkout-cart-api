@@ -8,10 +8,10 @@ status: published
 
 ## How to get it
 
-- Sold in the **Donation Shop** for 50 Donation Points.
-- Sold in the **Event Token Store** for 100 Event Token.
-- Sold in the **Slayer Points Store** for 250 Slayer Points.
-- Sold in the **Valentine Shop** for 5,000 Valentine Heart.
+- Sold in the [[Donation Shop]] for 50 Donation Points.
+- Sold in the [[Event Token Store]] for 100 Event Token.
+- Sold in the [[Slayer Points Store]] for 250 Slayer Points.
+- Sold in the [[Valentine Shop]] for 5,000 Valentine Heart.
 
 {{droppedby item=11809}}
 

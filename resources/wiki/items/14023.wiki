@@ -8,10 +8,10 @@ status: published
 
 ## How to get it
 
-- Sold in the **Donation Shop** for 500 Donation Points.
-- Sold in the **Slayer Points Store** for 500 Slayer Points.
-- Sold in the **Valentine Shop** for 5,000 Valentine Heart.
-- Sold in the **Voting Rewards Store** for 15 Voting Points.
+- Sold in the [[Donation Shop]] for 500 Donation Points.
+- Sold in the [[Slayer Points Store]] for 500 Slayer Points.
+- Sold in the [[Valentine Shop]] for 5,000 Valentine Heart.
+- Sold in the [[Voting Rewards Store]] for 15 Voting Points.
 - Can be found in the [[item:17878]] (10 at a time).
 - Can be found in the [[item:14024]].
 - Can be found in the [[item:9119]] (5 at a time).

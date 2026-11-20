@@ -1,0 +1,33 @@
+title: Solaris Set
+slug: solaris-set
+category: Sets
+summary: The 5 pieces of the Solaris Set and what wearing all of them gives.
+status: published
+===
+The **Solaris Set** is an armour set of 5 pieces. Wearing all of them gives **+55% drop rate and +9% crit damage** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Solaris Set, worn](/assets/wiki/images/sets/solaris-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:19812]] | full helmet |
+| [[item:19813]] | platebody |
+| [[item:19815]] | legs |
+| [[item:19816]] | gloves |
+| [[item:19817]] | boots |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:17888]]
+- [[item:16598]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

@@ -1,0 +1,33 @@
+title: Divine Prophet Set
+slug: divine-prophet-set
+category: Sets
+summary: The 5 pieces of the Divine Prophet Set and what wearing all of them gives.
+status: published
+===
+The **Divine Prophet Set** is a cosmetic set of 5 pieces. Wearing all of them gives **x1.5 damage and +2% crit damage** on top of each piece's own stats. As a cosmetic set it counts from your cosmetic override slots, not from the gear you wear. See [[Set Effects]] for how sets work.
+
+![The full Divine Prophet Set, worn](/assets/wiki/images/sets/divine-prophet-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:17864]] | full helmet |
+| [[item:17867]] | platebody |
+| [[item:17877]] | legs |
+| [[item:9328]] | gloves |
+| [[item:17921]] | boots |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:17888]]
+- [[item:16598]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

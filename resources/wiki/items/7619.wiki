@@ -4,7 +4,7 @@ category: Items
 summary: Leg armour, sold in the Tomb of Osiris Shop.
 status: published
 ===
-**Osirian Platelegs** is an item worn in the legs slot. It is sold in the **Tomb of Osiris Shop** for 150 Tomb of Osiris Points.
+**Osirian Platelegs** is an item worn in the legs slot. It is sold in the [[Tomb of Osiris Shop]] for 150 Tomb of Osiris Points.
 
 {{stats item=7619}}
 

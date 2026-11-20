@@ -1,0 +1,15 @@
+title: Master Farmer's Items
+slug: master-farmers-items
+category: Shops
+summary: What the Master Farmer's Items sells and for how much.
+status: published
+===
+The **Master Farmer's Items** sells items for [[item:10835|Aragon Taxbags]]. Trade with **Martin the Master Gardener** in the skilling area (Skills teleports).
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:18682]] | 1 |
+
+Prices are in [[item:10835|Aragon Taxbags]]. See [[Currencies]] for where each currency comes from.

@@ -4,7 +4,7 @@ category: Items
 summary: Necklace, sold in the Wandering Merchant Shop.
 status: published
 ===
-**Wanderer Necklace** is an item worn in the neck slot. It is sold in the **Wandering Merchant Shop** for 50,000 [[item:732]].
+**Wanderer Necklace** is an item worn in the neck slot. It is sold in the [[Wandering Merchant Shop]] for 50,000 [[item:732]].
 
 {{stats item=9156}}
 

@@ -4,6 +4,6 @@ category: Items
 summary: Helmet, sold in the Slayer Store.
 status: published
 ===
-**Light Slayer helmet** is an item worn in the head slot. It is sold in the **Slayer Store**.
+**Light Slayer helmet** is an item worn in the head slot. No shop players can reach sells it today.
 
 {{stats item=3952}}

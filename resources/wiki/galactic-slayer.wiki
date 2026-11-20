@@ -24,7 +24,7 @@ You arrive on a landing at the south. A path leads to the central plaza, where *
 
 ## Tasks
 
-Use Bravek's **Get a Task** option, or a [[item:9259|Galactic Slayer Gem]] (1 [[item:10835|Taxbag]] in Vannaka's Slayer Items shop). Talk to Bravek to check your task or reset it. A Galactic task takes the place of your normal Slayer task, so finish or reset that one first.
+Use Bravek's **Get a Task** option, or a [[item:9259|Galactic Slayer Gem]] (1 [[item:10835|Taxbag]] in Vannaka's [[Slayer Items|Slayer Items shop]]). Talk to Bravek to check your task or reset it. A Galactic task takes the place of your normal Slayer task, so finish or reset that one first.
 
 | What | Amount |
 |---|---|

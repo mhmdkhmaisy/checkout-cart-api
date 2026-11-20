@@ -1,0 +1,19 @@
+title: Blood Slayer Melee Armour Set
+slug: blood-slayer-melee-armour-set
+category: Sets
+summary: The 3 pieces of the Blood Slayer Melee Armour Set and what wearing all of them gives.
+status: published
+===
+The **Blood Slayer Melee Armour Set** is a Slayer armour set of 3 pieces. Wearing all of them gives **+25% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Blood Slayer Melee Armour Set, worn](/assets/wiki/images/sets/blood-slayer-melee-armour-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9893]] | full helmet |
+| [[item:9894]] | platebody |
+| [[item:9895]] | legs |
+
+Each piece's page says where it comes from.

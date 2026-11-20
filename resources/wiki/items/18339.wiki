@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **Global Boss Shop** for 500 [[item:21028]].
+- Sold in the [[Global Boss Shop]] for 500 [[item:21028]].
 - Can be found in the [[item:17880]] (10 at a time).
 - Can be found in the [[item:14023]] (1 or 3 at a time).
 - Can be found in the [[item:17878]] (5 at a time).

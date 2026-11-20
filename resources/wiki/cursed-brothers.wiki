@@ -13,7 +13,7 @@ There are none. The game suggests starting once you have done your first [[Adven
 ## Getting in
 
 - **Each player gets their own copy of the crypt.** Nobody else can join your run or take your kills.
-- A **crypt keeper** stands by the arrival. Talk to him to open the Cursed Barrows shop.
+- A **crypt keeper** stands by the arrival. Talk to him to open the [[Cursed Barrows Shop|Cursed Barrows shop]].
 - To leave, climb the **stairs in the south alcove**. They take you home.
 
 ## How it works
@@ -30,12 +30,12 @@ If a brother you raised disappears (you leave, die or log out), his sarcophagus 
 
 | Brother | Style | Max hit |
 |---|---|---|
-| Ahrim the Blighted | magic | 125 |
-| Dharok the Wretched | melee | 200 |
-| Guthan the Infested | melee | 130 |
-| Karil the Tainted | ranged | 130 |
-| Torag the Corrupted | melee | 140 |
-| Verac the Defiled | melee | 140 |
+| [[npc:2025|Ahrim the Blighted]] | magic | 125 |
+| [[npc:2026|Dharok the Wretched]] | melee | 200, plus 20% of the health he has lost |
+| [[npc:2027|Guthan the Infested]] | melee | 130 |
+| [[npc:2028|Karil the Tainted]] | ranged | 130 |
+| [[npc:2029|Torag the Corrupted]] | melee | 140 |
+| [[npc:2030|Verac the Defiled]] | melee, ignores protection prayers | 140 |
 
 Each brother has **150,000 HP** in the crypt.
 
@@ -67,5 +67,5 @@ The **Cursed Brothers** log holds the three weapons and five armour pieces. Comp
 ## Tips
 
 - Clear the corridors one at a time and kill each brother before raising the next.
-- Bring food for Dharok: he has the highest max hit of the six.
+- Bring food for [[npc:2026|Dharok]]: he hits harder the more health he has lost, so kill him quickly once he is low.
 - Keep spare Cursed pieces until your log, set and upgrades are done, then sell them back for points.

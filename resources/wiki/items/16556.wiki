@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, found in the Godly Casket, Diamond Casket and more and sold in the Cursed Barrows Shop.
 status: published
 ===
-**Cursed Gloves** is an item worn in the hands slot. It is sold in the **Cursed Barrows Shop** for 50 Barrows Points. It can be found in the [[item:14023]], [[item:14025]] and [[item:14024]].
+**Cursed Gloves** is an item worn in the hands slot. It is part of the [[Cursed Barrows Set]]. It is sold in the [[Cursed Barrows Shop]] for 50 Barrows Points. It can be found in the [[item:14023]], [[item:14025]] and [[item:14024]].
 
 {{stats item=16556}}
 

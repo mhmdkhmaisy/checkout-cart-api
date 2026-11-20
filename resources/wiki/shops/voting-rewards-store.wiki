@@ -1,0 +1,25 @@
+title: Voting Rewards Store
+slug: voting-rewards-store
+category: Shops
+summary: What the Voting Rewards Store sells and for how much.
+status: published
+===
+The **Voting Rewards Store** sells items for [[Voting Points]]. Talk to **King Lathas** at home (Open Vote Rewards).
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:20979]] | 300 |
+| [[item:14025]] | 5 |
+| [[item:14024]] | 10 |
+| [[item:14023]] | 15 |
+| [[item:13996]] | 20 |
+| [[item:17878]] | 50 |
+| [[item:12446]] | 25 |
+| [[item:298]] | 20 |
+| [[item:21101]] | 10 |
+| [[item:9217]] | 50 |
+| [[item:3961]] | 20 |
+
+Prices are in [[Voting Points]]. See [[Currencies]] for where each currency comes from.

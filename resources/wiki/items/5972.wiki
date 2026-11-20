@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Papaya fruit** is an item. It is sold in the **Herblore Store** for 3 [[item:10835]].
+**Papaya fruit** is an item. It is sold in the [[Herblore Store]] for 3 [[item:10835]].

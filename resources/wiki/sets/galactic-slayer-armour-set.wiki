@@ -1,0 +1,19 @@
+title: Galactic Slayer Armour Set
+slug: galactic-slayer-armour-set
+category: Sets
+summary: The 3 pieces of the Galactic Slayer Armour Set and what wearing all of them gives.
+status: published
+===
+The **Galactic Slayer Armour Set** is a Slayer armour set of 3 pieces. Wearing all of them gives **+50% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Galactic Slayer Armour Set, worn](/assets/wiki/images/sets/galactic-slayer-armour-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9246]] | full helmet |
+| [[item:9247]] | platebody |
+| [[item:9248]] | legs |
+
+Each piece's page says where it comes from.

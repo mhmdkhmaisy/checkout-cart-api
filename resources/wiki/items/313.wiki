@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Fishing bait** is an item. It is sold in the **Master Fisher's Items** for 1 [[item:10835]].
+**Fishing bait** is an item. It is sold in the [[Master Fisher's Items]] for 1 [[item:10835]].

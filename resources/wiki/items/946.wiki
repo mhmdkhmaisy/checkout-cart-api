@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Wilfred's Items.
 status: published
 ===
-**Knife** is an item. It is sold in the **Wilfred's Items** for 1 [[item:10835]].
+**Knife** is an item. It is sold in the [[Wilfred's Items]] for 1 [[item:10835]].

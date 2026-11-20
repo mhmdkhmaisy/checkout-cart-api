@@ -28,7 +28,7 @@ Every 12 hours, your first claim that finds votes also gives **5 [[item:8773|Tha
 
 Click a [[item:19670|Vote scroll]] to use it. Each scroll gives:
 
-- **1 voting point**, spent in the Voting Rewards Store (see [[Voting Points]]);
+- **1 voting point**, spent in the [[Voting Rewards Store]] (see [[Voting Points]]);
 - **15 minutes** of the vote boost: **+50% drop rate and x1.5 damage** while it runs.
 
 The boost time adds up when you use several scrolls, and it shows as a potion timer on your screen (see [[Potions]]). The item's other option uses every scroll in your inventory at once.

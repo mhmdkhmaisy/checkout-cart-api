@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Big fishing net** is an item. It is sold in the **Master Fisher's Items** for 3 [[item:10835]].
+**Big fishing net** is an item. It is sold in the [[Master Fisher's Items]] for 3 [[item:10835]].

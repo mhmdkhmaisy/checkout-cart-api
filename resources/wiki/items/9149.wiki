@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Wandering Merchant Shop.
 status: published
 ===
-**Wanderer DR Booster** is an item. It is sold in the **Wandering Merchant Shop** for 1,000 [[item:732]].
+**Wanderer DR Booster** is an item. It is sold in the [[Wandering Merchant Shop]] for 1,000 [[item:732]].

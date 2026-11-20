@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **Starters store** for 10 [[item:19864]].
+- Sold in the [[Starters store]] for 10 [[item:19864]].
 - Reward for stage 1 of the [[Getting Started|Starter Zone]] (50 of them), for 5 [[npc:12815]] kills.
 - Reward for stage 4 of the [[Getting Started|Starter Zone]] (250 of them), for 20 [[npc:11307]] kills.
 - Reward for the Adventure task *Claim a vote scroll* (25 of them).

@@ -4,6 +4,6 @@ category: Items
 summary: Body armour, sold in the Crafting Items.
 status: published
 ===
-**Uncut red topaz** is an item worn in the body slot. It is sold in the **Crafting Items** for 1 [[item:10835]].
+**Uncut red topaz** is an item worn in the body slot. It is sold in the [[Crafting Items]] for 1 [[item:10835]].
 
 {{stats item=1629}}

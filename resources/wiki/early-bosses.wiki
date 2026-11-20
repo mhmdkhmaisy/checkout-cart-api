@@ -29,11 +29,11 @@ All four use the teleport menu (Ctrl+T): the Cursed Brothers under **Minigames**
 | Brother | Style | Max hit |
 |---|---|---|
 | Ahrim | magic | 125 |
-| Dharok | melee | 200 |
+| [[npc:2026|Dharok]] | melee | 200, plus 20% of the health he has lost |
 | Guthan | melee | 130 |
 | Karil | ranged | 130 |
 | Torag | melee | 140 |
-| Verac | melee | 140 |
+| [[npc:2030|Verac]] | melee, ignores protection prayers | 140 |
 
 Each brother has **150,000 HP** in the crypt.
 

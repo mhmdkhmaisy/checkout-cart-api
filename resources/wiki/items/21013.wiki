@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, made with the item upgrader and found in the Summer Casket and Toolkit.
 status: published
 ===
-**Owner (U) Body** is an item worn in the body slot.
+**Owner (U) Body** is an item worn in the body slot. It is part of the [[Owner (U) Set]].
 
 {{stats item=21013}}
 

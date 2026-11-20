@@ -1,0 +1,35 @@
+title: Apex Set
+slug: apex-set
+category: Sets
+summary: The 5 pieces of the Apex Set and what wearing all of them gives.
+status: published
+===
+The **Apex Set** is an armour set of 5 pieces. Wearing all of them gives **+40% drop rate and +8% crit damage** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Apex Set, worn](/assets/wiki/images/sets/apex-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9350]] | full helmet |
+| [[item:9353]] | cape |
+| [[item:9351]] | platebody |
+| [[item:9352]] | legs |
+| [[item:9357]] | aura |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:17888]]
+- [[item:16598]]
+- [[item:18992]]
+- [[item:18993]]
+- [[item:17838]]
+- [[item:17839]]
+
+Each piece's page says where it comes from.

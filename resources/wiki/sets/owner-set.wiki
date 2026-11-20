@@ -1,0 +1,31 @@
+title: Owner Set
+slug: owner-set
+category: Sets
+summary: The 5 pieces of the Owner Set and what wearing all of them gives.
+status: published
+===
+The **Owner Set** is an armour set of 5 pieces. Wearing all of them gives **+25% drop rate and +5% crit damage** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Owner Set, worn](/assets/wiki/images/sets/owner-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9408]] | full helmet |
+| [[item:9409]] | platebody |
+| [[item:9410]] | legs |
+| [[item:9411]] | gloves |
+| [[item:9412]] | boots |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

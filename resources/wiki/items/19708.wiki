@@ -4,6 +4,6 @@ category: Items
 summary: Headgear, sold in the Prestige Points Store.
 status: published
 ===
-**Investigator's hat** is an item worn in the head slot. It is sold in the **Prestige Points Store** for 2,000 Prestige Points.
+**Investigator's hat** is an item worn in the head slot. No shop players can reach sells it today.
 
 {{stats item=19708}}

@@ -4,6 +4,6 @@ category: Items
 summary: Weapon, sold in the Smuggler's Items.
 status: published
 ===
-**Yew shortbow** is a weapon. It is sold in the **Smuggler's Items** for 1 [[item:10835]].
+**Yew shortbow** is a weapon. No shop players can reach sells it today.
 
 {{stats item=857}}

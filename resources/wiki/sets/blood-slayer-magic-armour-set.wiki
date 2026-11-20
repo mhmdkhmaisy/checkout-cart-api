@@ -1,0 +1,19 @@
+title: Blood Slayer Magic Armour Set
+slug: blood-slayer-magic-armour-set
+category: Sets
+summary: The 3 pieces of the Blood Slayer Magic Armour Set and what wearing all of them gives.
+status: published
+===
+The **Blood Slayer Magic Armour Set** is a Slayer armour set of 3 pieces. Wearing all of them gives **+25% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Blood Slayer Magic Armour Set, worn](/assets/wiki/images/sets/blood-slayer-magic-armour-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:10164]] | full helmet |
+| [[item:10900]] | platebody |
+| [[item:10901]] | legs |
+
+Each piece's page says where it comes from.

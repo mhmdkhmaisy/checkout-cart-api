@@ -69,7 +69,7 @@
                     @foreach ($npcs as $npc)
                         <li>
                             <a href="{{ route('wiki.npc', $npc->npc_id) }}">{{ $npc->name }}</a>
-                            <small>lvl {{ number_format($npc->combat) }}@if ($npc->slayer_level > 0) &middot; Slayer {{ $npc->slayer_level }}@endif</small>
+                            <small>lvl {{ number_format($npc->combat) }}@if ($npc->slayer_task) &middot; {{ $npc->slayer_task }} Slayer@endif</small>
                         </li>
                     @endforeach
                 </ul>

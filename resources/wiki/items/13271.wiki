@@ -4,6 +4,6 @@ category: Items
 summary: Gloves, sold in the Loyalty Points Store.
 status: published
 ===
-**Goku Gloves** is an item worn in the hands slot. It is sold in the **Loyalty Points Store** for 200,000 Loyalty Points.
+**Goku Gloves** is an item worn in the hands slot. It is sold in the [[Loyalty Points Store]] for 200,000 Loyalty Points.
 
 {{stats item=13271}}

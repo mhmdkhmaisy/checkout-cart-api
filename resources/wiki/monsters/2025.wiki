@@ -1,0 +1,23 @@
+type: npc
+subject: 2025
+category: Monsters
+summary: The magic user of the Cursed Brothers: raised from the east sarcophagus of the Cursed Crypt, 150,000 HP, hits up to 125.
+status: published
+===
+**Ahrim the Blighted** is one of the six brothers of the [[Cursed Brothers]] minigame, and the only one who fights with magic. You raise him from his sarcophagus in the Cursed Crypt and must kill him, with his five brothers, before the chest pays out.
+
+## Where
+- Ctrl+T (or `::teleport`), then **Minigames > Cursed Brothers**.
+- His sarcophagus is at the end of the **east corridor**. Click it to raise him ("You dare disturb my rest!"); he attacks you straight away.
+- Every player has their own copy of the crypt, so he only ever fights you.
+- He may also be the run's hidden guardian: if you open the chest before he is dead, he rises there instead.
+
+## Combat
+- Combat level 98, **150,000 HP** in the crypt.
+- **Magic** only: he casts Fire Wave, Earth Wave or Water Wave, up to **125** a hit.
+- He is slow: one cast every 4.2 seconds.
+- His defence is lowest against ranged, so a ranged weapon kills him fastest.
+- **Dampen Magic** cuts his hits (see [[Prayers]]).
+
+## Rewards
+He drops nothing himself. Once all six brothers of the run are dead, the crypt's chest gives **1 [[Barrows Points|Barrows Point]]** and sometimes a Cursed weapon or armour piece, such as the [[item:19327|Cursed staff]]. See [[Cursed Brothers]] for the full list and the [[Cursed Barrows Shop|crypt keeper's shop]].

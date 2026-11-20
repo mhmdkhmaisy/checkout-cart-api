@@ -1,0 +1,19 @@
+title: Global Boss Shop
+slug: global-boss-shop
+category: Shops
+summary: What the Global Boss Shop sells and for how much.
+status: published
+===
+The **Global Boss Shop** sells items for [[item:21028|Global Boss Token]]. Click a [[item:21028|Global Boss Token]] in your inventory.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:19935]] | 10 |
+| [[item:19936]] | 20 |
+| [[item:14025]] | 100 |
+| [[item:14024]] | 250 |
+| [[item:18339]] | 500 |
+
+Prices are in [[item:21028|Global Boss Token]]. See [[Currencies]] for where each currency comes from.

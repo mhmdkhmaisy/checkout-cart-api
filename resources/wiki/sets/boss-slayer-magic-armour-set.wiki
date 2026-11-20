@@ -1,0 +1,19 @@
+title: Boss Slayer Magic Armour Set
+slug: boss-slayer-magic-armour-set
+category: Sets
+summary: The 3 pieces of the Boss Slayer Magic Armour Set and what wearing all of them gives.
+status: published
+===
+The **Boss Slayer Magic Armour Set** is a Slayer armour set of 3 pieces. Wearing all of them gives **+30% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Boss Slayer Magic Armour Set, worn](/assets/wiki/images/sets/boss-slayer-magic-armour-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9228]] | full helmet |
+| [[item:9229]] | platebody |
+| [[item:9230]] | legs |
+
+Each piece's page says where it comes from.

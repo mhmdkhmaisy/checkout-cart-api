@@ -22,7 +22,7 @@ Some potions run on a **timer** instead of lasting until you take damage. Click 
 | [[item:11809|Aggressive potion]] | Monsters near you attack you without being clicked, so you can stand still and fight | 5 minutes per dose (4 doses) |
 | [[item:9126|Agression potion]] | The same | 5 minutes, and it isn't used up |
 
-The Aggressive potion doesn't work in the Elite zones. Buy it in the Slayer Points Store (250 [[Slayer Points]]) or the Donation Shop (50 [[Donation Points]]); the [[npc:12802|Aquatic Frost Beast]] and [[npc:12838|Maleficent Dragon]] drop it too. The Agression potion is made in the [[Item Upgrader]] from 50 Aggressive potions, 15M [[item:7629|Mob tickets]], 5 [[item:14818|Diamond Taxbags]] and a [[item:9198|Booster Shards (i)]], at 20%.
+The Aggressive potion doesn't work in the Elite zones. Buy it in the [[Slayer Points Store]] (250 [[Slayer Points]]) or the Donation Shop (50 [[Donation Points]]); the [[npc:12802|Aquatic Frost Beast]] and [[npc:12838|Maleficent Dragon]] drop it too. The Agression potion is made in the [[Item Upgrader]] from 50 Aggressive potions, 15M [[item:7629|Mob tickets]], 5 [[item:14818|Diamond Taxbags]] and a [[item:9198|Booster Shards (i)]], at 20%.
 
 ## Combat stat potions
 
@@ -36,7 +36,7 @@ These hold your Attack, Strength, Defence, Ranged and Magic at a fixed level whi
 | [[item:9197|Godly Potion]] | 300 | 5 minutes |
 | [[item:9131|Godly Potion (i)]] | 300 | 15 minutes |
 
-A stronger one replaces a weaker one, and the Eternal Potion can't be drunk while an Owner Potion runs. Buy Eternal Potions from the Voting Rewards Store (20 [[Voting Points]]) or the Donation Store (100 [[Donation Points]]). The others are made from it, step by step, in the [[Item Upgrader]] (Extras tab).
+A stronger one replaces a weaker one, and the Eternal Potion can't be drunk while an Owner Potion runs. Buy Eternal Potions from the [[Voting Rewards Store]] (20 [[Voting Points]]) or the [[Donation Shop|Donation Store]] (100 [[Donation Points]]). The others are made from it, step by step, in the [[Item Upgrader]] (Extras tab).
 
 ## Drop rate and damage boosts
 

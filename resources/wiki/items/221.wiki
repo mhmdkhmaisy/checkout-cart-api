@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Eye of newt** is an item. It is sold in the **Herblore Store** for 1 [[item:10835]].
+**Eye of newt** is an item. It is sold in the [[Herblore Store]] for 1 [[item:10835]].

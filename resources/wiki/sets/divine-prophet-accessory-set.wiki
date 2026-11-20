@@ -1,0 +1,21 @@
+title: Divine Prophet Accessory Set
+slug: divine-prophet-accessory-set
+category: Sets
+summary: The 5 pieces of the Divine Prophet Accessory Set and what wearing all of them gives.
+status: published
+===
+The **Divine Prophet Accessory Set** is a cosmetic set of 5 pieces. Wearing all of them gives **x1.5 damage and +2% crit damage** on top of each piece's own stats. As a cosmetic set it counts from your cosmetic override slots, not from the gear you wear. See [[Set Effects]] for how sets work.
+
+![The full Divine Prophet Accessory Set, worn](/assets/wiki/images/sets/divine-prophet-accessory-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:17859]] | cape |
+| [[item:17860]] | amulet |
+| [[item:17863]] | shield |
+| [[item:17861]] | ring |
+| [[item:17862]] | aura |
+
+Each piece's page says where it comes from.

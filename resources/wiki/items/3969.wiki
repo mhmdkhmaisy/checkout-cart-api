@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, dropped by 5 monsters.
 status: published
 ===
-**Forgotten Gloves** is an item worn in the hands slot.
+**Forgotten Gloves** is an item worn in the hands slot. It is part of the [[Forgotten Set]].
 
 {{stats item=3969}}
 

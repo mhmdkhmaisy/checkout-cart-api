@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Raw dusk eel** is an item. It is sold in the **Smuggler's Items** for 4,568 [[item:10835]].
+**Raw dusk eel** is an item. No shop players can reach sells it today.

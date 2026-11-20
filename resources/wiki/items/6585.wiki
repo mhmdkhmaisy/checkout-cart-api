@@ -4,6 +4,6 @@ category: Items
 summary: Necklace, sold in the Member Store II.
 status: published
 ===
-**Amulet of fury** is an item worn in the neck slot. It is sold in the **Member Store II** for 12,500,000 [[item:10835]].
+**Amulet of fury** is an item worn in the neck slot. No shop players can reach sells it today.
 
 {{stats item=6585}}

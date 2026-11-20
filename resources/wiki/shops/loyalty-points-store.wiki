@@ -1,0 +1,28 @@
+title: Loyalty Points Store
+slug: loyalty-points-store
+category: Shops
+summary: What the Loyalty Points Store sells and for how much.
+status: published
+===
+The **Loyalty Points Store** sells items for [[Loyalty Points]]. Open the **Loyalty Point Shop** at home. See [[Loyalty Points]].
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:19936]] | 25,000 |
+| [[item:14025]] | 250,000 |
+| [[item:16465]] | 10,000 |
+| [[item:15039]] | 50,000 |
+| [[item:15040]] | 50,000 |
+| [[item:15041]] | 50,000 |
+| [[item:15042]] | 50,000 |
+| [[item:15043]] | 50,000 |
+| [[item:13101]] | 100,000 |
+| [[item:13272]] | 200,000 |
+| [[item:13274]] | 200,000 |
+| [[item:13273]] | 200,000 |
+| [[item:13271]] | 200,000 |
+| [[item:13275]] | 200,000 |
+
+Prices are in [[Loyalty Points]]. See [[Currencies]] for where each currency comes from.

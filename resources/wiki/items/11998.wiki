@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Merchant's Store.
 status: published
 ===
-**Scimitar** is an item. It is sold in the **Merchant's Store** for 2 [[item:10835]].
+**Scimitar** is an item. No shop players can reach sells it today.

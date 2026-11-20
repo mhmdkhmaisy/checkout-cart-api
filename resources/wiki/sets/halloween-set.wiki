@@ -1,0 +1,19 @@
+title: Halloween Set
+slug: halloween-set
+category: Sets
+summary: The 3 pieces of the Halloween Set and what wearing all of them gives.
+status: published
+===
+The **Halloween Set** is a cosmetic set of 3 pieces. Wearing all of them gives **x1.25 damage** on top of each piece's own stats. As a cosmetic set it counts from your cosmetic override slots, not from the gear you wear. See [[Set Effects]] for how sets work.
+
+![The full Halloween Set, worn](/assets/wiki/images/sets/halloween-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:11564]] | full helmet |
+| [[item:11565]] | body |
+| [[item:11566]] | legs |
+
+Each piece's page says where it comes from.

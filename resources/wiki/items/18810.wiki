@@ -8,11 +8,11 @@ status: published
 
 ## How to get it
 
-- Sold in the **Afk Shop** for 300,000 [[item:21033]].
-- Sold in the **Donation Shop** for 2,000 Donation Points.
-- Sold in the **Event Token Store** for 4,000 Event Token.
-- Sold in the **Slayer Points Store** for 2,000 Slayer Points.
-- Sold in the **Spring Gem Shop** for 2 Spring Gem.
+- Sold in the [[Afk Shop]] for 300,000 [[item:21033]].
+- Sold in the [[Donation Shop]] for 2,000 Donation Points.
+- Sold in the [[Event Token Store]] for 4,000 Event Token.
+- Sold in the [[Slayer Points Store]] for 2,000 Slayer Points.
+- Sold in the [[Spring Gem Shop]] for 2 Spring Gem.
 - Can be found in the [[item:17880]] (5 or 10 or 20 or 25 at a time).
 - Can be found in the [[item:17878]] (3 or 10 or 15 or 25 at a time).
 - Can be found in the [[item:9119]] (1 or 3 or 10 or 20 at a time).

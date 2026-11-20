@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, made with the item upgrader and found in the Solaris Casket and Omni Casket.
 status: published
 ===
-**Galactic Slayer Helm** is an item worn in the head slot.
+**Galactic Slayer Helm** is an item worn in the head slot. It is part of the [[Galactic Slayer Armour Set]].
 
 {{stats item=9246}}
 

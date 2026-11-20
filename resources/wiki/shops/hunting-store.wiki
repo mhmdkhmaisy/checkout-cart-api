@@ -1,0 +1,16 @@
+title: Hunting Store
+slug: hunting-store
+category: Shops
+summary: What the Hunting Store sells and for how much.
+status: published
+===
+The **Hunting Store** sells items for [[item:10835|Aragon Taxbags]]. Trade with the **Hunting expert** in the skilling area (Skills teleports).
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:10010]] | 1 |
+| Impling jar | 1 |
+
+Prices are in [[item:10835|Aragon Taxbags]]. See [[Currencies]] for where each currency comes from.

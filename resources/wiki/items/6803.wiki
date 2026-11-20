@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **Slayer Points Store** for 3,000 Slayer Points.
+- Sold in the [[Slayer Points Store]] for 3,000 Slayer Points.
 
 {{droppedby item=6803}}
 

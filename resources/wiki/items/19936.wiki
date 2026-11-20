@@ -8,18 +8,16 @@ status: published
 
 ## How to get it
 
-- Sold in the **Afk Shop** for 10,000 [[item:21033]].
-- Sold in the **Event Token Store** for 40 Event Token.
-- Sold in the **Global Boss Shop** for 20 [[item:21028]].
-- Sold in the **Loyalty Points Store** for 25,000 Loyalty Points.
-- Sold in the **MOB Ticket Store** for 100,000 [[item:7629]].
-- Sold in the **Prestige Points Store** for 1,000 Prestige Points.
-- Sold in the **Slayer Points Store** for 175 Slayer Points.
-- Sold in the **Slayer Store**.
+- Sold in the [[Afk Shop]] for 10,000 [[item:21033]].
+- Sold in the [[Event Token Store]] for 40 Event Token.
+- Sold in the [[Global Boss Shop]] for 20 [[item:21028]].
+- Sold in the [[Loyalty Points Store]] for 25,000 Loyalty Points.
+- Sold in the [[MOB Ticket Store]] for 100,000 [[item:7629]].
+- Sold in the [[Slayer Points Store]] for 175 Slayer Points.
 - Sold in the **Token Shop** for 75,000 Colorful tokens.
-- Sold in the **Trivia Rewards Store** for 45 Trivia Points.
-- Sold in the **Valentine Shop** for 1,000 Valentine Heart.
-- Sold in the **VIP Store** for 20,000 Vip Points.
+- Sold in the [[Trivia Rewards Store]] for 45 Trivia Points.
+- Sold in the [[Valentine Shop]] for 1,000 Valentine Heart.
+- Sold in the [[VIP Store]] for 20,000 Vip Points.
 - Can be found in the [[item:14025]].
 - Can be found in the [[item:4556]].
 

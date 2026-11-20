@@ -14,7 +14,7 @@ class WikiDiff
 {
     private const NPC_FIELDS = [
         'name', 'examine', 'combat', 'hitpoints', 'armor', 'max_hit', 'size', 'attack_speed', 'aggressive',
-        'attackable', 'respawn_ticks', 'slayer_level', 'drop_table_key', 'category',
+        'attackable', 'respawn_ticks', 'slayer_level', 'slayer_task', 'drop_table_key', 'category',
     ];
 
     private const ITEM_FIELDS = [

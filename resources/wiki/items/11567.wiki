@@ -10,6 +10,6 @@ status: published
 
 ## How to get it
 
-- Sold in the **Halloween Shop** for 6 Pumpkin Head.
+- Sold in the [[Halloween Shop]] for 6 Pumpkin Head.
 
 {{droppedby item=11567}}

@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Sir Kay's items.
 status: published
 ===
-**Extreme defence (3)** is an item. It is sold in the **Sir Kay's items** for 1 [[item:10835]].
+**Extreme defence (3)** is an item. It is sold in the [[Sir Kay's items]] for 1 [[item:10835]].

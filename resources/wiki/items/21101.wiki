@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Voting Rewards Store and Donation Shop.
 status: published
 ===
-**Unlimited Prayer Scroll** is an item. It is sold in the **Donation Shop** for 20 Donation Points. It is sold in the **Voting Rewards Store** for 10 Voting Points.
+**Unlimited Prayer Scroll** is an item. It is sold in the [[Donation Shop]] for 20 Donation Points. It is sold in the [[Voting Rewards Store]] for 10 Voting Points.

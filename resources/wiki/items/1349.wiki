@@ -4,6 +4,6 @@ category: Items
 summary: Weapon, sold in the Wilfred's Items.
 status: published
 ===
-**Iron hatchet** is a weapon. It is sold in the **Wilfred's Items** for 1 [[item:10835]].
+**Iron hatchet** is a weapon. It is sold in the [[Wilfred's Items]] for 1 [[item:10835]].
 
 {{stats item=1349}}

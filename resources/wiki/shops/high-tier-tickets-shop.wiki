@@ -1,0 +1,20 @@
+title: High-Tier Tickets Shop
+slug: high-tier-tickets-shop
+category: Shops
+summary: What the High-Tier Tickets Shop sells and for how much.
+status: published
+===
+The **High-Tier Tickets Shop** sells items for [[item:6532|High-tier Tickets]]. Click a [[item:6532|High-Tier Ticket]] in your inventory.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:9323]] | 30 |
+| [[item:9265]] | 75 |
+| [[item:13441]] | 250 |
+| [[item:9402]] | 500 |
+| [[item:11585]] | 1,500 |
+| [[item:11322]] | 2,000 |
+
+Prices are in [[item:6532|High-tier Tickets]]. See [[Currencies]] for where each currency comes from.

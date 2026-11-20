@@ -4,7 +4,7 @@ category: Items
 summary: Ring, made with the item upgrader.
 status: published
 ===
-**Divine Prophet Ring** is an item worn in the ring slot.
+**Divine Prophet Ring** is an item worn in the ring slot. It is part of the [[Divine Prophet Accessory Set]].
 
 {{stats item=17861}}
 

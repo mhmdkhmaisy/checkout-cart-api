@@ -1,0 +1,33 @@
+title: Godly (i) Set
+slug: godly-i-set
+category: Sets
+summary: The 5 pieces of the Godly (i) Set and what wearing all of them gives.
+status: published
+===
+The **Godly (i) Set** is an armour set of 5 pieces. Wearing all of them gives **+35% drop rate and +7% crit damage** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Godly (i) Set, worn](/assets/wiki/images/sets/godly-i-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:3298]] | full helmet |
+| [[item:3293]] | platebody |
+| [[item:3294]] | legs |
+| [[item:3295]] | gloves |
+| [[item:3296]] | boots |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:17888]]
+- [[item:16598]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

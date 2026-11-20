@@ -22,6 +22,6 @@ status: published
 
 ### The ShadowLord Pet
 
-The [[item:19829|ShadowLord Pet]] is not a drop: it costs 2,000 [[item:19864|Starter Tickets]] in the Starters store. While it follows you it gives +5% drop rate and +5% damage.
+The [[item:19829|ShadowLord Pet]] is not a drop: it costs 2,000 [[item:19864|Starter Tickets]] in the [[Starters store]]. While it follows you it gives +5% drop rate and +5% damage.
 
 {{drops npc=11380}}

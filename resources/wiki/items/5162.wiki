@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Claw Token Shop.
 status: published
 ===
-**Pet Charizard** is an item. It is sold in the **Claw Token Shop** for 20 Claws Tokens.
+**Pet Charizard** is an item. No shop players can reach sells it today.

@@ -163,7 +163,7 @@ These are the odds at 0% drop rate. Your drop rate bonus makes them better (see 
 
 ### Starter Tickets and the Starters store
 
-[[item:19864|Starter Tickets]] drop from every Vale monster, and from [[item:11238|Baby impling jars]] (25) and [[item:11240|Young impling jars]] (45). Click the tickets to open the **Starters store**, or talk to the **Starter Shop** NPC at home.
+[[item:19864|Starter Tickets]] drop from every Vale monster, and from [[item:11238|Baby impling jars]] (25) and [[item:11240|Young impling jars]] (45). Click the tickets to open the **[[Starters store]]**, or talk to the **Starter Shop** NPC at home.
 
 | Starters store item | Price (tickets) |
 |---|---|

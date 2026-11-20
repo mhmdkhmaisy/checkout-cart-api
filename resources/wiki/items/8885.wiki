@@ -4,7 +4,7 @@ category: Items
 summary: Leg armour, made with the item upgrader.
 status: published
 ===
-**Boss Slayer Melee Platelegs** is an item worn in the legs slot.
+**Boss Slayer Melee Platelegs** is an item worn in the legs slot. It is part of the [[Boss Slayer Melee Armour Set]].
 
 {{stats item=8885}}
 

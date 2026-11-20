@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Herblore Store.
 status: published
 ===
-**Jangerberries** is an item. It is sold in the **Herblore Store** for 2 [[item:10835]].
+**Jangerberries** is an item. It is sold in the [[Herblore Store]] for 2 [[item:10835]].

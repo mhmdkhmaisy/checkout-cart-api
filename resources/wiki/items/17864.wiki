@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, made with the item upgrader.
 status: published
 ===
-**Divine Prophet Helmet** is an item worn in the head slot.
+**Divine Prophet Helmet** is an item worn in the head slot. It is part of the [[Divine Prophet Set]].
 
 {{stats item=17864}}
 

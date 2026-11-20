@@ -1,0 +1,49 @@
+title: Herblore Store
+slug: herblore-store
+category: Shops
+summary: What the Herblore Store sells and for how much.
+status: published
+===
+The **Herblore Store** sells items for [[item:10835|Aragon Taxbags]]. Trade with the **Druid Spirit** in the skilling area (Skills teleports).
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:249]] | 1 |
+| [[item:251]] | 1 |
+| [[item:253]] | 1 |
+| [[item:255]] | 1 |
+| [[item:257]] | 1 |
+| [[item:2998]] | 1 |
+| [[item:12172]] | 2 |
+| [[item:259]] | 2 |
+| [[item:14854]] | 2 |
+| [[item:261]] | 2 |
+| [[item:263]] | 2 |
+| [[item:3000]] | 2 |
+| [[item:265]] | 2 |
+| [[item:2481]] | 3 |
+| [[item:267]] | 3 |
+| [[item:269]] | 10 |
+| [[item:221]] | 1 |
+| [[item:235]] | 1 |
+| [[item:225]] | 1 |
+| [[item:223]] | 1 |
+| [[item:1975]] | 1 |
+| [[item:239]] | 1 |
+| [[item:9736]] | 1 |
+| [[item:231]] | 1 |
+| [[item:2970]] | 2 |
+| [[item:241]] | 2 |
+| [[item:245]] | 2 |
+| [[item:3138]] | 2 |
+| [[item:247]] | 2 |
+| [[item:6693]] | 3 |
+| [[item:5972]] | 3 |
+| [[item:4621]] | 3 |
+| [[item:9594]] | 4 |
+| [[item:12539]] | 4 |
+| Vial of water | 1 |
+
+Prices are in [[item:10835|Aragon Taxbags]]. See [[Currencies]] for where each currency comes from.

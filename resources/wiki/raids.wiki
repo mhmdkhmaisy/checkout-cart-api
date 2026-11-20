@@ -28,7 +28,7 @@ The Sanctum and the Tombs each have four difficulties, Easy to Elite, unlocked o
 
 ## Points and the raid shops
 
-The Chamber of Aragon, the Sanctum and the Tombs each give 1 point per run, at any difficulty. Talk to **Georgie**, the raid master at home, to spend them in the Chamber of Aragon Shop, the Sanctum of the Lost Kings Shop or the Tomb of Osiris Shop. Each raid's page lists its shop.
+The Chamber of Aragon, the Sanctum and the Tombs each give 1 point per run, at any difficulty. Talk to **Georgie**, the raid master at home, to spend them in the [[Chamber of Aragon Shop]], the [[Sanctum of the Lost Kings Shop]] or the [[Tomb of Osiris Shop]]. Each raid's page lists its shop.
 
 ## Raid chests
 

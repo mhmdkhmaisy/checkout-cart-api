@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, made with the item upgrader.
 status: published
 ===
-**Slayer Magic Platebody** is an item worn in the body slot.
+**Slayer Magic Platebody** is an item worn in the body slot. It is part of the [[Slayer Magic Armour Set]].
 
 {{stats item=9215}}
 

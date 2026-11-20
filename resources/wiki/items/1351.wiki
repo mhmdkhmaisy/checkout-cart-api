@@ -4,6 +4,6 @@ category: Items
 summary: Weapon, sold in the Wilfred's Items and Smuggler's Items.
 status: published
 ===
-**Bronze hatchet** is a weapon. It is sold in the **Smuggler's Items** for 1 [[item:10835]]. It is sold in the **Wilfred's Items** for 1 [[item:10835]].
+**Bronze hatchet** is a weapon. It is sold in the [[Wilfred's Items]] for 1 [[item:10835]].
 
 {{stats item=1351}}

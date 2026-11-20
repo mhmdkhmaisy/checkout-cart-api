@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, made with the item upgrader and found in the Mythical Casket.
 status: published
 ===
-**Jinni Helmet+** is an item worn in the head slot.
+**Jinni Helmet+** is an item worn in the head slot. It is part of the [[Jinni Set]].
 
 {{stats item=13699}}
 

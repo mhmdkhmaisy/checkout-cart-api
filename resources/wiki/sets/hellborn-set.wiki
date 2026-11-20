@@ -1,0 +1,31 @@
+title: Hellborn Set
+slug: hellborn-set
+category: Sets
+summary: The 5 pieces of the Hellborn Set and what wearing all of them gives.
+status: published
+===
+The **Hellborn Set** is an armour set of 5 pieces. Wearing all of them gives **+20% drop rate** on top of each piece's own stats. See [[Set Effects]] for how sets work.
+
+![The full Hellborn Set, worn](/assets/wiki/images/sets/hellborn-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9530]] | full helmet |
+| [[item:9531]] | platebody |
+| [[item:9532]] | legs |
+| [[item:9533]] | boots |
+| [[item:9534]] | gloves |
+
+## Substitutes
+
+Each of these counts as one piece of the set, so it can take the place of a piece you don't wear:
+
+- [[item:9128]]
+- [[item:18991]]
+- [[item:9260]]
+- [[item:18992]]
+- [[item:18993]]
+
+Each piece's page says where it comes from.

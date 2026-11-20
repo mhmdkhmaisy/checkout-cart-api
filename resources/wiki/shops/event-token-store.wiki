@@ -1,0 +1,22 @@
+title: Event Token Store
+slug: event-token-store
+category: Shops
+summary: What the Event Token Store sells and for how much.
+status: published
+===
+The **Event Token Store** sells items for **Event Token**. Trade with the **Event Shop** at home.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:19935]] | 20 |
+| [[item:19936]] | 40 |
+| [[item:13233]] | 50 |
+| [[item:21029]] | 10 |
+| [[item:17889]] | 50 |
+| [[item:20435]] | 15 |
+| [[item:11809]] | 100 |
+| [[item:18810]] | 4,000 |
+
+Prices are in **Event Token**. See [[Currencies]] for where each currency comes from.

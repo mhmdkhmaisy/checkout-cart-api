@@ -20,7 +20,7 @@ The cave is shared with other players.
 
 ## Tasks
 
-Talk to the **Blood Imp** to get a task, check it or reset it. You can also use a [[item:8827|Blood Slayer gem]] (1 [[item:10835|Taxbag]] in Vannaka's Slayer Items shop). A Blood task is separate from your normal Slayer task, so you can hold one of each.
+Talk to the **Blood Imp** to get a task, check it or reset it. You can also use a [[item:8827|Blood Slayer gem]] (1 [[item:10835|Taxbag]] in Vannaka's [[Slayer Items|Slayer Items shop]]). A Blood task is separate from your normal Slayer task, so you can hold one of each.
 
 Each task is **50-70 kills** of one monster. [[npc:34|Blood Warriors]] come up twice as often as the others.
 

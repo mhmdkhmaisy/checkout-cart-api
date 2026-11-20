@@ -4,7 +4,7 @@ category: Items
 summary: Item, sold in the Blood Point Store.
 status: published
 ===
-**Bloody Attachment** is an item. It is sold in the **Blood Point Store** for 100 Bloodslayer Points.
+**Bloody Attachment** is an item. It is sold in the [[Blood Point Store]] for 100 Bloodslayer Points.
 
 ## Used to make
 

@@ -1,0 +1,20 @@
+title: Spring Gem Shop
+slug: spring-gem-shop
+category: Shops
+summary: What the Spring Gem Shop sells and for how much.
+status: published
+===
+The **Spring Gem Shop** sells items for **Spring Gem**. Click a [[item:5561|Spring Gem]] in your inventory.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| Ravana the Spring Devil Pet | 12 |
+| Mushroom Mask | 3 |
+| Mushroom Platebody | 3 |
+| Mushroom Platelegs | 3 |
+| Mushroom Bow | 10 |
+| [[item:18810]] | 2 |
+
+Prices are in **Spring Gem**. See [[Currencies]] for where each currency comes from.

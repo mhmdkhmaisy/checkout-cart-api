@@ -4,7 +4,7 @@ category: Items
 summary: Boots, made with the item upgrader and found in the Toolkit and Apex Casket.
 status: published
 ===
-**Owner Boots** is an item worn in the feet slot.
+**Owner Boots** is an item worn in the feet slot. It is part of the [[Owner Set]].
 
 {{stats item=9412}}
 

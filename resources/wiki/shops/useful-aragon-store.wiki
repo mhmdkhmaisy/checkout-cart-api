@@ -1,0 +1,19 @@
+title: Useful Aragon Store
+slug: useful-aragon-store
+category: Shops
+summary: What the Useful Aragon Store sells and for how much.
+status: published
+===
+The **Useful Aragon Store** sells items for [[item:10835|Aragon Taxbags]]. Open the **Useful Items Store** at home.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:21029]] | 10,000,000 |
+| [[item:17889]] | 30,000,000 |
+| [[item:20435]] | 20,000,000 |
+| [[item:9129]] | 50,000,000 |
+| [[item:4556]] | 100,000,000 |
+
+Prices are in [[item:10835|Aragon Taxbags]]. See [[Currencies]] for where each currency comes from.

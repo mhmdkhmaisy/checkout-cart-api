@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Smuggler's Items.
 status: published
 ===
-**Ranging potion (3)** is an item. It is sold in the **Smuggler's Items** for 5,402 [[item:10835]].
+**Ranging potion (3)** is an item. No shop players can reach sells it today.

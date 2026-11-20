@@ -1,0 +1,28 @@
+title: Starters store
+slug: starters-store
+category: Shops
+summary: What the Starters store sells and for how much.
+status: published
+===
+The **Starters store** sells items for [[item:19864|Starter Ticket]]. Open the **Starter Shop** at home, or click a [[item:19864|Starter Ticket]] in your inventory.
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:13073]] | 300 |
+| [[item:14926]] | 300 |
+| [[item:10835]] | 2 |
+| [[item:10852]] | 10 |
+| [[item:5085]] | 200 |
+| [[item:5086]] | 200 |
+| [[item:5087]] | 200 |
+| [[item:4772]] | 200 |
+| [[item:4771]] | 200 |
+| [[item:4770]] | 200 |
+| [[item:14561]] | 200 |
+| [[item:14562]] | 200 |
+| [[item:14560]] | 200 |
+| [[item:19829]] | 2,000 |
+
+Prices are in [[item:19864|Starter Ticket]]. See [[Currencies]] for where each currency comes from.

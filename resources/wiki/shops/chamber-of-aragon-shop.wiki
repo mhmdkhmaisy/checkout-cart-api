@@ -1,0 +1,18 @@
+title: Chamber of Aragon Shop
+slug: chamber-of-aragon-shop
+category: Shops
+summary: What the Chamber of Aragon Shop sells and for how much.
+status: published
+===
+The **Chamber of Aragon Shop** sells items for **Chamber of Aragon Points**. Right-click the **Raids Master** at home and open the Chamber of Aragon shop. See [[Chamber of Aragon]].
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:11314]] | 25 |
+| [[item:20980]] | 50 |
+| [[item:21042]] | 50 |
+| [[item:21122]] | 50 |
+
+Prices are in **Chamber of Aragon Points**. See [[Currencies]] for where each currency comes from.

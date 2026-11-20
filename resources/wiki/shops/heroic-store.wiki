@@ -1,0 +1,19 @@
+title: Heroic store
+slug: heroic-store
+category: Shops
+summary: What the Heroic store sells and for how much.
+status: published
+===
+The **Heroic store** sells items for [[item:21028|Global Boss Token]]. Open the **Heroic Shop** in the Super Donator Zone (`::szone`).
+
+## Stock
+
+| Item | Price |
+|---|---|
+| [[item:21059]] | 10 |
+| [[item:21055]] | 15 |
+| [[item:21058]] | 15 |
+| [[item:21056]] | 15 |
+| [[item:21057]] | 20 |
+
+Prices are in [[item:21028|Global Boss Token]]. See [[Currencies]] for where each currency comes from.

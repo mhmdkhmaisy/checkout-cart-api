@@ -4,6 +4,6 @@ category: Items
 summary: Boots, an Adventure task reward.
 status: published
 ===
-**Adventure Boots** is an item worn in the feet slot. It is a reward for the Adventure task *Complete Barrows Minigame*.
+**Adventure Boots** is an item worn in the feet slot. It is part of the [[Adventure Set]]. It is a reward for the Adventure task *Complete Barrows Minigame*.
 
 {{stats item=16494}}

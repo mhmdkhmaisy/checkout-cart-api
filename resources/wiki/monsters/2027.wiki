@@ -1,0 +1,23 @@
+type: npc
+subject: 2027
+category: Monsters
+summary: A melee brother of the Cursed Brothers, raised from the north-west sarcophagus of the Cursed Crypt: 150,000 HP, hits up to 130.
+status: published
+===
+**Guthan the Infested** is one of the six brothers of the [[Cursed Brothers]] minigame. He fights with a warspear. You raise him from his sarcophagus in the Cursed Crypt and must kill him, with his five brothers, before the chest pays out.
+
+## Where
+- Ctrl+T (or `::teleport`), then **Minigames > Cursed Brothers**.
+- His sarcophagus is at the end of the **north-west corridor**. Click it to raise him ("You dare disturb my rest!"); he attacks you straight away.
+- Every player has their own copy of the crypt, so he only ever fights you.
+- He may also be the run's hidden guardian: if you open the chest before he is dead, he rises there instead.
+
+## Combat
+- Combat level 115, **150,000 HP** in the crypt.
+- **Melee** only, up to **130** a hit, one swing every 4.2 seconds.
+- He has no special attack and does not heal.
+- His defence is lowest against magic.
+- **Dampen Melee** cuts his hits (see [[Prayers]]).
+
+## Rewards
+He drops nothing himself. Once all six brothers of the run are dead, the crypt's chest gives **1 [[Barrows Points|Barrows Point]]** and sometimes a Cursed weapon or armour piece, such as the Cursed [[item:16551|Platebody]]. See [[Cursed Brothers]] for the full list and the [[Cursed Barrows Shop|crypt keeper's shop]].

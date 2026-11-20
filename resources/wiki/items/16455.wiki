@@ -8,6 +8,6 @@ status: published
 
 ## How to get it
 
-- Sold in the **Valentine Shop** for 2,500 Valentine Heart.
+- Sold in the [[Valentine Shop]] for 2,500 Valentine Heart.
 
 {{droppedby item=16455}}

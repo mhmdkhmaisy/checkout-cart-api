@@ -1,0 +1,23 @@
+type: npc
+subject: 2028
+category: Monsters
+summary: The ranged brother of the Cursed Brothers, raised from the west sarcophagus of the Cursed Crypt: 150,000 HP, hits up to 130.
+status: published
+===
+**Karil the Tainted** is one of the six brothers of the [[Cursed Brothers]] minigame, and the only one who fights with ranged. You raise him from his sarcophagus in the Cursed Crypt and must kill him, with his five brothers, before the chest pays out.
+
+## Where
+- Ctrl+T (or `::teleport`), then **Minigames > Cursed Brothers**.
+- His sarcophagus is at the end of the **west corridor**. Click it to raise him ("You dare disturb my rest!"); he attacks you straight away.
+- Every player has their own copy of the crypt, so he only ever fights you.
+- He may also be the run's hidden guardian: if you open the chest before he is dead, he rises there instead.
+
+## Combat
+- Combat level 98, **150,000 HP** in the crypt.
+- **Ranged** only: he fires bolt racks from his crossbow, up to **130** a hit.
+- He attacks faster than his brothers: one shot every 3 seconds.
+- His defences are the highest of the six, so he takes the longest to kill.
+- **Dampen Range** cuts his hits (see [[Prayers]]).
+
+## Rewards
+He drops nothing himself. Once all six brothers of the run are dead, the crypt's chest gives **1 [[Barrows Points|Barrows Point]]** and sometimes a Cursed weapon or armour piece, such as the [[item:20571|Cursed Bow]]. See [[Cursed Brothers]] for the full list and the [[Cursed Barrows Shop|crypt keeper's shop]].
