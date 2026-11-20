@@ -13,7 +13,7 @@
     @include('wiki.partials.search-form')
     <nav class="wk-quicklinks" aria-label="Popular lists">
         <a href="{{ route('wiki.list', 'bosses') }}">Bosses</a>
-        <a href="{{ route('wiki.list', 'slayer') }}">Slayer</a>
+        <a href="{{ route('wiki.list', 'slayer') }}">Slayer monsters</a>
         <a href="{{ route('wiki.list', 'pets') }}">Pets</a>
         <a href="{{ route('wiki.list', 'rare-drops') }}">Rare drops</a>
         <a href="{{ route('wiki.lists') }}">All lists &rsaquo;</a>

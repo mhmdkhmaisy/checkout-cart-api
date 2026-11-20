@@ -10,12 +10,21 @@
             ['All lists', 'wiki.lists', [], 'list'],
             ['Random page', 'wiki.random', [], 'shuffle'],
         ],
+        'Guides' => [
+            ['Getting Started', 'wiki.page', ['getting-started']],
+            ['Slayer', 'wiki.page', ['slayer']],
+            ['Blood Slayer', 'wiki.page', ['blood-slayer']],
+            ['Galactic Slayer', 'wiki.page', ['galactic-slayer']],
+            ['Minigames', 'wiki.page', ['minigames']],
+            ['Raids', 'wiki.page', ['raids']],
+            ['Elite Bosses', 'wiki.page', ['elite-bosses']],
+        ],
         'Monsters' => [
             ['Bosses', 'wiki.list', ['bosses']],
             ['Group bosses', 'wiki.list', ['group-bosses']],
             ['Global bosses', 'wiki.list', ['global-bosses']],
             ['Elite zones', 'wiki.list', ['elite']],
-            ['Slayer', 'wiki.list', ['slayer']],
+            ['Slayer monsters', 'wiki.list', ['slayer']],
         ],
         'Items' => [
             ['Pets', 'wiki.list', ['pets']],
