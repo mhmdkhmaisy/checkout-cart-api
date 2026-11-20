@@ -206,3 +206,68 @@ Each phase is usable on its own. After phase 2, owners and editors can already b
 3. **Bonds:** from the server's `BOND_IDS`, sent as `items[].isBond` (section 3a).
 4. **Bosses and groups:** from the NPC's teleport category, sent as `npcs[].category` (section 3a).
 5. **Fan wiki content:** undecided. Import or rewrite is chosen before phase 5; nothing earlier depends on it.
+
+## 11. First-time setup on production (whole wiki)
+
+Run once, in this order. The site's code (wiki phases 1 to 4, guides, monster pages, renders) is all on `main`. The wiki stays private: only owners and wiki editors see `/wiki` until `WIKI_PUBLIC=true` at launch.
+
+**A. Host: code, settings, database** (SSH or the cPanel terminal, in the site folder)
+
+1. Get the code:
+   ```bash
+   git pull
+   ```
+2. Make an import token (copy the output):
+   ```bash
+   php -r "echo bin2hex(random_bytes(32));"
+   ```
+3. Add to the production `.env` (keep `PATCH_CDN_URL` as it is):
+   ```
+   WIKI_PUBLIC=false
+   WIKI_IMPORT_TOKEN=<the token from step 2>
+   ```
+4. Create the wiki tables (4 wiki migrations; `--force` because production asks for confirmation):
+   ```bash
+   php artisan migrate --force
+   ```
+5. Rebuild the caches, so the new routes and `.env` values are used:
+   ```bash
+   php artisan optimize:clear
+   php artisan optimize
+   php artisan view:cache
+   ```
+6. Check: log in as the owner and open `/wiki`. It loads, with no game data yet.
+
+**B. Your PC: game data** (remaster repo, `tools/wiki-export`)
+
+7. Copy `config.example.json` to `config.json` and paste the token from step 2 under `production`.
+8. Double-click `export.cmd` (or run `python tools/wiki-export/export.py`). It prints `Stored as draft import <id>` and a link.
+   - 401: the token in `config.json` differs from the `.env` one, or step 5 wasn't run after editing `.env`.
+   - 422: it lists what the site refused.
+9. Open the link (`/admin/wiki/imports/<id>`), check the counts and press **Publish** with the "stub pages" box **unticked**. On the first publish there is no previous import, so every NPC and every dropped or worn item counts as new, and the box would make about 6,700 empty draft pages. Step 10's `--stubs` makes stubs only for the ids the pages link to.
+
+**C. Host: written pages**
+
+10. Load the guides, then the 42 monster articles (both create the Guides and Monsters categories and the linked stubs):
+    ```bash
+    php artisan wiki:page resources/wiki --stubs
+    php artisan wiki:page resources/wiki/monsters --stubs
+    ```
+    Load the data (step 9) first: pages and stubs loaded before it are titled from link text and don't follow the game's names.
+11. Check: `/wiki`, `/wiki/getting-started`, a monster page such as Yippie (search for it; render in the infobox, one Drops table), and `/wiki/manage/review`. Under wanted pages, "Adventure Tasks" and "Early Bosses" are expected (not written yet).
+
+**D. Host: people and schedule**
+
+12. Add wiki editors at `/admin/wiki/editors`. They log in at `/login` and land on `/wiki`.
+13. Make sure the host's cron runs the Laravel scheduler every minute (the 03:00 cache manifest job already needs it). It also runs `wiki:prune-imports` on Sundays at 04:00:
+    ```
+    * * * * * cd <site folder> && php artisan schedule:run >> /dev/null 2>&1
+    ```
+
+**After the first setup**
+
+- **Game data changed:** run `export.cmd` on your PC, then press Publish on the link. From now on the "stub pages" box only adds the NPCs and items that are new since the previous import. If an export would leave out an item a page links to, add it to `tools/wiki-export/show.txt`.
+- **New or changed `.wiki` files in the repo:** on the host, `git pull`, then the `wiki:page` line for the file or folder. A page edited on the site since its last load is skipped. Run `php artisan wiki:export` first to keep that edit, or `--force` to replace it.
+- **Keeping site edits in git:** on the host, run `php artisan wiki:export`, copy the files it lists into the repo, and commit them.
+- **Code pulls that change routes or config:** `php artisan optimize:clear`, `php artisan optimize`, `php artisan view:cache`, and `php artisan migrate --force` when there are new migrations.
+- **Launch (phase 5, section 9):** fix `config/cache.php`, then set `WIKI_PUBLIC=true` and `WIKI_URL=/wiki` and run `php artisan optimize`.
