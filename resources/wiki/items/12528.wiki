@@ -1,0 +1,11 @@
+type: item
+subject: 12528
+category: Items
+summary: Item.
+status: published
+===
+**Challenger key** is an item.
+
+## How to get it
+
+- New players get 2 as part of the referral starting package (the "where did you hear about us" choice).

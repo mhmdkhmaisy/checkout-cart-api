@@ -60,7 +60,7 @@ Your first Vote scroll also completes the first Beginner Adventure task (see [[A
 
 ### Vote Vouchers and the Vote Chest
 
-A **Vote Voucher** is the key to the **Vote Chest** (at the chest area, `::chests`). Each voucher gives one reward:
+A [[item:9389|Vote Voucher]] is the key to the **Vote Chest** (at the chest area, `::chests`). Each voucher gives one reward:
 
 - **Common:** 20M [[item:10835|Taxbags]], 500K [[item:7629|Mob tickets]], 50 [[item:5606|Instance vouchers]], [[item:1464|$1]] / [[item:19935|$5]] / [[item:19936|$10]] / [[item:16455|$25]] bonds, caskets, and more.
 - **Rare** (approximate odds): [[item:19938|$50 bond]], [[item:5020|$100 bond]], [[item:14023|Diamond casket]] (1 in 500 each); [[item:13996|Mythical casket]] (1 in 750); a pet (1 in 1,500); [[item:17878|Eternal casket]] (1 in 5,000); [[item:13691|Gold battle pass]] (1 in 8,000); [[item:17880|Apex casket]] (1 in 9,500); [[item:9265|Hydrix casket]], [[item:10946|Platinum battle pass]], [[item:9323|Legendary pet box]] (1 in 19,000 each).

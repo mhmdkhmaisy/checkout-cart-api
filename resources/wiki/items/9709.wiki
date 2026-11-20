@@ -1,0 +1,11 @@
+type: item
+subject: 9709
+category: Items
+summary: Item.
+status: published
+===
+**Osirian Key (Easy)** is an item.
+
+## How to get it
+
+- Given for completing the Tomb of Osiris on Easy. The Osiris Master I achievement gives 25.

@@ -1,0 +1,13 @@
+type: item
+subject: 8763
+category: Items
+summary: Weapon.
+status: published
+===
+**Turkey Slayer III** is a weapon.
+
+{{stats item=8763}}
+
+## How to get it
+
+- The Pilgrim Elder upgrades a [[item:8761]] into this for 250,000 [[item:8769]] and 25,000 [[item:8771]].

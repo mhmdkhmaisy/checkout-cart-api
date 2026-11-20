@@ -1,0 +1,13 @@
+type: item
+subject: 16479
+category: Items
+summary: Boots.
+status: published
+===
+**Ascendant Boots** is an item worn in the feet slot.
+
+{{stats item=16479}}
+
+## How to get it
+
+- A reward for the Advanced Progression Book ([[item:9391]]) task "Complete Blood Slayer Tasks" (20 tasks).

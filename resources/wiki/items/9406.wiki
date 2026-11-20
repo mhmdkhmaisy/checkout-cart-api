@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- A rare from the Rift of the Titans chest (object 8439, opened with a Titan Key): one 1 in 650 roll for any rare, then one of 5 rares, so about 1 in 3,250 per key. Sacrificing [[item:18403]] at the chest (15,000 a time) lowers the 650 by 50, to at best 250 (about 1 in 1,250 each).
+- A rare from the Rift of the Titans chest (object 8439, opened with a [[item:5232]]): one 1 in 650 roll for any rare, then one of 5 rares, so about 1 in 3,250 per key. Sacrificing [[item:18403]] at the chest (15,000 a time) lowers the 650 by 50, to at best 250 (about 1 in 1,250 each).
 
 ## Used to make
 

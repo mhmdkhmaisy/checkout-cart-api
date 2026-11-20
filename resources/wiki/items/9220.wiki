@@ -1,0 +1,13 @@
+type: item
+subject: 9220
+category: Items
+summary: Weapon.
+status: published
+===
+**Prophet's Bow** is a weapon.
+
+{{stats item=9220}}
+
+## How to get it
+
+- Use an [[item:9221]] on a [[item:6038]].

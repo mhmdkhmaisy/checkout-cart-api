@@ -1,0 +1,13 @@
+type: item
+subject: 8761
+category: Items
+summary: Weapon.
+status: published
+===
+**Turkey Slayer II** is a weapon.
+
+{{stats item=8761}}
+
+## How to get it
+
+- The Pilgrim Elder upgrades a [[item:8753]] into this for 100,000 [[item:8769]] and 10,000 [[item:8771]].

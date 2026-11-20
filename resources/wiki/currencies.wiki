@@ -77,7 +77,7 @@ Bonds are worth a dollar value: [[item:1464|$1]], [[item:19935|$5]], [[item:1993
 | **Barrows Points** | each Cursed Brothers run | the Cursed Barrows shop (the crypt keeper); see [[Early Bosses]] |
 | **Voting points** | clicking [[item:19670|Vote scrolls]] | the Voting Rewards Store |
 | **Donation points** | claiming bonds | the Donation Store |
-| **Account perk points** | Perk Contracts, **Perk Point Tokens** | `::perks`; see [[Interfaces and Systems]] |
+| **Account perk points** | Perk Contracts, [[item:9284|Perk Point Tokens]] | `::perks`; see [[Interfaces and Systems]] |
 | **Loyalty points** | the loyalty programme | the Loyalty Points store (a [[item:16465|PvM Box]] is 10,000) |
 
 ## Keys and vouchers
@@ -85,10 +85,10 @@ Bonds are worth a dollar value: [[item:1464|$1]], [[item:19935|$5]], [[item:1993
 | Item | Opens or pays for |
 |---|---|
 | [[item:13073|Starter Key]] | the Starter Chest |
-| **Vote Voucher** | the Vote Chest |
+| [[item:9389|Vote Voucher]] | the Vote Chest |
 | [[item:9159|Godly Key]] | the Godly Chest |
 | [[item:5205|Blood Slayer Key]] | the Bloodslayer chest (10,000 [[item:17750|Bloodbags]] make one) |
-| **Boss Slayer Key** | the Boss Slayer chest |
+| [[item:18375|Boss Slayer Key]] | the Boss Slayer chest |
 | [[item:5606|Instance voucher]] | a Slayer instance of a normal monster |
 | [[item:3816|Golden Instance Voucher]] | a Slayer instance of a boss |
 | [[item:21029|Barrows Point Token]] | Elite Cursed Barrows entry |

@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **High-Tier Tickets Shop** for 2,000 High Tier Tickets.
+- Sold in the **High-Tier Tickets Shop** for 2,000 [[item:6532]].
 - Can be found in the [[item:16595]].
 
 ### How to make

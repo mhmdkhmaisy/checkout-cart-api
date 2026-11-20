@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **Afk Shop** for 300,000 Afk Ticket.
+- Sold in the **Afk Shop** for 300,000 [[item:21033]].
 - Sold in the **Donation Shop** for 2,000 Donation Points.
 - Sold in the **Event Token Store** for 4,000 Event Token.
 - Sold in the **Slayer Points Store** for 2,000 Slayer Points.

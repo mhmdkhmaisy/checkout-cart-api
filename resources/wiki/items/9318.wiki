@@ -1,0 +1,11 @@
+type: item
+subject: 9318
+category: Items
+summary: Item.
+status: published
+===
+**Prophet Weaponary Stamp** is an item.
+
+## How to get it
+
+- Use a [[item:9204]] on an [[item:9221]].

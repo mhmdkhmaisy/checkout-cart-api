@@ -1,0 +1,13 @@
+type: item
+subject: 16484
+category: Items
+summary: Body armour.
+status: published
+===
+**Ascendant body** is an item worn in the body slot.
+
+{{stats item=16484}}
+
+## How to get it
+
+- A reward for the Advanced Progression Book ([[item:9391]]) task "Claim 15 Votes".

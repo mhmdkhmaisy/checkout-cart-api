@@ -1,0 +1,13 @@
+type: item
+subject: 19942
+category: Items
+summary: Gloves.
+status: published
+===
+**Prophet'se gloves** is an item worn in the hands slot.
+
+{{stats item=19942}}
+
+## How to get it
+
+- Isle of Lost Souls (`::isle`) Season 1: each exchange of 7,500 [[item:21155]] gives a Prophet armour piece you don't have yet.

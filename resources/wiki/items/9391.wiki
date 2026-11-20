@@ -1,0 +1,11 @@
+type: item
+subject: 9391
+category: Items
+summary: Item.
+status: published
+===
+**Advanced Progression Book** is an item.
+
+## How to get it
+
+- You receive it when you have claimed every Beginner task in the Adventure Book ([[item:4767]]). If you lose it, `::progression` gives it back once the Beginner chapter is done.

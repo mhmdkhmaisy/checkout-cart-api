@@ -1,0 +1,13 @@
+type: item
+subject: 6944
+category: Items
+summary: Ring.
+status: published
+===
+**Prophet Ring** is an item worn in the ring slot.
+
+{{stats item=6944}}
+
+## How to get it
+
+- Isle of Lost Souls (`::isle`) Season 2: each exchange of 7,500 [[item:21155]] gives a Prophet accessory you don't have yet.

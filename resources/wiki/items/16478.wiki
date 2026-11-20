@@ -1,0 +1,13 @@
+type: item
+subject: 16478
+category: Items
+summary: Weapon.
+status: published
+===
+**Ascendant staff** is a weapon.
+
+{{stats item=16478}}
+
+## How to get it
+
+- A reward for the Expert Progression Book ([[item:9232]]) task "Unlock Heroes Guild".

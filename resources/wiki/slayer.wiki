@@ -100,8 +100,8 @@ The Well of Goodwill's Double Drops perk doubles them (see [[Interfaces and Syst
 
 ### Boss task extras
 
-- a **Boss Slayer Key** when you finish the task (a 1 in 3 chance inside a Slayer instance);
-- a 1% chance per kill of an extra **Boss Slayer Key**;
+- a [[item:18375|Boss Slayer Key]] when you finish the task (a 1 in 3 chance inside a Slayer instance);
+- a 1% chance per kill of an extra [[item:18375|Boss Slayer Key]];
 - a superior, **[[npc:10140|Bal'lak The Pummeler]]**, can appear: 1 in 501 per kill, 1 in 376 with a [[item:6932|Full Blood Slayer helm (i)]] or a Galactic-tier helm, and better again with the Superior Sabotage account perk.
 
 ### The Slayer Points store

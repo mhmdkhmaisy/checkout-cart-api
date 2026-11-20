@@ -9,6 +9,6 @@ status: published
 ## How to get it
 
 - Sold in the **Halloween Shop** for 10 Pumpkin Head.
-- Sold in the **High-Tier Tickets Shop** for 500 High Tier Tickets.
+- Sold in the **High-Tier Tickets Shop** for 500 [[item:6532]].
 
 {{droppedby item=9402}}

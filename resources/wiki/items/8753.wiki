@@ -1,0 +1,13 @@
+type: item
+subject: 8753
+category: Items
+summary: Weapon.
+status: published
+===
+**Turkey Slayer** is a weapon.
+
+{{stats item=8753}}
+
+## How to get it
+
+- The Pilgrim Elder at the Harvest Hollow turkey field gives you one for free during Thanksgiving.

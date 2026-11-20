@@ -7,7 +7,7 @@ status: published
 **The Divine Overlord** is the boss of the later **Isle of Lost Souls** seasons. You fight it alone, in an instance of your own.
 
 ## Requirements
-- A **Divine Tab** for each fight. You get 20 tabs per exchange in the ::isle panel (open it with a [[item:21155|Prophet's Soul]]), for 7,500 Prophet's Souls, while you are attuned to Season 7, 8 or 9.
+- A [[item:17857|Divine Tab]] for each fight. You get 20 tabs per exchange in the ::isle panel (open it with a [[item:21155|Prophet's Soul]]), for 7,500 Prophet's Souls, while you are attuned to Season 7, 8 or 9.
 - Those seasons need the **Diamond Battle Pass** and Battle Pass level 50.
 - Prophet's Souls come from the [[npc:12830|Unholy Soldier]].
 

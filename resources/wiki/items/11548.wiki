@@ -1,0 +1,13 @@
+type: item
+subject: 11548
+category: Items
+summary: Boots.
+status: published
+===
+**Aragon Cake Boots** is an item worn in the feet slot.
+
+{{stats item=11548}}
+
+## How to get it
+
+- Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.

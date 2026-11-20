@@ -1,0 +1,13 @@
+type: item
+subject: 8747
+category: Items
+summary: Aura.
+status: published
+===
+**Leaf Aura** is an item worn in the aura slot.
+
+{{stats item=8747}}
+
+## How to get it
+
+- Can be found in the [[item:8773]].

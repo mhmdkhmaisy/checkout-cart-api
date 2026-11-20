@@ -10,7 +10,7 @@ The **Rampage Destroyer** is the final boss of the **Chamber of Aragon**, a raid
 - Open **1,000 [[item:4556|Poke Raid Boxes]]** to unlock the Chamber of Aragon.
 
 ## Unlocks
-- Killing it completes the raid. Every player in it gets a **Chamber Key**, 1 Chamber of Aragon point and Battle Pass experience.
+- Killing it completes the raid. Every player in it gets a [[item:4080|Chamber Key]], 1 Chamber of Aragon point and Battle Pass experience.
 - Chamber of Aragon runs count towards unlocking the **Sanctum of the Lost Kings** (see [[npc:12816|Tribal Queen]]).
 
 ## Where to find it

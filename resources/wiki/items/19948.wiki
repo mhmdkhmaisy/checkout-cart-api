@@ -1,0 +1,13 @@
+type: item
+subject: 19948
+category: Items
+summary: Helmet.
+status: published
+===
+**Prophet's Helmet** is an item worn in the head slot.
+
+{{stats item=19948}}
+
+## How to get it
+
+- Isle of Lost Souls (`::isle`) Season 1: each exchange of 7,500 [[item:21155]] gives a Prophet armour piece you don't have yet.

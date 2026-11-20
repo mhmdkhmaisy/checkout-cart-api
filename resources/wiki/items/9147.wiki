@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **Wandering Merchant Shop** for 25,000 Wandering Merchant Token.
+- Sold in the **Wandering Merchant Shop** for 25,000 [[item:732]].
 
 ## Used to make
 

@@ -8,6 +8,6 @@ status: published
 
 ## How to get it
 
-- Sold in the **High-Tier Tickets Shop** for 30 High Tier Tickets.
-- Sold in the **Wandering Merchant Shop** for 5,000 Wandering Merchant Token.
+- Sold in the **High-Tier Tickets Shop** for 30 [[item:6532]].
+- Sold in the **Wandering Merchant Shop** for 5,000 [[item:732]].
 - Can be found in the [[item:9402]] (2 or 3 or 10 at a time).

@@ -1,0 +1,13 @@
+type: item
+subject: 19934
+category: Items
+summary: Leg armour.
+status: published
+===
+**Prophet's platelegs** is an item worn in the legs slot.
+
+{{stats item=19934}}
+
+## How to get it
+
+- Isle of Lost Souls (`::isle`) Season 1: each exchange of 7,500 [[item:21155]] gives a Prophet armour piece you don't have yet.

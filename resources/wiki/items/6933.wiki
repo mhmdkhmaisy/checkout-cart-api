@@ -1,0 +1,13 @@
+type: item
+subject: 6933
+category: Items
+summary: Cape.
+status: published
+===
+**Prophet Wings** is an item worn in the cape slot.
+
+{{stats item=6933}}
+
+## How to get it
+
+- Isle of Lost Souls (`::isle`) Season 2: each exchange of 7,500 [[item:21155]] gives a Prophet accessory you don't have yet.

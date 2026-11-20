@@ -1,0 +1,13 @@
+type: item
+subject: 16485
+category: Items
+summary: Leg armour.
+status: published
+===
+**Ascendant legs** is an item worn in the legs slot.
+
+{{stats item=16485}}
+
+## How to get it
+
+- A reward for the Advanced Progression Book ([[item:9391]]) task "Elite Cursed Barrows" (25 runs).

@@ -1,0 +1,13 @@
+type: item
+subject: 13389
+category: Items
+summary: Weapon.
+status: published
+===
+**Elite Cursed Bow** is a weapon.
+
+{{stats item=13389}}
+
+## How to get it
+
+- Can be found in the Elite Cursed chest, which you open with a [[item:18473]].

@@ -1,0 +1,11 @@
+type: item
+subject: 9221
+category: Items
+summary: Item.
+status: published
+===
+**Empowered Gem** is an item.
+
+## How to get it
+
+- Isle of Lost Souls (`::isle`) Seasons 5 and 6 give Empowered Gems for exchanges of 7,500 [[item:21155]]. Use one on a Prophet weapon component, or a [[item:9204]] on it.

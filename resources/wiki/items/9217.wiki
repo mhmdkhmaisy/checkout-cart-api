@@ -10,4 +10,4 @@ status: published
 
 - Sold in the **Donation Shop** for 3,000 Donation Points.
 - Sold in the **Voting Rewards Store** for 50 Voting Points.
-- Sold in the **Wandering Merchant Shop** for 2,500 Wandering Merchant Token.
+- Sold in the **Wandering Merchant Shop** for 2,500 [[item:732]].

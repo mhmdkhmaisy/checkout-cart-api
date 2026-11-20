@@ -9,7 +9,7 @@ status: published
 ## How to get it
 
 - Sold in the **Beach Ball Store** for 35 Beach Ball.
-- Sold in the **Wandering Merchant Shop** for 20,000 Wandering Merchant Token.
+- Sold in the **Wandering Merchant Shop** for 20,000 [[item:732]].
 - Can be found in the [[item:9323]].
 - Can be found in the **Mythical Pet Box**.
 - Can be found in the [[item:9403]].

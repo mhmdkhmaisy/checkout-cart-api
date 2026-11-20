@@ -18,7 +18,7 @@ status: published
   - **Cursed & Elite Brothers:** 25 to 50 brother kills.
   - **Elite Boss Assault:** 50 to 100 kills of [[npc:3334|Kerberos the Wild]], the **Titans**, [[npc:3154|Supreme Nex]] and [[npc:14154|Umbra, The Eternal Hound]].
   - **Raiders:** 50 to 100 completed runs of the **Chamber of Aragon**, the **Sanctum of the Lost Kings** and the **Tombs of Osiris**.
-- A **Nexurion Orb Spawn** summons one as well, outside the event.
+- A [[item:11594|Nexurion Orb Spawn]] summons one as well, outside the event.
 - **Loot is shared:** everyone who damaged it recently and is still alive when it dies gets their own drop and a kill, up to the 100 highest damage dealers.
 - Only one account per IP address can be in its area (two for accounts on other game modes).
 

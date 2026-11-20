@@ -10,7 +10,7 @@ status: published
 
 ## How to get it
 
-- Use a Prophet Stamp on the Prophet Wings Prophet Wings: both are used up and you get Prophet Wings (i). Prophet Stamps come from Isle of Lost Souls Season 4 exchanges (7,500 [[item:21155]] each, 5 stamps per season).
+- Use a [[item:9204]] on the Prophet Wings [[item:6933]]: both are used up and you get Prophet Wings (i). Prophet Stamps come from Isle of Lost Souls Season 4 exchanges (7,500 [[item:21155]] each, 5 stamps per season).
 
 ## Used to make
 

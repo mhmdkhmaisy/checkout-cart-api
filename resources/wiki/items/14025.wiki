@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **Afk Shop** for 100,000 Afk Ticket.
+- Sold in the **Afk Shop** for 100,000 [[item:21033]].
 - Sold in the **Donation Shop** for 50 Donation Points.
 - Sold in the **Global Boss Shop** for 100 [[item:21028]].
 - Sold in the **Loyalty Points Store** for 250,000 Loyalty Points.

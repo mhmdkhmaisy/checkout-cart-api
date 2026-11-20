@@ -1,0 +1,13 @@
+type: item
+subject: 18989
+category: Items
+summary: Weapon.
+status: published
+===
+**Prophet's Blade** is a weapon.
+
+{{stats item=18989}}
+
+## How to get it
+
+- Use an [[item:9221]] on a [[item:11690]].

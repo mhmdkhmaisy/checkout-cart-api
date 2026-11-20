@@ -1,0 +1,11 @@
+type: item
+subject: 21033
+category: Items
+summary: Item.
+status: published
+===
+**Afk Ticket** is an item.
+
+## How to get it
+
+- AFK stalls, AFK trees and the Harvest Hollow stations give these as you work, more at higher tiers. You spend them at the Afk Shop.

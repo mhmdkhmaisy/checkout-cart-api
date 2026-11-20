@@ -18,4 +18,4 @@ She has 30,000 HP and hits up to 520. She doesn't attack first. **Magic has no e
 - Her normal attacks are spells: Claws of Guthix, Blood Barrage or Water Wave.
 - Every fifth attack is a **curse** ("You will die NOW!"): the tiles you walk over start burning behind you and hit 110 to 259 if you stand on them. Keep moving onto fresh tiles.
 
-Finishing the whole raid gives a **Sanctum Key**; she has no drop table of her own.
+Finishing the whole raid gives a Sanctum Key for its difficulty ([[item:13591|Easy]], [[item:9276|Medium]], [[item:9277|Hard]] or [[item:9124|Elite]]); she has no drop table of her own.

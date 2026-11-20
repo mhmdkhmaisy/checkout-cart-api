@@ -1,0 +1,13 @@
+type: item
+subject: 8767
+category: Items
+summary: Weapon.
+status: published
+===
+**Turkey Slayer V** is a weapon.
+
+{{stats item=8767}}
+
+## How to get it
+
+- The Pilgrim Elder upgrades a [[item:8765]] into this for 1,000,000 [[item:8769]] and 100,000 [[item:8771]].

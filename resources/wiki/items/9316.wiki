@@ -1,0 +1,13 @@
+type: item
+subject: 9316
+category: Items
+summary: Weapon.
+status: published
+===
+**Prophet's sceptre (i)** is a weapon.
+
+{{stats item=9316}}
+
+## How to get it
+
+- Use a [[item:9318]] on a [[item:8705]].

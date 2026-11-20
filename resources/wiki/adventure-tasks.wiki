@@ -8,7 +8,7 @@ The Adventure Book is a checklist of goals in three chapters: **Beginner**, **Ad
 
 ## Opening the book
 
-- Click the [[item:4767|Beginner Progression Book]] you started with (later the **Advanced** or **Expert Progression Book**), or
+- Click the [[item:4767|Beginner Progression Book]] you started with (later the **Advanced** or [[item:9232|Expert Progression Book]]), or
 - type `::adventure`: it opens the first chapter you haven't finished, or
 - use the Quest tab.
 
@@ -44,14 +44,14 @@ Notes on the Beginner tasks:
 
 | Task | Goal | Reward |
 |---|---|---|
-| [[item:14456|Steel Trophy]] Completed | 1 | [[item:13996|Mythical Casket]], 500,000 [[item:7629|Mob tickets]], **Ascendant helmet** |
-| Claim 15 Votes | 15 | [[item:19670|Vote scroll]], 100,000 [[item:7629|Mob tickets]], **Ascendant body** |
-| Elite Cursed Barrows | 25 runs | 10 **Cursed Keys**, 200,000 [[item:7629|Mob tickets]], **Ascendant legs** |
-| Medium Slayer Task | 25 | 5,000 [[item:8800|Slayer Tokens]], 100,000 [[item:7629|Mob tickets]], **Ascendant Gloves** |
-| Complete Blood Slayer Tasks | 20 | 5,000 [[item:8801|Blood Slayer Tokens]], 10 [[item:5205|Bloodslayer Keys]], **Ascendant Boots** |
+| [[item:14456|Steel Trophy]] Completed | 1 | [[item:13996|Mythical Casket]], 500,000 [[item:7629|Mob tickets]], [[item:16480|Ascendant helmet]] |
+| Claim 15 Votes | 15 | [[item:19670|Vote scroll]], 100,000 [[item:7629|Mob tickets]], [[item:16484|Ascendant body]] |
+| Elite Cursed Barrows | 25 runs | 10 [[item:18473|Cursed Keys]], 200,000 [[item:7629|Mob tickets]], [[item:16485|Ascendant legs]] |
+| Medium Slayer Task | 25 | 5,000 [[item:8800|Slayer Tokens]], 100,000 [[item:7629|Mob tickets]], [[item:16486|Ascendant Gloves]] |
+| Complete Blood Slayer Tasks | 20 | 5,000 [[item:8801|Blood Slayer Tokens]], 10 [[item:5205|Bloodslayer Keys]], [[item:16479|Ascendant Boots]] |
 | Complete Poke Raids | 50 | 20 [[item:4556|Poke Raid Boxes]], 300,000 [[item:7629|Mob tickets]] |
 | Hall of Quiver | 25 runs | 500,000 [[item:7629|Mob tickets]], 500,000,000 [[item:10835|Taxbags]] |
-| Complete 10 Perk Tasks | 10 | 25 **Perk Point Tokens**, 200,000 [[item:7629|Mob tickets]] |
+| Complete 10 Perk Tasks | 10 | 25 [[item:9284|Perk Point Tokens]], 200,000 [[item:7629|Mob tickets]] |
 | Get 10,000 Kill Count | 10,000 | [[item:13996|Mythical Casket]], 100,000 [[item:7629|Mob tickets]] |
 | Open 1000 Any Kind of Boxes | 1,000 | [[item:18810|Goodiebag Island]], 100,000 [[item:7629|Mob tickets]] |
 
@@ -59,15 +59,15 @@ Notes on the Beginner tasks:
 
 | Task | Goal | Reward |
 |---|---|---|
-| Claim 50 Votes | 50 | 5 [[item:19670|Vote scrolls]], 1,000,000 [[item:7629|Mob tickets]], **Ascendant blade** |
-| Unlock Heroes Guild | 1 | [[item:13996|Mythical Casket]], 100,000 [[item:7629|Mob tickets]], **Ascendant staff** |
-| Chamber of Aragon Runs | 100 | 15 **Chamber Keys**, 1,000,000 [[item:7629|Mob tickets]], **Ascendant crossbow** |
+| Claim 50 Votes | 50 | 5 [[item:19670|Vote scrolls]], 1,000,000 [[item:7629|Mob tickets]], [[item:16475|Ascendant blade]] |
+| Unlock Heroes Guild | 1 | [[item:13996|Mythical Casket]], 100,000 [[item:7629|Mob tickets]], [[item:16478|Ascendant staff]] |
+| Chamber of Aragon Runs | 100 | 15 [[item:4080|Chamber Keys]], 1,000,000 [[item:7629|Mob tickets]], [[item:16476|Ascendant crossbow]] |
 | [[npc:3334|Kerberos]] Kills | 100 | [[item:13996|Mythical Casket]], 200,000 [[item:7629|Mob tickets]] |
-| Complete Boss Slayer Tasks | 50 | 5,000 [[item:8802|Boss Slayer Tokens]], 500,000 [[item:7629|Mob tickets]], 10 **Boss Slayer Keys** |
+| Complete Boss Slayer Tasks | 50 | 5,000 [[item:8802|Boss Slayer Tokens]], 500,000 [[item:7629|Mob tickets]], 10 [[item:18375|Boss Slayer Keys]] |
 | Galactic Slayer Tasks | 25 | 5,000 [[item:8822|Galactic Slayer Tokens]], 500,000 [[item:7629|Mob tickets]], 5,000 [[item:20983|Cosmic Shards]] |
 | [[item:14588|Mithril Trophy]] | 1 | [[item:18810|Goodiebag Island]], 750,000 [[item:7629|Mob tickets]] |
 | Receive [[item:11621|Shadow Aura]] | 1 | [[item:13996|Mythical Casket]], 500,000 [[item:7629|Mob tickets]] |
-| Wandering Merchant Task | 1 | 1,000 **Wandering Merchant Tokens**, 1,000,000 [[item:7629|Mob tickets]] |
+| Wandering Merchant Task | 1 | 1,000 [[item:732|Wandering Merchant Tokens]], 1,000,000 [[item:7629|Mob tickets]] |
 
 The Advanced and Expert chapters reach well past the last zone. Most players finish Beginner during the Monsters chain and work on Advanced during the Zones.
 
@@ -90,8 +90,8 @@ The armour is **+70% drop rate** with the set bonus. The weapons' **AOE 2** mean
 | Piece | Stats |
 |---|---|
 | **Helmet, body, legs, Gloves, Boots** | 15,000 to every attack, strength and defence bonus |
-| **Ascendant blade** | 45,000 melee, AOE 4 |
-| **Ascendant crossbow** | 45,000 ranged, AOE 4 |
-| **Ascendant staff** | 45,000 magic, AOE 4 |
+| [[item:16475|Ascendant blade]] | 45,000 melee, AOE 4 |
+| [[item:16476|Ascendant crossbow]] | 45,000 ranged, AOE 4 |
+| [[item:16478|Ascendant staff]] | 45,000 magic, AOE 4 |
 
 The Ascendant armour has **no drop rate** and no set bonus: it's for damage, not loot. Many players keep wearing drop-rate armour (Adventure, or Cursed from the Cursed Brothers, see [[Early Bosses]]) and use only the Ascendant weapons.

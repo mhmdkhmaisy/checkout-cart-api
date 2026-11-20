@@ -169,7 +169,7 @@ One Happy Hour perk is "up for donation" at a time, and that perk changes every 
 
 ## Account perks
 
-`::perks` opens the account perk shop. Perks are bought with **account perk points**, which come from **Perk Contracts** (`::contracts`; one at a time; Easy 5-10, Medium 10-20, Hard 20-35 points) and **Perk Point Tokens**.
+`::perks` opens the account perk shop. Perks are bought with **account perk points**, which come from **Perk Contracts** (`::contracts`; one at a time; Easy 5-10, Medium 10-20, Hard 20-35 points) and [[item:9284|Perk Point Tokens]].
 
 > [!note] Perk Contracts unlock once you meet the [[item:14456|Steel Trophy]] requirements.
 

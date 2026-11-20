@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Sold in the **Afk Shop** for 10,000 Afk Ticket.
+- Sold in the **Afk Shop** for 10,000 [[item:21033]].
 - Sold in the **Event Token Store** for 40 Event Token.
 - Sold in the **Global Boss Shop** for 20 [[item:21028]].
 - Sold in the **Loyalty Points Store** for 25,000 Loyalty Points.
