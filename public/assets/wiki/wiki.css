@@ -86,6 +86,7 @@
 .wk-slot { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 40px; height: 40px;
     background: rgba(0, 0, 0, 0.35); border: 1px solid var(--wk-border); border-radius: 6px; }
 .wk-slot img { width: 32px; height: 32px; image-rendering: pixelated; }
+.wk-slot.is-render img { image-rendering: auto; object-fit: contain; }
 .wk-slot.is-missing i { color: var(--wk-faint); font-size: 0.9rem; }
 
 .wk-tag { display: inline-block; margin-left: 0.35rem; padding: 0.05rem 0.45rem; font-size: 0.7rem; font-weight: 600; text-transform: uppercase;

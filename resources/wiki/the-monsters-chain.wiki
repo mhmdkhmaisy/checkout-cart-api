@@ -134,8 +134,6 @@ None of these pieces has drop rate, crit or AOE. They are plain stat upgrades, w
 | [[item:11617|Vortex cape]] ([[npc:12835|Demogorgon]]) | all | 2,500 to every attack and strength bonus |
 | [[item:5201|Bluefire Chain]], [[item:15019|Infernal ring]] ([[npc:366|Ultra Pummeler]]) | all | 3,500 to every attack and strength bonus |
 
-**The [[item:894|Morphing Crossbow]]** can be turned into a **[[item:895|Morphing Crossbow-Offhand]]** with its second option, for 500 [[item:6530|Upgrade Tokens]].
-
 **Dissolving** (Ctrl+D) turns the gear into Taxbags: from 100,000 per Bonereaper piece up to 180,000 per Ultra Pummeler piece. The Abyssal pieces give 25,000.
 
 ## The PvM Box

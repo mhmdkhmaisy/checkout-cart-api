@@ -35,6 +35,19 @@ final class WikiFormat
             : null;
     }
 
+    private static array $smallCache = [];
+
+    /**
+     * URL of the item's 64x64 render (public/assets/wiki/images/items/small/<id>.png, made from the big render by the
+     * remaster repo's tools/wiki-export/thumbs.py), used in tables when the item has no 32x32 sprite; null if none.
+     */
+    public static function smallRender(int $itemId): ?string
+    {
+        return self::$smallCache[$itemId] ??= is_file(public_path("assets/wiki/images/items/small/{$itemId}.png"))
+            ? asset("assets/wiki/images/items/small/{$itemId}.png")
+            : null;
+    }
+
     private static array $renderCache = [];
 
     /**
