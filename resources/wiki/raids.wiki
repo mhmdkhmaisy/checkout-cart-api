@@ -1,0 +1,41 @@
+title: Raids
+slug: raids
+category: Raids
+summary: Aragon's four raids, in the order they unlock, what they share, and the perks and boosts that add raid loot.
+status: published
+===
+A **raid** is a private instance where you, alone or with a small party, fight a set of bosses in waves. Finishing a run pays a box or key for every player in it. Aragon has four raids, and each one unlocks from the one before. Open the teleport menu (**Ctrl+T**), go to the **Minigames** tab and look under **Raids**.
+
+## The raids
+
+| Raid | Players | Unlock | Reward per run |
+|---|---|---|---|
+| [[Poke Raid]] | 1 | 15 completed collection logs | [[item:4556|Poke Raid Box]] |
+| [[Chamber of Aragon]] | 1 to 2 | 1,000 Poke Raid Boxes opened | [[item:4080|Chamber Key]] and 1 point |
+| [[Sanctum of the Lost Kings]] | 1 to 3 | 500 Chamber Keys opened and 5 [[item:11314|Vanquisher Attachments]] | Sanctum Key and 1 point |
+| [[Tombs of Osiris]] | 1 to 3 | 500 Elite Sanctum runs and an [[item:13292|Osiris Letter]] | Osirian Key and 1 point |
+
+The Sanctum and the Tombs each have four difficulties, Easy to Elite, unlocked one after another with runs of the one below.
+
+## How raids work
+
+- Picking a raid in the teleport menu opens its **instance window** (the Sanctum first takes you to its lobby and portal).
+- Press **Start** to go alone, or create a party and invite players by name. An invitation stays open for 30 seconds. After a run, **Start again** begins the next one.
+- Each boss is a wave. When it dies, the party is moved on to the next room.
+- Many raid bosses are immune to one or two combat styles, so bring more than one.
+- In the Sanctum and the Tombs, the bosses get tougher with each extra player, and the party can die 4 times per player before the run is lost.
+- Rewards go to your inventory, or your bank if your inventory is full. Every run also gives 50 Battle Pass experience.
+
+## Points and the raid shops
+
+The Chamber of Aragon, the Sanctum and the Tombs each give 1 point per run, at any difficulty. Talk to **Georgie**, the raid master at home, to spend them in the Chamber of Aragon Shop, the Sanctum of the Lost Kings Shop or the Tomb of Osiris Shop. Each raid's page lists its shop.
+
+## Raid chests
+
+Keys are opened at each raid's chest: the Chamber Chest in the chest area at home (see [[Chests]]), the Sanctum chest in the Sanctum lobby, and the Osiris chest. Poke Raid Boxes are opened by clicking them.
+
+## More raid loot
+
+- **Double Raid Loot**, a Happy Hour perk at the [[Well of Goodwill]] (500M, 60 minutes), doubles the box or key of every raid run while it is active.
+- Some pets add a box or key while summoned, every run or some runs. Each raid's page lists them.
+- The **Raids** chain of [[Account Perks]] (Poke Lover, Chamber Grinder, Lucky Chamber, Lost Kings Grinder, SOLK Chest Lover) and the Elite perk Osiris Hunter give extra keys or better chest rewards.

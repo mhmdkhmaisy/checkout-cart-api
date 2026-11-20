@@ -6,7 +6,7 @@ status: published
 ===
 **The Break Anvil** at home turns some items into something fixed: for example, every Godly piece breaks into [[item:9159|Godly Keys]]. Click the anvil to open its window, or use an item on it to break that item straight away. Breaking can't be undone.
 
-![The Break Anvil window, on the High-tier Tickets category](/assets/wiki/images/shots/break-anvil.png)
+![The Break Anvil window, on the High-tier Tickets category](/assets/wiki/images/shots/break-anvil-window.png)
 
 ## The window
 

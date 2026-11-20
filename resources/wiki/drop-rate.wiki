@@ -6,7 +6,7 @@ status: published
 ===
 Drop rate (DR) makes table drops more likely. Open the **Drop Rate tab** (the green circle at the bottom of the side panel) to see your total and where every point comes from. `::dr` prints your total in chat.
 
-![The Drop Rate tab, with the total and the breakdown by source](/assets/wiki/images/shots/drop-rate-tab.png)
+![The Drop Rate tab, with the total and the breakdown by source](/assets/wiki/images/shots/drop-rate-tab-window.png)
 
 ## How it changes the odds
 

@@ -10,7 +10,7 @@ status: published
 
 ## How to get it
 
-- A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]]): about 1 in 5,850 per key (1 in 450 for any of its 13 rares).
+- A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]]).
 
 ## Used to make
 

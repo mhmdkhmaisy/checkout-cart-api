@@ -1,0 +1,59 @@
+title: Poke Raid
+slug: poke-raid
+category: Raids
+summary: The first raid: a solo fight against four creatures on the Tempest Crown. Each run gives a Poke Raid Box.
+status: published
+===
+The **Poke Raid** is the first of Aragon's four [[Raids]]. You fight four creatures at once on the **Tempest Crown**, a storm-beaten summit above the clouds, and each finished run gives you a [[item:4556|Poke Raid Box]]. Open the teleport menu (**Ctrl+T**), go to the **Minigames** tab and pick **Poke Raid** under **Raids**. This opens the raid's instance window.
+
+## Requirements
+
+- **15 completed collection logs.** The teleport menu shows how many you have. See [[Collection Logs]].
+
+## Getting in
+
+- The Poke Raid is **solo only**: you can't bring a party.
+- Press **Start** in the instance window. You start on the crown and the four creatures are already there.
+- When a run ends, the window offers **Start again**.
+- The **storm gate** on the south rim of the crown takes you home and ends the run.
+
+## How it works
+
+All four creatures spawn together as one wave. Kill all four and the run is complete. The chat shows your completion time.
+
+Each creature is immune to one combat style, so you need at least two styles to finish a run:
+
+| Creature | No effect on it |
+|---|---|
+| **Lucario** | Melee |
+| **Charizard** | Ranged |
+| **Mewtwo Jr** | Magic |
+| **Darkrealm Lugia** | Ranged |
+
+Each has 3,000 HP. Darkrealm Lugia is the big one: it takes up 5 tiles and hits the hardest of the four.
+
+If you die, you're sent home.
+
+## Rewards
+
+Each completed run gives:
+
+- 1 [[item:4556|Poke Raid Box]], to your inventory, or your bank if your inventory is full.
+- 50 Battle Pass experience.
+- Progress on the Advanced Adventure task "Complete Poke Raids" (50 runs; see [[Adventure Tasks]]).
+
+You can get more boxes per run:
+
+- **Double Raid Loot**, a Happy Hour perk at the [[Well of Goodwill]], doubles the box.
+- These pets give 1 extra box every run while summoned: [[item:9325|Stormborn Godfox]], [[item:9250|Aurelion Prime]], [[item:12202|Emperors Dragon]], [[item:14835|Solar Dragon]] and [[item:19843|Voltstrike Pet]].
+- The **Poke Lover** account perk sometimes gives an extra box. See [[Account Perks]].
+
+## The Poke Raid Box
+
+Click a [[item:4556|Poke Raid Box]] to open it. Common rewards include [[item:10835|Aragon Taxbags]], [[item:16465|PvM Boxes]], [[item:16461|OP PvM Boxes]] and the Abyssal, Morphing, Thor and Magician gear. Rarer rewards are $1, $5 and $10 Bonds, a [[item:14025|Silver Casket]] and the Cursed weapons. The rarest are the Voltstrike set ([[item:12178|helmet]], [[item:12179|body]], [[item:12180|legs]], [[item:12181|boots]], [[item:12182|gloves]]) and the [[item:19843|Voltstrike Pet]].
+
+- Opened boxes fill the Poke Raid collection log. Completing it gives 2 [[item:5020|$100 Bonds]], and the log is one of the requirements of the Black trophy (see [[Trophies]]).
+- Opened boxes also count towards the [[Chamber of Aragon]]: you need **1,000 boxes opened** to unlock it.
+- A [[item:20435|Poke Raid Progress]] item adds 1 to that count when clicked. It is sold in the Useful Aragon Store.
+
+> [!tip] Bring one melee weapon and one ranged or magic weapon. Melee kills Charizard and Lugia, and ranged or magic kills Lucario.

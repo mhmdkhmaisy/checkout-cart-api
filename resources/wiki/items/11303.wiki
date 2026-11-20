@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- A common reward from the Vorthar Chest (object 35470, opened with a [[item:11304]]): 25 Holy Dust, weight 5,500 of 118,500, about 1 in 22 openings that give no rare.
+- A common reward from the Vorthar Chest (object 35470, opened with a [[item:11304]]): 25 Holy Dust.
 
 ## Used to make
 

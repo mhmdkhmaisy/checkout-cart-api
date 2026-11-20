@@ -12,7 +12,7 @@ The **Blood Ninja** is one of the nine Blood Slayer monsters. It lives in the **
 - A task is 50 to 70 kills and gives 9,000 to 10,800 Slayer XP a kill.
 
 ## Unlocks
-- Each kill on your task also gives 4 to 9 [[item:8801|Blood Slayer Tokens]], used to upgrade the Blood Slayer gear. A finished task pays Blood Slayer points, spent in the Blood Imp's shop.
+- Each kill on your task also gives 4 to 10 [[item:8801|Blood Slayer Tokens]], used to upgrade the Blood Slayer gear. A finished task pays Blood Slayer points, spent in the Blood Imp's shop.
 - A task kill can also spawn [[npc:10038|To'Kash the Bloodchiller]], a superior monster that attacks only you (1 in 501, better with a [[item:6932|Full Blood Slayer helm (i)]] or a Galactic Slayer helm).
 - Its [[item:5205|Bloodslayer Key]] opens the Blood Slayer Chest, and [[item:17750|Bloodbags]] pay for perks.
 

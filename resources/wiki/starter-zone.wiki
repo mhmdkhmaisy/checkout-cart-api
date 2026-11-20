@@ -1,0 +1,57 @@
+title: Starter Zone
+slug: starter-zone
+category: Minigames
+summary: Shadowfall Vale, six floating islands with one monster each. Clear 130 kills for the Shadow weapons, Dormant gear and the Monsters chain.
+status: published
+===
+The **Starter Zone** is **Shadowfall Vale**, a chain of floating islands joined by stairs. Each island holds one monster of the starter kill path. Finish a stage's kills and you get its reward, then you climb to the next island. New accounts start on the camp island at the bottom. To come back, open the teleport menu (`::teleport` or Ctrl+T) and pick **Minigames > Starter Zone**. `::starter` and `::train` take you there too.
+
+This page is the short version. [[Getting Started]] walks through the zone step by step, with each monster's drops.
+
+## Requirements
+
+None. It is the first thing every account does.
+
+## How it works
+
+- **Your monsters are yours alone.** The Vale is one shared map, so you see other players, but each player gets **12 monsters of their own** for their current stage. Nobody can take your kills.
+- **Only your current stage counts.** Killing another stage's monster tells you which one you should be killing.
+- Monsters wander up to 2 tiles and come back about 5 seconds after they die. **None of them attack first.**
+- A small panel shows your stage and kill count while you are in the Vale.
+- When you finish a stage, your monsters move to the next island ("The next island wakes above you. Climb the stairs.").
+- To leave, touch the **Waystone** at the south edge of the camp island. It takes you home.
+
+## The six stages
+
+| # | Monster | Island | Kills | Reward |
+|---|---|---|---|---|
+| 1 | [[npc:12815|Sirenic Predator]] | Tidepool Shallows | 5 | 2 [[item:14926|Starter Box]], 3 [[item:13073|Starter Key]], 50 [[item:10852|Starter bones]] |
+| 2 | [[npc:9231|Hellfire Wizard]] | Cinder Chapel | 10 | 5 [[item:14926|Starter Box]], 10 [[item:13073|Starter Key]], 500 [[item:10835|Aragon Taxbags]] |
+| 3 | [[npc:5957|Noxious Troll]] | Blight Mire | 15 | the [[item:10858|Shadow sword]], [[item:3077|Shadow bow]] and [[item:11609|Shadow staff]] |
+| 4 | [[npc:11307|Killing Machine]] | Scrap Foundry | 20 | the [[item:5159|Great Ring]], [[item:18905|Dark blue dreadful shield]], [[item:18742|Dormant Wings]], 250 [[item:10852|Starter bones]] |
+| 5 | [[npc:11|Shadow Eye]] | Gloom Hollow | 30 | the [[item:17901|Dormant helm]], [[item:17899|Dormant body]], [[item:17902|Dormant legs]] and [[item:14598|Dormant Gloves]] |
+| 6 | [[npc:11380|ShadowLord]] | Shadowlord's Court | 50 | the [[item:19886|Collectors Necklace]], [[item:19156|Sharingan Aura]] and [[item:14599|Dormant Boots]] |
+
+That is 130 kills in all. Stage rewards go into your inventory; anything that doesn't fit is placed on the ground beneath you, so keep a few slots free.
+
+> [!warning] The [[npc:5957|Noxious Troll]] on stage 3 is the only starter monster that hits hard. Wear your Beginner gear and bring food.
+
+## Drops
+
+Every kill also gives a few [[item:10835|Aragon Taxbags]] and [[item:10852|Starter bones]], and rolls the monster's own table. Each monster's page has its full table, for example the [[npc:11380|ShadowLord]]:
+
+{{drops npc=11380}}
+
+## After the last stage
+
+Finishing stage 6 also gives you:
+- the Beginner Adventure task **"Complete Starter zone"**: claim it in your Adventure Book (`::adventure`) for an [[item:16463|Adventure Staff]], 50 [[item:10852|Starter bones]] and 5 [[item:14926|Starter Box]] (see [[Adventure Tasks]]);
+- the achievement **"Grind Begins... NOW!"** (see [[Achievements]]).
+
+The ShadowLord kills also count towards what comes next: **50 [[npc:11380|ShadowLord]] kills** unlock [[npc:3224|Yippie]], the first monster of [[The Monsters Chain]].
+
+## Tips
+
+- Put on the Shadow weapon for your style as soon as stage 3 is done, and the Dormant armour after stage 5.
+- Open your [[item:14926|Starter Boxes]] as they come in. Keep the [[item:13073|Starter Keys]] for the Starter Chest at home (see [[Chests]]).
+- Kills of the wrong monster don't count, so stay on your own island until the stage is done.

@@ -1,0 +1,83 @@
+title: Sanctum of the Lost Kings
+slug: sanctum-of-the-lost-kings
+category: Raids
+summary: The third raid, for 1 to 3 players: four guardians in four difficulties, paying Sanctum Keys and points for the Sanctum gear.
+status: published
+===
+The **Sanctum of the Lost Kings** (often called SoLK) is the third of Aragon's [[Raids]]. A party of up to three fights four guardians, one per hall, in one of four difficulties: Easy, Medium, Hard or Elite. Each run pays a Sanctum Key of its difficulty and a Sanctum point. Open the teleport menu (**Ctrl+T**), go to the **Minigames** tab and pick **Sanctum of the Lost Kings** under **Raids**. It takes you to the Sanctum lobby, with the **portal** on one side and the **Sanctum chest** on the other.
+
+## Requirements
+
+Click the portal. Each difficulty is unlocked once, and the items asked for are used up:
+
+| Difficulty | Unlock |
+|---|---|
+| Easy | 500 [[item:4080|Chamber Keys]] opened at the Chamber Chest, and 5 [[item:11314|Vanquisher Attachments]] |
+| Medium | 100 Easy runs and 3 [[item:9280|Kerberos Shards]] |
+| Hard | 200 Medium runs and 50,000,000 [[item:7629|Mob tickets]] |
+| Elite | 300 Hard runs and one [[item:9207|Dark Nexus Blade]], [[item:9209|Dark Nexus Bow]] or [[item:9208|Dark Nexus Staff]] |
+
+The game calls the Easy count "CoA runs", but what counts is Chamber Keys opened. A [[item:9129|CoA Raid Progress]] adds 1 to it. See [[Chamber of Aragon]].
+
+## Getting in
+
+- After the Easy unlock, the portal lists the four difficulties. Locked ones are marked in red; choosing one shows what it needs.
+- The raid takes **1 to 3 players**. Each player you invite must have that difficulty unlocked. An invitation stays open for 30 seconds.
+- Each hall has a **sanctum gate** on its south-west rim. It takes you home and you leave the raid.
+
+## How it works
+
+Each guardian is one wave. When it dies, the party is moved on to the next hall. The whole Sanctum is multi-combat.
+
+| Wave | Hall | Guardian | No effect on it |
+|---|---|---|---|
+| 1 | The Runic Library | [[npc:9855|Lexicus Runewright]] | none |
+| 2 | The Web Hollow | **Iktomi's Yako** | Ranged |
+| 3 | The Jungle Throne | [[npc:12816|Tribal Queen]] | Magic |
+| 4 | The Golden Court | **Leo the Lion** | Ranged |
+
+- Inside the raid every guardian has **10,000,000 HP**. Their armour rises with each difficulty, and Leo the Lion has twice the armour of the others.
+- Their armour also grows by half for each extra player in the party.
+- If you die, you go back into the hall you were fighting in. Once the party has died **4 times per player** (4 deaths solo, 12 in a party of three), everyone is sent home and the run is lost.
+
+## Rewards
+
+Every player in the party gets, for each finished run:
+
+- 1 Sanctum Key of the run's difficulty: [[item:13591|Easy]], [[item:9276|Medium]], [[item:9277|Hard]] or [[item:9124|Elite]], to the inventory or the bank.
+- 1 Sanctum of the Lost Kings point, at every difficulty.
+- 50 Battle Pass experience.
+
+You can get more keys per run:
+
+- **Double Raid Loot**, a Happy Hour perk at the [[Well of Goodwill]], doubles the key.
+- [[item:9325|Stormborn Godfox]], [[item:9250|Aurelion Prime]] and [[item:12202|Emperors Dragon]] give 1 extra key every run while summoned. The [[item:18449|Shadowclaw Pet]] and [[item:9320|Puffy Seal Pet]] sometimes give one.
+- The **Lost Kings Grinder** account perk sometimes gives an extra key. See [[Account Perks]].
+
+## The Sanctum chest
+
+The Sanctum chest stands in the lobby. It has an option for each difficulty, and each uses that difficulty's key. Harder keys give bigger common rewards and more kinds of rare reward:
+
+- **Common, every difficulty:** [[item:10835|Aragon Taxbags]], [[item:7629|Mob tickets]], [[item:5606|Instance vouchers]], [[item:16465|PvM Boxes]], [[item:16461|OP PvM Boxes]], a [[item:14025|Silver Casket]] and Bonds. Hard and Elite can also give a [[item:14024|Gold Casket]].
+- **Rare, every difficulty:** the Inferior set ([[item:13705|Inferior Helmet]], [[item:13706|Inferior Platebody]], [[item:13704|Inferior Platelegs]]).
+- **Rare, Medium and up:** the [[item:13999|Prismatic crystal]].
+- **Rare, Hard and up:** [[item:15193|Hermes hide]], [[item:20950|Emperor Bar]] and [[item:9281|Voidweaver Crystal]].
+- **Rare, Elite only:** [[item:21156|Emperor's Soul]], [[item:9134|Hermes's Soul]] and [[item:9130|Voidweaver's Soul]].
+
+The **SOLK Chest Lover** account perk improves the chest's rare rewards. The Sanctum of the Lost Kings collection log holds these rare rewards; completing it gives 3 [[item:17878|Eternal Caskets]].
+
+## The Sanctum shop
+
+Talk to **Georgie**, the raid master at home, and choose the Sanctum of the Lost Kings Shop:
+
+| Item | Points |
+|---|---|
+| [[item:13705|Inferior Helmet]], [[item:13706|Inferior Platebody]], [[item:13704|Inferior Platelegs]] | 50 each |
+| [[item:20950|Emperor Bar]], [[item:15193|Hermes hide]], [[item:9281|Voidweaver Crystal]] | 100 each |
+| [[item:21156|Emperor's Soul]], [[item:9134|Hermes's Soul]], [[item:9130|Voidweaver's Soul]] | 150 each |
+
+These materials make the Emperor's, Hermes and Voidweaver gear in the [[Item Upgrader]]. The Prismatic crystal is not sold: it comes from the chest only.
+
+## What comes next
+
+500 Elite runs, plus an [[item:13292|Osiris Letter]], unlock the [[Tombs of Osiris]].

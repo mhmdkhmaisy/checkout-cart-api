@@ -6,7 +6,7 @@ status: published
 ===
 **Scrapjack** is a scavenger at home who buys items you don't need and pays in [[item:7629|Mob tickets]]. He stands beside the Useful Items Store. Right-click him and choose **Trade** to open his buy-back window. He buys from your inventory and your bank, so you don't have to withdraw anything first.
 
-![Scrapjack's buy-back window](/assets/wiki/images/shots/scrapjack-buy-back.png)
+![Scrapjack's buy-back window](/assets/wiki/images/shots/scrapjack-buy-back-window.png)
 
 ## What he pays
 

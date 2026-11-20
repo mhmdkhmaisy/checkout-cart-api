@@ -1,0 +1,37 @@
+title: Minigames
+slug: minigames
+category: Minigames
+summary: Every minigame, dungeon and seasonal area in the Minigames teleport tab, with what each one needs and gives.
+status: published
+===
+The **Minigames** tab of the teleport menu (`::teleport` or Ctrl+T) holds the minigames, the dungeons, the seasonal areas and the raids. Inside the tab they are grouped under the headings Minigames, Seasonal, Dungeons and Raids. Each page below explains how to get in, how it works and what it gives.
+
+## Minigames
+
+- **[[Starter Zone]]**: Shadowfall Vale, the six islands every new account clears first. No requirement.
+- **[[Cursed Brothers]]**: raise and kill six brothers in your own crypt for Cursed gear and Barrows Points. No requirement.
+- **[[Aura Hunter]]**: kill Magical Creatures for seven auras in a fixed order. 1M Taxbags per entry.
+- **[[Heroes Guild]]**: four warriors that drop the first Prayer Scrolls. Needs 30,000 [[npc:510|Exodia]] kills.
+- **[[Elite Cursed Barrows]]**: all six enraged brothers at once, for 1 or 2 players, paid in Cursed Keys. One-time unlock of 250M Taxbags and 500 Barrows Point Tokens.
+- **[[Anubis Trials]]**: two arenas of Anubis Warriors, the way to Grand Priest Kharos and the [[Tombs of Osiris]]. Needs the Heroes Guild log and 10 Prayer Scrolls.
+
+## Dungeons
+
+- **[[Hall of the Quiver]]**: a solo instance of four Pegasi that gives the essences for the quiver line. Needs the Heroes Guild log.
+- **Galactic Slayer Dungeon**: the dungeon of [[Galactic Slayer]]. Needs the Mithril Trophy and a one-time 3,000 Slayer Points.
+
+## Seasonal
+
+- **[[Isle of Lost Souls]]**: the battle pass graveyard. Needs the Platinum Battle Pass and battle pass level 50.
+- **[[Harvest Hollow]]**: the Thanksgiving valley. It is not in the teleport menu: type `::harvest` to go there.
+
+## Raids
+
+The raids are under the Raids heading of the same tab. See [[Raids]] for the list and how they unlock.
+
+## Where to start
+
+1. The [[Starter Zone]] and [[Cursed Brothers]] from your first day.
+2. [[Aura Hunter]] once you can spare 1M Taxbags per visit.
+3. The [[Heroes Guild]] at the end of [[The Zones Chain]], then the [[Anubis Trials]] and the [[Hall of the Quiver]].
+4. [[Elite Cursed Barrows]] when you have the Barrows Point Tokens, since the [[item:14588|Mithril Trophy]] needs its log.

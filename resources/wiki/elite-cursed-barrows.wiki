@@ -1,0 +1,73 @@
+title: Elite Cursed Barrows
+slug: elite-cursed-barrows
+category: Minigames
+summary: All six enraged barrows brothers at once, in an instance for one or two players. Each run gives Cursed Keys for the Elite Cursed Chest.
+status: published
+===
+**Elite Cursed Barrows** is an instance encounter in **the Cursed Vault**: all six barrows brothers, enraged, fighting you at the same time. Each run pays out in [[item:18473|Cursed Keys]], which open the **Elite Cursed Chest** for Elite Cursed armour, weapons and supplies. To get there, open the teleport menu (`::teleport` or Ctrl+T) and pick **Minigames > Elite Cursed Barrows**.
+
+## Requirements
+
+A **one-time unlock** of:
+- **250,000,000 [[item:10835|Aragon Taxbags]]**, and
+- **500 [[item:21029|Barrows Point Tokens]]**,
+
+both in your inventory. The tokens cost 1 Barrows Point each in the [[Cursed Brothers]] crypt keeper's shop (see [[Barrows Points]]), so the unlock takes 500 Cursed Brothers runs' worth of points, or tokens bought from other players. You're asked for it when you use the teleport. Once paid, the encounter is yours for good.
+
+## Getting in
+
+- After the unlock, the teleport opens the **instance window**. Start a run alone or invite one other player: **1 or 2 players**.
+- Each run has its own copy of the vault.
+- **Runs restart on their own.** After you finish one, the next starts a moment later, up to 10 in a row. Then you start again from the window.
+- If you die inside, you go back to the start of the vault and keep fighting. The game tells you the wave and the time so far.
+
+## The brothers
+
+All six appear together in one wave. Kill all of them to finish the run.
+
+| Brother | HP | Max hit |
+|---|---|---|
+| Verac the Vile | 4,000,000 | 140 |
+| Ahrim the Malefic | 1,500,000 | 125 |
+| Karil the Blighted | 1,500,000 | 130 |
+| Dharok the Cursed | 1,500,000 | 200 |
+| Torag the Forsaken | 1,500,000 | 140 |
+| Guthan the Devoured | 1,500,000 | 130 |
+
+> [!warning] A [[item:19811|Deathtouch Dart]] does not work on these brothers.
+
+## Rewards
+
+Every finished run gives each player in it:
+- **1 [[item:18473|Cursed Key]]**;
+- **1 more key** if a barrows brother pet (or a few other pets) is following you;
+- sometimes **1 more key** with the **Elite Brothers** account perk (see [[Account Perks]]);
+- **twice the keys** while the [[Well of Goodwill]]'s double raid loot is active;
+- 50 battle pass experience.
+
+### The Elite Cursed Chest
+
+Use your [[item:18473|Cursed Keys]] on the **Elite Cursed Chest** (see [[Chests]]), one reward per key.
+
+- **Common:** 1M [[item:10835|Aragon Taxbags]], 175,000 [[item:7629|Mob tickets]], a [[item:19811|Deathtouch Dart]], 100 [[item:5606|Instance vouchers]], 50 [[item:16465|PvM Boxes]], 25 [[item:16461|OP PvM Boxes]] or 1 [[item:17889|Hardened Barrows Blood]].
+- **Rare:** the Elite Cursed [[item:4761|Helm]], [[item:4762|Platebody]], [[item:4763|Legs]], [[item:4764|Gloves]], [[item:4765|Boots]] and [[item:3905|Cape]], the [[item:12185|Elite Cursed Scythe]], [[item:13388|Elite Cursed Staff]] and [[item:13389|Elite Cursed Bow]], or 15 [[item:17889|Hardened Barrows Blood]].
+
+The six armour pieces together are a set: +20% drop rate and +5% crit damage (see [[Set Effects]]).
+
+### Hardened Barrows Blood
+
+- 100 blood and 250M Taxbags make one of the six brother pets in the Upgrade window, for example the [[item:18801|Verac the Vile Pet]] (see [[Item Upgrader]]).
+- 100 blood, a [[item:16603|Hellfire Shield]], 300M Taxbags and 7.5M Mob tickets make the [[item:16605|Elite Cursed Shield]].
+- The [[Break Anvil]] turns spare Elite Cursed gear into blood or Cursed Keys.
+
+## Collection log
+
+The **Elite Cursed Barrows** log holds every chest reward. Completing it pays 2 [[item:5020|$100 Bonds]], and it is one of the requirements of the [[item:14588|Mithril Trophy]] (see [[Trophies]]). That is why most players run this encounter.
+
+25 runs also finish an Advanced Adventure task: 10 Cursed Keys, 200,000 [[item:7629|Mob tickets]] and the [[item:16485|Ascendant legs]] (see [[Adventure Tasks]]).
+
+## Tips
+
+- A brother pet pays for itself: it adds a key to every run.
+- Bring a partner: each player in the run gets the full key reward.
+- Verac the Vile has more than twice the HP of any other brother. Killing the five smaller ones first means fewer brothers hitting you sooner.

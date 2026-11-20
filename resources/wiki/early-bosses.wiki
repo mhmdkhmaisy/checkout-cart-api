@@ -23,7 +23,7 @@ All four use the teleport menu (Ctrl+T): the Cursed Brothers under **Minigames**
 
 1. Teleport in. **Each player gets their own copy of the crypt**, with a crypt keeper by the arrival.
 2. Six sarcophagi stand at the ends of six corridors round the central hall. **Click a sarcophagus to raise its brother**, then kill him.
-3. After at least **five** brothers, open the **chest** in the middle of the hall. Each run one brother is chosen as the chest's guardian: if he is still alive, he rises at the chest ("You dare steal from us!"). Kill him, then open the chest again with **4 free inventory slots** for your reward.
+3. Kill **all six** brothers, then open the **chest** in the middle of the hall. Each run one brother is the chest's guardian: once five are dead, he rises at the chest ("You dare steal from us!") if he is still alive. Kill him, then open the chest again with **4 free inventory slots** for your reward.
 4. Climb the stairs in the south alcove to go home.
 
 | Brother | Style | Max hit |
@@ -39,13 +39,12 @@ Each brother has **150,000 HP** in the crypt.
 
 ### Rewards per run
 
-| Reward | Chance |
-|---|---|
-| One weapon: [[item:19327|Cursed staff]], [[item:20571|Cursed Bow]] or [[item:18925|Cursed swords]] | 23.8% (7.9% each) |
-| One armour piece: Cursed [[item:16558|Helmet]], [[item:16551|Platebody]], [[item:16549|Platelegs]], [[item:16553|Boots]] or [[item:16556|Gloves]] | 41.4% (8.3% each) |
-| Nothing | 34.8% |
+The chest gives at most one piece per run, and some runs give nothing:
 
-Every completed run also gives **1 Barrows Point**. The **Cursed Grinder** account perk gives about a 5% chance of a double reward.
+- One weapon: [[item:19327|Cursed staff]], [[item:20571|Cursed Bow]] or [[item:18925|Cursed swords]]
+- Or one armour piece: Cursed [[item:16558|Helmet]], [[item:16551|Platebody]], [[item:16549|Platelegs]], [[item:16553|Boots]] or [[item:16556|Gloves]]
+
+Every completed run also gives **1 Barrows Point**. The **Cursed Grinder** account perk sometimes doubles the reward.
 
 ### The Cursed Barrows shop
 

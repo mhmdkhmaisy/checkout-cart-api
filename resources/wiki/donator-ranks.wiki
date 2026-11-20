@@ -6,7 +6,7 @@ status: published
 ===
 Your **donator rank** is set by your **donated total**: the dollar value of every bond you have claimed. There are 15 ranks, from Donator at $10 to Omni at $10,000,000. Each one adds damage and drop rate and opens zones, bosses and commands. Type **`::benefits`** to open the **Rank Benefits** window: it lists every rank, what it needs and what it gives, and starts on your own rank.
 
-![The Rank Benefits window](/assets/wiki/images/shots/donator-benefits.png)
+![The Rank Benefits window](/assets/wiki/images/shots/donator-benefits-window.png)
 
 ## How you rank up
 

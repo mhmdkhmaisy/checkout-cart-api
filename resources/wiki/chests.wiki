@@ -8,8 +8,6 @@ A **chest** gives one reward for each key you use on it. Click a chest to open t
 
 ![The Chest Opener window, with common rewards on one side and rare rewards on the other](/assets/wiki/images/shots/chest-opener.png)
 
-![Chests in the chest area at home](/assets/wiki/images/shots/vorthar-chest.jpg)
-
 ## How opening works
 
 - Rewards go to your inventory, or to your bank if your inventory is full. [[item:10835|Taxbags]] and [[item:7629|Mob tickets]] go to your [[Currency Pouch]].

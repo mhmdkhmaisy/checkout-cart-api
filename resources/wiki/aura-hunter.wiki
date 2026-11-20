@@ -1,0 +1,58 @@
+title: Aura Hunter
+slug: aura-hunter
+category: Minigames
+summary: Kill Magical Creatures in the Wellspring of Auras to collect seven auras in a fixed order. 1M Taxbags per entry.
+status: published
+===
+**Aura Hunter** is a progression minigame in **the Wellspring of Auras**, a round arena with seven element shrines round its rim. You kill [[npc:12832|Magical Creatures]] to collect seven auras, one at a time and always in the same order, each rarer than the last. To get there, open the teleport menu (`::teleport` or Ctrl+T) and pick **Minigames > Aura Hunter**.
+
+## Requirements
+
+- **1M [[item:10835|Aragon Taxbags]] for every entry.** The fee is taken when you teleport in: from your inventory if you carry 1M, otherwise from your [[Currency Pouch]]. With less than 1M in both, the teleport says you don't have enough to pay the entry fee.
+
+There is no kill count or other unlock.
+
+## Getting in
+
+- The arena is shared, so you see other players, but **you get 21 Magical Creatures of your own**. Nobody else can attack them.
+- They wander up to 2 tiles and come back about 5 seconds after they die.
+- The arena is **single-combat**: you fight one creature at a time.
+- To leave, touch **the Wellspring**, the fountain behind the north rim. It takes you home. Coming back costs another 1M.
+
+## How it works
+
+The game remembers which aura you are hunting. Each Magical Creature kill can give **only that aura**; when you get it, you move on to the next one.
+
+| # | Aura |
+|---|---|
+| 1 | Mystic Aura |
+| 2 | Molten Aura |
+| 3 | Nature Aura |
+| 4 | Ocean Aura |
+| 5 | Lightning Aura |
+| 6 | Arctic Aura |
+| 7 | [[item:11621|Shadow Aura]] |
+
+- **Wear the aura you got last** while you hunt the next one. Without it in your aura slot, your chance for the next aura is 25% worse. The first aura has no such rule.
+- **Every 20 seconds** of killing, the game tells you your current chance for the next aura and your kill count.
+- **Your kill count never resets.** Once your total Magical Creature kills reach twice the current aura's rate, that aura is guaranteed: the kill that reaches the mark gives it. Because the count carries over, later auras often come soon after the one before.
+- The **Aura Tilter** account perk can give a second copy of an aura (see [[Account Perks]]).
+- Every aura you get is announced in chat.
+
+The Magical Creature fights in melee, doesn't attack first, and has 1,500 HP with a max hit of 300. Its full drop table is on its page.
+
+{{drops npc=12832}}
+
+## Rewards
+
+- **The auras themselves**, into your inventory, or your bank if your inventory is full.
+- **Collection log:** the Aura Hunter log holds the seven auras. Completing it pays 2 [[item:5020|$100 Bonds]].
+- **Steel Trophy:** completing the Aura Hunter log is one of the requirements of the [[item:14456|Steel Trophy]] (see [[Trophies]]).
+- **Expert Adventure task:** "Receive Shadow Aura" pays a [[item:13996|Mythical Casket]] and 500,000 [[item:7629|Mob tickets]] (see [[Adventure Tasks]]).
+
+## Tips
+
+- Pay the fee once and stay: leaving and coming back costs another 1M each time.
+- Swap to each new aura as soon as you get it, so you never hunt with the 25% penalty.
+- Use a weapon that kills a 1,500 HP monster in one or two hits. Single-combat means area damage doesn't help here.
+- Keep the earlier auras until your log is complete. The log needs all seven.

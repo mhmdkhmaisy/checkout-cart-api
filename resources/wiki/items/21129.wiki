@@ -10,7 +10,7 @@ status: published
 
 ## How to get it
 
-- A rare from the Boss Slayer chest (object 376, opened with a [[item:18375]]): weight 950 of 96,800, about 1 in 102 per key.
+- A rare from the Boss Slayer chest (object 376, opened with a [[item:18375]]).
 
 ## Used to make
 

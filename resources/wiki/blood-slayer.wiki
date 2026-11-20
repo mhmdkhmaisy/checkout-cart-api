@@ -1,0 +1,101 @@
+title: Blood Slayer
+slug: blood-slayer
+category: Guides
+summary: Blood Slayer: the 200-point unlock, Blood Imp tasks in the Blood Slayer cave, Bloodbags, the Bloodslayer Chest and the Blood Tree.
+status: published
+===
+**Blood Slayer** is the second tier of [[Slayer]]. The **Blood Imp** at home (called the Blood Slayer Master in the game) gives you tasks on the nine monsters of the **Blood Slayer cave**. You get there through the **Blood Fountain** beside him, or with `::bs`. Blood tasks pay Blood Slayer Tokens, [[item:17750|Bloodbags]] and [[Blood Slayer Points]]. The points buy the Blood Tree perks and the Boss Slayer unlock.
+
+## Unlocking
+
+Pay **200 Slayer Points** once. Use the Blood Slayer unlock in the Slayer window (info tab), or talk to the Blood Imp and agree to pay. 200 points is about seven Easy tasks.
+
+## Getting in
+
+- **The Blood Fountain**, next to the Blood Imp at home. Its first option jumps you into the cave; its second opens the Blood Tree.
+- `::bs` takes you to the main cave. `::bs 1` to `::bs 4` take you to other copies of the cave with the same monsters, if the main one is busy.
+- With a Blood task, the Slayer window's teleport button, or the [[item:8827|Blood Slayer gem]], takes you straight to your task monster.
+
+The cave is shared with other players.
+
+## Tasks
+
+Talk to the **Blood Imp** to get a task, check it or reset it. You can also use a [[item:8827|Blood Slayer gem]] (1 [[item:10835|Taxbag]] in Vannaka's Slayer Items shop). A Blood task is separate from your normal Slayer task, so you can hold one of each.
+
+Each task is **50-70 kills** of one monster. [[npc:34|Blood Warriors]] come up twice as often as the others.
+
+> [!warning] **You can only attack Blood monsters while on a Blood task, and only your own task's monster.**
+
+| Monster | Slayer XP per kill |
+|---|---|
+| [[npc:5469|Bloodeye Golem]] | 10,000 |
+| [[npc:34|Blood Warriors]] | 10,000 |
+| [[npc:354|Ryuk]] | 9,000 |
+| [[npc:12806|Blood Ninjas]] | 9,000 |
+| [[npc:12825|Killer Imps]] | 8,000 |
+| [[npc:667|Blood Demon]] | 8,000 |
+| [[npc:103|Helldemon]] | 8,000 |
+| [[npc:353|Otaku]] | 8,000 |
+| [[npc:49|Blood Hellhounds]] | 8,000 |
+
+Each kill gives that XP plus up to a fifth more. All nine fight in melee with 10,000 HP.
+
+While you have a Blood task, the Slayer window's reset and block buttons work on it and cost Blood Slayer Points: **25** to reset, **100** to block (the block list holds 8 tasks in all).
+
+## Rewards
+
+### Every kill on task
+
+- **4-10 [[item:8801|Blood Slayer Tokens]]**. The Well of Goodwill's Double Drops perk doubles them.
+- A chance of the superior **[[npc:10038|To'Kash the Bloodchiller]]**, which appears next to you and attacks only you: 1 in 501 per kill, 1 in 376 with a [[item:6932|Full Blood Slayer helm (i)]] or a Galactic-tier helm, and better again with the Superior Sabotage account perk.
+
+### When you finish a task
+
+**Half the task's kill count, plus 4** [[Blood Slayer Points]]: 29-39 a task. Blood Treasurer I and II on the Blood Tree add 10% and 25%. Blood tasks have no streak bonus. Finished Blood tasks also count towards [[Adventure Tasks]].
+
+### Bloodbags and the Bloodslayer Chest
+
+Every Blood monster often drops [[item:17750|Bloodbags]], now and then a big stack of them, and rarely a [[item:5205|Bloodslayer Key]].
+
+{{droppedby item=17750}}
+
+Click your Bloodbags to turn **10,000 Bloodbags into 1 [[item:5205|Bloodslayer Key]]**, or all of them at once. Use the keys on the **Bloodslayer Chest** at the chest area (`::chests`; see [[Chests]]).
+
+| Tier | Rewards |
+|---|---|
+| Common | [[item:10835|Taxbags]], [[item:7629|Mob tickets]], [[item:16461|OP PvM Box]], [[item:16465|PvM Box]], [[item:5606|Instance vouchers]], [[item:19811|Deathtouch Dart]] |
+| Rare | [[item:18439|Bloody Attachment]], a stack of [[item:19811|Deathtouch Darts]], [[item:5153|Pet Blood Dragon]], [[item:14025|Silver Casket]] |
+
+## The Blood Tree
+
+Blood Slayer Points buy Blood Tree perks. Open it from the Blood Fountain or the info tab. Each perk needs the perk listed before it.
+
+| Perk | Needs | Cost | Effect | Where it works |
+|---|---|---|---|---|
+| Blood Hero I | none | 50 | +10% Bloodbags | Blood monsters |
+| Blood Hero II | Hero I | 100 | +25% Bloodbags (replaces Hero I) | Blood monsters |
+| Blood Treasurer I | Hero I | 100 | +10% Blood Slayer Points | Blood tasks |
+| Blood Treasurer II | Treasurer I | 250 | +25% Blood Slayer Points | Blood tasks |
+| Blood Assault | Treasurer II | 300 | +10% melee max hit | your Blood task monster only |
+| Blood Carnage | Assault | 300 | +10% magic max hit | your Blood task monster only |
+| Blood Frenzy | Assault | 300 | +10% ranged max hit | your Blood task monster only |
+| Blood Hound | Carnage | 1,000 | +5% crit chance | **everywhere** |
+| Bloodthirsty | Hound | 1,000 | +5% crit damage | **everywhere** |
+| Bloody Dice | Bloodthirsty | 1,000 | +25% drop rate | **everywhere** |
+
+## Other things to buy
+
+- **The Blood Point Store** (right-click the Blood Imp, Open Shop): a [[item:5205|Bloodslayer Key]] for 30 points, a [[item:18439|Bloody Attachment]] for 100.
+- **Boss Slayer**: 2,000 Blood Slayer Points once, in the Slayer window. See [[Slayer]].
+
+## Blood Slayer gear
+
+In the Upgrade window (**Ctrl+U**), each Slayer piece becomes its Blood version for **5,000 Blood Slayer Tokens** (weapons 10,000), at 100% success. For example the [[item:9266|Slayer Melee Helm]] becomes the [[item:9893|Blood Slayer Melee Helm]], and the [[item:9269|Slayer Sword]] the [[item:9896|Blood Slayer Sword]].
+
+The [[item:15376|Full Blood Slayer helm]] (a [[item:13263|Slayer helmet]] + 1 [[item:18439|Bloody Attachment]]) and the [[item:6932|Full Blood Slayer helm (i)]] (23 more) double your damage against your current Slayer or Blood task monster. The (i) helm is also needed for every Galactic-tier helmet. Full recipes are on the [[Slayer]] page.
+
+## Tips
+
+- **Buy Blood Treasurer early.** It raises every Blood task's points from then on, so the rest of the tree comes faster.
+- **Head for Bloody Dice.** It and the two perks before it work in every fight in the game.
+- **Save Bloody Attachments.** The two helms need 24 in all, and the store sells them for 100 points each.

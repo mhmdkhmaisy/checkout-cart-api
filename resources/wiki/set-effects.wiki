@@ -6,7 +6,7 @@ status: published
 ===
 Wearing a full set of matching gear gives a **set effect** on top of each piece's own stats. Type `::seteffects` to open the **Set Effect** window: it lists every set, the pieces it needs, the substitutes it allows and the effects it gives.
 
-![The Set Effect window: the Beginner set's pieces and its +20% drop rate](/assets/wiki/images/shots/set-effects.png)
+![The Set Effect window: the Beginner set's pieces and its +20% drop rate](/assets/wiki/images/shots/set-effects-window.png)
 
 ## How sets work
 

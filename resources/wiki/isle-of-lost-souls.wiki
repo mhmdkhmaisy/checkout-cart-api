@@ -6,7 +6,7 @@ status: published
 ===
 The **Isle of Lost Souls** is a graveyard arena for battle pass owners. You kill [[npc:12830|Unholy Soldiers]] for [[item:21155|Prophet's Souls]], then trade the souls for Prophet armour, accessories, weapons and upgrades, one **Isle season** at a time. Type **`::isle`** to open the Isle window, where you pick a season, attune it and make exchanges.
 
-![The Isle of Lost Souls window with its seasons](/assets/wiki/images/shots/isle-of-lost-souls.png)
+![The Isle of Lost Souls window with its seasons](/assets/wiki/images/shots/isle-of-lost-souls-window.png)
 
 ## Getting in
 

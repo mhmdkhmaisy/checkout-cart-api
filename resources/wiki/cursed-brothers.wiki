@@ -1,0 +1,71 @@
+title: Cursed Brothers
+slug: cursed-brothers
+category: Minigames
+summary: Raise and kill the six Cursed Brothers in your own crypt, then loot the chest for Cursed armour, weapons and a Barrows Point.
+status: published
+===
+**Cursed Brothers** is a minigame in the **Cursed Crypt**, a round hall with a chest in the middle and six short corridors, each ending at one brother's sarcophagus. You raise the brothers, kill them, then loot the chest for **Cursed** armour and weapons and a [[Barrows Points|Barrows Point]]. To get there, open the teleport menu (`::teleport` or Ctrl+T) and pick **Minigames > Cursed Brothers**.
+
+## Requirements
+
+There are none. The game suggests starting once you have done your first [[Adventure Tasks]] (`::adventure`), because the brothers hit harder than the Starter Zone monsters.
+
+## Getting in
+
+- **Each player gets their own copy of the crypt.** Nobody else can join your run or take your kills.
+- A **crypt keeper** stands by the arrival. Talk to him to open the Cursed Barrows shop.
+- To leave, climb the **stairs in the south alcove**. They take you home.
+
+## How it works
+
+1. **Click a sarcophagus** to raise its brother ("You dare disturb my rest!"). He attacks you straight away.
+2. Kill him, then move on to the next sarcophagus. A sarcophagus you have already searched does nothing.
+3. Once **five** brothers are dead, open the **chest**. Each run, one brother is secretly picked as the chest's guardian. If he is still alive, he rises at the chest ("You dare steal from us!"). Kill him and open the chest again. The chest only pays once **all six** are dead: if the guardian was one of the first five you killed, raise and kill the last brother too.
+4. The chest only pays out when **all six** brothers of the run are dead. Have **4 free inventory slots** when you open it.
+5. The run resets as soon as you loot, so you can start the next one right away.
+
+If a brother you raised disappears (you leave, die or log out), his sarcophagus works again and you can raise him once more.
+
+## The brothers
+
+| Brother | Style | Max hit |
+|---|---|---|
+| Ahrim the Blighted | magic | 125 |
+| Dharok the Wretched | melee | 200 |
+| Guthan the Infested | melee | 130 |
+| Karil the Tainted | ranged | 130 |
+| Torag the Corrupted | melee | 140 |
+| Verac the Defiled | melee | 140 |
+
+Each brother has **150,000 HP** in the crypt.
+
+## Rewards
+
+Each completed run gives:
+- **1 Barrows Point**, whether or not the chest gives an item (`::barrowspts` shows your total);
+- sometimes one **Cursed weapon**: the [[item:19327|Cursed staff]], [[item:20571|Cursed Bow]] or [[item:18925|Cursed swords]];
+- sometimes one **Cursed armour piece**: the Cursed [[item:16558|Helmet]], [[item:16551|Platebody]], [[item:16549|Platelegs]], [[item:16553|Boots]] or [[item:16556|Gloves]];
+- otherwise nothing but the point. Weapons are rarer than armour.
+
+Every item the chest gives is announced in chat. The **Cursed Grinder** account perk can double an item reward (see [[Account Perks]]). Each run also gives 50 battle pass experience.
+
+### The Cursed Barrows shop
+
+The crypt keeper sells each Cursed armour piece for 50 Barrows Points, each Cursed weapon for 125, and the [[item:21029|Barrows Point Token]] for 1. He buys Cursed gear back for 10 points a piece. See [[Barrows Points]].
+
+## Collection log
+
+The **Cursed Brothers** log holds the three weapons and five armour pieces. Completing it pays a [[item:5020|$100 Bond]]. The log is one of the requirements of the [[item:14454|Iron Trophy]] (see [[Trophies]]).
+
+## Why it matters
+
+- The full Cursed set is **+95% drop rate**, a big step up from the Beginner kit.
+- Cursed armour is the base of the Jinni armour, and the Cursed weapons are the base of the Verdant weapons (see [[Early Bosses]] and [[Item Upgrader]]).
+- Five runs finish a Beginner Adventure task (see [[Adventure Tasks]]).
+- 500 [[item:21029|Barrows Point Tokens]] are half of the one-time unlock of [[Elite Cursed Barrows]].
+
+## Tips
+
+- Clear the corridors one at a time and kill each brother before raising the next.
+- Bring food for Dharok: he has the highest max hit of the six.
+- Keep spare Cursed pieces until your log, set and upgrades are done, then sell them back for points.

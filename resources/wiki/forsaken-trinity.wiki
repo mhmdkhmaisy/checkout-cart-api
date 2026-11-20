@@ -1,0 +1,68 @@
+title: Forsaken Trinity
+slug: forsaken-trinity
+category: Bosses
+summary: An Elite encounter against three Dread bosses at once; pays Forsaken Keys for the chest with the Dread gear, and its log leads to the Torva Trophy.
+status: published
+===
+The **Forsaken Trinity** is an Elite boss encounter: three Dread brothers, **Dreadmaul**, **Dreadfang** and **Dreadfrost**, fought all at once in the Forsaken Crypt. Every fight is an instance for you and your party, up to 3 players. Open the teleport menu (Ctrl+T), go to the **Elite** tab and pick **Forsaken Trinity** under Elite Bosses. The brothers drop nothing themselves: each finished run pays a [[item:11209|Forsaken Key]] for the **Forsaken Chest** at home, which holds the Dread gear for the Omni armour and weapons.
+
+## Requirements
+
+- The [[item:9196|Dragon Trophy]].
+- **1,000 [[npc:14154|Umbra, The Eternal Hound]] kills**.
+- Then a one-time sacrifice of **2,500,000 [[item:9258|Platinum Mob tickets]]** (2.5B Mob tickets). The teleport asks once you meet the rest; the tickets must be in your inventory.
+
+The Elite tab shows each requirement and whether you meet it. Once unlocked, the Trinity stays open for good.
+
+## Getting in
+
+The teleport opens the instance window. Choose the party size (alone, 2 or 3), wait until everyone is ready and press **Start**. One start runs up to **10 fights in a row**. If you die, you come back at the start of the arena; there is no death limit.
+
+## The three bosses
+
+All three appear together and attack straight away. Each has **500,000,000 HP** and an armour bar of **1,000,000,000** on top; the armour grows by 75% for each extra player. The run ends when all three are dead.
+
+**Dreadmaul** (melee)
+- Its flail hits for 18 to 68. **Dampen Melee** cuts that to 5 at most.
+- Every sixth attack it hurls the flail at you. The blow lands a few seconds later and can stun you for a moment.
+
+**Dreadfang** (ranged)
+- It shoots from up to 10 tiles away.
+- Every fifth attack it shouts "I WILL BOOST YOUR DEFENCE!" and bolsters the Trinity: for about five seconds every living brother takes 70% less damage. Hold your big hits until it ends.
+
+**Dreadfrost** (magic)
+- It casts shadow spells from up to 10 tiles away.
+- Every seventh attack it calls up a [[npc:14165|Skraxling]] with 200,000,000 HP ("Come forth my minion!"). Every few seconds the Skraxling restores 20,000,000 armour to each living brother and loses health doing it. Dreadfrost doesn't attack while it lives. Kill it fast.
+
+> [!tip] Once Dreadfrost is dead no more Skraxlings come, and once Dreadfang is dead no more defence boosts come.
+
+## Rewards
+
+Every player in the instance gets, for each finished run:
+- **1 [[item:11209|Forsaken Key]]**, doubled while the Well of Goodwill's **Double Drops** is active (see [[Well of Goodwill]]).
+- Sometimes an extra key while the [[item:11213|Forsaken Pet]] or the [[item:12202|Emperors Dragon]] is summoned.
+- The **Trinity Lover** account perk sometimes doubles your keys (see [[Account Perks]]).
+
+## The Forsaken Chest
+
+The **Forsaken Chest** stands in the chest area at home (`::chests`). Click it to open the Chest Opener with your keys (see [[Chests]]).
+- **Common rewards:** 75M [[item:10835|Taxbags]], 6M [[item:7629|Mob tickets]], a [[item:14818|Diamond Taxbag]], the [[item:1464|$1]], [[item:19935|$5]], [[item:19936|$10]] and [[item:16455|$25 Bonds]], and less often a [[item:9159|Godly Key]].
+- **Rare rewards**, the twelve Dread pieces and a pet:
+  - Dreadmaul: [[item:11658|Mace]], [[item:11659|Hood]], [[item:11660|Robe Top]], [[item:11661|Robe Bottom]].
+  - Dreadfrost: [[item:11529|Staff]], [[item:11530|Hood]], [[item:11531|Robe Top]], [[item:11423|Robe Bottom]].
+  - Dreadfang: [[item:11534|Crossbow]], [[item:11558|Hood]], [[item:11560|Robe Top]], [[item:11557|Robe Bottom]].
+  - The [[item:11213|Forsaken Pet]].
+
+## What the rewards make
+
+The Dread pieces go into the Omni gear in the [[Item Upgrader]]:
+- The [[item:16629|Omni Hood]], [[item:16630|Omni Robe Top]] and [[item:16631|Omni Robe Bottom]] each take the Dreadmaul, Dreadfang and Dreadfrost piece of that slot, with other materials (see each item's page).
+- The [[item:16628|Omni Sword]] takes 2 Dreadmaul Maces, the [[item:16633|Omni Bow]] 2 Dreadfang Crossbows and the [[item:16632|Omni Staff]] 2 Dreadfrost Staffs.
+
+The [[item:11213|Forsaken Pet]] is one of the pets that make the [[item:12202|Emperors Dragon]].
+
+## Collection log and the Torva Trophy
+
+The Forsaken Trinity log fills from the chest and counts one kill per key opened. It lists the Taxbags, Mob tickets, the four bonds, the Godly Key, the twelve Dread pieces and the pet. Completing it pays a [[item:9402|Solaris Casket]].
+
+It is also the log the [[item:16593|Torva Trophy]] asks for, the highest trophy. Torva also needs 2,500,000 NPC kills and 65 completed logs, and gives +100% drop rate, +10,000 to every stat, +15% crit damage, +10% crit chance and x1.15 damage. See [[Trophies]].

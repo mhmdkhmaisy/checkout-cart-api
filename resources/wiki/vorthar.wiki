@@ -1,0 +1,68 @@
+title: Vorthar
+slug: vorthar
+category: Bosses
+summary: An Elite boss, a crystal stone colossus fought by up to three players; each run pays a Vorthar Key for the Divine prayer shards.
+status: published
+===
+**Vorthar** is an Elite boss, a stone colossus veined with crystal. Every fight is an instance for you and your party, up to 3 players. Open the teleport menu (Ctrl+T), go to the **Elite** tab and pick **Vorthar** under Elite Bosses. Vorthar drops nothing itself: each finished run pays a [[item:11304|Vorthar Key]] for the **Vorthar Chest** at home, whose rare rewards are the shards for the Divine prayers.
+
+## Requirements
+
+- The [[item:9196|Dragon Trophy]].
+- The completed [[npc:14150|Grand Priest Kharos]] collection log.
+- Then a one-time sacrifice of **5,000,000 [[item:9258|Platinum Mob tickets]]** (5B Mob tickets). The teleport asks once you meet the rest; the tickets must be in your inventory.
+
+The Elite tab shows each requirement and whether you meet it. Once unlocked, Vorthar stays open for good.
+
+## Getting in
+
+The teleport opens the instance window. Choose the party size (alone, 2 or 3), wait until everyone is ready and press **Start**. One start runs up to **10 fights in a row**. If you die, you come back at the start of the arena and can walk straight back in; there is no death limit.
+
+## The fight
+
+Vorthar has **300,000,000 HP** and an armour bar of **6,000,000,000** on top; the armour grows by 75% for each extra player. Its phases go by its health and armour together.
+
+**Phase 1**
+- Next to you it swings its crystal blade (melee). Farther away it throws a crystal shard (magic).
+- **Cataclysm**, every fourth attack: it shouts "The earth will break you!" and a warning circle marks the tile of every player near it, and its own. About two seconds later the ground erupts there. Anyone still within one tile of a mark takes **850 to 1,100**, once however many marks overlap. Walk at least two tiles away.
+- **Guard**: now and then it says "Stone does not yield." and crosses its blades. For about two seconds it takes 75% less damage.
+- At **75%** it calls up two **Vorthar Shardlings**. While any Shardling lives, Vorthar can't be attacked: kill them first. Shardlings grow with the party like the boss.
+
+**At 50%** it sinks into the ground. It can't be hurt for about three seconds, then bursts back up in phase 2.
+
+**Phase 2**
+- It attacks faster.
+- Cataclysm comes every third attack, and there is no more Guard.
+- Each shard throw sends a second shard just after the first.
+- At **25%** it calls up two more Shardlings.
+
+> [!note] Area-of-effect weapons don't splash onto Vorthar or its Shardlings. Each hit lands only on the one you attack.
+
+## Rewards
+
+Every player in the instance gets, for each finished run:
+- **1 [[item:11304|Vorthar Key]]**, doubled while the Well of Goodwill's **Double Drops** is active (see [[Well of Goodwill]]).
+- Sometimes an extra key while the [[item:16590|Vorthar Pet]] or the [[item:12202|Emperors Dragon]] is summoned (the Emperors Dragon also works from the pet keepsake slot).
+- The **Vorthar Grinder** account perk sometimes adds one more (see [[Account Perks]]).
+
+## The Vorthar Chest
+
+The **Vorthar Chest** stands in the chest area at home (`::chests`). Click it to open the Chest Opener with your keys (see [[Chests]]).
+- **Common rewards:** 100M [[item:10835|Taxbags]], 10M [[item:7629|Mob tickets]], 2 each of the [[item:1464|$1]], [[item:19935|$5]], [[item:19936|$10]] and [[item:16455|$25 Bonds]], and 25 [[item:11303|Holy Dust]].
+- **Rare rewards:** the [[item:11289|Divine Precision Shard]], [[item:11290|Divine Malevolence Shard]], [[item:11291|Divine Desolation Shard]], [[item:11293|Divine Affliction Shard]], [[item:11294|Infinite Supremacy Shard]] and the [[item:16590|Vorthar Pet]]. Infinite Supremacy and the pet are the rarest.
+
+The chest has no luck meter. The **Vorthar's Luck** account perk makes its rare rewards a little more likely.
+
+## What the rewards make
+
+Each shard becomes a prayer scroll in the [[Item Upgrader]] (Extras), always successfully:
+- A Divine shard, 1,000 Holy Dust, 1,000,000 Platinum Mob tickets and 500 [[item:14818|Diamond Taxbags]] make its scroll: [[item:11295|Divine Precision Scroll]], [[item:11296|Divine Malevolence Scroll]], [[item:11297|Divine Desolation Scroll]] or [[item:11298|Divine Affliction Scroll]].
+- The Infinite Supremacy Shard, 2,500 Holy Dust, 10,000,000 Platinum Mob tickets and 2,500 Diamond Taxbags make the [[item:11299|Infinite Supremacy Scroll]].
+
+See [[Prayers]] for what each prayer does.
+
+The [[item:16590|Vorthar Pet]] is one of the pets that make the [[item:12202|Emperors Dragon]].
+
+## Collection log
+
+The Vorthar log counts your Vorthar kills and fills from the chest. Completing it pays a [[item:10600|Legendary Card Pack]]. See [[Collection Logs]].

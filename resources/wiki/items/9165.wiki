@@ -10,8 +10,8 @@ status: published
 
 ## How to get it
 
-- A rare reward from the Godly Chest (object 4164, opened with a [[item:9159]]): weight 905 of 10,891,756, about 1 in 12,035 per key.
-- One of the 20 rewards of the Godly Goodiebag [[item:9404]] (which comes from the Diamond Goodiebag Island chest, key [[item:13441]], about 1 in 28).
+- A rare reward from the Godly Chest (object 4164, opened with a [[item:9159]]).
+- One of the 20 rewards of the Godly Goodiebag [[item:9404]] (which comes from the Diamond Goodiebag Island chest, key [[item:13441]]).
 - A possible Gold-tier card from Card Packs (e.g. [[item:10600]]).
 
 ## Used to make

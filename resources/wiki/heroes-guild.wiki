@@ -1,0 +1,53 @@
+title: Heroes Guild
+slug: heroes-guild
+category: Minigames
+summary: Four warriors unlocked at 30,000 Exodia kills. They drop the Prayer Scrolls for Ancient Precision, Malevolence, Desolation and Affliction.
+status: published
+===
+The **Heroes Guild** is a hall of four warriors who drop **Prayer Scrolls**, the unlocks for the first tier of high-level prayers. It comes after the Zones chain and opens the way to the [[Anubis Trials]] and the [[Hall of the Quiver]]. To get there, open the teleport menu (`::teleport` or Ctrl+T) and pick **Minigames > Heroes Guild**.
+
+## Requirements
+
+- **30,000 [[npc:510|Exodia]] kills.** Exodia is the last zone of [[The Zones Chain]] (`::zones`). Each of the four warriors needs these kills before you can attack it.
+
+## Getting in
+
+- The guild is a **shared area**: the warriors are not private, so other players can fight the same ones.
+- The warriors stand in groups of 16 around the hall: two groups each of [[npc:12821|Deadly Warrior]], [[npc:9944|Ocean Warriors]] and [[npc:185|Luminitous Warrior]], and one group of [[npc:9277|Lord Valor]].
+- Each warrior has **30,000 HP**.
+- You can also fight any of the four in a private **Slayer instance** for 1 [[item:5606|Instance voucher]] a run, with the same 30,000 Exodia kills needed (see [[Instances]]).
+
+## The warriors and their scrolls
+
+| Warrior | Prayer Scroll | Prayer it unlocks |
+|---|---|---|
+| [[npc:9277|Lord Valor]] | [[item:9330|Ancient Precision Prayer Scroll]] | Ancient Precision (level 65) |
+| [[npc:12821|Deadly Warrior]] | [[item:15223|Malevolent Prayer Scroll]] | Malevolence (level 92) |
+| [[npc:9944|Ocean Warriors]] | [[item:18835|Desolation Prayer Scroll]] | Desolation (level 95) |
+| [[npc:185|Luminitous Warrior]] | [[item:18802|Affliction Prayer Scroll]] | Affliction (level 95) |
+
+Use a scroll from your inventory once and its prayer is yours for good. Malevolence, Desolation and Affliction boost melee, ranged and magic; Ancient Precision adds critical hit chance and damage. See [[Prayers]] for the exact bonuses and the stronger Eternal and Divine tiers.
+
+The scrolls are rare drops. Each warrior's page shows its full table:
+
+{{drops npc=9277}}
+
+The other three tables are on the [[npc:12821|Deadly Warrior]], [[npc:9944|Ocean Warriors]] and [[npc:185|Luminitous Warrior]] pages. Besides its scroll, each warrior can drop bonds, [[item:10835|Aragon Taxbags]] and [[item:7629|Mob tickets]].
+
+## Collection log
+
+The four warriors share the **Heroes Guild** log. It holds the four Prayer Scrolls, the [[item:1464|$1 Bond]], [[item:19935|$5 Bond]] and [[item:19936|$10 bond]], [[item:10835|Aragon Taxbags]] and [[item:7629|Mob tickets]]. Completing it pays a [[item:14024|Gold Casket]].
+
+The finished log is what unlocks the next content:
+- the [[Anubis Trials]], with a one-time sacrifice of 10 Prayer Scrolls;
+- the [[Hall of the Quiver]] dungeon.
+
+## Other rewards
+
+- **Expert Adventure task** "Unlock Heroes Guild": a [[item:13996|Mythical Casket]], 100,000 [[item:7629|Mob tickets]] and the [[item:16478|Ascendant staff]] (see [[Adventure Tasks]]).
+
+## Tips
+
+- You need all four scrolls for the log, but the Anubis Trials take 10 scrolls in any mix. Extra copies of the scroll you get most often are worth keeping for that sacrifice.
+- Pick the warrior whose prayer helps your main combat style first: Malevolence for melee, Desolation for ranged, Affliction for magic.
+- Instances keep 16 warriors of one kind in front of you with nobody else competing for kills.

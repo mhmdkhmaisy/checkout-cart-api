@@ -12,8 +12,8 @@ status: published
 
 A run in short:
 1. Teleport in. Each player gets their own copy of the crypt, with the crypt keeper by the arrival.
-2. Click the sarcophagi to raise the brothers, and kill at least five.
-3. Open the chest. If that run's guardian brother is still alive, he rises first: kill him, then open the chest again with **4 free inventory slots**.
+2. Click the sarcophagi to raise the brothers and kill them.
+3. Open the chest. If that run's guardian brother is still alive, he rises first. The chest pays only once all six are dead; then open it with **4 free inventory slots**.
 
 ## The Cursed Barrows shop
 

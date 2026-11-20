@@ -13,7 +13,7 @@ status: published
 
 ## Unlocks
 - A Ryuk task is an easy Blood Slayer task of 50 to 70 kills, with about 9,000 Slayer XP per kill.
-- Every task kill gives 4 to 9 [[item:8801|Blood Slayer Tokens]]. A finished task gives Blood Slayer points.
+- Every task kill gives 4 to 10 [[item:8801|Blood Slayer Tokens]]. A finished task gives Blood Slayer points.
 - Any task kill can call up the superior [[npc:10038|To'Kash the Bloodchiller]].
 
 ## Where to find it

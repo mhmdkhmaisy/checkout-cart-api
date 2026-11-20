@@ -1,0 +1,46 @@
+title: Elite Bosses
+slug: elite-bosses
+category: Bosses
+summary: How Elite bosses work, the order they unlock in, and the three Elite zones, with each one's requirements and main reward.
+status: published
+===
+The **Elite bosses** are the hardest bosses in the game, fought after the [[Early Bosses]]. Open the teleport menu (Ctrl+T) and go to the **Elite** tab: it has two groups, **Elite Bosses** and **Elite Zones**. Each entry lists its requirements and shows which ones you meet.
+
+## How they work
+
+- **Unlocking.** Each boss needs kills, a trophy or a collection log, then a one-time sacrifice: an item or Platinum Mob tickets. The teleport offers the sacrifice once you meet the rest. After that the boss stays unlocked for good.
+- **Party instances.** The teleport opens the instance window. Choose a party size, wait until everyone is ready and press **Start**. Bosses get more health or armour for each extra player.
+- **Runs.** One start runs up to **10 fights in a row**. Afterwards a small panel offers **Start again**, and after you leave, **Replay**.
+- **Loot.** Kerberos, Supreme Nex, Umbra and Cerberax drop loot directly to everyone who hit them. The Rift of the Titans, Vorthar and the Forsaken Trinity drop nothing; each finished run gives every player a key for that encounter's chest in the chest area at home (`::chests`; see [[Chests]]).
+- **The chain.** Each boss's kills or rewards open the next, as the table shows. The [[item:14628|Rune Trophy]] and [[item:9196|Dragon Trophy]] gate the later ones (see [[Trophies]]).
+- **Perks.** The Elite PvM account perks raise your drop rate, sometimes double your loot or keys, or make chest rares more likely, boss by boss (see [[Account Perks]]).
+
+## The bosses, in unlock order
+
+| Boss | Party | Requirements | Main reward |
+|---|---|---|---|
+| [[npc:3334|Kerberos the Wild]] | 1 to 5 | 5,000 [[npc:12846|Enchantra]] kills; sacrifice [[item:19922|Enchantra's Gloves]] and [[item:19921|Boots]] | Crystals for Primordial, Astral and Mercurial boots and gloves |
+| [[Rift of the Titans]] | 1 to 2 | 5,000 [[npc:12836|Dark Angel]] and 500 Kerberos kills; sacrifice the Dark Angel Scythe, Bow and Staff | Titan Keys; Titanforged medallions for the Titanforged weapons and shield |
+| [[npc:3154|Supreme Nex]] | 1 to 3 | 1,000 Titan Keys opened; sacrifice an Owner (U) Staff, Blade or Bow | Nexus Blood and Dark Totems for the Dark Nexus weapons and shield |
+| [[npc:14154|Umbra, The Eternal Hound]] | 1 to 3 | Rune Trophy; 3,500 Kerberos kills; sacrifice 10 [[item:9280|Kerberos Shards]] | Elderblood Stones for the Elderblood boots and gloves |
+| [[Forsaken Trinity]] | 1 to 3 | Dragon Trophy; 1,000 Umbra kills; sacrifice 2.5M [[item:9258|Platinum Mob tickets]] | Forsaken Keys; the Dread gear for the Omni armour and weapons |
+| [[npc:14211|Cerberax]] | 1 to 5 | Dragon Trophy; 1,000 Umbra kills; sacrifice [[item:11422|Apex Gloves]] or [[item:11421|Apex Boots]] | Ethereal, Spectral and Empyrean boots and gloves for the Omni boots and gloves |
+| [[Vorthar]] | 1 to 3 | Dragon Trophy; the [[npc:14150|Grand Priest Kharos]] log; sacrifice 5M Platinum Mob tickets | Vorthar Keys; the Divine prayer shards |
+
+The Forsaken Trinity, Cerberax and Vorthar can be done in any order once you have the Dragon Trophy. Completing the Forsaken Trinity log is one of the requirements of the [[item:16593|Torva Trophy]].
+
+## The Elite zones
+
+In the Elite zones each player fights their own monsters. They unlock in order. Meet the requirements, then press **Unlock zone** to sacrifice the Mob tickets once. They are also listed in the Zones window (`::zones`, Ctrl+Z).
+
+| Zone | Requirements | Mob tickets | Main reward |
+|---|---|---|---|
+| Orc Stronghold (Elite I), [[npc:14217|Orc Warrior]] and others | [[item:14618|Adamant Trophy]]; the [[npc:14194|Ignarok]] and [[npc:510|Exodia]] logs | 1B | Parts of the [[item:11318|Warchief's Standard]] |
+| Revenant Caves (Elite II), [[npc:14223|Revenant Horror]] and [[npc:14224|Revenant Demon]] | Rune Trophy; the Orc Stronghold log | 2B | Parts of the [[item:8834|Sigil of the Sealed Gate]] |
+| Araxxi Lair (Elite III), [[npc:14216|Voidfang Spider]] and three other spiders | Dragon Trophy; the Revenant Caves log | 3B | Parts of the [[item:16574|Band of the Brood]] |
+
+Each of the three items adds 5% to your damage against Elite zone monsters, 15% with all three worn. See the monster pages for the parts and recipes.
+
+## Group boss
+
+The [[npc:54|Relinquished]] isn't an Elite boss: it is a group boss in the Bosses tab (**Group Bosses > Relinquished**) that the whole server fights together. It drops the upgrade attachments of the early bosses.

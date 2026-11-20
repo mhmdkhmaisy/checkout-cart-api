@@ -40,7 +40,7 @@ Metabolise can't be used in the Sanctum of the Lost Kings or the Tombs of Osiris
 
 "+21% melee" means melee attack, strength and defence; the same for ranged and magic. **Infinite Supremacy** also needs Divine Malevolence, Divine Desolation and Divine Affliction unlocked first.
 
-![The Divine prayers in the prayer tab](/assets/wiki/images/shots/divine-prayers.png)
+![The Divine prayers in the prayer tab](/assets/wiki/images/shots/divine-prayers-window.png)
 
 ## Where the scrolls come from
 

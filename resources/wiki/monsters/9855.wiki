@@ -8,7 +8,7 @@ status: published
 
 ## Requirements
 - The raid has four difficulties: Easy, Medium, Hard and Elite. Each is unlocked once:
-  - **Easy**: 500 Chamber of Aragon runs and 5 [[item:11314|Vanquisher Attachment]]s.
+  - **Easy**: 500 Chamber Keys opened and 5 [[item:11314|Vanquisher Attachment]]s.
   - **Medium**: 100 Easy runs and 3 [[item:9280|Kerberos Shard]]s.
   - **Hard**: 200 Medium runs and 50,000,000 [[item:7629|Mob ticket]]s.
   - **Elite**: 300 Hard runs and a sacrifice of one Dark Nexus weapon.

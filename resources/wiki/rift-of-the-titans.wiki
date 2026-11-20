@@ -1,0 +1,73 @@
+title: Rift of the Titans
+slug: rift-of-the-titans
+category: Bosses
+summary: An Elite boss fight against two titans for one or two players; pays Titanforged Crystals and Titan Keys for the Rift chest.
+status: published
+===
+The **Rift of the Titans** is an Elite boss encounter: two titans, **Obelisk the Tormentor** and **Aurelion the Tormentor**, fought together in a ring of storm slate. Every fight is an instance for you, alone or with one partner. Open the teleport menu (Ctrl+T), go to the **Elite** tab and pick **Rift of the Titans** under Elite Bosses. The titans drop nothing themselves: each finished run pays crystals and a key for the **Rift of the Titans chest** at home.
+
+## Requirements
+
+- **5,000 [[npc:12836|Dark Angel]] kills**.
+- **500 [[npc:3334|Kerberos the Wild]] kills**.
+- Then a one-time sacrifice of all three Dark Angel weapons: the [[item:20488|Dark Angel Scythe]], [[item:18501|Dark Angel Bow]] and [[item:18441|Dark Angel Staff]]. The teleport offers it once you have the kills.
+
+The Elite tab shows each requirement and whether you meet it. Once unlocked, the Rift stays open for good.
+
+## Getting in
+
+The teleport opens the instance window. Choose the party size (alone or 2), wait until everyone is ready and press **Start**. One start runs up to **10 fights in a row**; a small panel then offers **Start again**. The titans have more health when two of you fight.
+
+## How it works
+
+Each titan has **30,000,000 HP**, half as much again with a partner. Neither moves, and neither heals.
+
+**The shield.** Only one titan can be hurt at a time; the other "has a shield" and takes no damage. Which one starts open is random.
+1. Bring the open titan down to half health. It stops there and gets the shield.
+2. The other titan opens. Bring it down to half too.
+3. The first titan opens again. Kill it.
+4. Once one titan is dead, the other has no shield left. Kill it to end the run.
+
+**Their attacks.** The titans take turns, about every 7 seconds alone or every 11 seconds with a partner. Each attack is aimed at every player in the arena. Obelisk casts magic and Aurelion fires ranged. You have a few seconds while the projectile flies: if you are praying against that style (**Dampen Magic** or **Dampen Range**, or the matching protection prayer), you take nothing. If not, the hit takes all your health. Once one titan is dead, only the other attacks.
+
+**Deaths.** If you die you come back at the start of the arena. A party may die 4 times per player in one fight; after that everyone is sent home.
+
+> [!warning] Area-of-effect weapons don't splash between the titans. Every hit lands only on the titan you attack.
+
+## Rewards
+
+Every player in the instance gets, for each finished run:
+- **150 [[item:18403|Titanforged Crystals]]**.
+- **1 [[item:5232|Titan Key]]**. It is doubled while the Well of Goodwill's **Double Raid Loot** is active (see [[Well of Goodwill]]).
+- One extra key every run while one of these pets is summoned: the [[item:16617|Obelisk the Tormentor Pet]], [[item:9325|Stormborn Godfox]], [[item:9250|Aurelion Prime]] or [[item:12202|Emperors Dragon]]. The [[item:9320|Puffy Seal Pet]] sometimes adds one too.
+- The **Titan Enthusiast** account perk sometimes doubles your keys (see [[Account Perks]]).
+
+You can also click your crystals to turn **1,000 Titanforged Crystals into 1 Titan Key**.
+
+## The Rift chest
+
+The **Rift of the Titans** chest stands in the chest area at home (`::chests`). Click it to open the Chest Opener with your Titan Keys (see [[Chests]]).
+- **Common rewards:** 20M [[item:10835|Taxbags]], 500K [[item:7629|Mob tickets]], 50 [[item:5606|Instance vouchers]], 25 [[item:16465|PvM Boxes]], 10 [[item:16461|OP PvM Boxes]], 100 Titanforged Crystals, and the [[item:1464|$1]], [[item:19935|$5]] and [[item:19936|$10 Bonds]].
+- **Rare rewards:** the four Titanforged medallions, [[item:16599|Melee]], [[item:16600|Range]], [[item:9406|Magic]] and [[item:16608|Shield]], and the [[item:16617|Obelisk the Tormentor Pet]].
+
+**Luck meter.** Use the chest's other option to see your luck. Each sacrifice of **15,000 Titanforged Crystals** raises it by **50**, up to **400**. Higher luck makes the rare rewards more likely. Luck is kept per account. The **Titan's Luck** account perk also makes rares a little more likely.
+
+## What the rewards make
+
+In the [[Item Upgrader]], each medallion turns a Dark Angel weapon into a Titanforged one, and always works:
+- [[item:20488|Dark Angel Scythe]] + Melee medallion into the [[item:8040|Titanforged Scythe]].
+- [[item:18501|Dark Angel Bow]] + Range medallion into the [[item:8041|Titanforged Bow]].
+- [[item:18441|Dark Angel Staff]] + Magic medallion into the [[item:8042|Titanforged Staff]].
+- Each also takes 50,000 Titanforged Crystals, 2B Taxbags and 25M Mob tickets.
+- The [[item:16604|Dark Angel Shield]], the Shield medallion, the [[item:21122|Vanquisher Shield]], 750M Taxbags and 15M Mob tickets make the [[item:16609|Titanforged Shield]].
+
+[[npc:3154|Supreme Nex]] then turns the Titanforged gear into Dark Nexus gear.
+
+## Collection log
+
+The Rift of the Titans log fills from the chest, and counts one kill per key opened. Completing it pays 3 [[item:5020|$100 Bonds]].
+
+## Unlocks
+
+- **1,000 Titan Keys opened** unlock [[npc:3154|Supreme Nex]], with a one-time sacrifice of an Owner (U) weapon. See [[Elite Bosses]].
+- Rift runs count toward the Elite boss objective that helps summon [[npc:14206|Nexurion]].

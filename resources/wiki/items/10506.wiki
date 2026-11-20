@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- Break a 1.5 DMG Booster [[item:16521]] or a 1.5 DR Booster [[item:16538]] at the Break Anvil for 1 Booster Shard (the boosters come from the Godly Chest, about 1 in 182 each per [[item:9159]]).
+- Break a 1.5 DMG Booster [[item:16521]] or a 1.5 DR Booster [[item:16538]] at the Break Anvil for 1 Booster Shard (the boosters come from the Godly Chest).
 
 ## Used to make
 

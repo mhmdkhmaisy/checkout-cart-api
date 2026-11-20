@@ -1,0 +1,49 @@
+title: Anubis Trials
+slug: anubis-trials
+category: Minigames
+summary: Two desert arenas of Anubis Warriors, opened by the Heroes Guild log and 10 Prayer Scrolls. Souls and Kharos Tabs lead to the Tombs of Osiris.
+status: published
+===
+The **Anubis Trials** are two desert arenas, **West** and **East**, full of [[npc:14149|Anubis Warriors]]. The warriors drop [[item:21097|Anubis Souls]] and the [[item:9151|Kharos Tab]] that opens the fight with [[npc:14150|Grand Priest Kharos]], the first step towards the [[Tombs of Osiris]] raid. To get there, open the teleport menu (`::teleport` or Ctrl+T) and pick **Minigames > Anubis Trial (West)** or **Anubis Trial (East)**.
+
+## Requirements
+
+1. **Complete the [[Heroes Guild]] collection log.** Without it, the teleport tells you to finish the guild first.
+2. **Sacrifice 10 Prayer Scrolls, once.** Any mix of the four counts: the [[item:18835|Desolation Prayer Scroll]], [[item:18802|Affliction Prayer Scroll]], [[item:15223|Malevolent Prayer Scroll]] and [[item:9330|Ancient Precision Prayer Scroll]].
+
+The sacrifice happens through the teleport. Each time you use it before you are done, it says how many scrolls you still need and lets you pick one scroll type to give. **Each pick gives one scroll** from your inventory, so use the teleport again for the next. After the tenth, both arenas are open for good.
+
+## Getting in
+
+- Both arenas work the same way. Pick either one.
+- Each arena has **49 Anubis Warriors**, shared with the other players there. They wander up to 2 tiles and come back after they die.
+- The Anubis Warrior fights in melee, doesn't attack first, and has 50,000 HP with a max hit of 520.
+
+## How it works
+
+Kill Anubis Warriors and collect what they drop:
+
+{{drops npc=14149}}
+
+- **[[item:21097|Anubis Souls]]** are the main drop. Click **5,000 Anubis Souls** to turn them into a [[item:9151|Kharos Tab]].
+- **[[item:9151|Kharos Tabs]]** also drop on their own.
+
+### Grand Priest Kharos
+
+Click a [[item:9151|Kharos Tab]] and choose **Enter Instance** to fight [[npc:14150|Grand Priest Kharos]], alone. The tab is used up. He is a magic boss with 85,000,000 HP. At half HP he summons an Anubis Warrior with 30,000,000 HP, and he takes no damage until it dies. See his page for the fight and his drops.
+
+Kharos drops:
+- the four **Eternal shards**, which make the Eternal prayer scrolls;
+- the [[item:13292|Osiris Letter]].
+
+## Rewards and where they lead
+
+- **Eternal prayers.** Each Eternal prayer scroll is made in the Upgrade window (Extras tab) from Kharos's shard, **25,000 [[item:21097|Anubis Souls]]**, 25M [[item:7629|Mob tickets]] and 15 [[item:14818|Diamond Taxbags]], and always works. For example the [[item:9152|Eternal Desolation Shard]] makes the [[item:9137|Eternal Desolation Scroll]]. See [[Prayers]] for the bonuses.
+- **[[Tombs of Osiris]].** The raid opens with a one-time sacrifice of an [[item:13292|Osiris Letter]], once you also have 500 Elite runs of the [[Sanctum of the Lost Kings]].
+- **Collection log.** Kharos's log pays an [[item:17878|Eternal Casket]] and is one of the requirements of [[Vorthar]].
+
+## Tips
+
+- Souls pile up fast and are needed in large amounts: 5,000 for each Kharos Tab you make, 25,000 for each Eternal scroll. Decide early whether you are saving for scrolls or for Kharos fights.
+- Keep spare Prayer Scrolls from the Heroes Guild for the sacrifice once you have used one of each for your own prayers.
+- Kharos's minion is the same Anubis Warrior you fight here, with far more HP. Bring the same setup.

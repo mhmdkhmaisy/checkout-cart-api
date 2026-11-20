@@ -6,7 +6,7 @@ status: published
 ===
 The Well of Goodwill takes **Taxbag** donations from every player and turns them into boosts for the whole server. Open it with `::wog`, or click the well at home. Donations come **from your inventory**, not your pouch, so withdraw your [[item:10835|Aragon Taxbags]] from the [[Currency Pouch]] first.
 
-![The Well of Goodwill: three boosts on the left, the Happy Hour perk and the active perks on the right](/assets/wiki/images/shots/well-of-goodwill.png)
+![The Well of Goodwill: three boosts on the left, the Happy Hour perk and the active perks on the right](/assets/wiki/images/shots/well-of-goodwill-window.png)
 
 ## Boosts
 

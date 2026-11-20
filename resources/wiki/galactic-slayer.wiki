@@ -1,0 +1,86 @@
+title: Galactic Slayer
+slug: galactic-slayer
+category: Guides
+summary: Galactic Slayer: the Mithril Trophy unlock, Bravek's tasks in the Starfall Rift, its six monsters, Nytheron and the Galactic gear.
+status: published
+===
+**Galactic Slayer** is the last tier of [[Slayer]]. Its tasks come from **Bravek**, who stands on the plaza of **the Starfall Rift**, the Galactic Slayer Dungeon. Six monsters live there, and every player gets their own. Galactic tasks pay Galactic Slayer Tokens and [[Slayer Points]], and the monsters drop the materials for the Galactic Slayer gear. To get there, open the teleport menu (Ctrl+T) and pick **Minigames > Dungeons > Galactic Slayer Dungeon**, or type `::galactic`.
+
+## Unlocking
+
+1. Complete the **[[item:14588|Mithril Trophy]]** (see [[Trophies]]).
+2. Use the Galactic Slayer Dungeon teleport or `::galactic`. You are offered the unlock for **3,000 Slayer Points**, paid once.
+
+If you pick Yes with fewer than 3,000 points, you're told how many you need and how many you have. Once you have paid, the same teleport takes you into the Rift.
+
+## The Starfall Rift
+
+You arrive on a landing at the south. A path leads to the central plaza, where **Bravek** stands. Six arenas sit round the plaza, one for each monster.
+
+- The map is shared, so you see other players, but each player fights only their own **9 of each monster**. Nobody can take yours.
+- Your monsters wander a little and come back about 5 seconds after they die.
+- The Rift is single-combat.
+- To leave, use the **rift gate** on the landing.
+
+## Tasks
+
+Use Bravek's **Get a Task** option, or a [[item:9259|Galactic Slayer Gem]] (1 [[item:10835|Taxbag]] in Vannaka's Slayer Items shop). Talk to Bravek to check your task or reset it. A Galactic task takes the place of your normal Slayer task, so finish or reset that one first.
+
+| What | Amount |
+|---|---|
+| Kills per task | 67-137 |
+| Slayer XP per kill | 9,515, plus up to a fifth more |
+| Tokens per kill | 4-10 [[item:8822|Galactic Slayer Tokens]] (doubled by the Well of Goodwill's Double Drops perk) |
+| Points per task | 54-64 [[Slayer Points]] |
+
+Resetting costs 25 Slayer Points and blocking 100, as for any task (see [[Slayer]]). Finished tasks count towards your task streak and the Expert [[Adventure Tasks]]. The Slayer window's teleport button takes you to the path outside your task monster's arena.
+
+> [!note] **While you have a Galactic task, you can only attack your own task monster of the six.** Without a Galactic task you can fight any of them, but you get no tokens.
+
+## Monsters
+
+All six fight in melee, don't attack first, have 400,000 HP and hit up to 520. Most have a very high Ranged defence, so melee or magic is the better choice.
+
+| Monster |
+|---|
+| [[npc:14160|Zorblit]] |
+| [[npc:14161|Kraggles]] |
+| [[npc:14162|Vexmite]] |
+| [[npc:14163|Snorvak]] |
+| [[npc:14164|Blorbit]] |
+| [[npc:14165|Skraxling]] |
+
+Each one drops the Galactic materials:
+
+- [[item:20983|Cosmic Shards]], often;
+- the three Galactic Crest parts ([[item:8823|Part 1]], [[item:8824|Part 2]], [[item:8825|Part 3]]). Click one with all three in your inventory to make a [[item:8826|Galactic Crest]];
+- the [[item:9383|Galactic Slayer Tab]], which opens Nytheron's arena. Your drop rate bonus doesn't change its chance.
+
+{{droppedby item=20983}}
+
+## Nytheron
+
+**[[npc:14183|Nytheron, Slayer of Galaxies]]** is the Galactic Slayer boss. You fight him alone in **the Devoured Star**, an arena beside the Rift.
+
+- Use a [[item:9383|Galactic Slayer Tab]] from your inventory to start the instance. The tab is used up, and you can't use it while another instance is running.
+- Click your [[item:20983|Cosmic Shards]] to turn **10,000 of them into 1 tab**, or all of them at once.
+- If you die, you are put back on the landing. Leave by the **void obelisk** on the landing.
+- A kill gives 50 Battle Pass XP. He drops the [[item:9384|Galactic Skull]] and his pet, [[item:9327|Nytheron, Slayer of Galaxies Pet]].
+
+## Galactic gear
+
+Made in the Upgrade window (**Ctrl+U**, Slayer tab) from the Boss Slayer pieces, at 100% success.
+
+| Piece | Made from |
+|---|---|
+| Helms: [[item:8810|Melee]], [[item:8818|Ranged]], [[item:8814|Magic]] | the Boss Slayer helm of that style + a [[item:6932|Full Blood Slayer helm (i)]] + 25,000 [[item:8822|Galactic Tokens]] + 2,500 [[item:20983|Cosmic Shards]] + 1 [[item:8826|Galactic Crest]] |
+| Bodies and legs ([[item:8811|melee body]], [[item:8819|ranged body]], [[item:8815|magic body]] and the matching legs) | the Boss Slayer piece + 25,000 Galactic Tokens + 2,500 Cosmic Shards + 1 Galactic Crest |
+| Weapons: [[item:8813|Sword]], [[item:8821|Crossbow]], [[item:8817|Trident]] | the Boss Slayer weapon + 50,000 Galactic Tokens + 5,000 Cosmic Shards + 2 Galactic Crests |
+| [[item:9246|Galactic Slayer Helm]], [[item:9247|Platebody]], [[item:9248|Platelegs]] | the melee, ranged and magic Galactic pieces of that slot + 100,000 Galactic Tokens + a [[item:9384|Galactic Skull]] |
+
+The Galactic helms and the [[item:9246|Galactic Slayer Helm]] double your damage (+100%) against your current Slayer task monster, like the [[item:15376|Full Blood Slayer helm]]. The three style helms also make superior Slayer monsters appear more often.
+
+## Tips
+
+- **Don't use ranged** on most of the six: their Ranged defence is ten times their other defences.
+- **Keep your Cosmic Shards.** The gear takes thousands, and every 10,000 left over is a Nytheron fight.

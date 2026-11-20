@@ -6,7 +6,7 @@ status: published
 ===
 Trophies are long-term milestones of your account. Each one has requirements, and each gives permanent bonuses: drop rate, stats, and from Black onwards crit and damage.
 
-![The Trophy Milestones window](/assets/wiki/images/shots/trophy-milestones.png)
+![The Trophy Milestones window](/assets/wiki/images/shots/trophy-milestones-window.png)
 
 ## How trophies work
 
@@ -40,7 +40,7 @@ Trophies are long-term milestones of your account. Each one has requirements, an
 | Mithril | Galactic Slayer (with 3,000 Slayer Points; see [[Slayer]]), the Wandering Merchant; an Expert Adventure task |
 | Adamant | Elite Zone I, with the [[npc:510|Exodia]] and [[npc:14194|Ignarok]] logs |
 | Rune | [[npc:14154|Umbra, the Eternal Hound]] |
-| Dragon | [[npc:14211|Cerberax]], **Vorthar** and **Dreadfrost** |
+| Dragon | [[npc:14211|Cerberax]], [[Vorthar]] and the [[Forsaken Trinity]] |
 
 ## In the early game
 

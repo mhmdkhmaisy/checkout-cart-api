@@ -7,7 +7,7 @@ status: published
 The **Tribal Queen** is the third boss of the **Sanctum of the Lost Kings**, a raid for 1 to 3 players. She comes after [[npc:9855|Lexicus Runewright]] and **Iktomi's Yako**, and before **Leo the Lion**. She is in every difficulty: Easy, Medium, Hard and Elite.
 
 ## Requirements
-- The first time, the Sanctum portal asks for **500 Chamber of Aragon runs** and **5 [[item:11314|Vanquisher Attachments]]** (used up). See [[npc:12843|Rampage Destroyer]] for the Chamber of Aragon.
+- The first time, the Sanctum portal asks for **500 Chamber Keys opened** at the Chamber Chest and **5 [[item:11314|Vanquisher Attachments]]** (used up). See [[npc:12843|Rampage Destroyer]] for the Chamber of Aragon.
 - Medium, Hard and Elite unlock with runs of the difficulty below and a sacrifice.
 
 ## Where to find it

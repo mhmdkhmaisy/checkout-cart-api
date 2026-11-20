@@ -17,7 +17,7 @@ The right side shows the chosen recipe:
 - the chance this try, with the base rate and your bad luck bonus;
 - the **cost per attempt**, with the items you keep on a fail marked.
 
-![A recipe on the Extras tab with a 100% success chance](/assets/wiki/images/shots/upgrade-divine-scroll.png)
+![A recipe on the Extras tab with a 100% success chance](/assets/wiki/images/shots/upgrade-divine-scroll-window.png)
 
 For example, the [[item:2542|Verdant Scythe]] takes [[item:18925|Cursed swords]], 2 [[item:12159|Verdant Attachments]] and 50M [[item:10835|Taxbags]], with a 45% success rate. On a fail you keep the Cursed swords and lose the attachments and Taxbags.
 

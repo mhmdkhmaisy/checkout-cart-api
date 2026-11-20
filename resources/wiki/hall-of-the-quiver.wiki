@@ -1,0 +1,69 @@
+title: Hall of the Quiver
+slug: hall-of-the-quiver
+category: Minigames
+summary: A solo instance of four Pegasi, each immune to one combat style. Every run gives essence and Taxbags for the quiver line.
+status: published
+===
+The **Hall of the Quiver** is a solo instance with four Pegasus bosses, one in each corner of the arena. Every run pays out in **essence** and [[item:10835|Aragon Taxbags]], the materials of the first quivers in the game. To get there, open the teleport menu (`::teleport` or Ctrl+T) and pick **Minigames > Hall of the Quiver** (under the Dungeons heading).
+
+## Requirements
+
+- **Complete the [[Heroes Guild]] collection log.** Without it, the teleport says the log is required.
+
+There is no fee and no one-time unlock.
+
+## Getting in
+
+- The teleport opens the **instance window**. The Hall is **for one player only**.
+- Each run has its own copy of the arena. You start in the middle.
+- If you die inside, you go back to the middle of the arena and can keep fighting.
+- Runs don't restart on their own: start each one from the window.
+
+## The Pegasi
+
+All four appear at the start of the run. Kill all four to finish it.
+
+| Pegasus | Corner | Immune to |
+|---|---|---|
+| Blood Pegasus | north-east | melee |
+| Solar Pegasus | north-west | ranged |
+| Azure Pegasus | south-east | magic |
+| Verdant Pegasus | south-west | magic |
+
+Each Pegasus has **1,000,000 HP** and a max hit of 320. An attack in a style it is immune to does no damage, and the game tells you so. You need at least two combat styles to finish a run: for example melee for the Azure and Verdant Pegasi, and ranged or magic for the other two.
+
+> [!tip] A [[item:19811|Deathtouch Dart]] still hits the Solar Pegasus, even though it is immune to ranged.
+
+## Rewards
+
+**Every finished run** gives:
+- **101 to 300 of one essence**, picked at random: [[item:18654|Crimson Essence]], [[item:18655|Azure Essence]], [[item:18656|Verdant Essence]] or [[item:18657|Solar Essence]];
+- **1M to 3M [[item:10835|Aragon Taxbags]]**;
+- 50 battle pass experience.
+
+Both amounts are doubled while the **Double Drops** Happy Hour perk of the [[Well of Goodwill]] is running. Wearing a [[item:8798|Godly Quiver]] or [[item:16591|Apex Quiver]] sometimes doubles them as well (the Apex Quiver more often). The **Quiver Lover** account perk adds 10% essence (see [[Account Perks]]).
+
+**[[item:14821|Toolboxes]]** sometimes drop from a Pegasus kill, and sometimes come at the end of a run. They are rare, and every one is announced in chat. Every quiver recipe needs one.
+
+## The quiver line
+
+The essences are made into quivers in the Upgrade window (Extras tab, see [[Item Upgrader]]). The first three steps always work:
+
+| Quiver | Made from |
+|---|---|
+| [[item:17865|Essence Quiver]] | 1,000 of each essence, 5 [[item:12159|Verdant Attachments]] and a [[item:14821|Toolbox]] |
+| [[item:17866|Hellish Quiver]] | the Essence Quiver, 2,000 of each essence, 15 [[item:18439|Bloody Attachments]] and a Toolbox |
+| [[item:20082|Fallen Quiver]] | the Hellish Quiver, 4,000 of each essence, 500M Taxbags, 10M [[item:7629|Mob tickets]], the three Slayer Crests ([[item:18453|Melee]], [[item:18455|Range]], [[item:18461|Magic]]) and a Toolbox |
+
+Later quivers carry on from the Fallen Quiver. Each item's page shows its full recipe.
+
+Since each run gives one essence type at random, you need many runs to collect all four evenly.
+
+## Other rewards
+
+- 25 runs finish an Advanced Adventure task: 500,000 [[item:7629|Mob tickets]] and 500M [[item:10835|Taxbags]] (see [[Adventure Tasks]]).
+
+## Tips
+
+- Plan your switch: bring one setup for the two magic-immune Pegasi and another for the rest.
+- Keep every Toolbox. Each quiver step uses one.

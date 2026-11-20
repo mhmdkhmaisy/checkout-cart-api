@@ -8,8 +8,8 @@ status: published
 
 ## How to get it
 
-- Godly Chest (object 4164, opened with a [[item:9159]]): 1 token, weight 300,300 of 10,891,756, about 1 in 36 per key.
-- Goodiebag Island chest (opened with a [[item:18810]]): 3 tokens or 5 tokens, each about 1 in 35 per key.
+- Godly Chest (object 4164, opened with a [[item:9159]]): 1 token.
+- Goodiebag Island chest (opened with a [[item:18810]]): 3 tokens or 5 tokens.
 - Card Packs: a Bronze-tier card of 5 to 10 tokens.
 
 ## Used to make

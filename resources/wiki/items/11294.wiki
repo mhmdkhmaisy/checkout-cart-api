@@ -8,7 +8,7 @@ status: published
 
 ## How to get it
 
-- A rare from the Vorthar Chest (object 35470, opened with a [[item:11304]]): about 1 in 5,000 per key.
+- A rare from the Vorthar Chest (object 35470, opened with a [[item:11304]]).
 
 ## Used to make
 
