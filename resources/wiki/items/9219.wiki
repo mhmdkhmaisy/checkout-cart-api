@@ -1,0 +1,7 @@
+type: item
+subject: 9219
+category: Items
+summary: Pet, sold in the Spring Gem Shop.
+status: published
+===
+**Ravana the Spring Devil Pet** is a pet. It follows you around and gives no bonuses: it is for looks only. It is sold in the [[Spring Gem Shop]] for 12 Spring Gem.

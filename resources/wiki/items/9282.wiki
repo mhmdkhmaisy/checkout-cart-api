@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Aragon Falcon Boss** is an item. It can be found in the Godly Chest (opened with a [[item:9159]]), and donators get one for every $50 donated. The November 2026 battle pass also gives it at tier 44.
+**Aragon Falcon Boss** summons [[npc:12805]] as a global boss for everyone: use it and it is used up (not while the boss is alive). Tokens can also be offered at the boss's altar to queue spawns. It can be found in the Godly Chest (opened with a [[item:9159]]), and donators get one for every $50 donated. The November 2026 battle pass also gives it at tier 44.

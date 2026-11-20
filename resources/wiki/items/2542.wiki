@@ -4,7 +4,7 @@ category: Items
 summary: Weapon, made with the item upgrader and found in the Mythical Casket.
 status: published
 ===
-**Verdant Scythe** is a weapon.
+**Verdant Scythe** is a weapon. Sacrificing it together with the other two Verdant weapons (Scythe, Bow and Staff) once unlocks the fight with [[npc:12801]].
 
 {{stats item=2542}}
 

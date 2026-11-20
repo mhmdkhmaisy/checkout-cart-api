@@ -1,10 +1,10 @@
 type: item
 subject: 8807
 category: Items
-summary: Item, dropped by 1 monster and found in the Legendary Pet Mystery Box and Summer Casket.
+summary: Pet, dropped by 1 monster and found in the Legendary Pet Mystery Box and Summer Casket.
 status: published
 ===
-**Summer Pet** is an item.
+**Summer Pet** is a pet. It follows you around and gives no bonuses: it is for looks only.
 
 ## How to get it
 

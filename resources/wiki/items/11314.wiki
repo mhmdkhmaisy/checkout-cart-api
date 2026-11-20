@@ -4,7 +4,7 @@ category: Items
 summary: Item, sold in the Chamber of Aragon Shop.
 status: published
 ===
-**Vanquisher Attachment** is an item. It is sold in the [[Chamber of Aragon Shop]] for 25 Chamber of Aragon Points.
+**Vanquisher Attachment** unlocks the [[Sanctum of the Lost Kings]]: sacrifice 5 of them once, after 500 [[Chamber of Aragon]] runs. It is sold in the [[Chamber of Aragon Shop]] for 25 Chamber of Aragon Points.
 
 ## Used to make
 

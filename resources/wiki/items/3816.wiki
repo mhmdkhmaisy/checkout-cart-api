@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster and made with the item upgrader.
 status: published
 ===
-**Golden Instance Voucher** is an item.
+**Golden Instance Voucher** is used in the Slayer Instance window (`::instance`, or the Instance Fairy) to get a private boss instance: [[npc:9994]] (1 voucher a run), [[npc:4972]] (2), [[npc:12801]] (2), [[npc:12836]] (3) or [[npc:12846]] (3).
 
 ## How to get it
 

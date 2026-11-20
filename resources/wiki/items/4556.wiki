@@ -4,7 +4,7 @@ category: Items
 summary: Loot box, sold in the Useful Aragon Store.
 status: published
 ===
-**Poke Raid Box** is a box: click it to open it and get a reward from the table below. It is sold in the [[Useful Aragon Store]] for 100,000,000 [[item:10835]].
+**Poke Raid Box** is a box: click it to open it and get a reward from the table below. Every box you open counts toward the 1,000 needed to enter the [[Chamber of Aragon]]. It is sold in the [[Useful Aragon Store]] for 100,000,000 [[item:10835]].
 
 ## Contents
 

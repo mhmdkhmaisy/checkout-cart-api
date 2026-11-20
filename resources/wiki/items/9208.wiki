@@ -4,7 +4,7 @@ category: Items
 summary: Weapon, made with the item upgrader.
 status: published
 ===
-**Dark Nexus Staff** is a weapon.
+**Dark Nexus Staff** is a weapon. Sacrificing it (or another Dark Nexus weapon) once, after 300 Hard runs, unlocks Elite mode of the [[Sanctum of the Lost Kings]].
 
 {{stats item=9208}}
 

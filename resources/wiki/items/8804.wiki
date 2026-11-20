@@ -1,10 +1,17 @@
 type: item
 subject: 8804
 category: Items
-summary: Item, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
+summary: Pet, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Royal Summer Titan Pet** is an item.
+**Royal Summer Titan Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +150% drop rate
+- +100% damage (max hit with every style; melee and magic accuracy)
+- Fights beside you: breath attack every 4 ticks for 17% of a melee hit you would deal
+- +40% Halloween tokens from the Halloween event monsters
 
 ## How to get it
 

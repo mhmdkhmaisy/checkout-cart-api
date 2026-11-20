@@ -4,7 +4,7 @@ category: Items
 summary: Item, found in the Celestial Casket.
 status: published
 ===
-**Platinum Mob ticket** is an item. It can be found in the [[item:16595]] (1,000,000 at a time).
+**Platinum Mob ticket** unlocks bosses: sacrifice 5M once to unlock [[Vorthar]] (Dragon Trophy and the [[npc:14150]] log needed), or 2.5M once to unlock the [[Forsaken Trinity]] (Dragon Trophy and 1,000 [[npc:14154]] kills). Both take the tickets from your inventory. It also counts as 1,000 [[item:7629]] toward the Elite zones. It can be found in the [[item:16595]] (1,000,000 at a time).
 
 ## Used to make
 

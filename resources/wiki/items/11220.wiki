@@ -4,7 +4,11 @@ category: Items
 summary: Pet, dropped by 1 monster.
 status: published
 ===
-**Bloodfang Egg** is a pet.
+**Bloodfang Egg** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- 5% chance of one extra common drop from Bloodfang Spiders
 
 ## How to get it
 

@@ -1,7 +1,13 @@
 type: item
 subject: 20979
 category: Items
-summary: Item, sold in the Voting Rewards Store.
+summary: Pet, sold in the Voting Rewards Store.
 status: published
 ===
-**Borudum Jr. (2xVote)** is an item. It is sold in the [[Voting Rewards Store]] for 300 Voting Points.
+**Borudum Jr. (2xVote)** is a pet. While it follows you, it gives the effects below. It is sold in the [[Voting Rewards Store]] for 300 Voting Points.
+
+## Effects
+
+- +50% drop rate
+- +30% damage (max hit with every style; melee and magic accuracy)
+- +1 Vote scroll and +1 Vote Voucher each time you claim votes

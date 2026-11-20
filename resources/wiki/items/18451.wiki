@@ -4,7 +4,14 @@ category: Items
 summary: Pet, made with the item upgrader and found in the Mythical Pet Box.
 status: published
 ===
-**Shellcrusher Pet** is a pet.
+**Shellcrusher Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- 300,000 Mob tickets every hour (at the hourly reset, while online)
+- 25% chance of double perk points when you complete a perk contract
+- 10% chance of double Slayer tokens from each Slayer task kill
+- Better drop odds on global bosses: every item rarer than 1 in 50 becomes 10 kills more common (1 in N becomes 1 in N-10)
 
 ## How to get it
 

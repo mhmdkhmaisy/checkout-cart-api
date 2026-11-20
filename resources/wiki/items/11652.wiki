@@ -1,0 +1,15 @@
+type: item
+subject: 11652
+category: Items
+summary: Pet, sold in the Halloween Shop.
+status: published
+===
+**Lil' Billy pet** is a pet. While it follows you, it gives the effects below. It is sold in the [[Halloween Shop]] for 30 Pumpkin Head.
+
+## Effects
+
+- +25% Halloween tokens from the Halloween event monsters
+
+## Used to make
+
+{{recipe make=16594 needs=16640,11652,8851x5000000,1959x2500 mark=11652}}

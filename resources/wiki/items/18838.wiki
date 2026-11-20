@@ -1,10 +1,16 @@
 type: item
 subject: 18838
 category: Items
-summary: Item, made with the item upgrader and found in the Legendary Pet Mystery Box.
+summary: Pet, made with the item upgrader and found in the Legendary Pet Mystery Box.
 status: published
 ===
-**Dharok the Cursed Pet** is an item.
+**Dharok the Cursed Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +50% drop rate
+- +50% melee damage (melee max hit and accuracy)
+- +1 Cursed Key every Elite Cursed Barrows run
 
 ## How to get it
 

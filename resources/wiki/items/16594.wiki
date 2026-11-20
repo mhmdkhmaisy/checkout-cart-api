@@ -1,0 +1,16 @@
+type: item
+subject: 16594
+category: Items
+summary: Pet, made with the item upgrader.
+status: published
+===
+**Lil' Reaper Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- 20% chance not to use up the Shadow Reaper Spawn when you start a Shadow Reaper instance
+- +35% Halloween tokens from the Halloween event monsters
+
+## How to get it
+
+{{recipe make=16594 needs=16640,11652,8851x5000000,1959x2500}}

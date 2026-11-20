@@ -1,10 +1,21 @@
 type: item
 subject: 9325
 category: Items
-summary: Item, made with the item upgrader and found in the Mythical Pet Box and Celestial Casket.
+summary: Pet, made with the item upgrader and found in the Mythical Pet Box and Celestial Casket.
 status: published
 ===
-**Stormborn Godfox** is an item.
+**Stormborn Godfox** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +225% drop rate
+- +175% damage (max hit with every style; melee and magic accuracy)
+- Fights beside you: breath attack every 4 ticks for 20% of a melee hit you would deal
+- +5% chance to double each drop from your Slayer task monster
+- Better drop odds on global bosses: every item rarer than 1 in 50 becomes 10 kills more common (1 in N becomes 1 in N-10)
+- +1 key every Sanctum of the Lost Kings, Chamber of Aragon, Elite Cursed Barrows and Rift of the Titans run, +1 Poke Raid Box every Poke Raid
+- +15% Wandering Merchant tokens
+- +40% Halloween tokens from the Halloween event monsters
 
 ## How to get it
 

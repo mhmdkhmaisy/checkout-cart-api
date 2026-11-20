@@ -1,7 +1,12 @@
 type: item
 subject: 19829
 category: Items
-summary: Item, sold in the Starters store.
+summary: Pet, sold in the Starters store.
 status: published
 ===
-**ShadowLord Pet** is an item. It is sold in the [[Starters store]] for 2,000 [[item:19864]].
+**ShadowLord Pet** is a pet. While it follows you, it gives the effects below. It is sold in the [[Starters store]] for 2,000 [[item:19864]].
+
+## Effects
+
+- +5% drop rate
+- +5% damage (max hit with every style; melee and magic accuracy)

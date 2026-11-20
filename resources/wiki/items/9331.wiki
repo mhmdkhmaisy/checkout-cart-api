@@ -1,10 +1,10 @@
 type: item
 subject: 9331
 category: Items
-summary: Item, dropped by 1 monster.
+summary: Pet, dropped by 1 monster.
 status: published
 ===
-**Ignarok, the Ember Giant Pet** is an item.
+**Ignarok, the Ember Giant Pet** is a pet. It follows you around and gives no bonuses: it is for looks only.
 
 ## How to get it
 

@@ -1,10 +1,17 @@
 type: item
 subject: 14835
 category: Items
-summary: Item, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
+summary: Pet, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Solar Dragon** is an item.
+**Solar Dragon** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +150% drop rate
+- +100% damage (max hit with every style; melee and magic accuracy)
+- Fights beside you: breath every 4 ticks for 20% of a melee hit you would deal
+- +1 key every Chamber of Aragon, Elite Cursed Barrows and Rift of the Titans run, +1 Poke Raid Box every Poke Raid
 
 ## How to get it
 

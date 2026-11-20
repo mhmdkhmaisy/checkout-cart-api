@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Osiris Letter** is an item.
+**Osiris Letter** unlocks the [[Tombs of Osiris]] for good: sacrifice it once, after 500 Elite [[Sanctum of the Lost Kings]] runs.
 
 ## How to get it
 

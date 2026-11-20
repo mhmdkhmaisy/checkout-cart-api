@@ -4,7 +4,7 @@ category: Items
 summary: Boots, made with the item upgrader.
 status: published
 ===
-**Enchantra's Boots** is an item worn in the feet slot.
+**Enchantra's Boots** is an item worn in the feet slot. Sacrificing it together with the other Enchantra piece (Gloves and Boots) once, after 5,000 [[npc:12846]] kills, unlocks [[npc:3334]].
 
 {{stats item=19921}}
 

@@ -1,10 +1,15 @@
 type: item
 subject: 11653
 category: Items
-summary: Item, dropped by 1 monster.
+summary: Pet, dropped by 1 monster.
 status: published
 ===
-**Cerberax Pet** is an item.
+**Cerberax Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +10% damage against Cerberax
+- 15% chance to double the loot from a Cerberax kill
 
 ## How to get it
 

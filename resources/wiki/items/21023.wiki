@@ -4,7 +4,7 @@ category: Items
 summary: Weapon, made with the item upgrader and found in the Toolkit.
 status: published
 ===
-**Owner (U) Staff** is a weapon.
+**Owner (U) Staff** is a weapon. Sacrificing it (or another Owner (U) weapon) once, after opening 1,000 [[item:5232]]s, unlocks [[npc:3154]].
 
 {{stats item=21023}}
 

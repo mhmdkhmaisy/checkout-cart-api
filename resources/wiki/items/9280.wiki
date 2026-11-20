@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Kerberos Shard** is an item. Break a Kerberos crystal ([[item:11561]], [[item:11562]] or [[item:11563]], dropped by Kerberos [[npc:3334]]) at the Break Anvil for 1 Kerberos Shard each.
+**Kerberos Shard** unlocks bosses: sacrifice 10 once (with the Rune Trophy and 3,500 [[npc:3334]] kills) to unlock [[npc:14154]], and 3 unlock Medium mode of the [[Sanctum of the Lost Kings]]. Break a Kerberos crystal ([[item:11561]], [[item:11562]] or [[item:11563]], dropped by Kerberos [[npc:3334]]) at the Break Anvil for 1 Kerberos Shard each.
 
 ## Used to make
 

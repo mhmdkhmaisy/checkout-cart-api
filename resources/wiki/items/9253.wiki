@@ -1,10 +1,14 @@
 type: item
 subject: 9253
 category: Items
-summary: Item, dropped by 1 monster.
+summary: Pet, dropped by 1 monster.
 status: published
 ===
-**Umbra the Hound Pet** is an item.
+**Umbra the Hound Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- 5% chance to double each drop
 
 ## How to get it
 

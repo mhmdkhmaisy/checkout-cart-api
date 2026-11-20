@@ -1,10 +1,15 @@
 type: item
 subject: 18491
 category: Items
-summary: Item, dropped by 1 monster and made with the item upgrader.
+summary: Pet, dropped by 1 monster and made with the item upgrader.
 status: published
 ===
-**Verdant Dragon Pet** is an item.
+**Verdant Dragon Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +20% drop rate
+- +15% damage (max hit with every style; melee and magic accuracy)
 
 ## How to get it
 

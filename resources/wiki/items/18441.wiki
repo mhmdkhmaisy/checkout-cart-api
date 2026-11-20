@@ -4,7 +4,7 @@ category: Items
 summary: Weapon, made with the item upgrader and found in the Apex Casket.
 status: published
 ===
-**Dark Angel Staff** is a weapon.
+**Dark Angel Staff** is a weapon. Sacrificing it together with the other two Dark Angel weapons once, after 5,000 [[npc:12836]] and 500 [[npc:3334]] kills, unlocks the [[Rift of the Titans]].
 
 {{stats item=18441}}
 

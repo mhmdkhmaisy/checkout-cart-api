@@ -1,10 +1,14 @@
 type: item
 subject: 11213
 category: Items
-summary: Item.
+summary: Pet.
 status: published
 ===
-**Forsaken Pet** is an item. A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]] from the Forsaken Trinity).
+**Forsaken Pet** is a pet. While it follows you, it gives the effects below. A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]] from the Forsaken Trinity).
+
+## Effects
+
+- 25% chance of an extra key when you complete the Forsaken Trinity
 
 ## Used to make
 

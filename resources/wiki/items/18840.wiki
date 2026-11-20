@@ -1,10 +1,17 @@
 type: item
 subject: 18840
 category: Items
-summary: Item, made with the item upgrader and found in the Legendary Pet Mystery Box.
+summary: Pet, made with the item upgrader and found in the Legendary Pet Mystery Box.
 status: published
 ===
-**Guthan the Devoured Pet** is an item.
+**Guthan the Devoured Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +50% drop rate
+- +50% melee damage (melee max hit and accuracy)
+- +5% critical hit chance
+- +1 Cursed Key every Elite Cursed Barrows run
 
 ## How to get it
 

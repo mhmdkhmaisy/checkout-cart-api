@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Kharos Tab** is an item.
+**Kharos Tab** is a boss tab: click it to start your own [[npc:14150]] fight. One tab is used up each time you enter.
 
 ## How to get it
 

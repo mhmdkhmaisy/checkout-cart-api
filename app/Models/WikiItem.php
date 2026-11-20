@@ -31,5 +31,12 @@ class WikiItem extends Model
         'two_handed' => 'boolean',
         'is_bond' => 'boolean',
         'requirements' => 'array',
+        'pet_effects' => 'array',
     ];
+
+    /** A pet: a PET-slot item, or any item BossPetFactory registers (items[].pet, pet_npc_id set). */
+    public function isPet(): bool
+    {
+        return $this->slot === 'PET' || $this->pet_npc_id !== null;
+    }
 }

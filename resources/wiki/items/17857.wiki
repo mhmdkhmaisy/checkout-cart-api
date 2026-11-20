@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**The Divine Tab** is an item. Isle of Lost Souls (`::isle`) Seasons 7, 8 and 9 give 20 Divine Tabs for each exchange of 7,500 [[item:21155]] (these seasons need the Diamond Pass and level 50).
+**The Divine Tab** is a boss tab: click it to start your own [[npc:13823]] fight. One tab is used up each time you enter. Isle of Lost Souls (`::isle`) Seasons 7, 8 and 9 give 20 Divine Tabs for each exchange of 7,500 [[item:21155]] (these seasons need the Diamond Pass and level 50).

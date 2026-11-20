@@ -4,7 +4,11 @@ category: Items
 summary: Pet, found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Infernal Widow Pet** is a pet. It can be found in the [[item:9323]] and **Mythical Pet Box**.
+**Infernal Widow Pet** is a pet. While it follows you, it gives the effects below. It can be found in the [[item:9323]] and **Mythical Pet Box**.
+
+## Effects
+
+- +5% chance of an extra hit on each attack
 
 ## Used to make
 

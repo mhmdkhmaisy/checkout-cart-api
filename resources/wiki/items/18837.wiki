@@ -1,10 +1,17 @@
 type: item
 subject: 18837
 category: Items
-summary: Item, made with the item upgrader and found in the Legendary Pet Mystery Box.
+summary: Pet, made with the item upgrader and found in the Legendary Pet Mystery Box.
 status: published
 ===
-**Karil the Blighted Pet** is an item.
+**Karil the Blighted Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +50% drop rate
+- +50% ranged damage (ranged max hit)
+- +5% chance of an extra hit on each attack
+- +1 Cursed Key every Elite Cursed Barrows run
 
 ## How to get it
 

@@ -111,6 +111,9 @@
 .wk-wiki .wk-infobox dt.wk-infobox-group { grid-column: 1 / -1; padding: 0.35rem 0.75rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
     letter-spacing: 0.06em; text-align: center; color: var(--wk-gold); background: rgba(0, 0, 0, 0.35); }
 .wk-wiki .wk-infobox .wk-infobox-perk { --tone: var(--wk-gold); cursor: help; }
+.wk-table td.wk-pet-effects { min-width: 18rem; white-space: normal; text-align: left; color: var(--wk-text); font-size: 0.88rem; line-height: 1.4; }
+.wk-pet-effects ul { margin: 0; padding-left: 1rem; }
+.wk-pet-effects li + li { margin-top: 0.15rem; }
 .wk-wiki .wk-infobox .wk-infobox-perk.is-luck { --tone: #5fd38d; }
 .wk-wiki .wk-infobox .wk-infobox-perk.is-power { --tone: #ff9a7a; }
 .wk-wiki .wk-infobox .wk-infobox-perk.is-reach { --tone: #7fbcff; }
@@ -469,6 +472,7 @@ button.wk-ptab { font: inherit; font-size: 0.85rem; cursor: pointer; }
     background: var(--wk-head-bg); border: 1px solid var(--wk-border); }
 .wk-wiki .wk-table td { padding: 0.35rem 0.65rem; border: 1px solid rgba(58, 42, 42, 0.85); }
 .wk-wiki .wk-table th:not(.wk-col-item), .wk-wiki .wk-table td:not(.wk-col-item) { text-align: center; }
+.wk-wiki .wk-table td.wk-pet-effects { text-align: left; }
 .wk-wiki .wk-table-text th, .wk-wiki .wk-table-text td { text-align: left !important; }
 .wk-wiki .wk-table .wk-actions { text-align: right !important; }
 .wk-wiki .wk-slot { width: 36px; height: 36px; border-radius: 3px; }

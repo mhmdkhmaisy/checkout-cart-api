@@ -4,7 +4,11 @@ category: Items
 summary: Pet, dropped by 1 monster.
 status: published
 ===
-**Frostfang Egg** is a pet.
+**Frostfang Egg** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- 5% chance of one extra common drop from Frostfang Spiders
 
 ## How to get it
 

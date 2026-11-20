@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 1 monster.
 status: published
 ===
-**Mysterious contract** is an item.
+**Mysterious contract** is a boss tab: click it to start your own [[npc:14194]] fight. One contract is used up each time you enter.
 
 ## How to get it
 

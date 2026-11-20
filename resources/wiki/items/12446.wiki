@@ -1,7 +1,12 @@
 type: item
 subject: 12446
 category: Items
-summary: Item, found in the Legendary Pet Mystery Box and sold in the Voting Rewards Store and Donation Shop.
+summary: Pet, found in the Legendary Pet Mystery Box and sold in the Voting Rewards Store and Donation Shop.
 status: published
 ===
-**Venomous Spider Pet (2x KC)** is an item. It is sold in the [[Donation Shop]] for 300 Donation Points. It is sold in the [[Voting Rewards Store]] for 25 Voting Points. It can be found in the [[item:9323]].
+**Venomous Spider Pet (2x KC)** is a pet. While it follows you, it gives the effects below. It is sold in the [[Donation Shop]] for 300 Donation Points. It is sold in the [[Voting Rewards Store]] for 25 Voting Points. It can be found in the [[item:9323]].
+
+## Effects
+
+- Each kill counts twice for your kill count
+- Each kill counts twice toward your Slayer task

@@ -4,7 +4,11 @@ category: Items
 summary: Pet.
 status: published
 ===
-**Vorthar Pet** is a pet. A rare from the Vorthar Chest (object 35470, opened with a [[item:11304]]).
+**Vorthar Pet** is a pet. While it follows you, it gives the effects below. A rare from the Vorthar Chest (object 35470, opened with a [[item:11304]]).
+
+## Effects
+
+- 20% chance of an extra Vorthar Key when you complete Vorthar
 
 ## Used to make
 

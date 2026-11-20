@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Useful Aragon Store and Event Token Store.
 status: published
 ===
-**Poke Raid Progress** is an item. It is sold in the [[Event Token Store]] for 15 Event Token. It is sold in the [[Useful Aragon Store]] for 20,000,000 [[item:10835]].
+**Poke Raid Progress** counts toward the [[Chamber of Aragon]]: click it to add 1 to your Poke Raid progress (the third option adds the whole stack). The Chamber opens at 1,000. It is sold in the [[Event Token Store]] for 15 Event Token. It is sold in the [[Useful Aragon Store]] for 20,000,000 [[item:10835]].

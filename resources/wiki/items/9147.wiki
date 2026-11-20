@@ -1,10 +1,14 @@
 type: item
 subject: 9147
 category: Items
-summary: Item, sold in the Wandering Merchant Shop.
+summary: Pet, sold in the Wandering Merchant Shop.
 status: published
 ===
-**Wandering Merchant Pet ** is an item. It is sold in the [[Wandering Merchant Shop]] for 25,000 [[item:732]].
+**Wandering Merchant Pet ** is a pet. While it follows you, it gives the effects below. It is sold in the [[Wandering Merchant Shop]] for 25,000 [[item:732]].
+
+## Effects
+
+- +15% Wandering Merchant tokens from completed Wandering Merchant tasks
 
 ## Used to make
 

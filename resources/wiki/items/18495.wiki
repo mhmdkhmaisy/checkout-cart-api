@@ -1,10 +1,15 @@
 type: item
 subject: 18495
 category: Items
-summary: Item, dropped by 1 monster and made with the item upgrader.
+summary: Pet, dropped by 1 monster and made with the item upgrader.
 status: published
 ===
-**Dark Angel Pet** is an item.
+**Dark Angel Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +35% drop rate
+- +35% damage (max hit with every style; melee and magic accuracy)
 
 ## How to get it
 

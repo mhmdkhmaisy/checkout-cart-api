@@ -4,7 +4,12 @@ category: Items
 summary: Pet, made with the item upgrader and found in the Mythical Pet Box.
 status: published
 ===
-**Megnarok Guardian Pet** is a pet.
+**Megnarok Guardian Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- Your minimum hit against monsters is 30% of your max hit (normally 10%)
+- 6% chance to triple each drop (5% when it is only shown through the keepsake)
 
 ## How to get it
 

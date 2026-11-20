@@ -4,7 +4,11 @@ category: Items
 summary: Pet, dropped by 1 monster.
 status: published
 ===
-**Venomfang Egg** is a pet.
+**Venomfang Egg** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- 5% chance of one extra common drop from Venomfang Spiders
 
 ## How to get it
 

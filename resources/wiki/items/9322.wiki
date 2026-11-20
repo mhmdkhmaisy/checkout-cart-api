@@ -4,7 +4,11 @@ category: Items
 summary: Pet, dropped by 4 monsters and found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Crazy Pig Pet** is a pet.
+**Crazy Pig Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- Better drop odds on global bosses: every item rarer than 1 in 50 becomes 10 kills more common (1 in N becomes 1 in N-10)
 
 ## How to get it
 

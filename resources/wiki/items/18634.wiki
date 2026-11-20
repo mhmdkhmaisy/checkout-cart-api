@@ -1,10 +1,17 @@
 type: item
 subject: 18634
 category: Items
-summary: Item, made with the item upgrader and found in the Legendary Pet Mystery Box.
+summary: Pet, made with the item upgrader and found in the Legendary Pet Mystery Box.
 status: published
 ===
-**Ahrim the Malefic Pet** is an item.
+**Ahrim the Malefic Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +50% drop rate
+- +50% magic damage (magic max hit and accuracy)
+- +5% chance of an extra hit on each attack
+- +1 Cursed Key every Elite Cursed Barrows run
 
 ## How to get it
 

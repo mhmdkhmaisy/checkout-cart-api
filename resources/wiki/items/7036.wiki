@@ -1,10 +1,15 @@
 type: item
 subject: 7036
 category: Items
-summary: Item, found in the Apex Casket, Legendary Pet Mystery Box and more and sold in the Donation Shop.
+summary: Pet, found in the Apex Casket, Legendary Pet Mystery Box and more and sold in the Donation Shop.
 status: published
 ===
-**Charitable Aragonite** is an item. It is sold in the [[Donation Shop]] for 5,000 Donation Points. It can be found in the [[item:17880]], [[item:17878]] and [[item:9323]].
+**Charitable Aragonite** is a pet. While it follows you, it gives the effects below. It is sold in the [[Donation Shop]] for 5,000 Donation Points. It can be found in the [[item:17880]], [[item:17878]] and [[item:9323]].
+
+## Effects
+
+- +100% drop rate
+- +70% damage (max hit with every style; melee and magic accuracy)
 
 ## Used to make
 

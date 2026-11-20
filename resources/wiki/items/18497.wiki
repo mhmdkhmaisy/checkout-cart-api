@@ -1,10 +1,15 @@
 type: item
 subject: 18497
 category: Items
-summary: Item, dropped by 1 monster and made with the item upgrader.
+summary: Pet, dropped by 1 monster and made with the item upgrader.
 status: published
 ===
-**Enchantra Pet** is an item.
+**Enchantra Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +40% drop rate
+- +40% damage (max hit with every style; melee and magic accuracy)
 
 ## How to get it
 

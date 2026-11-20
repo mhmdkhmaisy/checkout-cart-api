@@ -1,10 +1,14 @@
 type: item
 subject: 9327
 category: Items
-summary: Item, dropped by 1 monster and found in the Mythical Pet Box and Legendary Pet Mystery Box.
+summary: Pet, dropped by 1 monster and found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Nytheron, Slayer of Galaxies Pet** is an item.
+**Nytheron, Slayer of Galaxies Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +5% chance to double each drop from your Slayer task monster
 
 ## How to get it
 

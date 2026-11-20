@@ -1,10 +1,10 @@
 type: item
 subject: 8831
 category: Items
-summary: Item, found in the Legendary Pet Mystery Box and Summer Casket.
+summary: Pet, found in the Legendary Pet Mystery Box and Summer Casket.
 status: published
 ===
-**Royal Crawler Pet** is an item. It can be found in the [[item:9323]] and [[item:9403]].
+**Royal Crawler Pet** is a pet. It follows you around and gives no bonuses: it is for looks only. It can be found in the [[item:9323]] and [[item:9403]].
 
 ## Used to make
 

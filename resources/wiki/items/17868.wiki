@@ -1,10 +1,16 @@
 type: item
 subject: 17868
 category: Items
-summary: Item, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
+summary: Pet, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Essence Dragon** is an item.
+**Essence Dragon** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +150% drop rate
+- +100% ranged damage (ranged max hit)
+- Fights beside you: ranged breath every 4 ticks for 20% of a ranged hit you would deal
 
 ## How to get it
 

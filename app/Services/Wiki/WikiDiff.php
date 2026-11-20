@@ -19,7 +19,7 @@ class WikiDiff
 
     private const ITEM_FIELDS = [
         'name', 'description', 'stackable', 'tradeable', 'slot', 'is_weapon', 'two_handed', 'attack_speed',
-        'crit_chance', 'crit_damage', 'drop_rate', 'double_drop', 'aoe', 'hit_count', 'requirements', 'is_bond',
+        'crit_chance', 'crit_damage', 'drop_rate', 'double_drop', 'aoe', 'hit_count', 'requirements', 'is_bond', 'pet_npc_id', 'pet_effects',
     ];
 
     /**

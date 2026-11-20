@@ -4,7 +4,7 @@ category: Items
 summary: Item, sold in the MOB Ticket Store.
 status: published
 ===
-**Instance voucher** is an item. It is sold in the [[MOB Ticket Store]] for 10,000 [[item:7629]].
+**Instance voucher** is used in the Slayer Instance window (`::instance`, or the Instance Fairy) to get a private instance of a monster you have unlocked. One voucher is used up per run, five for an Isle of Lost Souls instance. It is sold in the [[MOB Ticket Store]] for 10,000 [[item:7629]].
 
 ## Used to make
 

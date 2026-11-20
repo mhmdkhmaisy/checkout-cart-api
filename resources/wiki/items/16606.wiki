@@ -1,0 +1,11 @@
+type: item
+subject: 16606
+category: Items
+summary: Pet.
+status: published
+===
+**Party Pete Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- Better rare odds at the AFK thieving stalls, AFK trees and Harvest Hollow stations: each bond and Silver Casket roll becomes 3,000 more common (1 in N becomes 1 in N-3,000)

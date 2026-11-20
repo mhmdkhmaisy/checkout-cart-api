@@ -24,7 +24,7 @@ class WikiLists
         'zones' => ['Zones', 'npcs', ['category' => 'ZONES'], 'Monsters of the teleport zones.'],
         'monsters' => ['Monsters', 'npcs', ['category' => 'MONSTERS'], 'Monsters with a monster teleport.'],
         'slayer' => ['Slayer monsters', 'npcs', ['slayer' => true], 'Monsters Slayer masters give as tasks: normal, Boss, Blood and Galactic Slayer.'],
-        'pets' => ['Pets', 'items', ['slot' => 'PET'], 'Every pet in the game data.'],
+        'pets' => ['Pets', 'pets', ['pet' => true], 'Every pet in the game, with what it does while it follows you.'],
         'bonds' => ['Bonds', 'items', ['bond' => true], 'Bonds, and where they drop.'],
         'rare-drops' => ['Rare drops', 'drops', ['rare' => true], 'Every drop marked rare, with the monster and the odds.'],
         'elite-drops' => ['Elite zone drops', 'drops', ['category' => 'ELITE'], 'Everything the Elite zone monsters drop.'],
@@ -41,12 +41,14 @@ class WikiLists
         'npcs' => ['name' => 'Monster', 'combat' => 'Combat', 'hitpoints' => 'Hitpoints', 'max_hit' => 'Max hit', 'slayer_task' => 'Slayer task'],
         'items' => ['name' => 'Item', 'slot' => 'Slot', 'strength' => 'Str', 'ranged_strength' => 'Rng str', 'magic_damage' => 'Mag dmg', 'prayer' => 'Prayer', 'droppers' => 'Dropped by'],
         'drops' => ['item' => 'Item', 'npc' => 'Monster', 'quantity' => 'Quantity', 'odds' => 'Rarity'],
+        'pets' => ['name' => 'Pet', 'effects' => 'Effects', 'droppers' => 'Dropped by'],
     ];
 
     private const SORTABLE = [
         'npcs' => ['name', 'combat', 'hitpoints', 'max_hit', 'slayer_task'],
         'items' => ['name', 'slot', 'strength', 'ranged_strength', 'magic_damage', 'prayer'],
         'drops' => ['item', 'npc', 'odds'],
+        'pets' => ['name'],
     ];
 
     public const PER_PAGE = 200;
@@ -104,10 +106,11 @@ class WikiLists
                     fn ($q) => $q->orderBy($sort, $dir))
                 ->orderBy('name')->orderBy('npc_id')
                 ->paginate($perPage, ['*'], 'page', $page);
-        } elseif ($kind === 'items') {
+        } elseif ($kind === 'items' || $kind === 'pets') {
             $rows = WikiItem::where('import_id', $importId)
                 ->whereNotIn('item_id', $this->data->hiddenIds('item'))
                 ->when(isset($filter['slot']), fn ($q) => $q->where('slot', $filter['slot']))
+                ->when(isset($filter['pet']), fn ($q) => $q->where(fn ($w) => $w->where('slot', 'PET')->orWhereNotNull('pet_npc_id')))
                 ->when(isset($filter['bond']), fn ($q) => $q->where('is_bond', true))
                 ->orderBy($sort, $dir)->orderBy('name')->orderBy('item_id')
                 ->paginate($perPage, ['*'], 'page', $page);

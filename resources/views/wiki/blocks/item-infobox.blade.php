@@ -11,7 +11,9 @@
         <div class="wk-infobox-examine">&ldquo;{{ $item->description }}&rdquo;</div>
     @endif
     <dl>
-        @if ($item->slot)
+        @if ($item->isPet())
+            <dt>Type</dt><dd>Pet</dd>
+        @elseif ($item->slot)
             <dt>Worn</dt><dd>{{ $F::slot($item->slot) }}{{ $item->two_handed ? ', two-handed' : '' }}</dd>
         @endif
         @if ($item->is_weapon && $item->attack_speed > 0)

@@ -4,7 +4,7 @@ category: Items
 summary: Key to the Chamber chest.
 status: published
 ===
-**Chamber Keys** is the key to the **Chamber chest**: its rewards are listed below. You get Chamber Keys for every Chamber of Aragon run, and 15 from the Expert task "Chamber of Aragon Runs".
+**Chamber Keys** is the key to the **Chamber chest**: its rewards are listed below. Every key you open counts as a [[Chamber of Aragon]] run toward the 500 needed to unlock the [[Sanctum of the Lost Kings]]. You get Chamber Keys for every Chamber of Aragon run, and 15 from the Expert task "Chamber of Aragon Runs".
 
 ## Chest rewards
 

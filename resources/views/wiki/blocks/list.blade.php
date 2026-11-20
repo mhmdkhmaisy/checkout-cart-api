@@ -48,6 +48,25 @@
                                 <td>{{ number_format($row->max_hit) }}</td>
                                 <td>{{ $row->slayer_task ?? '–' }}</td>
                             </tr>
+                        @elseif ($list['kind'] === 'pets')
+                            <tr>
+                                <td class="wk-col-item">
+                                    <a href="{{ route('wiki.item', $row->item_id) }}" class="wk-itemlink">
+                                        @include('wiki.partials.icon', ['itemId' => $row->item_id, 'name' => $row->name])
+                                        <span>{{ $row->name }}</span>
+                                    </a>
+                                </td>
+                                <td class="wk-pet-effects">
+                                    @if ($row->pet_effects)
+                                        <ul>@foreach ($row->pet_effects as $effect)<li>{{ $effect }}</li>@endforeach</ul>
+                                    @elseif ($row->pet_npc_id !== null)
+                                        No effects (looks only)
+                                    @else
+                                        –
+                                    @endif
+                                </td>
+                                <td>{{ ($n = $list['extra']['droppers'][$row->item_id] ?? 0) ? number_format($n) . ' ' . ($n === 1 ? 'monster' : 'monsters') : '–' }}</td>
+                            </tr>
                         @elseif ($list['kind'] === 'items')
                             <tr>
                                 <td class="wk-col-item">

@@ -9,3 +9,7 @@ status: published
 ## How to get it
 
 {{droppedby item=8851}}
+
+## Used to make
+
+{{recipe make=16594 needs=16640,11652,8851x5000000,1959x2500 mark=8851}}

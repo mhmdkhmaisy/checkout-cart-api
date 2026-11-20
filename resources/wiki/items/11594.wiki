@@ -4,4 +4,4 @@ category: Items
 summary: Item.
 status: published
 ===
-**Nexurion Orb Spawn** is an item. The November 2026 battle pass gives 3 at tier 44 on the Diamond pass.
+**Nexurion Orb Spawn** summons [[npc:14206]] for everyone: use it and it is used up. The November 2026 battle pass gives 3 at tier 44 on the Diamond pass.

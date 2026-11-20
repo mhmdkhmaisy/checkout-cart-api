@@ -199,6 +199,8 @@ class WikiImporter
                 'hit_count' => $i['hitCount'],
                 'requirements' => $i['requirements'] ? json_encode($i['requirements']) : null,
                 'is_bond' => $i['isBond'] ?? false,
+                'pet_npc_id' => $i['pet']['npc'] ?? null,
+                'pet_effects' => isset($i['pet']) ? json_encode(array_values($i['pet']['effects'])) : null,
             ];
             foreach (WikiItem::BONUSES as $b) {
                 $row[$b] = $i['bonuses'][$b];

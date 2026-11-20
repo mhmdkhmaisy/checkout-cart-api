@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Slayer Items.
 status: published
 ===
-**Galactic Slayer Gem** is an item. It is sold in the [[Slayer Items]] for 1 [[item:10835]].
+**Galactic Slayer Gem** teleports you to your current [[Galactic Slayer]] task: use its Teleport option. The gem is kept. Galactic Slayer must be unlocked. It is sold in the [[Slayer Items]] for 1 [[item:10835]].

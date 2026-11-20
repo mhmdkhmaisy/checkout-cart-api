@@ -1,10 +1,25 @@
 type: item
 subject: 12202
 category: Items
-summary: Item, made with the item upgrader and found in the Mythical Pet Box.
+summary: Pet, made with the item upgrader and found in the Mythical Pet Box.
 status: published
 ===
-**Emperors Dragon** is an item.
+**Emperors Dragon** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +250% drop rate
+- +200% damage (max hit with every style; melee and magic accuracy)
+- Fights beside you: dragonfire lance every 4 ticks for 30% of a magic hit you would deal
+- 20% chance to double each drop (+5% on your Slayer task monster)
+- Better drop odds on global bosses: every item rarer than 1 in 50 becomes 10 kills more common (1 in N becomes 1 in N-10)
+- +1 key every Sanctum of the Lost Kings, Chamber of Aragon, Elite Cursed Barrows and Rift of the Titans run, +1 Poke Raid Box every Poke Raid
+- About 50% chance of an extra Osirian key in the Tombs of Osiris
+- 25% chance of an extra key in the Forsaken Trinity
+- 20% chance of an extra Vorthar Key in Vorthar
+- +10% damage against Cerberax and 15% chance to double Cerberax loot
+- +15% Wandering Merchant tokens
+- +50% Halloween tokens from the Halloween event monsters
 
 ## How to get it
 

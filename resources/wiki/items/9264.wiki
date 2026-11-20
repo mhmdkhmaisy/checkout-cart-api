@@ -4,7 +4,11 @@ category: Items
 summary: Pet, found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Toxic King Pet** is a pet. It can be found in the [[item:9323]] and **Mythical Pet Box**.
+**Toxic King Pet** is a pet. While it follows you, it gives the effects below. It can be found in the [[item:9323]] and **Mythical Pet Box**.
+
+## Effects
+
+- 10% chance of double Slayer tokens from each Slayer task kill
 
 ## Used to make
 

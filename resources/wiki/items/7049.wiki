@@ -1,10 +1,14 @@
 type: item
 subject: 7049
 category: Items
-summary: Item, sold in the Tomb of Osiris Shop.
+summary: Pet, sold in the Tomb of Osiris Shop.
 status: published
 ===
-**Tomb Raider Pet** is an item. It is sold in the [[Tomb of Osiris Shop]] for 200 Tomb of Osiris Points.
+**Tomb Raider Pet** is a pet. While it follows you, it gives the effects below. It is sold in the [[Tomb of Osiris Shop]] for 200 Tomb of Osiris Points.
+
+## Effects
+
+- About 50% chance of an extra Osirian key when you complete the Tombs of Osiris
 
 ## Used to make
 

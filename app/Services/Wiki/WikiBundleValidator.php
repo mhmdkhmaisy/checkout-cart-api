@@ -10,7 +10,7 @@ use App\Models\WikiItem;
  * Checks a decoded wiki data bundle against the export spec (schema version 1, in the remaster repo at
  * docs/wiki/api/wiki-data-export.md). Unknown extra fields are ignored so the exporter can add fields first.
  *
- * Optional fields this site already reads: npcs[].category, npcs[].teleports, npcs[].killRequirements, npcs[].slayerTask, items[].isBond,
+ * Optional fields this site already reads: npcs[].category, npcs[].teleports, npcs[].killRequirements, npcs[].slayerTask, items[].isBond, items[].pet,
  * lootTables (loot box and key chest rewards, no weights) (docs/wiki-plan.md, section 3a).
  */
 class WikiBundleValidator
@@ -180,6 +180,23 @@ class WikiBundleValidator
             } else {
                 foreach ($req as $skill => $level) {
                     $this->int($level, "$p.requirements.$skill");
+                }
+            }
+            if (array_key_exists('pet', $item) && $item['pet'] !== null) {
+                // {npc: the NPC that follows the player, effects: [player-facing lines]}
+                $pet = $item['pet'];
+                if (!is_array($pet) || array_is_list($pet)) {
+                    $this->error("$p.pet must be an object.");
+                } else {
+                    $this->int($pet['npc'] ?? null, "$p.pet.npc");
+                    $effects = $pet['effects'] ?? null;
+                    if (!is_array($effects) || !array_is_list($effects)) {
+                        $this->error("$p.pet.effects must be an array.");
+                    } else {
+                        foreach ($effects as $j => $e) {
+                            $this->string($e, "$p.pet.effects[$j]", 300);
+                        }
+                    }
                 }
             }
             if (array_key_exists('isBond', $item)) {

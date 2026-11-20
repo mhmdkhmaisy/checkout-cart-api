@@ -1,10 +1,16 @@
 type: item
 subject: 17869
 category: Items
-summary: Item, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
+summary: Pet, made with the item upgrader and found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Hellish Dragon** is an item.
+**Hellish Dragon** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +150% drop rate
+- +100% melee damage (melee max hit and accuracy)
+- Fights beside you: breath every 4 ticks for 20% of a melee hit you would deal
 
 ## How to get it
 

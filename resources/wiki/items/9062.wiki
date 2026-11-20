@@ -1,0 +1,7 @@
+type: item
+subject: 9062
+category: Items
+summary: Pet.
+status: published
+===
+**Evil Bunny (Pet)** is a pet. It follows you around and gives no bonuses: it is for looks only. Only dropped by the Evil Bunny, a past event boss that no longer appears, so no new ones are given out.

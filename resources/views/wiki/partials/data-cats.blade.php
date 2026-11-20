@@ -15,7 +15,7 @@
             $links['Monsters'] = route('wiki.lists');
         }
     } elseif (isset($item)) {
-        if ($item->slot === 'PET') {
+        if ($item->isPet()) {
             $links['Pets'] = route('wiki.list', 'pets');
         } elseif ($item->slot) {
             $links[\App\Services\Wiki\WikiFormat::slot($item->slot) . ' items'] = route('wiki.list.slot', $L::slotParam($item->slot));

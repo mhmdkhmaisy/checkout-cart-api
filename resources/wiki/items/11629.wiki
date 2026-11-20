@@ -1,10 +1,15 @@
 type: item
 subject: 11629
 category: Items
-summary: Item, dropped by 1 monster and made with the item upgrader.
+summary: Pet, dropped by 1 monster and made with the item upgrader.
 status: published
 ===
-**Hellfire Demon Pet** is an item.
+**Hellfire Demon Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- +30% drop rate
+- +30% damage (max hit with every style; melee and magic accuracy)
 
 ## How to get it
 

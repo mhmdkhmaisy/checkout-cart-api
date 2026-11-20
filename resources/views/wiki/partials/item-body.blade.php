@@ -12,11 +12,19 @@
     </div>
     <div class="wk-main">
         <p class="wk-intro">
-            <b>{{ $item->name }}</b> is @if ($item->slot === 'PET') a pet. @elseif ($slotName) an item worn in the {{ strtolower($slotName) }} slot{{ $item->two_handed ? ' (two-handed)' : '' }}. @else an item. @endif
+            <b>{{ $item->name }}</b> is @if ($item->isPet()) a pet. @elseif ($slotName) an item worn in the {{ strtolower($slotName) }} slot{{ $item->two_handed ? ' (two-handed)' : '' }}. @else an item. @endif
             @if ($item->is_bond) It is a bond. @endif
             @if ($dropperCount) It is dropped by {{ $dropperCount }} {{ $dropperCount === 1 ? 'monster' : 'monsters' }}. @endif
             @if (!$item->tradeable) It cannot be traded. @endif
         </p>
+        @if ($item->pet_npc_id !== null)
+            <h2>Effects</h2>
+            @if ($item->pet_effects)
+                <ul>@foreach ($item->pet_effects as $effect)<li>{{ $effect }}</li>@endforeach</ul>
+            @else
+                <p>None: it follows you around for looks only.</p>
+            @endif
+        @endif
         @include('wiki.blocks.stats')
         @if (isset(app(\App\Services\Wiki\WikiData::class)->lootItemIds()[$item->item_id]))
             <h2>{{ app(\App\Services\Wiki\WikiData::class)->lootItemIds()[$item->item_id] === 'chest' ? 'Chest rewards' : 'Contents' }}</h2>

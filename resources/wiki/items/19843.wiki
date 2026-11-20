@@ -1,10 +1,16 @@
 type: item
 subject: 19843
 category: Items
-summary: Item, found in the Poke Raid Box.
+summary: Pet, found in the Poke Raid Box.
 status: published
 ===
-**Voltstrike Pet** is an item. It can be found in the [[item:4556]].
+**Voltstrike Pet** is a pet. While it follows you, it gives the effects below. It can be found in the [[item:4556]].
+
+## Effects
+
+- +20% drop rate
+- +15% damage (max hit with every style; melee and magic accuracy)
+- +1 Poke Raid Box every Poke Raid
 
 ## Used to make
 

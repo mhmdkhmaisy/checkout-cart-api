@@ -4,7 +4,12 @@ category: Items
 summary: Pet, made with the item upgrader and found in the Mythical Pet Box.
 status: published
 ===
-**Shadowclaw Pet** is a pet.
+**Shadowclaw Pet** is a pet. While it follows you, it gives the effects below.
+
+## Effects
+
+- 15% chance of an extra key in Sanctum of the Lost Kings and the Tombs of Osiris
+- +7% chance of an extra hit on each attack
 
 ## How to get it
 

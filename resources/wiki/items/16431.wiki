@@ -4,7 +4,7 @@ category: Items
 summary: Item, made with the item upgrader.
 status: published
 ===
-**Elder Zarathos Spawn** is an item.
+**Elder Zarathos Spawn** summons [[npc:13477]] as a global boss for everyone: use it and it is used up (not while the boss is alive). Spawns can also be offered at the boss's altar to queue them.
 
 ## How to get it
 
