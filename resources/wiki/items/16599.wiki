@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Titanforged (Melee) medalion** is a Rift of the Titans upgrade material for the item upgrader (::upgrade). You can also break it at the Break Anvil for 10,000 [[item:18403]]. A rare from the Rift of the Titans chest (object 8439, opened with a [[item:5232]]). Sacrificing [[item:18403]] at the chest makes its rares more likely.
+**Titanforged (Melee) medalion** is a Rift of the Titans upgrade material for the item upgrader (::upgrade). You can also break it at the Break Anvil for 10,000 [[item:18403]]. A rare from the Rift of the Titans chest (opened with a [[item:5232]]). Sacrificing [[item:18403]] at the chest makes its rares more likely.
 
 ## Used to make
 

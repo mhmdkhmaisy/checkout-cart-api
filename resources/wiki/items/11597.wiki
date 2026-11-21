@@ -4,7 +4,7 @@ category: Items
 summary: Necklace, made with the item upgrader.
 status: published
 ===
-**Omni Necklace** is an item worn in the neck slot.
+**Omni Necklace** is the strongest necklace in the game: +150,000 to every attack, strength and defence bonus in melee, ranged and magic, +150% drop rate and +6% crit chance, plus the effect below. Make it in the [[Item Upgrader]] from a [[item:11301|Solaris Necklace]], the [[item:12854|Arachnyx Necklace]] and an [[item:13237|Arachnyx Fang]] from [[npc:14260|Arachnyx, The Eternal Web]] (recipe below). It is part of the [[Omni Set]].
 
 {{stats item=11597}}
 

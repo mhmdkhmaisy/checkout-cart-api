@@ -18,9 +18,9 @@ The **Beginner Set** is an armour set of 9 pieces. Wearing all of them gives **+
 | [[item:928]] | platebody |
 | [[item:21083]] | shield |
 | [[item:929]] | legs |
-| [[item:1639]] | ring |
-| [[item:15661]] | boots |
 | [[item:15662]] | gloves |
+| [[item:15661]] | boots |
+| [[item:1639]] | ring |
 
 ## Substitutes
 

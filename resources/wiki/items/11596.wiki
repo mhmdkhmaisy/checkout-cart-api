@@ -4,7 +4,7 @@ category: Items
 summary: Cape, made with the item upgrader.
 status: published
 ===
-**Omni Cape** is an item worn in the cape slot.
+**Omni Cape** is the strongest cape in the game: +150,000 to every attack, strength and defence bonus in melee, ranged and magic, +150% drop rate and +6% crit chance. Make it in the [[Item Upgrader]] from a [[item:11300|Solaris Cape]], [[item:12543|Gorthak's Cape]] and [[item:12585|Gorthak's Heart]] from [[npc:14250|Gorthak, The Ogre King]] (recipe below). It is part of the [[Omni Set]].
 
 {{stats item=11596}}
 

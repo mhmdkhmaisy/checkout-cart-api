@@ -4,7 +4,7 @@ category: Items
 summary: Ring, made with the item upgrader.
 status: published
 ===
-**Omni Ring** is an item worn in the ring slot.
+**Omni Ring** is the strongest ring in the game: +150,000 to every attack, strength and defence bonus in melee, ranged and magic, +150% drop rate and +6% crit chance, plus the effect below. Make it in the [[Item Upgrader]] from a [[item:11302|Solaris Ring]], the [[item:12586|Malachar Ring]] and a [[item:12587|Malachar Soul]] from [[npc:14255|Malachar, The Soul Reaper]] (recipe below). It is part of the [[Omni Set]].
 
 {{stats item=11598}}
 

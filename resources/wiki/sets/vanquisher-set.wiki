@@ -17,9 +17,9 @@ The **Vanquisher Set** is an armour set of 8 pieces. Wearing all of them gives *
 | [[item:5229]] | platebody |
 | [[item:21122]] | shield |
 | [[item:5230]] | legs |
-| [[item:21041]] | aura |
-| [[item:5226]] | boots |
 | [[item:5227]] | gloves |
+| [[item:5226]] | boots |
+| [[item:21041]] | aura |
 
 ## Substitutes
 

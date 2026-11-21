@@ -4,7 +4,7 @@ category: Items
 summary: Ring.
 status: published
 ===
-**Godly Ring (i)** is an item worn in the ring slot. A rare reward from the Godly Chest (object 4164, opened with a [[item:9159]]). One of the 20 rewards of the [[item:9404]] (from the Diamond Goodiebag Island chest, key [[item:13441]]). A possible Gold-tier card from Card Packs (e.g. [[item:10600]]).
+**Godly Ring (i)** is an item worn in the ring slot. A rare reward from the Godly Chest (opened with a [[item:9159]]). One of the 20 rewards of the [[item:9404]] (from the Diamond Goodiebag Island chest, key [[item:13441]]). A possible Gold-tier card from Card Packs (e.g. [[item:10600]]).
 
 {{stats item=9166}}
 

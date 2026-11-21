@@ -15,8 +15,8 @@ The **Voltstrike Set** is an armour set of 5 pieces. Wearing all of them gives *
 | [[item:12178]] | full helmet |
 | [[item:12179]] | platebody |
 | [[item:12180]] | legs |
-| [[item:12181]] | boots |
 | [[item:12182]] | gloves |
+| [[item:12181]] | boots |
 
 ## Substitutes
 

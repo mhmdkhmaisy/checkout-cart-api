@@ -4,7 +4,7 @@ category: Items
 summary: Weapon, made with the item upgrader and found in the Celestial Casket.
 status: published
 ===
-**Omni Twin Blades** is a weapon.
+**Omni Twin Blades** is the melee weapon of the Omni gear (listed on the [[Omni Set]] page). Make it in the [[Item Upgrader]] from a [[item:16568|Solaris Greataxe]] and two [[item:11658|Dreadmaul Maces]] from the [[Forsaken Trinity]] (recipe below).
 
 {{stats item=16628}}
 

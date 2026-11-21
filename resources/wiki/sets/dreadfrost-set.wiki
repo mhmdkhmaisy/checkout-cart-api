@@ -1,0 +1,25 @@
+title: Dreadfrost Set
+slug: dreadfrost-set
+category: Sets
+summary: The 3 pieces of the Dreadfrost Set and its weapons and how they are made.
+status: published
+===
+The **Dreadfrost Set** is an armour set of 3 pieces. It is the magic gear of the [[Forsaken Trinity]]: every piece is a rare reward of the Forsaken Chest, opened with the [[item:11209|Forsaken Key]] each finished run pays. Each piece goes into the matching piece of the [[Omni Set]], with the Dreadmaul and Dreadfang piece of the same slot.
+
+![The full Dreadfrost Set, worn](/assets/wiki/images/sets/dreadfrost-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:11530]] | full helmet |
+| [[item:11531]] | platebody |
+| [[item:11423]] | legs |
+
+## Weapons
+
+Made or found with the set, not part of it:
+
+- [[item:11529]]
+
+Each piece's page says where it comes from.

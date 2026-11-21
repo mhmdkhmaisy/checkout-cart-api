@@ -43,7 +43,7 @@ Each of the three items adds 5% to your damage against Elite zone monsters, 15% 
 
 ## The Elite zone bosses
 
-Each Elite zone has its own boss behind a door at the back of the zone. You need the zone unlocked, and every fight takes a key you forge at the boss's entrance from the zone's two materials. The fights are solo: one player, one key, one fight. Their drops make the Omni cape, necklace and ring, so with the [[npc:14211|Cerberax]] boots and gloves and the [[Forsaken Trinity]] armour and weapons they complete the Omni gear.
+Each Elite zone has its own boss behind a door at the back of the zone. You need the zone unlocked, and every fight takes a key you forge at the boss's entrance from the zone's two materials. The fights are solo: one player, one key, one fight. Their drops make the Omni cape, necklace and ring, so with the [[npc:14211|Cerberax]] boots and gloves and the [[Forsaken Trinity]] armour and weapons they complete the [[Omni Set|Omni gear]].
 
 | Boss | Zone | Key (forged from) | Main reward |
 |---|---|---|---|

@@ -4,7 +4,7 @@ category: Items
 summary: Helmet.
 status: published
 ===
-**Dreadmaul Hood** is an item worn in the head slot. A rare from the Forsaken Chest (object 2161, opened with a [[item:11209]]).
+**Dreadmaul Hood** is an item worn in the head slot. It is part of the [[Dreadmaul Set]]. A rare from the Forsaken Chest (opened with a [[item:11209]]).
 
 {{stats item=11659}}
 

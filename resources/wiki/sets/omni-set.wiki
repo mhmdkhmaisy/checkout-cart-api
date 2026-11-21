@@ -1,0 +1,34 @@
+title: Omni Set
+slug: omni-set
+category: Sets
+summary: The 8 pieces of the Omni Set and its weapons and how they are made.
+status: published
+===
+The **Omni Set** is an armour set of 8 pieces. It is the strongest gear in the game: every armour piece gives +150,000 to each attack, strength and defence bonus in melee, ranged and magic alike, +150% drop rate and +6% crit chance, the highest of any item in its slot, so one set fights in every style. There is no extra effect for wearing all of it: the strength is in each piece.
+
+Every piece is made in the [[Item Upgrader]] from the matching Solaris piece and materials from the Elite bosses: the hood, robe top and robe bottom take the Dread pieces of the [[Forsaken Trinity]], the gloves and boots the Ethereal, Spectral and Empyrean pieces of [[npc:14211|Cerberax]], and the cape, necklace and ring the drops of the [[Elite Bosses|Elite zone bosses]] ([[npc:14250|Gorthak]], [[npc:14260|Arachnyx]] and [[npc:14255|Malachar]]). Each upgrade also takes 2 [[item:7042|Osirian Shards]], 2 [[item:16638|Omnyx]], 10M [[item:9258|Platinum Mob tickets]], 2,000 [[item:14818|Diamond Taxbags]] and the Apex piece of the same slot; it works 80% of the time, and a failure loses only the Apex piece. Each weapon takes the matching Solaris weapon and two Dread weapons (two Dreadmaul Maces for the Twin Blades, two Dreadfang Crossbows for the Godbow, two Dreadfrost Staffs for the Battlestaff), with 3 Osirian Shards, 3 Omnyx, 15M Platinum Mob tickets, 3,000 Diamond Taxbags and an Apex weapon.
+
+![The full Omni Set, worn](/assets/wiki/images/sets/omni-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:16629]] | full helmet |
+| [[item:11596]] | cape |
+| [[item:11597]] | amulet |
+| [[item:16630]] | platebody |
+| [[item:16631]] | legs |
+| [[item:11576]] | gloves |
+| [[item:11575]] | boots |
+| [[item:11598]] | ring |
+
+## Weapons
+
+Made or found with the set, not part of it:
+
+- [[item:16628]]
+- [[item:16632]]
+- [[item:16633]]
+
+Each piece's page says where it comes from.

@@ -1,0 +1,25 @@
+title: Dreadfang Set
+slug: dreadfang-set
+category: Sets
+summary: The 3 pieces of the Dreadfang Set and its weapons and how they are made.
+status: published
+===
+The **Dreadfang Set** is an armour set of 3 pieces. It is the ranged gear of the [[Forsaken Trinity]]: every piece is a rare reward of the Forsaken Chest, opened with the [[item:11209|Forsaken Key]] each finished run pays. Each piece goes into the matching piece of the [[Omni Set]], with the Dreadmaul and Dreadfrost piece of the same slot.
+
+![The full Dreadfang Set, worn](/assets/wiki/images/sets/dreadfang-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:11558]] | full helmet |
+| [[item:11560]] | platebody |
+| [[item:11557]] | legs |
+
+## Weapons
+
+Made or found with the set, not part of it:
+
+- [[item:11534]]
+
+Each piece's page says where it comes from.

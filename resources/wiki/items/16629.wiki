@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, made with the item upgrader and found in the Celestial Casket.
 status: published
 ===
-**Omni Hood** is an item worn in the head slot.
+**Omni Hood** is the strongest helmet in the game: +150,000 to every attack, strength and defence bonus in melee, ranged and magic, +150% drop rate and +6% crit chance. Make it in the [[Item Upgrader]] from a [[item:19812|Solaris Helm]] and the Dreadmaul, Dreadfang and Dreadfrost hoods from the [[Forsaken Trinity]] (recipe below). It is part of the [[Omni Set]].
 
 {{stats item=16629}}
 

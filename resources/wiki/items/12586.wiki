@@ -4,7 +4,7 @@ category: Items
 summary: Ring, dropped by 1 monster.
 status: published
 ===
-**Malachar Ring** is an item worn in the ring slot.
+**Malachar Ring** is a drop of [[npc:14255|Malachar, The Soul Reaper]]. It has no bonuses of its own: with a [[item:12587|Malachar Soul]] and a [[item:11302|Solaris Ring]] it is upgraded into the [[item:11598|Omni Ring]] (recipe below).
 
 {{stats item=12586}}
 

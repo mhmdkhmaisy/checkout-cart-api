@@ -15,8 +15,8 @@ The **Voidweaver Set** is an armour set of 5 pieces. Wearing all of them gives *
 | [[item:3881]] | full helmet |
 | [[item:3882]] | platebody |
 | [[item:3883]] | legs |
-| [[item:9278]] | boots |
 | [[item:9279]] | gloves |
+| [[item:9278]] | boots |
 
 ## Substitutes
 

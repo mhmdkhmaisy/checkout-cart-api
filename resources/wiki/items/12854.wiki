@@ -4,7 +4,7 @@ category: Items
 summary: Necklace, dropped by 1 monster.
 status: published
 ===
-**Arachnyx Necklace** is an item worn in the neck slot.
+**Arachnyx Necklace** is a drop of [[npc:14260|Arachnyx, The Eternal Web]]. It has no bonuses of its own: with an [[item:13237|Arachnyx Fang]] and a [[item:11301|Solaris Necklace]] it is upgraded into the [[item:11597|Omni Necklace]] (recipe below).
 
 {{stats item=12854}}
 

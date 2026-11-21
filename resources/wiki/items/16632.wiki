@@ -4,7 +4,7 @@ category: Items
 summary: Weapon, made with the item upgrader and found in the Celestial Casket.
 status: published
 ===
-**Omni Battlestaff** is a weapon.
+**Omni Battlestaff** is the magic weapon of the Omni gear (listed on the [[Omni Set]] page). Make it in the [[Item Upgrader]] from a [[item:16569|Solaris Staff]] and two [[item:11529|Dreadfrost Staffs]] from the [[Forsaken Trinity]] (recipe below).
 
 {{stats item=16632}}
 

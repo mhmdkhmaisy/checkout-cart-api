@@ -15,8 +15,8 @@ The **Emperor Set** is an armour set of 5 pieces. Wearing all of them gives **+3
 | [[item:19925]] | full helmet |
 | [[item:19926]] | platebody |
 | [[item:19927]] | legs |
-| [[item:9278]] | boots |
 | [[item:9279]] | gloves |
+| [[item:9278]] | boots |
 
 ## Substitutes
 

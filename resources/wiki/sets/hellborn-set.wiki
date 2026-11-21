@@ -15,8 +15,8 @@ The **Hellborn Set** is an armour set of 5 pieces. Wearing all of them gives **+
 | [[item:9530]] | full helmet |
 | [[item:9531]] | platebody |
 | [[item:9532]] | legs |
-| [[item:9533]] | boots |
 | [[item:9534]] | gloves |
+| [[item:9533]] | boots |
 
 ## Substitutes
 

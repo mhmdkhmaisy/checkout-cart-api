@@ -474,7 +474,10 @@ button.wk-ptab { font: inherit; font-size: 0.85rem; cursor: pointer; }
 .wk-wiki .wk-table th:not(.wk-col-item), .wk-wiki .wk-table td:not(.wk-col-item) { text-align: center; }
 .wk-wiki .wk-table td.wk-pet-effects { text-align: left; }
 /* Item links in written tables: small sprite before the name (WikiMarkup::itemIcon) */
-.wk-iconlink { display: inline-flex; align-items: center; gap: 0.45rem; }
+/* Inline, not flex: a flex link takes the icon's bottom as its baseline, which pushed the plain text around it out of line */
+.wk-iconlink { display: inline; }
+.wk-iconlink .wk-linkicon { display: inline-block; vertical-align: middle; margin: -4px 0.4rem -2px 0; }
+.wk-iconlink .wk-linkicon.is-sprite { margin: -8px 0.3rem -6px -4px; }
 .wk-linkicon { width: 24px; height: 24px; object-fit: contain; flex: none; }
 .wk-linkicon.is-sprite { width: 32px; height: 32px; image-rendering: pixelated; margin: -4px 0; }
 .wk-wiki .wk-table-text th, .wk-wiki .wk-table-text td { text-align: left !important; }

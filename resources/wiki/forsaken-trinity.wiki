@@ -55,9 +55,9 @@ The **Forsaken Chest** stands in the chest area at home (`::chests`). Click it t
 
 ## What the rewards make
 
-The Dread pieces go into the Omni gear in the [[Item Upgrader]]:
+The Dread pieces go into the [[Omni Set|Omni gear]] in the [[Item Upgrader]] (each brother's pieces also have a set page: [[Dreadmaul Set]], [[Dreadfang Set]], [[Dreadfrost Set]]):
 - The [[item:16629|Omni Hood]], [[item:16630|Omni Robe Top]] and [[item:16631|Omni Robe Bottom]] each take the Dreadmaul, Dreadfang and Dreadfrost piece of that slot, with other materials (see each item's page).
-- The [[item:16628|Omni Sword]] takes 2 Dreadmaul Maces, the [[item:16633|Omni Bow]] 2 Dreadfang Crossbows and the [[item:16632|Omni Staff]] 2 Dreadfrost Staffs.
+- The [[item:16628|Omni Twin Blades]] takes 2 Dreadmaul Maces, the [[item:16633|Omni Godbow]] 2 Dreadfang Crossbows and the [[item:16632|Omni Battlestaff]] 2 Dreadfrost Staffs.
 
 The [[item:11213|Forsaken Pet]] is one of the pets that make the [[item:12202|Emperors Dragon]].
 

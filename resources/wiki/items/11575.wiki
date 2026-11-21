@@ -4,7 +4,7 @@ category: Items
 summary: Boots, made with the item upgrader.
 status: published
 ===
-**Omni Boots** is an item worn in the feet slot.
+**Omni Boots** is the strongest pair of boots in the game: +150,000 to every attack, strength and defence bonus in melee, ranged and magic, +150% drop rate and +6% crit chance. Make it in the [[Item Upgrader]] from [[item:19817|Solaris Boots]] and the Ethereal, Spectral and Empyrean boots from [[npc:14211|Cerberax]] (recipe below). It is part of the [[Omni Set]].
 
 {{stats item=11575}}
 

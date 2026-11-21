@@ -4,7 +4,7 @@ category: Items
 summary: Leg armour, made with the item upgrader and found in the Celestial Casket.
 status: published
 ===
-**Omni Robe Bottom** is an item worn in the legs slot.
+**Omni Robe Bottom** is the strongest leg armour in the game: +150,000 to every attack, strength and defence bonus in melee, ranged and magic, +150% drop rate and +6% crit chance. Make it in the [[Item Upgrader]] from [[item:19815|Solaris Platelegs]] and the Dreadmaul, Dreadfang and Dreadfrost robe bottoms from the [[Forsaken Trinity]] (recipe below). It is part of the [[Omni Set]].
 
 {{stats item=16631}}
 

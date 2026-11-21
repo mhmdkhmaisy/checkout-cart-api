@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, made with the item upgrader.
 status: published
 ===
-**Omni Gloves** is an item worn in the hands slot.
+**Omni Gloves** is the strongest pair of gloves in the game: +150,000 to every attack, strength and defence bonus in melee, ranged and magic, +150% drop rate and +6% crit chance. Make it in the [[Item Upgrader]] from [[item:19816|Solaris Gloves]] and the Ethereal, Spectral and Empyrean gloves from [[npc:14211|Cerberax]] (recipe below). It is part of the [[Omni Set]].
 
 {{stats item=11576}}
 

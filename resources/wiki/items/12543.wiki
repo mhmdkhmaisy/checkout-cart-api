@@ -4,7 +4,7 @@ category: Items
 summary: Cape, dropped by 2 monsters.
 status: published
 ===
-**Gorthak's Cape** is an item worn in the cape slot.
+**Gorthak's Cape** is a drop of [[npc:14250|Gorthak, The Ogre King]]. It has no bonuses of its own: with [[item:12585|Gorthak's Heart]] and a [[item:11300|Solaris Cape]] it is upgraded into the [[item:11596|Omni Cape]] (recipe below).
 
 {{stats item=12543}}
 

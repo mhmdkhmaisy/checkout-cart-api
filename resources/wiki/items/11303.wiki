@@ -4,7 +4,7 @@ category: Items
 summary: Item.
 status: published
 ===
-**Holy Dust** is an upgrade material: the item upgrader uses it in the recipes below, among them the Divine and Infinite Supremacy prayer scrolls. It has no other use. A common reward from the Vorthar Chest (object 35470, opened with a [[item:11304]]): 25 Holy Dust.
+**Holy Dust** is an upgrade material: the item upgrader uses it in the recipes below, among them the Divine and Infinite Supremacy prayer scrolls. It has no other use. A common reward from the Vorthar Chest (opened with a [[item:11304]]): 25 Holy Dust.
 
 ## Used to make
 

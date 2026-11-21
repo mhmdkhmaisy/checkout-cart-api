@@ -15,8 +15,8 @@ The **Owner (U) Set** is an armour set of 5 pieces. Wearing all of them gives **
 | [[item:21012]] | full helmet |
 | [[item:21013]] | platebody |
 | [[item:21014]] | legs |
-| [[item:21018]] | boots |
 | [[item:21019]] | gloves |
+| [[item:21018]] | boots |
 
 ## Substitutes
 

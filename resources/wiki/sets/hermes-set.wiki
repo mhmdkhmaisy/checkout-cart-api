@@ -15,8 +15,8 @@ The **Hermes Set** is an armour set of 5 pieces. Wearing all of them gives **+35
 | [[item:19730]] | full helmet |
 | [[item:19732]] | platebody |
 | [[item:19731]] | legs |
-| [[item:9278]] | boots |
 | [[item:9279]] | gloves |
+| [[item:9278]] | boots |
 
 ## Substitutes
 

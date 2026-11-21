@@ -4,7 +4,7 @@ category: Items
 summary: Weapon, made with the item upgrader and found in the Celestial Casket.
 status: published
 ===
-**Omni Godbow** is a weapon.
+**Omni Godbow** is the ranged weapon of the Omni gear (listed on the [[Omni Set]] page). Make it in the [[Item Upgrader]] from a [[item:16570|Solaris Bow]] and two [[item:11534|Dreadfang Crossbows]] from the [[Forsaken Trinity]] (recipe below).
 
 {{stats item=16633}}
 

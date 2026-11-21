@@ -15,8 +15,8 @@ The **Prophet (i) Set** is a cosmetic set of 5 pieces. Wearing all of them gives
 | [[item:9199]] | full helmet |
 | [[item:9200]] | platebody |
 | [[item:9201]] | legs |
-| [[item:9202]] | boots |
 | [[item:9203]] | gloves |
+| [[item:9202]] | boots |
 
 ## Substitutes
 

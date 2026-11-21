@@ -15,8 +15,8 @@ The **Cursed Barrows Set** is an armour set of 5 pieces. Wearing all of them giv
 | [[item:16558]] | full helmet |
 | [[item:16551]] | platebody |
 | [[item:16549]] | legs |
-| [[item:16553]] | boots |
 | [[item:16556]] | gloves |
+| [[item:16553]] | boots |
 
 ## Substitutes
 

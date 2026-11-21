@@ -1,0 +1,25 @@
+title: Dreadmaul Set
+slug: dreadmaul-set
+category: Sets
+summary: The 3 pieces of the Dreadmaul Set and its weapons and how they are made.
+status: published
+===
+The **Dreadmaul Set** is an armour set of 3 pieces. It is the melee gear of the [[Forsaken Trinity]]: every piece is a rare reward of the Forsaken Chest, opened with the [[item:11209|Forsaken Key]] each finished run pays. Each piece goes into the matching piece of the [[Omni Set]], with the Dreadfang and Dreadfrost piece of the same slot.
+
+![The full Dreadmaul Set, worn](/assets/wiki/images/sets/dreadmaul-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:11659]] | full helmet |
+| [[item:11660]] | platebody |
+| [[item:11661]] | legs |
+
+## Weapons
+
+Made or found with the set, not part of it:
+
+- [[item:11658]]
+
+Each piece's page says where it comes from.
