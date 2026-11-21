@@ -162,6 +162,21 @@ class Client extends Model
     }
 
     /**
+     * CDN address of a client file (file_path "public/clients/<file>", served by this host at /storage/clients/<file>
+     * and pulled from there by the CDN), or null when CLIENT_CDN_URL is empty or the file is stored elsewhere.
+     */
+    public static function cdnUrlFor(string $filePath): ?string
+    {
+        $cdn = rtrim((string) config('app.client_cdn_url'), '/');
+        $filePath = str_replace('\\', '/', $filePath);
+        if ($cdn === '' || !str_starts_with($filePath, 'public/clients/')) {
+            return null;
+        }
+
+        return $cdn . '/storage/clients/' . rawurlencode(basename($filePath));
+    }
+
+    /**
      * Generate manifest for launcher
      */
     public static function generateManifest()

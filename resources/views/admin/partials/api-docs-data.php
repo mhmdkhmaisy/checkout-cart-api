@@ -479,7 +479,7 @@ JSON],
         'endpoints' => [
             [
                 'method' => 'GET', 'path' => '/download/{os}/{version}', 'auth' => $public,
-                'summary' => 'Streams the enabled launcher file as an attachment (not via the CDN). 404 when the client is unknown, disabled or missing on disk.',
+                'summary' => 'With CLIENT_CDN_URL set: 302 redirect to the CDN copy (<cdn>/storage/clients/<file>). Without it: streams the file as an attachment. 404 when the client is unknown, disabled or missing on disk. Both launchers follow the redirect and check the manifest SHA-256.',
                 'params' => [
                     ['os', true, 'windows | minimal | standalone', ''],
                     ['version', true, 'string', ''],

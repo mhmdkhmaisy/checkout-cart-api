@@ -8,6 +8,10 @@ return [
 
     // CDN that serves patch zips (e.g. https://cdn.aragonrsps.com). Empty = serve them from this host.
     'patch_cdn_url' => env('PATCH_CDN_URL'),
+
+    // CDN that serves the game client files for /download/{os}/{version} (e.g. https://cdn.aragonrsps.com).
+    // Empty = stream them from this host.
+    'client_cdn_url' => env('CLIENT_CDN_URL'),
     'timezone' => 'Asia/Jerusalem',
     'locale' => 'en',
     'fallback_locale' => 'en',

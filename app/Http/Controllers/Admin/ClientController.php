@@ -61,6 +61,16 @@ class ClientController extends Controller
         $version = $request->version ?: Client::getNextVersion($os);
         
         \Log::info('Version determined', ['version' => $version]);
+
+        // A version is never uploaded twice: the file name is client_<os>_<version>, and the CDN (CLIENT_CDN_URL)
+        // would keep serving the old file under that name for up to 30 days. The launchers only warn on a hash
+        // mismatch, so players would install the old file without noticing.
+        if (Client::where('os', $os)->where('version', $version)->exists()
+            || Storage::exists("public/clients/client_{$os}_{$version}" . (Client::FILE_EXTENSIONS[$os] ?? ''))) {
+            return back()->withInput()->withErrors([
+                'version' => "Version {$version} already exists for {$os}. Use a new version number.",
+            ]);
+        }
         
         // Validate file extension
         $expectedExt = Client::FILE_EXTENSIONS[$os] ?? null;
@@ -270,6 +280,11 @@ class ClientController extends Controller
         return $manifest;
     }
 
+    /**
+     * GET /download/{os}/{version}, used by both launchers. With CLIENT_CDN_URL set, a 302 to the CDN copy of the
+     * file (public/storage/clients/<file>, pulled by Bunny from this host); otherwise the file is streamed from here.
+     * Both launchers follow https redirects (OkHttp, reqwest) and check the SHA-256 from manifest.json.
+     */
     public function download($os, $version)
     {
         $client = Client::where('os', $os)
@@ -279,6 +294,10 @@ class ClientController extends Controller
 
         if (!Storage::exists($client->file_path)) {
             abort(404, 'File not found');
+        }
+
+        if ($url = Client::cdnUrlFor($client->file_path)) {
+            return redirect()->away($url, 302);
         }
 
         return Storage::download($client->file_path, $client->original_filename);
