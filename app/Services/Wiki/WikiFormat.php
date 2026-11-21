@@ -43,9 +43,7 @@ final class WikiFormat
      */
     public static function smallRender(int $itemId): ?string
     {
-        return self::$smallCache[$itemId] ??= is_file(public_path("assets/wiki/images/items/small/{$itemId}.png"))
-            ? asset("assets/wiki/images/items/small/{$itemId}.png")
-            : null;
+        return self::$smallCache[$itemId] ??= self::versioned("assets/wiki/images/items/small/{$itemId}.png");
     }
 
     private static array $renderCache = [];
@@ -58,9 +56,18 @@ final class WikiFormat
     {
         $dir = $type === 'npc' ? 'npcs' : 'items';
 
-        return self::$renderCache["{$dir}/{$id}"] ??= is_file(public_path("assets/wiki/images/{$dir}/{$id}.png"))
-            ? asset("assets/wiki/images/{$dir}/{$id}.png")
-            : null;
+        return self::$renderCache["{$dir}/{$id}"] ??= self::versioned("assets/wiki/images/{$dir}/{$id}.png");
+    }
+
+    /**
+     * asset() URL of a public file with ?v=<modified time>, so a re-rendered image (same file name) is not served
+     * from browsers' caches; null when the file doesn't exist.
+     */
+    private static function versioned(string $path): ?string
+    {
+        $file = public_path($path);
+
+        return is_file($file) ? asset($path) . '?v=' . filemtime($file) : null;
     }
 
     /** "6 ticks (3.6 s)" */
