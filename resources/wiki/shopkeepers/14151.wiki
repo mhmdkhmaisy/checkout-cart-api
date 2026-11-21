@@ -29,11 +29,76 @@ Every week you get five tasks, one of each difficulty. A task is made of steps, 
 
 ### What the steps ask for
 
-- **Easy:** caskets and boxes, such as [[item:16465|PvM Boxes]] or [[item:14025|Silver Caskets]], perfect rings and necklaces, Barrows Point Tokens or Poke Raid Boxes.
-- **Medium:** Owner armour, weapons and attachments, Elite Barrows pieces, Pet Tokens, Diamond or Mythical Caskets, and Perfect (i) jewellery.
-- **Hard:** Owner (U) pieces, medallions, (i) boosters, Kerberos Shards, Forgotten and Valkyrie pieces, or thousands of [[item:18403|Titanforged Crystals]].
-- **Elite:** Owner (U) and Dark Nexus weapons, raid armour (Hermes, Emperor, Voidweaver), dragon pets, [[item:9125|Royal Shards]] or [[item:9132|Godly Dust]].
-- **Master:** a Godly, Apex or Osirian weapon or armour piece, a legendary pet, a Majestic cape, necklace or ring, or a crown (Crown of the Kings or Crown of the Gods).
+Each step is one row of its difficulty's table, with the amount picked at random in the range shown. A row that lists several items is one step: it asks for one of them, and a task never has two steps from the same row.
+
+#### Easy
+
+| Hand in | Amount |
+|---|---|
+| [[item:16465]] | 250 to 2,000 |
+| [[item:16461]] | 250 to 1,000 |
+| [[item:14025]] | 10 to 20 |
+| [[item:14024]] | 5 to 10 |
+| [[item:773]] | 5 to 10 |
+| [[item:774]] | 5 to 10 |
+| [[item:21029]] | 10 to 50 |
+| [[item:4556]] | 25 to 100 |
+
+#### Medium
+
+| Hand in | Amount |
+|---|---|
+| [[item:9407]] | 5 to 10 |
+| **Owner armour**, one of: [[item:9408]], [[item:9409]], [[item:9410]], [[item:9411]], [[item:9412]], [[item:18660]], [[item:15566]], [[item:9392]], [[item:9396]], [[item:21021]] | 2 to 3 |
+| **Owner weapon**, one of: [[item:5263]], [[item:3920]], [[item:6499]] | 1 to 3 |
+| [[item:13233]] | 30 to 50 |
+| **Elite Barrows**, one of: [[item:4761]], [[item:4762]], [[item:4763]], [[item:4764]], [[item:4765]], [[item:3905]], [[item:13389]], [[item:13388]], [[item:12185]] | 2 to 5 |
+| [[item:11809]] | 100 to 200 |
+| [[item:10506]] | 2 to 5 |
+| [[item:14023]] | 5 to 10 |
+| [[item:13996]] | 3 to 8 |
+| **Perfect (i) jewellery**, one of: [[item:9117]], [[item:9116]] | 5 to 10 |
+
+#### Hard
+
+| Hand in | Amount |
+|---|---|
+| [[item:11314]] | 2 to 5 |
+| **Owner (U) armour**, one of: [[item:21012]], [[item:21013]], [[item:21014]], [[item:21019]], [[item:21018]], [[item:21017]], [[item:7038]], [[item:9546]], [[item:9537]], [[item:9555]] | 1 |
+| [[item:9198]] | 1 |
+| **Medallion**, one of: [[item:16599]], [[item:16600]], [[item:9406]] | 1 |
+| [[item:18403]] | 10,000 to 25,000 |
+| [[item:9280]] | 2 to 4 |
+| **Forgotten armour**, one of: [[item:3968]], [[item:3966]], [[item:3967]], [[item:3969]], [[item:3970]] | 1 |
+| **Valkyrie armour**, one of: [[item:9505]], [[item:9506]], [[item:9507]], [[item:19929]], [[item:19928]] | 1 |
+
+#### Elite
+
+| Hand in | Amount |
+|---|---|
+| **Owner (U) weapon**, one of: [[item:21022]], [[item:21023]], [[item:21015]] | 1 |
+| **Dark Nexus weapon**, one of: [[item:9208]], [[item:9209]], [[item:9207]] | 1 |
+| **Hermes armour**, one of: [[item:19730]], [[item:19732]], [[item:19731]] | 1 to 3 |
+| **Emperor armour**, one of: [[item:19925]], [[item:19926]], [[item:19927]] | 1 |
+| **Voidweaver armour**, one of: [[item:3881]], [[item:3882]], [[item:3883]] | 1 |
+| **Dragon pet**, one of: [[item:17869]], [[item:17868]], [[item:17870]] | 1 |
+| [[item:9125]] | 1 |
+| [[item:9132]] | 150 to 250 |
+
+#### Master
+
+| Hand in | Amount |
+|---|---|
+| **Godly weapon**, one of: [[item:3299]], [[item:21079]], [[item:21131]] | 1 to 2 |
+| **Godly armour**, one of: [[item:3298]], [[item:3293]], [[item:3294]], [[item:3295]], [[item:3296]], [[item:3297]], [[item:9165]], [[item:9166]], [[item:9167]], [[item:9168]] | 2 to 3 |
+| **Apex weapon**, one of: [[item:9354]], [[item:9356]], [[item:9355]] | 1 |
+| **Apex armour**, one of: [[item:9350]], [[item:9351]], [[item:9352]], [[item:9353]], [[item:9357]], [[item:9358]], [[item:11421]], [[item:11422]], [[item:9385]], [[item:9390]] | 1 |
+| **Osirian armour or weapon**, one of: [[item:9710]], [[item:7039]], [[item:7619]], [[item:7621]], [[item:7670]], [[item:16559]], [[item:16560]], [[item:16561]] | 2 to 3 |
+| **Legendary pet**, one of: [[item:9261]], [[item:9262]], [[item:9263]], [[item:9264]], [[item:9319]], [[item:9320]], [[item:9321]], [[item:9322]] | 1 to 2 |
+| [[item:9250]] | 1 |
+| [[item:18991]] | 1 |
+| [[item:9260]] | 1 |
+| **Majestic jewellery**, one of: [[item:11540]], [[item:11541]], [[item:11542]] | 1 |
 
 ## Shop
 
