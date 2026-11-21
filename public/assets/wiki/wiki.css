@@ -701,3 +701,16 @@ button.wk-ptab { font: inherit; font-size: 0.85rem; cursor: pointer; }
     .wk-vdoc { min-height: 320px; }
     .wk-vbtn { min-width: 2.3rem; height: 2.3rem; }
 }
+
+/* Goodiebag rewards ({{loot}} block, kind goodiebag): a grid of the board's rewards, each once */
+.wk-bag-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
+.wk-bag-reward { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; padding: 0.7rem 0.45rem 0.6rem; text-align: center;
+    background: var(--wk-bg-2, rgba(32, 24, 24, 0.9)); border: 1px solid var(--wk-border); border-radius: 6px; }
+.wk-bag-reward:hover { border-color: color-mix(in srgb, var(--wk-gold) 45%, var(--wk-border)); }
+.wk-bag-slot { position: relative; display: inline-flex; }
+.wk-bag-slot .wk-slot { width: 56px; height: 56px; }
+.wk-bag-slot .wk-slot img { width: 48px; height: 48px; }
+.wk-bag-qty { position: absolute; top: -7px; left: -7px; padding: 0 0.3rem; font-size: 0.72rem; font-weight: 700; line-height: 1.4; white-space: nowrap;
+    color: #ffe08a; background: rgba(0, 0, 0, 0.85); border: 1px solid var(--wk-border); border-radius: 4px; font-variant-numeric: tabular-nums; }
+.wk-bag-name { font-size: 0.8rem; line-height: 1.25; overflow-wrap: anywhere; }
+@media (max-width: 520px) { .wk-bag-grid { grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); } }

@@ -27,7 +27,7 @@
         @endif
         @include('wiki.blocks.stats')
         @if (isset(app(\App\Services\Wiki\WikiData::class)->lootItemIds()[$item->item_id]))
-            <h2>{{ app(\App\Services\Wiki\WikiData::class)->lootItemIds()[$item->item_id] === 'chest' ? 'Chest rewards' : 'Contents' }}</h2>
+            <h2>{{ ['chest' => 'Chest rewards', 'goodiebag' => 'Rewards'][app(\App\Services\Wiki\WikiData::class)->lootItemIds()[$item->item_id]] ?? 'Contents' }}</h2>
             {!! app(\App\Services\Wiki\WikiBlocks::class)->lootBlock($item->item_id) !!}
         @endif
         @include('wiki.blocks.dropped-by')

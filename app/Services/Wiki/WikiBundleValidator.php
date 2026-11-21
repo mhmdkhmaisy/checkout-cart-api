@@ -85,7 +85,7 @@ class WikiBundleValidator
     }
 
     /**
-     * Optional lootTables: [{kind: box|chest, item, name, rewards: [{item, name, amount, rarity, group: common|rare}]}].
+     * Optional lootTables: [{kind: box|chest|goodiebag, item, name, rewards: [{item, name, amount, rarity, group: common|rare}]}].
      * item is the box, or the chest's key. Reward items need not be exported items (the page falls back to the name).
      */
     private function checkLootTables(mixed $tables): void
@@ -102,8 +102,8 @@ class WikiBundleValidator
                 $this->error("$p must be an object.");
                 continue;
             }
-            if (!in_array($t['kind'] ?? null, ['box', 'chest'], true)) {
-                $this->error("$p.kind must be \"box\" or \"chest\".");
+            if (!in_array($t['kind'] ?? null, ['box', 'chest', 'goodiebag'], true)) {
+                $this->error("$p.kind must be \"box\", \"chest\" or \"goodiebag\".");
             }
             if ($this->int($t['item'] ?? null, "$p.item")) {
                 $key = ($t['kind'] ?? '') . ':' . $t['item'];

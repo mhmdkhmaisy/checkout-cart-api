@@ -1,9 +1,13 @@
 type: item
 subject: 9405
 category: Items
-summary: Item, dropped by 2 monsters.
+summary: Goodiebag, dropped by 2 monsters.
 status: published
 ===
-**Apex Goodiebag** is a goodiebag: click it to open a board of 20 hidden rewards and pick one. The board holds the [[item:18992]], [[item:18993]], [[item:9128]] and [[item:18991]], a [[item:13691]], the Apex armour ([[item:9350]], [[item:9351]], [[item:9352]], [[item:9353]], [[item:9357]], [[item:9358]], [[item:11421]], [[item:11422]]), the [[item:9354]], [[item:9356]] and [[item:9355]], the [[item:14835]] pet, a [[item:9931]], a [[item:10946]] and a [[item:11322]].
+**Apex Goodiebag** is a goodiebag: click it to open a board of 20 hidden rewards, pick a slot and get the reward under it. The rewards on the board are shown below.
+
+## Rewards
+
+{{loot item=9405}}
 
 {{droppedby item=9405}}

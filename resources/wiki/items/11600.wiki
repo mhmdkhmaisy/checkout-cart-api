@@ -1,7 +1,11 @@
 type: item
 subject: 11600
 category: Items
-summary: Item.
+summary: Goodiebag.
 status: published
 ===
-**Omni Goodiebag** is a goodiebag: click it and pick one of 20 hidden slots for your reward. It holds [[item:11585]]s, a [[item:19]], a [[item:9260]], an [[item:9405]], the Omni armour and weapons, an [[item:9250]], [[item:11322]]s, a [[item:9325]] and [[item:9931]]s. One of the prizes in the [[item:11606]], and a reward at the 500 and 1,000 milestones of the November 2026 donation campaign.
+**Omni Goodiebag** is a goodiebag: click it to open a board of 20 hidden rewards, pick a slot and get the reward under it. The rewards on the board are shown below. One of the prizes in the [[item:11606]], and a reward at the 500 and 1,000 milestones of the November 2026 donation campaign.
+
+## Rewards
+
+{{loot item=11600}}

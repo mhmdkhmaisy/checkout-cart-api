@@ -1,7 +1,11 @@
 type: item
 subject: 9404
 category: Items
-summary: Item.
+summary: Goodiebag.
 status: published
 ===
-**Godly Goodiebag** is a goodiebag: click it to open a board of 20 hidden rewards and pick one. The board holds the Godly armour ([[item:3298]], [[item:3293]], [[item:3294]], [[item:3295]], [[item:3296]]), the [[item:3297]], [[item:9165]], [[item:9166]], [[item:9167]] and [[item:9168]], the [[item:3299]], [[item:21079]] and [[item:21131]], and seven stacks of 100 [[item:9159]]. It can be found in the Diamond Goodiebag Island chest, which you open with a [[item:13441]].
+**Godly Goodiebag** is a goodiebag: click it to open a board of 20 hidden rewards, pick a slot and get the reward under it. The rewards on the board are shown below. It can be found in the Diamond Goodiebag Island chest, which you open with a [[item:13441]].
+
+## Rewards
+
+{{loot item=9404}}

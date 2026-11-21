@@ -5,7 +5,8 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 
 /**
- * The rewards of a loot box (kind "box", item_id = the box) or a key chest (kind "chest", item_id = the key), from one
+ * The rewards of a loot box (kind "box", item_id = the box), a key chest (kind "chest", item_id = the key) or a
+ * goodiebag (kind "goodiebag": a board of 20 hidden rewards, the player picks one; rewards listed once each), from one
  * wiki data import. rewards: [{item, name, amount, rarity, group}], group "common" or "rare" (the Chest Opener's lists).
  */
 class WikiLootTable extends Model
