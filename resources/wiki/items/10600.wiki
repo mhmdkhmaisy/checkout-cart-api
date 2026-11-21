@@ -1,10 +1,14 @@
 type: item
 subject: 10600
 category: Items
-summary: Item, dropped by 10 monsters and found in the Celestial Casket and Mythical Pet Box.
+summary: Loot box, dropped by 10 monsters and found in the Celestial Casket and Mythical Pet Box.
 status: published
 ===
-**Legendary Card Pack** is a card pack: open it for 6 card rewards.
+**Legendary Card Pack** is a card pack: open it to turn over 6 cards, each one a reward from the table below. A card's colour (Bronze, Silver, Gold or Diamond) shows how rare its reward is.
+
+## Contents
+
+{{loot item=10600}}
 
 ## How to get it
 

@@ -1,7 +1,11 @@
 type: item
 subject: 11601
 category: Items
-summary: Item, found in the Celestial Casket.
+summary: Loot box, found in the Celestial Casket.
 status: published
 ===
-**Hween Card Pack** is a card pack: open it to turn over 6 cards, each a reward from the Halloween card table. It can be found in the [[item:16595]].
+**Hween Card Pack** is a card pack: open it to turn over 6 cards, each one a reward from the table below. A card's colour (Bronze, Silver, Gold or Diamond) shows how rare its reward is. It can be found in the [[item:16595]].
+
+## Contents
+
+{{loot item=11601}}

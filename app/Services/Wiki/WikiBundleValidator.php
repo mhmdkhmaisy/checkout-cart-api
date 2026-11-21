@@ -85,7 +85,7 @@ class WikiBundleValidator
     }
 
     /**
-     * Optional lootTables: [{kind: box|chest|goodiebag, item, name, rewards: [{item, name, amount, rarity, group: common|rare}]}].
+     * Optional lootTables: [{kind: box|chest|goodiebag, item, name, rewards: [{item, name, amount, [amountMax,] rarity, group: common|rare}]}].
      * item is the box, or the chest's key. Reward items need not be exported items (the page falls back to the name).
      */
     private function checkLootTables(mixed $tables): void
@@ -127,6 +127,9 @@ class WikiBundleValidator
                 $this->int($r['item'] ?? null, "$q.item");
                 $this->string($r['name'] ?? null, "$q.name", 255, true);
                 $this->int($r['amount'] ?? null, "$q.amount");
+                if (array_key_exists('amountMax', $r)) {
+                    $this->int($r['amountMax'], "$q.amountMax");
+                }
                 $this->string($r['rarity'] ?? null, "$q.rarity", 30);
                 if (!in_array($r['group'] ?? null, ['common', 'rare'], true)) {
                     $this->error("$q.group must be \"common\" or \"rare\".");

@@ -4,9 +4,14 @@ category: Items
 summary: Mask, found in the Omni Casket, Solaris Casket and more.
 status: published
 ===
-**Crown of Demacia** is an item worn in the head slot. It can be found in the [[item:17880]], [[item:17878]], [[item:11585]], [[item:9402]], [[item:9403]] and [[item:9265]].
+**Crown of Demacia** is a crown, worn in the head slot. While you wear it, it gives the effects below. It can be found in the [[item:17880]], [[item:17878]], [[item:11585]], [[item:9402]], [[item:9403]] and [[item:9265]].
 
 {{stats item=18992}}
+
+## Effects
+
+- +50% to every equipment bonus (attack, defence, strength...) of the items you wear
+- Also works when the crown is your head item in the Keepsake (cosmetic) window
 
 ## Used to make
 

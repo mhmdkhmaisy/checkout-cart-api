@@ -220,6 +220,7 @@ class WikiImporter
                     'item' => $r['item'],
                     'name' => $r['name'],
                     'amount' => $r['amount'],
+                    'amount_max' => $r['amountMax'] ?? null,
                     'rarity' => $r['rarity'],
                     'group' => $r['group'],
                 ], $t['rewards'])),

@@ -67,7 +67,7 @@
                                 @endif
                             </span>
                         </td>
-                        <td>{{ number_format(max(1, (int) $r['amount'])) }}</td>
+                        <td>{{ number_format(max(1, (int) $r['amount'])) }}@if (!empty($r['amount_max']) && $r['amount_max'] > $r['amount']) to {{ number_format((int) $r['amount_max']) }}@endif</td>
                         <td><span class="wk-rarity">{{ $r['rarity'] }}</span></td>
                     </tr>
                 @endforeach

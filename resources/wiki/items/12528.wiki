@@ -1,7 +1,0 @@
-type: item
-subject: 12528
-category: Items
-summary: Item.
-status: published
-===
-**Challenger key** has no use in the game today: the Challenger chest it opened is switched off. New players get 2 as part of the referral starting package (the "where did you hear about us" choice).

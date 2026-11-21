@@ -4,9 +4,16 @@ category: Items
 summary: Mask, made with the item upgrader and found in the Celestial Casket, Solaris Casket and more.
 status: published
 ===
-**Crown of the Kings** is an item worn in the head slot.
+**Crown of the Kings** is a crown, worn in the head slot. While you wear it, it gives the effects below.
 
 {{stats item=18991}}
+
+## Effects
+
+- +75% to every equipment bonus (attack, defence, strength...) of the items you wear
+- +75% to the drop rate your worn equipment gives
+- Your weapon attacks one game tick (0.6 seconds) faster
+- Also works when the crown is your head item in the Keepsake (cosmetic) window
 
 ## How to get it
 

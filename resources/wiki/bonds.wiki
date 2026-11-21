@@ -13,7 +13,6 @@ status: published
 | [[item:1464|$1 Bond]] | $1 |
 | [[item:19935|$5 Bond]] | $5 |
 | [[item:19936|$10 bond]] | $10 |
-| [[item:17840|$10 Bond (untradeable)]] | $10 |
 | [[item:16455|$25 Bond]] | $25 |
 | [[item:19938|$50 Bond]] | $50 |
 | [[item:5020|$100 Bond]] | $100 |
