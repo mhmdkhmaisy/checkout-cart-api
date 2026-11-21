@@ -4,6 +4,6 @@ category: Items
 summary: Ring, sold in the Heroic store.
 status: published
 ===
-**Heroic Ring** is an item worn in the ring slot. It is sold in the [[Heroic store]] for 15 [[item:21028]].
+**Heroic Ring** is an item worn in the ring slot. No shop players can reach sells it today.
 
 {{stats item=21058}}

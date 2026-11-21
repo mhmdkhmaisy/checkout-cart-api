@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Consumables Store and part of the starting kit.
 status: published
 ===
-**Manta ray** is the noted form of the [[item:391]] (eaten for 220 life points). Noted food can't be eaten: put it in your bank and take it out as food. It is sold in the [[Consumables Store]] for 5 [[item:10835]]. It is part of the [[Getting Started|starting kit]] every new account gets (200 of them).
+**Manta ray** is the noted form of the [[item:391]] (eaten for 220 life points). Noted food can't be eaten: put it in your bank and take it out as food. It is part of the [[Getting Started|starting kit]] every new account gets (200 of them).

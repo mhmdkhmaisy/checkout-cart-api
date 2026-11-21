@@ -4,6 +4,6 @@ category: Items
 summary: Weapon, sold in the Hunting Store.
 status: published
 ===
-**Butterfly net** is a weapon. It is sold in the [[Hunting Store]] for 1 [[item:10835]].
+**Butterfly net** is a weapon. No shop players can reach sells it today.
 
 {{stats item=10010}}

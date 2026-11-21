@@ -4,6 +4,6 @@ category: Items
 summary: Ring, sold in the Member Store II and Sir Kay's items.
 status: published
 ===
-**Ring of wealth** is an item worn in the ring slot. It is sold in the [[Sir Kay's items]] for 1 [[item:10835]].
+**Ring of wealth** is an item worn in the ring slot. No shop players can reach sells it today.
 
 {{stats item=2572}}

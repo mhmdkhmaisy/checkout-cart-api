@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Sir Kay's items.
 status: published
 ===
-**Overload (3)** is a potion with 3 doses: each sip boosts your Attack, Strength, Defence, Ranged and Magic by 27% of your base level for 6 minutes. It hits you for 500 Constitution as you drink it, so you need at least 500; it can't be used in the Wilderness or the Duel Arena. It is sold in the [[Sir Kay's items]] for 1 [[item:10835]].
+**Overload (3)** is a potion with 3 doses: each sip boosts your Attack, Strength, Defence, Ranged and Magic by 27% of your base level for 6 minutes. It hits you for 500 Constitution as you drink it, so you need at least 500; it can't be used in the Wilderness or the Duel Arena. No shop players can reach sells it today.

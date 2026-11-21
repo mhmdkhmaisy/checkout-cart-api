@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Mithril ore** is an ore for Smithing. Smelt it with 4 [[item:453]] at a furnace into a Mithril bar (Smithing 50, 750 XP). It is sold in the [[Tzhaar Hur Lek's Store]] for 70 Tokkul.
+**Mithril ore** is an ore for Smithing. Smelt it with 4 [[item:453]] at a furnace into a Mithril bar (Smithing 50, 750 XP). No shop players can reach sells it today.

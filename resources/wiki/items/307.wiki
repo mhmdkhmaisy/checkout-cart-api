@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Fishing rod** has no use in the game today: the bait fishing spots it was for are switched off. It is sold in the [[Master Fisher's Items]] for 3 [[item:10835]].
+**Fishing rod** has no use in the game today: the bait fishing spots it was for are switched off. No shop players can reach sells it today.

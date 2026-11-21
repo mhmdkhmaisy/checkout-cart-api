@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Sir Kay's items.
 status: published
 ===
-**Extreme magic (3)** is a potion with 3 doses: each sip raises your Magic level by a quarter of your base level, plus 1. It can't be drunk in the Wilderness, and it is one of the five extremes that go into an [[item:15333]]. It is sold in the [[Sir Kay's items]] for 1 [[item:10835]].
+**Extreme magic (3)** is a potion with 3 doses: each sip raises your Magic level by a quarter of your base level, plus 1. It can't be drunk in the Wilderness, and it is one of the five extremes that go into an [[item:15333]]. No shop players can reach sells it today.

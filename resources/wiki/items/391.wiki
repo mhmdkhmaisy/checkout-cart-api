@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Consumables Store.
 status: published
 ===
-**Manta ray** is food: eat it to heal 220 life points. It is sold in the [[Consumables Store]] for 5 [[item:10835]].
+**Manta ray** is food: eat it to heal 220 life points. No shop players can reach sells it today.

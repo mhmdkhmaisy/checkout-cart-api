@@ -15,7 +15,6 @@ status: published
 - Sold in the **Token Shop** for 40,000 Colorful tokens.
 - Sold in the [[Trivia Rewards Store]] for 25 Trivia Points.
 - Sold in the [[Valentine Shop]] for 500 Valentine Heart.
-- Sold in the [[VIP Store]] for 10,000 Vip Points.
 - Can be found in the [[item:14025]].
 - Can be found in the [[item:4556]].
 

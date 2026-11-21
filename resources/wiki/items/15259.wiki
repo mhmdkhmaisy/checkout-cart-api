@@ -4,6 +4,6 @@ category: Items
 summary: Weapon, sold in the Mining Instructors Store.
 status: published
 ===
-**Dragon pickaxe** is a weapon. It is sold in the [[Mining Instructors Store]] for 300 [[item:10835]].
+**Dragon pickaxe** is a weapon. No shop players can reach sells it today.
 
 {{stats item=15259}}

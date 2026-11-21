@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Master Fisher's Items.
 status: published
 ===
-**Harpoon** is a fishing tool: with it in your inventory, the Harpoon option of a fishing spot catches Raw tuna (Fishing 35) and Raw swordfish (Fishing 50), or [[item:383]] (Fishing 76) at shark spots. It is also what you need at the custom spots for Mechanical tuna (Fishing 99), Piranha (Fishing 108) and Alien octopus (Fishing 115). It is sold in the [[Master Fisher's Items]] for 10 [[item:10835]].
+**Harpoon** is a fishing tool: with it in your inventory, the Harpoon option of a fishing spot catches Raw tuna (Fishing 35) and Raw swordfish (Fishing 50), or [[item:383]] (Fishing 76) at shark spots. It is also what you need at the custom spots for Mechanical tuna (Fishing 99), Piranha (Fishing 108) and Alien octopus (Fishing 115). No shop players can reach sells it today.

@@ -4,6 +4,6 @@ category: Items
 summary: Body armour, sold in the Agility Ticket Exchange.
 status: published
 ===
-**Agile top** is an item worn in the body slot. It is sold in the [[Agility Ticket Exchange]] for 60 Agility Tickets.
+**Agile top** is an item worn in the body slot. No shop players can reach sells it today.
 
 {{stats item=14936}}

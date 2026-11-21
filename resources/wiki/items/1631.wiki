@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Crafting Items and Tzhaar Hur Lek's Store.
 status: published
 ===
-**Uncut dragonstone** is an uncut gem: use a [[item:1755]] on it to cut it into a Dragonstone (Crafting 55, 6,875 XP). It is sold in the [[Crafting Items]] for 7 [[item:10835]]. It is sold in the [[Tzhaar Hur Lek's Store]] for 1,600 Tokkul.
+**Uncut dragonstone** is an uncut gem: use a [[item:1755]] on it to cut it into a Dragonstone (Crafting 55, 6,875 XP). No shop players can reach sells it today.

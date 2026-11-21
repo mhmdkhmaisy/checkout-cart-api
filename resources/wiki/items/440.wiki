@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Iron ore** is an ore for Smithing. Smelt it at a furnace into an Iron bar (Smithing 15, 350 XP; it can fail), or with 2 [[item:453]] into a Steel bar (Smithing 30, 500 XP). It is sold in the [[Tzhaar Hur Lek's Store]] for 25 Tokkul.
+**Iron ore** is an ore for Smithing. Smelt it at a furnace into an Iron bar (Smithing 15, 350 XP; it can fail), or with 2 [[item:453]] into a Steel bar (Smithing 30, 500 XP). No shop players can reach sells it today.

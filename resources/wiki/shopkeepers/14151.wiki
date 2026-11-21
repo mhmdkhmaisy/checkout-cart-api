@@ -1,11 +1,40 @@
 type: npc
 subject: 14151
 category: Shopkeepers
-summary: Shopkeeper at home: Wandering Merchant Shop.
+summary: The Wandering Merchant at home: weekly item tasks for Wandering Merchant Tokens, and the Wandering Merchant Shop.
 status: published
+generated: no
 ===
-**Wandering Merchant** is a shopkeeper at home.
+The **Wandering Merchant** stands at home. Right-click him and pick **View Tasks** for his weekly tasks, or **View Shop** to spend the [[item:732|Wandering Merchant Tokens]] they pay in the [[Wandering Merchant Shop]]. His tasks open once you have the Mithril trophy (see [[Trophies]]); until then he says "You need to unlock Mithril Trophy".
 
-## Shops
+## Tasks
 
-- [[Wandering Merchant Shop]]: Right-click the **Wandering Merchant** at home and pick View Shop.
+![The Wandering Merchant Tasks window](/assets/wiki/images/shots/wandering-merchant-tasks-window.png)
+
+Every week you get five tasks, one of each difficulty. A task is made of steps, and each step asks you to hand in a number of one item. When you carry enough of it, **Hand in** lights up: it takes the items and moves you to the next step. Finish the last step and the task pays its tokens.
+
+| Difficulty | Steps | Reward |
+|---|---|---|
+| Easy | 3 | 1,000 tokens |
+| Medium | 3 | 2,500 tokens |
+| Hard | 3 | 5,000 tokens |
+| Elite | 2 | 10,000 tokens |
+| Master | 1 | 20,000 tokens |
+
+- **Weekly bonus:** finish all five tasks for another 7,500 tokens.
+- **New tasks:** every Saturday at 00:00 (server time) your progress is wiped and new tasks are rolled. The window shows the time left.
+- **Change:** swaps the current step for another one, for 1 [[item:9217|Wandering Task Page]] (sold for [[Donation Points]] and [[Voting Points]]). The new step is never the same item, or the same kind of item as the task's other steps.
+- **Reset:** a [[item:18475|Wanderer Tasks Reset Scroll]] wipes your progress and rolls new tasks; it works once a week.
+- **Pets:** with the [[item:9147|Wandering Merchant Pet]], the [[item:9325|Stormborn Godfox]] or the [[item:12202|Emperors Dragon]] summoned, every task and the weekly bonus pay 15% more tokens.
+
+### What the steps ask for
+
+- **Easy:** caskets and boxes, such as [[item:16465|PvM Boxes]] or [[item:14025|Silver Caskets]], perfect rings and necklaces, Barrows Point Tokens or Poke Raid Boxes.
+- **Medium:** Owner armour, weapons and attachments, Elite Barrows pieces, Pet Tokens, Diamond or Mythical Caskets, and Perfect (i) jewellery.
+- **Hard:** Owner (U) pieces, medallions, (i) boosters, Kerberos Shards, Forgotten and Valkyrie pieces, or thousands of [[item:18403|Titanforged Crystals]].
+- **Elite:** Owner (U) and Dark Nexus weapons, raid armour (Hermes, Emperor, Voidweaver), dragon pets, [[item:9125|Royal Shards]] or [[item:9132|Godly Dust]].
+- **Master:** a Godly, Apex or Osirian weapon or armour piece, a legendary pet, a Majestic cape, necklace or ring, or a crown (Crown of the Kings or Crown of the Gods).
+
+## Shop
+
+- [[Wandering Merchant Shop]]: right-click the **Wandering Merchant** and pick View Shop. It takes Wandering Merchant Tokens.

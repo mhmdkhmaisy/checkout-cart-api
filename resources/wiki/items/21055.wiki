@@ -4,6 +4,6 @@ category: Items
 summary: Necklace, sold in the Heroic store.
 status: published
 ===
-**Heroic Necklace** is an item worn in the neck slot. It is sold in the [[Heroic store]] for 15 [[item:21028]].
+**Heroic Necklace** is an item worn in the neck slot. No shop players can reach sells it today.
 
 {{stats item=21055}}

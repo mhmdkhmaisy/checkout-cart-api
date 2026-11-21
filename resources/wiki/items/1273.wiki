@@ -4,6 +4,6 @@ category: Items
 summary: Weapon, sold in the Mining Instructors Store.
 status: published
 ===
-**Mithril pickaxe** is a weapon. It is sold in the [[Mining Instructors Store]] for 1 [[item:10835]].
+**Mithril pickaxe** is a weapon. No shop players can reach sells it today.
 
 {{stats item=1273}}

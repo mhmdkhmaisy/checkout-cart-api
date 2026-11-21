@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Consumables Store and part of the starting kit.
 status: published
 ===
-**Super defence (4)** is the noted form of the 4-dose Super defence (4) (each dose raises Defence by 20% of your Defence level). Noted potions can't be drunk: put them in your bank and take them out as potions. It is sold in the [[Consumables Store]] for 1 [[item:10835]]. It is part of the [[Getting Started|starting kit]] every new account gets (25 of them).
+**Super defence (4)** is the noted form of the 4-dose Super defence (4) (each dose raises Defence by 20% of your Defence level). Noted potions can't be drunk: put them in your bank and take them out as potions. It is part of the [[Getting Started|starting kit]] every new account gets (25 of them).

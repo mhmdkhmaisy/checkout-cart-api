@@ -4,6 +4,6 @@ category: Items
 summary: Necklace, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Berserker necklace** is an item worn in the neck slot. It is sold in the [[Tzhaar Hur Lek's Store]] for 22,000 Tokkul.
+**Berserker necklace** is an item worn in the neck slot. No shop players can reach sells it today.
 
 {{stats item=11128}}

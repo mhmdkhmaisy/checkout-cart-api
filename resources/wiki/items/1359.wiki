@@ -4,6 +4,6 @@ category: Items
 summary: Weapon, sold in the Wilfred's Items.
 status: published
 ===
-**Rune hatchet** is a weapon. It is sold in the [[Wilfred's Items]] for 5 [[item:10835]].
+**Rune hatchet** is a weapon. No shop players can reach sells it today.
 
 {{stats item=1359}}

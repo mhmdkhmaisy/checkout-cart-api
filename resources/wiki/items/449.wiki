@@ -4,4 +4,4 @@ category: Items
 summary: Item, sold in the Tzhaar Hur Lek's Store.
 status: published
 ===
-**Adamantite ore** is an ore for Smithing. Smelt it with 6 [[item:453]] at a furnace into an Adamant bar (Smithing 70, 950 XP). It is sold in the [[Tzhaar Hur Lek's Store]] for 120 Tokkul.
+**Adamantite ore** is an ore for Smithing. Smelt it with 6 [[item:453]] at a furnace into an Adamant bar (Smithing 70, 950 XP). No shop players can reach sells it today.

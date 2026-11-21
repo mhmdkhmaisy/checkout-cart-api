@@ -4,6 +4,6 @@ category: Items
 summary: Weapon, sold in the Melee shop, PvP Pure Store and more.
 status: published
 ===
-**Tzhaar-ket-om** is a weapon. It is sold in the [[Tzhaar Hur Lek's Store]] for 800 Tokkul.
+**Tzhaar-ket-om** is a weapon. No shop players can reach sells it today.
 
 {{stats item=6528}}
