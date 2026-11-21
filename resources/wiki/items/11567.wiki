@@ -1,15 +1,9 @@
 type: item
 subject: 11567
 category: Items
-summary: Shield, dropped by 1 monster and sold in the Halloween Shop.
+summary: Shield, sold in the Halloween Shop.
 status: published
 ===
-**Halloween Shield** is an item worn in the shield slot.
+**Halloween Shield** is an item worn in the shield slot. It is sold in the [[Halloween Shop]] for 6 Pumpkin Head.
 
 {{stats item=11567}}
-
-## How to get it
-
-- Sold in the [[Halloween Shop]] for 6 Pumpkin Head.
-
-{{droppedby item=11567}}

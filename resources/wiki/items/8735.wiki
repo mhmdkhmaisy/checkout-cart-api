@@ -1,7 +1,7 @@
 type: item
 subject: 8735
 category: Items
-summary: Leg armour, dropped by 2 monsters.
+summary: Leg armour, dropped by 3 monsters.
 status: published
 ===
 **Pilgrim Bottoms** is an item worn in the legs slot.

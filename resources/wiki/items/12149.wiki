@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 4 monsters.
 status: published
 ===
-**Araxxi Silk** is the Araxxi Lair material: 60,000 of it go into the [[item:16574]].
+**Araxxi Silk** is the Araxxi Lair material: 60,000 of it go into the [[item:16574]]. With [[item:16576|Broodcall Glands]] it is forged into the [[item:12542|Brood Key]] for [[npc:14260|Arachnyx, The Eternal Web]]: 125 a key.
 
 {{droppedby item=12149}}
 

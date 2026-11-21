@@ -1,15 +1,15 @@
 type: npc
 subject: 13472
 category: Monsters
-summary: The Halloween instance boss, fought with a Shadow Reaper Spawn; only Witch Wands hurt it.
+summary: The Halloween instance boss, entered with a Shadow Reaper Spawn; no one can reach it today.
 status: published
 ===
-The **Shadow Reaper** is a Halloween boss you fight alone in an instance of your own.
+The **Shadow Reaper** is a Halloween boss you fight alone in an instance of your own. No one can reach it today: the Shadow Reaper Spawn that opens its instance was a Halloween 2026 drop and no longer drops anywhere.
 
 Only the **Witch Wands** (I to V) can hurt it, and those came from the Halloween event, which isn't running now.
 
 ## Requirements
-- A [[item:12534|Shadow Reaper Spawn]], dropped by [[npc:13477|Elder Zarathos]]. Each entry uses one. The **Lil' Reaper** pet saves it 20% of the time, the **Skully** pet 10%.
+- A [[item:12534|Shadow Reaper Spawn]], which [[npc:13477|Elder Zarathos]] dropped during the Halloween 2026 event. Each entry uses one. The **Lil' Reaper** pet saves it 20% of the time, the **Skully** pet 10%.
 - A **Witch Wand** in your hand. Other weapons and spells do nothing.
 
 ## Where to find it

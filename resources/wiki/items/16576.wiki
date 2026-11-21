@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 4 monsters.
 status: published
 ===
-**Broodcall Gland** is the Araxxi Lair boss resource: 12,500 of them go into the [[item:16574]].
+**Broodcall Gland** is the Araxxi Lair boss resource: 12,500 of them go into the [[item:16574]]. With [[item:12149|Araxxi Silk]] it is forged into the [[item:12542|Brood Key]] for [[npc:14260|Arachnyx, The Eternal Web]]: 25 a key.
 
 {{droppedby item=16576}}
 

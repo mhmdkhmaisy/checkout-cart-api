@@ -1,15 +1,9 @@
 type: item
 subject: 11565
 category: Items
-summary: Body armour, dropped by 1 monster and sold in the Halloween Shop.
+summary: Body armour, sold in the Halloween Shop.
 status: published
 ===
-**Halloween Chestplate** is an item worn in the body slot. It is part of the [[Halloween Set]].
+**Halloween Chestplate** is an item worn in the body slot. It is part of the [[Halloween Set]]. It is sold in the [[Halloween Shop]] for 6 Pumpkin Head.
 
 {{stats item=11565}}
-
-## How to get it
-
-- Sold in the [[Halloween Shop]] for 6 Pumpkin Head.
-
-{{droppedby item=11565}}

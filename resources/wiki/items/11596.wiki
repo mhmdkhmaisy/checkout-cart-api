@@ -1,0 +1,13 @@
+type: item
+subject: 11596
+category: Items
+summary: Cape, made with the item upgrader.
+status: published
+===
+**Omni Cape** is an item worn in the cape slot.
+
+{{stats item=11596}}
+
+## How to get it
+
+{{recipe make=11596 needs=11300,12543,12585,7042x2,16638x2,9258x10000000,14818x2000,9353 lost=9353 rate=80}}

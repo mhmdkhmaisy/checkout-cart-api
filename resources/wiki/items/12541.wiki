@@ -1,0 +1,7 @@
+type: item
+subject: 12541
+category: Items
+summary: Item.
+status: published
+===
+**Sanctum Key** is the key to [[npc:14255|Malachar, The Soul Reaper]]: each fight takes one. Forge it at the rune circle in the Revenant Caves from 125 [[item:9346|Wraithdust]] and 5 [[item:8852|Runic Charges]], one key or as many as your materials allow.

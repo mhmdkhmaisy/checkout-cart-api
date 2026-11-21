@@ -1,11 +1,9 @@
 type: item
 subject: 17838
 category: Items
-summary: Aura, dropped by 1 monster.
+summary: Aura.
 status: published
 ===
-**Halloween Aura** is an item worn in the aura slot.
+**Halloween Aura** is an item worn in the aura slot. Elder Zarathos dropped it during the Halloween 2026 event. It now drops the Thanksgiving Pilgrim rewards instead, so it can't be obtained right now.
 
 {{stats item=17838}}
-
-{{droppedby item=17838}}

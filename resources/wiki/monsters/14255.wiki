@@ -1,0 +1,39 @@
+type: npc
+subject: 14255
+category: Monsters
+summary: The revenant dragon of the Revenant Sanctum, Elite boss II, fought alone with a Sanctum Key; drops the Malachar Ring and Malachar Soul for the Omni Ring.
+status: published
+===
+**Malachar, The Soul Reaper** is Elite boss II, a revenant dragon deep below **the Revenant Caves**, Elite Zone II. It waits on a platform in the **Revenant Sanctum**, reached through the rune circle in the caves, and fights you alone in an instance. Four Soul Obelisks stand around it: at each fifth of its health it binds itself to one, and you must break the stone before you can hurt it again. One of the [[Elite Bosses]].
+
+## Requirements
+- The Revenant Caves must be unlocked: the **Orc Stronghold** collection log, the [[item:14628|Rune Trophy]] and a one-time sacrifice of **2,000,000,000 [[item:7629|Mob tickets]]**. See the [[npc:14223|Revenant Horror]] for the details.
+- One [[item:12541|Sanctum Key]] for each fight. It is taken from your inventory when the fight starts.
+- A Sanctum Key is forged at the rune circle from **125 [[item:9346|Wraithdust]]** and **5 [[item:8852|Runic Charges]]** in your inventory. You can forge one key or as many as your materials allow.
+- Both materials drop from the revenants of the caves: the [[npc:14223|Revenant Horror]] and the [[npc:14224|Revenant Demon]]. The Demon drops more of each. Completing the Revenant Caves collection log also pays 400 Runic Charges.
+
+## Unlocks
+- Its [[item:12586|Malachar Ring]] and [[item:12587|Malachar Soul]] make the [[item:11598|Omni Ring]] in the Upgrade window. It takes the [[item:11302|Solaris Ring]], the Malachar Ring, the Malachar Soul, 2 [[item:7042|Osirian Shards]], 2 [[item:16638|Omnyx]], 10M [[item:9258|Platinum Mob tickets]], 2,000 [[item:14818|Diamond Taxbags]] and the [[item:9390|Apex Ring]]. It works 80% of the time; a fail costs only the Apex Ring.
+- Worn, the Omni Ring adds 10% to your max hit in every combat style (the Apex Ring adds 4.5%).
+
+## Where to find it
+- Ctrl+T, then **Elite Bosses > Malachar, The Soul Reaper** (Elite tab). It takes you to the south side of the rune circle in the Revenant Caves.
+- Click the rune circle. Choose **Enter the Revenant Sanctum** to open the instance window, or forge keys there.
+- The fight is **solo**: one player, one key, one fight. After a kill, Start again runs another fight if you have another key.
+- You start on a ledge south of the dragon's platform. Everything it drops is yours.
+- If you die, you are sent back to the ledge. Malachar keeps the damage you dealt, and the fight goes on where it was.
+- To leave, step into the **exit rift** on the ledge. It takes you back to the rune circle.
+
+## Combat
+It has **300,000,000 HP** and an armour bar of 4,600,000,000 on top. It is 5 tiles big, has a max hit of 750 and attacks about every 3.6 seconds. It never heals on its own; only its wisps heal it. It comes for you as soon as the fight starts.
+- Next to it, it bites (melee). From up to 10 tiles away, it spits a soul orb (magic). It only walks towards you when you are farther away. Protection prayers halve these attacks.
+- **Soulfire Sweep** (every third attack, "BURN IN SOULFIRE!"): a lane 3 tiles wide glows from the dragon towards you, all the way to the edge of the platform. About 2 seconds later it erupts and hits anyone in it. Prayer doesn't help, so step out of the lane to the side.
+- **Grave Dive** (every tenth attack, "FROM THE GRAVE I DESCEND!"): it takes to the air and vanishes, and you can't hit it. Its shadow follows you for about 2 seconds, then locks in place with a closing ring on a 5x5 patch. About 2 seconds later it crashes down there. Anyone under it dies outright, and anyone within 2 tiles of it is hit by the shockwave. Keep moving, then get well clear of the ring.
+- **Soul Obelisks**: at 80%, 60%, 40% and 20% of its health (HP and armour together), it binds itself to the next obelisk: north-west first, then north-east, south-east and south-west. A hit that would take it past the mark stops there. While it is bound it takes no damage but keeps attacking, so break the awakened obelisk first. An awakened obelisk has 30,000,000 HP and an armour bar of 98,000,000, and never attacks.
+- **Soul Wisps**: an awakened obelisk releases a wisp about every 5 seconds, up to 3 at a time. Wisps have 15,000,000 HP and never attack. They float to the dragon and, once next to it, heal it a little every few seconds, but never above the mark where the last obelisk broke. Kill them on the way, or break the obelisk fast: breaking it clears its wisps. Area weapons splash onto the wisps, but never between the dragon and an obelisk.
+- When the last obelisk breaks, it enrages ("NO MORE STONES... THEN I WILL END THIS MYSELF!"): it attacks about every 2.4 seconds, dives every eighth attack, and each Soulfire Sweep fires two lanes at right angles.
+
+{{drops npc=14255}}
+
+## Collection log
+Completing it pays an [[item:11585|Omni Casket]].

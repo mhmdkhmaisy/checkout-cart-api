@@ -1,0 +1,13 @@
+type: item
+subject: 13237
+category: Items
+summary: Item, dropped by 1 monster.
+status: published
+===
+**Arachnyx Fang** is dropped by [[npc:14260|Arachnyx, The Eternal Web]]. With the [[item:12854|Arachnyx Necklace]] it goes into the [[item:11597|Omni Necklace]] in the Upgrade window.
+
+{{droppedby item=13237}}
+
+## Used to make
+
+{{recipe make=11597 needs=11301,12854,13237,7042x2,16638x2,9258x10000000,14818x2000,9385 lost=9385 rate=80 mark=13237}}

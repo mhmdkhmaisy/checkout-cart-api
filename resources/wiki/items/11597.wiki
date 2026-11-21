@@ -1,0 +1,17 @@
+type: item
+subject: 11597
+category: Items
+summary: Necklace, made with the item upgrader.
+status: published
+===
+**Omni Necklace** is an item worn in the neck slot.
+
+{{stats item=11597}}
+
+## Effects
+
+- +15% chance that each attack hits an extra time
+
+## How to get it
+
+{{recipe make=11597 needs=11301,12854,13237,7042x2,16638x2,9258x10000000,14818x2000,9385 lost=9385 rate=80}}

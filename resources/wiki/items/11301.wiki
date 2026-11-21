@@ -16,3 +16,7 @@ status: published
 ### How to make
 
 {{recipe make=11301 needs=9385,11541,9125x5,9132x2000,15251x2,8984x2,9537 lost=9537 rate=10}}
+
+## Used to make
+
+{{recipe make=11597 needs=11301,12854,13237,7042x2,16638x2,9258x10000000,14818x2000,9385 lost=9385 rate=80 mark=11301}}

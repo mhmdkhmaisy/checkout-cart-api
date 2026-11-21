@@ -1,13 +1,11 @@
 type: item
 subject: 6503
 category: Items
-summary: Key to the Halloween Chest, dropped by 1 monster.
+summary: Key to the Halloween Chest.
 status: published
 ===
-**Halloween box** opens the **Halloween Chest**: its rewards are listed below.
+**Halloween box** opens the **Halloween Chest**: its rewards are listed below. Elder Zarathos dropped it during the Halloween 2026 event. It now drops the Thanksgiving Pilgrim rewards instead, so it can't be obtained right now.
 
 ## Chest rewards
 
 {{loot item=6503}}
-
-{{droppedby item=6503}}

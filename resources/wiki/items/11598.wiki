@@ -1,0 +1,17 @@
+type: item
+subject: 11598
+category: Items
+summary: Ring, made with the item upgrader.
+status: published
+===
+**Omni Ring** is an item worn in the ring slot.
+
+{{stats item=11598}}
+
+## Effects
+
+- +10% to your max hit with melee, ranged and magic
+
+## How to get it
+
+{{recipe make=11598 needs=11302,12586,12587,7042x2,16638x2,9258x10000000,14818x2000,9390 lost=9390 rate=80}}

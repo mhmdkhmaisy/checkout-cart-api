@@ -1,7 +1,7 @@
 type: item
 subject: 19935
 category: Items
-summary: Item, dropped by 36 monsters and found in the Poke Raid Box and Godly Casket.
+summary: Item, dropped by 40 monsters and found in the Poke Raid Box and Godly Casket.
 status: published
 ===
 **$5 Bond** is a bond: click it to add $5 to your total donated and get 5 Donation Points, which can raise your donator rank. The third option redeems the whole stack.

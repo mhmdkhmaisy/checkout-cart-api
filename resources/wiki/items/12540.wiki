@@ -1,0 +1,7 @@
+type: item
+subject: 12540
+category: Items
+summary: Item.
+status: published
+===
+**Warchief's Key** is the key to [[npc:14250|Gorthak, The Ogre King]]: each fight takes one. Forge it at the Mysterious Door at the back of the Orc Stronghold from 30 [[item:11320|Bloodoath Tokens]] and 100 [[item:11310|Warforged Scrap]], one key or as many as your materials allow.

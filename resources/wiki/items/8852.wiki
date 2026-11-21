@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 2 monsters.
 status: published
 ===
-**Runic Charge** is a Revenant Caves (Elite II) resource: it is one of the items of the Revenant Caves collection log (completing the log unlocks the next Elite zone) and an ingredient of the [[item:8834]].
+**Runic Charge** is a Revenant Caves (Elite II) resource: it is one of the items of the Revenant Caves collection log (completing the log unlocks the next Elite zone) and an ingredient of the [[item:8834]]. With [[item:9346|Wraithdust]] it is forged into the [[item:12541|Sanctum Key]] for [[npc:14255|Malachar, The Soul Reaper]]: 5 a key.
 
 {{droppedby item=8852}}
 

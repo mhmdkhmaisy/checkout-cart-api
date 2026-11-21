@@ -1,7 +1,7 @@
 title: Elite Bosses
 slug: elite-bosses
 category: Bosses
-summary: How Elite bosses work, the order they unlock in, and the three Elite zones, with each one's requirements and main reward.
+summary: How Elite bosses work, the order they unlock in, the three Elite zones and their bosses, with each one's requirements and main reward.
 status: published
 ===
 The **Elite bosses** are the hardest bosses in the game, fought after the [[Early Bosses]]. Open the teleport menu (Ctrl+T) and go to the **Elite** tab: it has two groups, **Elite Bosses** and **Elite Zones**. Each entry lists its requirements and shows which ones you meet.
@@ -40,6 +40,18 @@ In the Elite zones each player fights their own monsters. They unlock in order. 
 | Araxxi Lair (Elite III), [[npc:14216|Voidfang Spider]] and three other spiders | Dragon Trophy; the Revenant Caves log | 3B | Parts of the [[item:16574|Band of the Brood]] |
 
 Each of the three items adds 5% to your damage against Elite zone monsters, 15% with all three worn. See the monster pages for the parts and recipes.
+
+## The Elite zone bosses
+
+Each Elite zone has its own boss behind a door at the back of the zone. You need the zone unlocked, and every fight takes a key you forge at the boss's entrance from the zone's two materials. The fights are solo: one player, one key, one fight. Their drops make the Omni cape, necklace and ring, so with the [[npc:14211|Cerberax]] boots and gloves and the [[Forsaken Trinity]] armour and weapons they complete the Omni gear.
+
+| Boss | Zone | Key (forged from) | Main reward |
+|---|---|---|---|
+| [[npc:14250|Gorthak, The Ogre King]] | Orc Stronghold (Elite I) | [[item:12540|Warchief's Key]] (30 [[item:11320|Bloodoath Tokens]], 100 [[item:11310|Warforged Scrap]]) | [[item:12543|Gorthak's Cape]] and [[item:12585|Gorthak's Heart]] for the [[item:11596|Omni Cape]] |
+| [[npc:14255|Malachar, The Soul Reaper]] | Revenant Caves (Elite II) | [[item:12541|Sanctum Key]] (125 [[item:9346|Wraithdust]], 5 [[item:8852|Runic Charges]]) | [[item:12586|Malachar Ring]] and [[item:12587|Malachar Soul]] for the [[item:11598|Omni Ring]] |
+| [[npc:14260|Arachnyx, The Eternal Web]] | Araxxi Lair (Elite III) | [[item:12542|Brood Key]] (125 [[item:12149|Araxxi Silk]], 25 [[item:16576|Broodcall Glands]]) | [[item:12854|Arachnyx Necklace]] and [[item:13237|Arachnyx Fang]] for the [[item:11597|Omni Necklace]] |
+
+They are in the teleport menu too: Ctrl+T, Elite tab, **Elite Bosses**, which takes you to the entrance.
 
 ## Group boss
 

@@ -1,7 +1,7 @@
 type: item
 subject: 8745
 category: Items
-summary: Boots, dropped by 2 monsters.
+summary: Boots, dropped by 3 monsters.
 status: published
 ===
 **Pilgrim Boots** is an item worn in the feet slot.

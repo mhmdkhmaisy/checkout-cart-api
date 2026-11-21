@@ -1,9 +1,7 @@
 type: item
 subject: 12534
 category: Items
-summary: Item, dropped by 1 monster.
+summary: Item.
 status: published
 ===
-**Shadow Reaper Spawn** starts your own [[npc:13472]] fight: use its Spawn option. It is used up when you enter, though the [[item:16594]] (20%) or the [[item:16640]] (10%) can save it. Only Witch Wands damage the boss.
-
-{{droppedby item=12534}}
+**Shadow Reaper Spawn** starts your own [[npc:13472]] fight: use its Spawn option. It is used up when you enter, though the [[item:16594]] (20%) or the [[item:16640]] (10%) can save it. Only Witch Wands damage the boss. Elder Zarathos dropped it during the Halloween 2026 event. It now drops the Thanksgiving Pilgrim rewards instead, so it can't be obtained right now.

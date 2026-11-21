@@ -1,0 +1,46 @@
+type: npc
+subject: 14250
+category: Monsters
+summary: Elite boss I, an ogre king fought alone behind the Orc Stronghold's Mysterious Door; drops the Gorthak's Cape and Heart for the Omni Cape.
+status: published
+===
+**Gorthak, The Ogre King** is Elite boss I. He waits in the Warchief's Hall, behind the Mysterious Door at the back of the Orc Stronghold. He watches from his throne while his three guards fight you, then rises and fights you himself. Every fight is an instance for you alone.
+
+## Requirements
+- The Orc Stronghold must be unlocked: see the [[npc:14217|Orc Warrior]] for what that takes.
+- One [[item:12540|Warchief's Key]] for every fight. It is taken when the fight starts.
+- You forge keys at the Mysterious Door. Each key takes 30 [[item:11320|Bloodoath Tokens]] and 100 [[item:11310|Warforged Scrap]] from your inventory. You can forge one key or as many as your materials allow.
+- Both materials drop from the monsters of the Orc Stronghold: the [[npc:14217|Orc Warrior]], [[npc:14218|Orc Marksman]], [[npc:14219|Orc Shaman]] and [[npc:14220|Orc Brute]]. The Orc Brute drops more of both.
+
+## Unlocks
+- His [[item:12543|Gorthak's Cape]] and [[item:12585|Gorthak's Heart]] make the [[item:11596|Omni Cape]] in the Upgrade window. It also takes the [[item:11300|Solaris Cape]], the [[item:9353|Apex Cape]], 2 [[item:7042|Osirian Shards]], 2 [[item:16638|Omnyx]], 10M [[item:9258|Platinum Mob tickets]] and 2,000 [[item:14818|Diamond Taxbags]]. It works 80% of the time; a fail costs only the Apex Cape.
+
+## Where to find it
+- Ctrl+T, then **Elite Bosses > Gorthak, The Ogre King** (Elite tab). It takes you to the Mysterious Door. If the Orc Stronghold is not unlocked yet, it shows you the zone's unlock instead.
+- Enter the door and choose **Enter the Warchief's Hall** to open the instance window. You always fight alone.
+- One key gives one fight. The fight is won when the King and all three guards are dead.
+- If you die, you come back at the hall's entrance and the fight goes on. Neither the King nor his guards heal in the meantime.
+- The waystone by the hall's entrance takes you back to the door.
+
+## Combat
+The King has **300,000,000 HP** and an armour bar of 8,000,000,000 on top. He is 3 tiles big. His health limits below count his HP and armour together.
+
+**Phase 1: the guards.** The King sits on his throne and can't be harmed. His three guards fight you. Each has 30,000,000 HP and 800,000,000 armour, a max hit of 345 and attacks every 3 seconds.
+- **Warchief's Champion**: melee.
+- **Warchief's Huntmaster**: throwing axes (ranged).
+- **Warchief's Seer**: acid bolts (magic).
+- Each guard wears a protection prayer over its head that blocks all damage of that style. It starts praying against its own style. Every 4 of its attacks it switches to the style that hurt it most since the last switch, and shouts about it. Watch the head icon and hit it with another style.
+- **Boulders**: from the throne the King throws a boulder at your tile every few seconds. A ring of cracks shows where it lands; about 2 seconds later it hits that tile and the 8 around it, for up to about 1,794. Step off the cracks. He throws one boulder while all guards live, two once one has fallen and three once two have; the extra ones land 2 or 3 tiles from you.
+- Area damage never spreads between the King and his guards.
+
+**Phase 2: the King.** When the last guard dies, the King rises from his throne. He can't be harmed while he stands up. Then he attacks every 3 seconds.
+- **Crushing Blow**: when you stand next to him, the 3x3 around you is scored red. About a second later his fist lands there, for up to about 621. Step out of it.
+- **Ground Slam**: every 4th attack he stands still and sends three rings of shockwaves out from his edge, one after another. They hit at 2-3, 5-6 and 8-9 tiles from him, for up to about 483 each. Stand 1, 4, 7, or 10 or more tiles away.
+- **Boulders**: at any other time he throws one boulder at your tile, as in phase 1.
+- **Call to Arms**: at half his health he roars and one random guard comes back. Its prayer now blocks 75% of its style instead of all of it. While it lives the King can't be harmed and throws two boulders at a time. Kill the guard first.
+- Below 20% health he enrages and attacks about every 2 seconds.
+
+{{drops npc=14250}}
+
+## Collection log
+Completing it pays a [[item:9402|Solaris Casket]].

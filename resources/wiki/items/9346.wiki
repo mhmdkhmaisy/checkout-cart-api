@@ -4,7 +4,7 @@ category: Items
 summary: Item, dropped by 2 monsters.
 status: published
 ===
-**Wraithdust** is a Revenant Caves (Elite II) material: it is one of the items of the Revenant Caves collection log (completing the log unlocks the next Elite zone) and an ingredient of the [[item:8834]] and the [[item:16574]].
+**Wraithdust** is a Revenant Caves (Elite II) material: it is one of the items of the Revenant Caves collection log (completing the log unlocks the next Elite zone) and an ingredient of the [[item:8834]] and the [[item:16574]]. With [[item:8852|Runic Charges]] it is forged into the [[item:12541|Sanctum Key]] for [[npc:14255|Malachar, The Soul Reaper]]: 125 a key.
 
 {{droppedby item=9346}}
 

@@ -1,7 +1,7 @@
 type: item
 subject: 16544
 category: Items
-summary: Item, dropped by 2 monsters.
+summary: Item, dropped by 1 monster.
 status: published
 ===
 **Halloween AFK Potion** is an aggression potion: drink it to make monsters attack you on their own for 15 minutes (not in the Elite zones). It is used up in one sip, and it is the only potion that makes the Halloween zombies aggressive.

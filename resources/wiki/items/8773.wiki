@@ -1,7 +1,7 @@
 type: item
 subject: 8773
 category: Items
-summary: Opens in the chest window, dropped by 3 monsters and made with the item upgrader.
+summary: Opens in the chest window, dropped by 4 monsters and made with the item upgrader.
 status: published
 ===
 **Thanksgiving box** opens in the chest window and gives a reward from the lists below.

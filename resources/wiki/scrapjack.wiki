@@ -12,7 +12,7 @@ status: published
 
 - He buys **any item that has a price check value**, for **half the low end of its price range**.
 - He pays at once. The Mob tickets go into your [[Currency Pouch]]; if the pouch is full, they go to your inventory.
-- He doesn't buy Mob tickets themselves, [[item:19935|$5]] and [[item:19936|$10]] bonds, runite bolts or Cursed boots.
+- He doesn't buy Mob tickets themselves, [[Bonds|bonds]] of any value, runite bolts or Cursed boots.
 - He only buys unnoted items.
 
 ## The weekly limit

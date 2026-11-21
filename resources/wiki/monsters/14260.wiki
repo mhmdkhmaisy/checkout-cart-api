@@ -1,0 +1,42 @@
+type: npc
+subject: 14260
+category: Monsters
+summary: The acid-spitting spider mother of the Araxxi Lair, Elite boss III, fought alone with a Brood Key; drops the Arachnyx Necklace and Arachnyx Fang for the Omni Necklace.
+status: published
+===
+**Arachnyx, The Eternal Web** is Elite boss III, the mother of the spider brood in **the Araxxi Lair**, Elite Zone III. She waits on the spider emblem of a round arena beyond the spider gate, ringed by acid, and fights you alone in an instance. It is a fight about where you stand: her acid slowly covers the floor. One of the [[Elite Bosses]].
+
+## Requirements
+- The Araxxi Lair must be unlocked: the **Revenant Caves** collection log, the [[item:9196|Dragon Trophy]] and a one-time sacrifice of **3,000,000,000 [[item:7629|Mob tickets]]**. See the [[npc:14216|Voidfang Spider]] for the details.
+- One [[item:12542|Brood Key]] for each fight. It is taken from your inventory when the fight starts.
+- A Brood Key is forged at the spider gate from **125 [[item:12149|Araxxi Silk]]** and **25 [[item:16576|Broodcall Glands]]** in your inventory. You can forge one key or as many as your materials allow.
+- Both materials drop from the four spiders in the lair's lobby: the [[npc:14213|Venomfang]], [[npc:14214|Bloodfang]], [[npc:14215|Frostfang]] and [[npc:14216|Voidfang]] spiders. The Frostfang drops the most of each. Completing the Araxxi Lair collection log also pays 500 Broodcall Glands.
+
+## Unlocks
+- Her [[item:12854|Arachnyx Necklace]] and [[item:13237|Arachnyx Fang]] make the [[item:11597|Omni Necklace]] in the Upgrade window. It takes the [[item:11301|Solaris Necklace]], the Arachnyx Necklace, the Arachnyx Fang, 2 [[item:7042|Osirian Shards]], 2 [[item:16638|Omnyx]], 10M [[item:9258|Platinum Mob tickets]], 2,000 [[item:14818|Diamond Taxbags]] and the [[item:9385|Apex Necklace]]. It works 80% of the time; a fail costs only the Apex Necklace.
+- Worn, the Omni Necklace gives a 15% chance of an extra hit on each attack (the Apex Necklace gives 10%).
+
+## Where to find it
+- Ctrl+T, then **Elite Bosses > Arachnyx, The Eternal Web** (Elite tab). It takes you to the spider gate in the north wall of the Araxxi Lair's lobby.
+- Click the gate to enter. Choose **Challenge Arachnyx** to open the instance window, or forge keys there.
+- The fight is **solo**: one player, one key, one fight. After a kill, Start again runs another fight if you have another key.
+- You start at the south end of a causeway that leads into the arena. Everything she drops is yours.
+- If you die, you are dragged back to the start of the causeway. She keeps the damage you dealt, her acid pools stay on the floor, and she waits until you attack her again.
+- To leave, walk back through the inside of the spider gate at the causeway's south end. It takes you to the lobby.
+
+## Combat
+She has **360,000,000 HP** and an armour bar of 5,760,000,000 on top. She is 5 tiles big, has a max hit of 780 and attacks every 3 seconds. She never regains health. She does nothing until you attack her first.
+- Next to her, she bites (melee). From up to 6 tiles away, she spits an acid glob (ranged) and a venom bolt (magic) in turn. She only walks towards you when you are farther away. Protection prayers halve these attacks.
+- **Acid Volley** (about every 17 seconds): she spits acid globs. One lands on your tile, the others a few tiles away. Each marks a 3x3 patch and lands about 2 seconds later, hitting anyone on it. Prayer doesn't help, so step off the mark.
+- **Acid pools**: every glob leaves a pool on its patch for the rest of the fight (up to 24; then the oldest dries up). Standing in a pool burns you every tick, and only 5% of your damage reaches her. Each pool gets deadlier with age: about 18 seconds after it lands, it kills anyone standing in it outright. Fight from clean floor, which shrinks as the fight goes on.
+- **Corrosion**: standing in acid stacks Corrosion on you, up to 5 stacks. Each stack adds 10% to all her damage on you. You lose one stack for every 6 seconds out of the acid.
+- **Caustic Tide** and **Sac Rupture** (about every 30 seconds): she rears and slams, and a glowing sheet on the floor shows which one is coming. About 2 seconds later it hits. They take turns; which comes first is random.
+  - **Caustic Tide** ("DROWN!"): acid floods everything except the ground within 4 tiles of her. Run in close.
+  - **Sac Rupture** ("BURST!"): her sacs burst over everything within 3 tiles of her. Run away.
+  - Either one hits harder than her max hit, can't be prayed against and adds a Corrosion stack. She doesn't attack or move while she slams.
+- At 25% of her health she enrages: volleys come about every 12 seconds with 3 globs, and the Tide or Rupture about every 22 seconds.
+
+{{drops npc=14260}}
+
+## Collection log
+Completing it pays a [[item:16595|Celestial Casket]].

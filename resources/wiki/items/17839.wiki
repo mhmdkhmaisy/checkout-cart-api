@@ -1,11 +1,9 @@
 type: item
 subject: 17839
 category: Items
-summary: Cape, dropped by 1 monster.
+summary: Cape.
 status: published
 ===
-**Halloween Wings** is an item worn in the cape slot.
+**Halloween Wings** is an item worn in the cape slot. Elder Zarathos dropped it during the Halloween 2026 event. It now drops the Thanksgiving Pilgrim rewards instead, so it can't be obtained right now.
 
 {{stats item=17839}}
-
-{{droppedby item=17839}}

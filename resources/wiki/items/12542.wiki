@@ -1,0 +1,7 @@
+type: item
+subject: 12542
+category: Items
+summary: Item.
+status: published
+===
+**Brood Key** is the key to [[npc:14260|Arachnyx, The Eternal Web]]: each fight takes one. Forge it at the spider gate in the Araxxi Lair from 125 [[item:12149|Araxxi Silk]] and 25 [[item:16576|Broodcall Glands]], one key or as many as your materials allow.
