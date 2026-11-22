@@ -13,6 +13,7 @@ Laravel 10 (PHP 8.1+, MySQL) backend for the **Aragon RSPS** game server: donati
 - `app/Services/CachePatchService.php`: builds base/delta/combined patch zips and `public/patches/manifest.json`, merges patches.
 - `app/Console/Commands/GenerateCacheManifest.php` (`cache:generate-manifest`): rebuilds the cache manifest and generates a new patch when files changed. Run after uploads/deletes and daily at 03:00 (`app/Console/Kernel.php`).
 - Other services: `PromotionManager`, `PayoutService` (PayPal revenue-share payouts), `DiscordWebhookService`, `WebhookService`.
+- Updates (news posts): block JSON, editor, website rendering and Discord posting are documented in `UPDATE_SYSTEM_GUIDE.md`. Discord posting lives in `app/Services/Updates/`: `DiscordUpdateFormatter` packs a post into ordered embed messages (unit tested), `DiscordWebhookSender` sends with `?wait=true` (needed for order) and edits/deletes, `UpdateDiscordPublisher` records live posts in `update_discord_posts` so a re-send can edit in place. Only gallery embeds may carry a `url`: Discord merges embeds sharing a url.
 - Root `*.md` files other than README/this file are one-off fix notes from past sessions; root `*.php`/`*.sql` scripts are ad-hoc DB diagnostics. Neither is part of the app.
 - `tests/Unit` holds the only PHPUnit tests (wiki drop odds and page references; `vendor/bin/phpunit`); `tests/performance` holds k6 load tests.
 

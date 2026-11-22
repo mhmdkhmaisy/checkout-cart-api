@@ -54,7 +54,9 @@ This guide covers how **Updates** (news posts, patch notes, hotfixes) are writte
 | `app/Models/Update.php` | Eloquent model: auto slug, `published_at` handling, scopes, hotfix relations |
 | `app/Http/Controllers/Admin/UpdateController.php` | Admin CRUD, toggles, image upload, import, *Send to Discord* / *Notify Client Update* actions |
 | `app/Services/Updates/DiscordUpdateFormatter.php` | Block JSON → ordered list of Discord webhook messages (embeds, galleries, tables). Pure PHP, unit tested in `tests/Unit/DiscordUpdateFormatterTest.php` |
-| `app/Services/Updates/DiscordWebhookSender.php` | Posts one message with `?wait=true`, rate limits and safe retries |
+| `app/Services/Updates/DiscordWebhookSender.php` | Posts (`?wait=true`), edits and deletes webhook messages; rate limits and safe retries |
+| `app/Services/Updates/UpdateDiscordPublisher.php` | Live send per webhook: post, edit in place or re-post, and record the message ids |
+| `app/Services/Updates/DiscordMarkdown.php` + `resources/views/admin/updates/discord-preview.blade.php` | Discord preview page |
 | `app/Helpers/UpdateRenderer.php` | Block JSON → HTML (website) |
 | `app/Http/Controllers/Api/UpdateApiController.php` | Public JSON API |
 | `app/Services/DiscordWebhookService.php` | Looks up active webhooks (cached), sends promotion embeds, clears the cache |
@@ -106,6 +108,20 @@ $update->attachedToUpdate();  // belongsTo(Update, 'attached_to_update_id')
 | `is_active` | bool | |
 
 Updates only use webhooks with `event_type = 'update.published'` and `is_active = true`.
+
+### `update_discord_posts`
+
+The live Discord post of each update, **one row per update and webhook** (the latest post only). See §10.8.
+
+| Column | Type | Notes |
+|---|---|---|
+| `update_id` | FK → `updates.id` (cascade) | |
+| `webhook_id` | FK → `webhooks.id` (cascade) | deleting a webhook forgets its posts |
+| `message_ids` | JSON array | Discord message ids, in post order |
+| `last_action` | string | `sent`, `edited` or `reposted` |
+| `first_sent_at` / `last_sent_at` | datetime | |
+
+Model: `App\Models\UpdateDiscordPost`, `$update->discordPosts`.
 
 ---
 
@@ -579,6 +595,31 @@ How the test send works (`UpdateController@sendToDiscordTest`):
 
 A good setup is a private channel with its own webhook. Send every new update there first, check it, then use the live button.
 
+Test sends are **not recorded** (§10.8), because they aren't the live post.
+
+### 10.8 Preview, re-sending and editing a live post
+
+**Preview.** *Preview Discord post* in the arrow menu (`GET /admin/updates/{update}/discord-preview`) opens a page that draws the messages roughly as Discord shows them: embed colours, titles, markdown, image galleries and message breaks. Nothing is sent from it. It also lists where the update is already posted, and gives the raw webhook JSON. It shows the **saved** version, so save the update first to preview changes.
+
+**What is remembered.** Every live send stores the Discord message ids per webhook in `update_discord_posts` (Discord returns them because of `?wait=true`). The updates list then shows a Discord badge with the date of the last send; hovering it lists each webhook.
+
+**Sending an update that is already posted.** The live button opens a dialog with three choices (`mode` in the request; `App\Services\Updates\UpdateDiscordPublisher`):
+
+| Choice | `mode` | What happens on each webhook |
+|---|---|---|
+| **Update the existing post** (default) | `edit` | The recorded messages are **edited in place** (`PATCH …/messages/{id}`): same place in the channel, reactions kept, Discord marks them *(edited)*. Messages the new version no longer needs are deleted. If the new version needs **more** messages than the old post, or a message was deleted in Discord, it falls back to *Delete and re-post*, and the result banner says why |
+| **Delete and re-post** | `repost` | The old messages are deleted, then the update is posted fresh at the bottom of the channel. Reactions are lost |
+| **Post a new copy** | `new` | Posts again and leaves the old post alone. The old post is forgotten and can't be edited from the admin any more |
+
+An update that was never posted is just posted (`new`), after the usual confirmation.
+
+Things to know:
+
+- A webhook can only edit or delete **its own** messages, and only while the webhook still exists with the same token. If the webhook is deleted or recreated in Discord, edits fail. *Delete and re-post* then posts the new version and reports that the old post couldn't be deleted.
+- Posts sent before this feature (or with the test webhook) have no recorded ids. *Update the existing post* simply posts them, and the banner says so.
+- If a send fails halfway, the messages that did go out are still recorded, so the next *Update* or *Re-post* cleans them up.
+- Editing replaces each message completely: text and embeds that the new version doesn't have are cleared. Message 1 always keeps the header, and the last message the *Read full update* link, whose preview card Discord rebuilds after the edit.
+
 ---
 
 ## 11. Example: What Discord Receives
@@ -637,7 +678,8 @@ All routes are under `/admin`, using the `auth` + `owner` middleware and named `
 | PATCH | `/admin/updates/{update}/toggle-publish` | Sets `published_at` when first published |
 | PATCH | `/admin/updates/{update}/toggle-featured` | |
 | PATCH | `/admin/updates/{update}/toggle-pinned` | |
-| POST | `/admin/updates/{update}/send-to-discord` | §10: send to every active `update.published` webhook |
+| POST | `/admin/updates/{update}/send-to-discord` | §10: send to every active `update.published` webhook; `mode` = `new` \| `edit` \| `repost` (§10.8) |
+| GET | `/admin/updates/{update}/discord-preview` | §10.8: preview of the Discord messages, sends nothing |
 | POST | `/admin/updates/{update}/send-to-discord-test` | §10.7: send to one webhook URL typed in (`webhook_url`), for testing |
 | POST | `/admin/updates/{update}/notify-client-update` | §12 |
 | POST | `/admin/updates/upload-image` | `image` (jpeg/png/jpg/gif/webp, ≤ 5 MB) → saved to `public/assets/updates/`, returns `{ "success": true, "url": "/assets/updates/<file>" }` |
@@ -662,7 +704,7 @@ Public pages: `GET /updates` (list) and `GET /updates/{slug}` (`updates.show`, a
 **Gotchas**
 
 - **Sending is manual.** Publishing an update does not post it to Discord.
-- **Sending twice posts twice.** Nothing tracks whether an update was already sent.
+- **Re-sending asks first.** An update already posted to the live webhooks opens the *Already posted* dialog (§10.8), so a second copy is only posted when you pick *Post a new copy*.
 - **Images must be reachable by Discord.** Relative paths use `APP_URL`; on `localhost` the images are blank in Discord.
 - **No nested sections.** The editor blocks them, and the formatter skips a section found inside another section's `children`.
 - **HTML is removed** from headers, list items, captions, table cells and `raw` blocks. Paragraph text is sent as written (Discord shows HTML tags as text).

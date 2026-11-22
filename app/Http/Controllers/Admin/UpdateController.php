@@ -11,6 +11,7 @@ use App\Helpers\UpdateRenderer;
 use App\Services\DiscordWebhookService;
 use App\Services\Updates\DiscordUpdateFormatter;
 use App\Services\Updates\DiscordWebhookSender;
+use App\Services\Updates\UpdateDiscordPublisher;
 
 class UpdateController extends Controller
 {
@@ -56,7 +57,7 @@ class UpdateController extends Controller
         }
         
         // Sort by pinned first, then created_at
-        $updates = $query->with(['attachedToUpdate'])
+        $updates = $query->with(['attachedToUpdate', 'discordPosts.webhook'])
                          ->orderBy('is_pinned', 'desc')
                          ->orderBy('created_at', 'desc')
                          ->paginate(20);
@@ -378,10 +379,19 @@ class UpdateController extends Controller
         }
     }
 
-    public function sendToDiscord(Update $update)
+    /**
+     * Sends the update to every live webhook. mode: new (post a copy), edit (change the earlier
+     * post in place) or repost (delete the earlier post and post again); see UpdateDiscordPublisher.
+     */
+    public function sendToDiscord(Request $request, Update $update, UpdateDiscordPublisher $publisher)
     {
+        $mode = $request->input('mode', 'new');
+        if (!in_array($mode, UpdateDiscordPublisher::MODES, true)) {
+            return redirect()->back()->with('error', 'Unknown send mode.');
+        }
+
         $webhooks = $this->discordWebhook->getActiveWebhooks('update.published');
-        
+
         if ($webhooks->isEmpty()) {
             return redirect()->back()->with('error', 'No active Discord webhooks configured for update notifications. Please add a webhook in the Webhook Management section.');
         }
@@ -392,36 +402,46 @@ class UpdateController extends Controller
             // A long post with many images can take a while to send one message at a time.
             @set_time_limit(300);
 
-            $sentCount = 0;
+            $done = [];
             $errors = [];
+            $verbs = ['sent' => 'posted', 'edited' => 'edited in place', 'reposted' => 're-posted'];
 
             foreach ($webhooks as $webhook) {
-                $sentHere = 0;
                 try {
-                    // Strictly one after another; stop at the first failure so nothing arrives out of order.
-                    foreach ($messages as $payload) {
-                        $this->discordSender->send($webhook->url, $payload);
-                        $sentHere++;
+                    $result = $publisher->publish($update, $webhook, $messages, $mode);
+                    $line = "{$webhook->name}: {$verbs[$result['action']]} ({$result['messages']} message(s))";
+                    if ($result['notes']) {
+                        $line .= ', ' . implode('; ', $result['notes']);
                     }
-                    $sentCount++;
+                    $done[] = $line;
                 } catch (\Exception $e) {
-                    $errors[] = "Failed to send to {$webhook->name} after {$sentHere} of " . count($messages) . " message(s): " . $e->getMessage();
+                    $errors[] = "{$webhook->name}: " . $e->getMessage();
                 }
             }
 
-            if ($sentCount > 0) {
-                $message = "Update sent to {$sentCount} Discord webhook(s) successfully (" . count($messages) . " message(s) each)!";
-                if (!empty($errors)) {
-                    $message .= " Some webhooks failed: " . implode(', ', $errors);
+            if ($done) {
+                $message = 'Discord: ' . implode(' | ', $done) . '.';
+                if ($errors) {
+                    $message .= ' Failed: ' . implode(' | ', $errors);
                 }
                 return redirect()->back()->with('success', $message);
-            } else {
-                return redirect()->back()->with('error', 'Failed to send to all webhooks: ' . implode(', ', $errors));
             }
-            
+
+            return redirect()->back()->with('error', 'Failed to send to all webhooks: ' . implode(' | ', $errors));
         } catch (\Exception $e) {
             return redirect()->back()->with('error', 'Failed to send to Discord: ' . $e->getMessage());
         }
+    }
+
+    /**
+     * Shows the Discord messages the saved version of an update would be sent as. Sends nothing.
+     */
+    public function discordPreview(Update $update)
+    {
+        $messages = $this->buildDiscordMessages($update);
+        $posts = $update->discordPosts()->with('webhook')->get();
+
+        return view('admin.updates.discord-preview', compact('update', 'messages', 'posts'));
     }
 
     public function notifyClientUpdate(Request $request, Update $update)

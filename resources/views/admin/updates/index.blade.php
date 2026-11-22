@@ -81,6 +81,13 @@
                                             <i class="fas fa-file"></i> Draft
                                         </span>
                                     @endif
+                                    @if($update->discordPosts->isNotEmpty())
+                                        @php $lastPost = $update->discordPosts->sortByDesc('last_sent_at')->first(); @endphp
+                                        <span class="px-2 py-1 bg-indigo-600 text-white rounded text-xs font-semibold"
+                                              title="{{ $update->discordPosts->map(fn ($p) => ($p->webhook->name ?? 'Webhook') . ': ' . $p->last_sent_at->format('M d, Y H:i'))->implode(' | ') }}">
+                                            <i class="fab fa-discord"></i> {{ $lastPost->last_sent_at->format('M d') }}
+                                        </span>
+                                    @endif
                                 </div>
                             </td>
                             <td class="px-6 py-4 whitespace-nowrap text-sm">
@@ -113,8 +120,11 @@
                                               method="POST"
                                               class="inline"
                                               id="discordLiveForm-{{ $update->id }}"
-                                              onsubmit="return confirm('Send this update to all live Discord webhooks?');">
+                                              data-posted="{{ $update->discordPosts->isNotEmpty() ? $update->discordPosts->sortByDesc('last_sent_at')->first()->last_sent_at->format('M d, Y H:i') : '' }}"
+                                              data-update-title="{{ $update->title }}"
+                                              onsubmit="return handleLiveSend(this);">
                                             @csrf
+                                            <input type="hidden" name="mode" value="new">
                                             <button type="submit"
                                                     class="px-3 py-1 bg-indigo-600 hover:bg-indigo-700 text-white rounded-l transition-colors"
                                                     title="Send to Discord (live webhooks)">
@@ -215,6 +225,9 @@
 </div>
 
 <div id="discordMenu" class="hidden fixed z-50 w-60 bg-dragon-surface border border-dragon-border rounded-lg shadow-xl py-1">
+    <a id="discordMenuPreview" href="#" target="_blank" onclick="closeDiscordMenu()" class="block w-full text-left px-4 py-2 text-sm text-dragon-silver hover:bg-dragon-black">
+        <i class="fas fa-eye text-dragon-silver-dark mr-2"></i> Preview Discord post
+    </a>
     <button type="button" onclick="discordMenuSendLive()" class="w-full text-left px-4 py-2 text-sm text-dragon-silver hover:bg-dragon-black">
         <i class="fab fa-discord text-indigo-400 mr-2"></i> Send to live webhooks
     </button>
@@ -223,7 +236,55 @@
     </button>
 </div>
 
-<div id="testWebhookModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
+<div id="resendModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
+    <div class="bg-dragon-surface border border-dragon-border rounded-lg shadow-xl max-w-lg w-full mx-4">
+        <div class="px-6 py-4 border-b border-dragon-border">
+            <h3 class="text-xl font-bold text-dragon-silver">
+                <i class="fab fa-discord text-indigo-400 mr-2"></i>
+                Already posted to Discord
+            </h3>
+            <p class="text-sm text-dragon-silver-dark mt-1">
+                <span id="resendTitle" class="text-dragon-silver"></span> was last posted on <span id="resendDate" class="text-dragon-silver"></span>.
+            </p>
+        </div>
+        <div class="px-6 py-4 space-y-3">
+            <label class="flex items-start gap-3 p-3 rounded-lg border border-dragon-border hover:bg-dragon-black cursor-pointer">
+                <input type="radio" name="resend_mode" value="edit" checked class="mt-1">
+                <span>
+                    <span class="block text-dragon-silver font-semibold">Update the existing post <span class="text-xs text-green-400 font-normal">recommended</span></span>
+                    <span class="block text-sm text-dragon-silver-dark">Edits the messages already in the channel; the post stays where it is and keeps its reactions. If the new version needs more messages than before, it is deleted and re-posted instead.</span>
+                </span>
+            </label>
+            <label class="flex items-start gap-3 p-3 rounded-lg border border-dragon-border hover:bg-dragon-black cursor-pointer">
+                <input type="radio" name="resend_mode" value="repost" class="mt-1">
+                <span>
+                    <span class="block text-dragon-silver font-semibold">Delete and re-post</span>
+                    <span class="block text-sm text-dragon-silver-dark">Removes the old messages and posts fresh ones at the bottom of the channel. Reactions on the old post are lost.</span>
+                </span>
+            </label>
+            <label class="flex items-start gap-3 p-3 rounded-lg border border-dragon-border hover:bg-dragon-black cursor-pointer">
+                <input type="radio" name="resend_mode" value="new" class="mt-1">
+                <span>
+                    <span class="block text-dragon-silver font-semibold">Post a new copy</span>
+                    <span class="block text-sm text-dragon-silver-dark">Leaves the old post as it is and posts another one. The old post can no longer be edited from here.</span>
+                </span>
+            </label>
+        </div>
+        <div class="px-6 py-4 border-t border-dragon-border flex justify-between items-center gap-3">
+            <a id="resendPreview" href="#" target="_blank" class="text-sm text-indigo-400 hover:underline"><i class="fas fa-eye mr-1"></i> Preview</a>
+            <div class="flex gap-3">
+                <button type="button" onclick="closeResendModal()" class="px-4 py-2 bg-dragon-black border border-dragon-border text-dragon-silver hover:bg-dragon-border rounded-lg transition-colors">
+                    Cancel
+                </button>
+                <button type="button" onclick="confirmResend()" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition-colors">
+                    <i class="fab fa-discord mr-2"></i> Send
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="testWebhookModal"class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
     <div class="bg-dragon-surface border border-dragon-border rounded-lg shadow-xl max-w-lg w-full mx-4">
         <div class="px-6 py-4 border-b border-dragon-border">
             <h3 class="text-xl font-bold text-dragon-silver">
@@ -373,7 +434,43 @@ document.getElementById('notifyModal').addEventListener('click', function(e) {
 // ── Send to Discord dropdown + test webhook modal ───────────────────
 const TEST_WEBHOOK_STORAGE_KEY = 'aragon.updates.testWebhook';
 const TEST_WEBHOOK_ACTION = @json(route('admin.updates.send-to-discord-test', ['update' => '__ID__']));
+const DISCORD_PREVIEW_URL = @json(route('admin.updates.discord-preview', ['update' => '__ID__']));
 let discordMenuUpdate = null;
+let resendForm = null;
+
+// Live send: never posted → confirm and post; already posted → ask how to re-send.
+function handleLiveSend(form) {
+    if (!form.dataset.posted) {
+        form.querySelector('input[name="mode"]').value = 'new';
+        return confirm('Send this update to all live Discord webhooks?');
+    }
+    resendForm = form;
+    const id = form.id.replace('discordLiveForm-', '');
+    document.getElementById('resendTitle').textContent = form.dataset.updateTitle || 'This update';
+    document.getElementById('resendDate').textContent = form.dataset.posted;
+    document.getElementById('resendPreview').href = DISCORD_PREVIEW_URL.replace('__ID__', id);
+    document.querySelector('input[name="resend_mode"][value="edit"]').checked = true;
+    document.getElementById('resendModal').classList.remove('hidden');
+    return false;
+}
+
+function closeResendModal() {
+    document.getElementById('resendModal').classList.add('hidden');
+}
+
+function confirmResend() {
+    if (!resendForm) return;
+    const mode = document.querySelector('input[name="resend_mode"]:checked').value;
+    resendForm.querySelector('input[name="mode"]').value = mode;
+    closeResendModal();
+    resendForm.submit(); // submit() skips onsubmit, so the dialog does not open again
+}
+
+document.getElementById('resendModal').addEventListener('click', function (e) {
+    if (e.target === this) {
+        closeResendModal();
+    }
+});
 
 function openDiscordMenu(button) {
     const menu = document.getElementById('discordMenu');
@@ -382,6 +479,7 @@ function openDiscordMenu(button) {
         return;
     }
     discordMenuUpdate = { id: button.dataset.updateId, title: button.dataset.updateTitle, button: button };
+    document.getElementById('discordMenuPreview').href = DISCORD_PREVIEW_URL.replace('__ID__', button.dataset.updateId);
 
     // Fixed position next to the arrow, so the table's horizontal scroll cannot clip it.
     menu.classList.remove('hidden');
@@ -402,7 +500,7 @@ function closeDiscordMenu() {
 function discordMenuSendLive() {
     closeDiscordMenu();
     const form = discordMenuUpdate && document.getElementById('discordLiveForm-' + discordMenuUpdate.id);
-    if (form && confirm('Send this update to all live Discord webhooks?')) {
+    if (form && handleLiveSend(form)) {
         form.submit();
     }
 }
@@ -461,6 +559,7 @@ document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
         closeDiscordMenu();
         closeTestWebhookModal();
+        closeResendModal();
     }
 });
 

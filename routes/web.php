@@ -160,6 +160,7 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
     Route::patch('updates/{update}/toggle-pinned', [UpdateController::class, 'togglePinned'])->name('updates.toggle-pinned');
     Route::post('updates/{update}/send-to-discord', [UpdateController::class, 'sendToDiscord'])->name('updates.send-to-discord');
     Route::post('updates/{update}/send-to-discord-test', [UpdateController::class, 'sendToDiscordTest'])->name('updates.send-to-discord-test');
+    Route::get('updates/{update}/discord-preview', [UpdateController::class, 'discordPreview'])->name('updates.discord-preview');
     Route::post('updates/{update}/notify-client-update', [UpdateController::class, 'notifyClientUpdate'])->name('updates.notify-client-update');
     Route::post('updates/upload-image', [UpdateController::class, 'uploadImage'])->name('updates.upload-image');
 

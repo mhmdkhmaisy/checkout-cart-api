@@ -120,4 +120,10 @@ class Update extends Model
     {
         return $this->belongsTo(Update::class, 'attached_to_update_id');
     }
+
+    /** Live Discord posts of this update, one per webhook. */
+    public function discordPosts()
+    {
+        return $this->hasMany(UpdateDiscordPost::class);
+    }
 }
