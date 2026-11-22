@@ -269,9 +269,8 @@ class DiscordUpdateFormatter
         }
 
         if (count($images) === 1) {
-            if (isset($embed['title']) && $this->updateUrl !== '') {
-                $embed['url'] = $this->updateUrl;
-            }
+            // No `url` here: Discord merges every embed in a message that shares a url into one
+            // image gallery (dropping the text of all but the first), so only galleries get one.
             $this->embeds[] = $embed + ['_group' => null];
             return;
         }

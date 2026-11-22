@@ -121,6 +121,42 @@ class DiscordUpdateFormatterTest extends TestCase
             array_map(fn ($e) => $e['image']['url'], $embeds));
     }
 
+    /**
+     * Discord merges embeds that share a url into one gallery (keeping only the first one's text),
+     * so a url may only be shared by the embeds of one gallery. Regression: sections with one image
+     * each used to get the update link as url and were merged together.
+     */
+    public function testOnlyGalleryEmbedsShareAUrl(): void
+    {
+        $blocks = [];
+        for ($i = 1; $i <= 6; $i++) {
+            $images = $i % 2 ? [self::image("/s{$i}.png")] : [self::image("/s{$i}a.png"), self::image("/s{$i}b.png")];
+            $blocks[] = self::section("Section {$i}", array_merge([self::paragraph("Text {$i}")], $images));
+        }
+        $blocks[] = self::paragraph('Loose text');
+        $blocks[] = self::image('/loose.png');
+
+        foreach ($this->build($blocks) as $message) {
+            $byUrl = [];
+            foreach ($message['embeds'] ?? [] as $embed) {
+                if (isset($embed['url'])) {
+                    $byUrl[$embed['url']][] = $embed;
+                }
+            }
+            foreach ($byUrl as $url => $embeds) {
+                $this->assertStringContainsString('gallery=', $url, 'only galleries carry a url');
+                $this->assertCount(1, array_filter($embeds, fn ($e) => isset($e['title']) || isset($e['description'])),
+                    "embeds sharing {$url} must be one gallery: only its first embed has text");
+            }
+        }
+
+        // Every section title is still there, each with its own text.
+        $embeds = self::embeds($this->build($blocks));
+        foreach (range(1, 6) as $i) {
+            $this->assertCount(1, array_filter($embeds, fn ($e) => ($e['title'] ?? '') === "[NEW] Section {$i}" && ($e['description'] ?? '') === "Text {$i}"));
+        }
+    }
+
     public function testMoreThanFourImagesStartASecondGallery(): void
     {
         $blocks = array_map(fn ($i) => self::image("/img{$i}.png"), range(1, 6));
