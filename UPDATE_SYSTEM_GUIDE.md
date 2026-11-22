@@ -62,7 +62,7 @@ This guide covers how **Updates** (news posts, patch notes, hotfixes) are writte
 | `app/Services/DiscordWebhookService.php` | Looks up active webhooks (cached), sends promotion embeds, clears the cache |
 | `app/Models/Webhook.php` | Webhook model (`name`, `url`, `event_type`, `is_active`) |
 | `app/Http/Controllers/Admin/WebhookController.php` | Admin CRUD for webhooks (clears the cache on every change) |
-| `resources/views/admin/updates/create.blade.php` / `edit.blade.php` | `BlockEditor` JS (nested editors for sections) |
+| `resources/views/admin/updates/partials/form.blade.php` | The whole editor (form fields + `BlockEditor` JS), shared by `create.blade.php` and `edit.blade.php` (§7.4) |
 | `resources/views/admin/updates/index.blade.php` | List, *Send to Discord* and *Notify Client Update* buttons |
 | `resources/views/updates/show.blade.php` | Public update page |
 
@@ -194,7 +194,7 @@ Thanks for all the feedback!
 
 ## 6. Sections
 
-Sections are **container blocks**. Their `data.children` array holds normal blocks. The admin editor creates a nested `BlockEditor` for each section (`initializeNestedEditor`). Nested editors run with `allowSections = false`, so **sections cannot be nested inside sections**.
+Sections are **container blocks**. Their `data.children` array holds normal blocks. The admin editor (§7.4) creates a nested `BlockEditor` for each section (`initializeNestedEditor`). Nested editors run with `allowSections = false`, so **sections cannot be nested inside sections**.
 
 ### `custom_section`
 
@@ -401,6 +401,33 @@ document.getElementById('updateForm').addEventListener('submit', function () {
 ```
 
 Checkbox fields (`client_update`, `is_published`, `is_featured`, `is_pinned`) are read with `$request->has(...)`. If a box is unchecked, the field is missing from the request and saved as `false`.
+
+If the save fails validation (e.g. an empty title), the form comes back with **what you submitted**: the blocks (from the submitted `content`), the text fields and the checkboxes, plus the error.
+
+### 7.4 Using the editor
+
+Create and edit use the same editor, `resources/views/admin/updates/partials/form.blade.php`. Change it once and both pages change.
+
+**Every block has a toolbar:**
+
+| Control | What it does |
+|---|---|
+| <kbd>⋮⋮</kbd> grip (left) | Drag the block to a new place. **Only the grip starts a drag**, so you can select text in a field normally. A block inside a section moves only within that section, and dragging it never moves the section itself |
+| ↑ / ↓ | Move the block one place up or down (disabled at the top and bottom of its list) |
+| + | Opens a menu to **insert a new block right below** this one. Inside a section the menu has no sections. *Images (upload several)* inserts one image block per file |
+| ⧉ | Duplicate the block (with everything in it) right below |
+| ✕ | Remove the block. Removing a section that has content asks first |
+
+The *Add …* buttons under the editor (and inside each section) still add at the end of that list.
+
+**Images:**
+
+- *Add Images (several)* (and *Images* in a section) opens a file picker that takes **several files at once**. One image block is added per file, in the order picked, and each is uploaded straight away.
+- **Paste** an image (<kbd>Ctrl</kbd>+<kbd>V</kbd>, e.g. a screenshot) while a block is selected, and it is added right below that block, in the same section. If the selected block is an **empty** image block, the image goes into it instead. With nothing selected, it goes at the end.
+- **Drop** image files from your computer onto the editor, or onto a section's content area. They are added where you drop them.
+- Uploads go to `POST /admin/updates/upload-image` (≤ 5 MB each). A failed upload shows the reason.
+
+Images in a row become one gallery on Discord (§10.3), so this is the quickest way to add a set of screenshots.
 
 ---
 
