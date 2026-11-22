@@ -9,14 +9,18 @@ use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\Http;
 use App\Helpers\UpdateRenderer;
 use App\Services\DiscordWebhookService;
+use App\Services\Updates\DiscordUpdateFormatter;
+use App\Services\Updates\DiscordWebhookSender;
 
 class UpdateController extends Controller
 {
     protected $discordWebhook;
+    protected DiscordWebhookSender $discordSender;
 
-    public function __construct(DiscordWebhookService $discordWebhook)
+    public function __construct(DiscordWebhookService $discordWebhook, DiscordWebhookSender $discordSender)
     {
         $this->discordWebhook = $discordWebhook;
+        $this->discordSender = $discordSender;
     }
     public function index(Request $request)
     {
@@ -337,6 +341,43 @@ class UpdateController extends Controller
         ]);
     }
 
+    /**
+     * Sends the update to one webhook typed in the admin (for testing), not the saved live webhooks.
+     * The URL is not stored or logged.
+     */
+    public function sendToDiscordTest(Request $request, Update $update)
+    {
+        $request->validate([
+            'webhook_url' => [
+                'required',
+                'string',
+                'max:300',
+                'regex:#^https://(?:(?:ptb|canary)\.)?discord(?:app)?\.com/api/(?:v\d+/)?webhooks/\d+/[\w-]+$#',
+            ],
+        ], [
+            'webhook_url.regex' => 'That is not a Discord webhook URL (https://discord.com/api/webhooks/<id>/<token>).',
+        ]);
+
+        try {
+            $messages = $this->buildDiscordMessages($update);
+            @set_time_limit(300);
+
+            $sent = 0;
+            try {
+                foreach ($messages as $payload) {
+                    $this->discordSender->send($request->input('webhook_url'), $payload);
+                    $sent++;
+                }
+            } catch (\Exception $e) {
+                return redirect()->back()->with('error', "Test webhook failed after {$sent} of " . count($messages) . " message(s): " . $e->getMessage());
+            }
+
+            return redirect()->back()->with('success', "Update sent to the test webhook (" . count($messages) . " message(s)). The live webhooks were not used.");
+        } catch (\Exception $e) {
+            return redirect()->back()->with('error', 'Failed to send to the test webhook: ' . $e->getMessage());
+        }
+    }
+
     public function sendToDiscord(Update $update)
     {
         $webhooks = $this->discordWebhook->getActiveWebhooks('update.published');
@@ -346,48 +387,30 @@ class UpdateController extends Controller
         }
 
         try {
-            $content = json_decode($update->content, true);
-            $updateUrl = route('updates.show', $update->slug);
-            
-            $headerMessage = "📢 **New Update: {$update->title}**\n";
-            
-            if ($update->category) {
-                $headerMessage .= "**Category:** {$update->category}\n";
-            }
-            
-            if ($update->author) {
-                $headerMessage .= "**Author:** {$update->author}\n";
-            }
-            
+            $messages = $this->buildDiscordMessages($update);
+
+            // A long post with many images can take a while to send one message at a time.
+            @set_time_limit(300);
+
             $sentCount = 0;
             $errors = [];
-            
+
             foreach ($webhooks as $webhook) {
+                $sentHere = 0;
                 try {
-                    $headerSent = $this->sendDiscordMessageWithRetry($webhook->url, ['content' => $headerMessage]);
-                    if (!$headerSent) {
-                        throw new \Exception('Failed to send header message');
+                    // Strictly one after another; stop at the first failure so nothing arrives out of order.
+                    foreach ($messages as $payload) {
+                        $this->discordSender->send($webhook->url, $payload);
+                        $sentHere++;
                     }
-                    
-                    $contentSent = $this->sendContentBlocksToDiscord($content, $webhook->url);
-                    if (!$contentSent) {
-                        throw new \Exception('Failed to send content blocks - footer not sent to maintain order');
-                    }
-                    
-                    $footerMessage = "🔗 **Read full update:** {$updateUrl}";
-                    $footerSent = $this->sendDiscordMessageWithRetry($webhook->url, ['content' => $footerMessage]);
-                    if (!$footerSent) {
-                        throw new \Exception('Failed to send footer message');
-                    }
-                    
                     $sentCount++;
                 } catch (\Exception $e) {
-                    $errors[] = "Failed to send to {$webhook->name}: " . $e->getMessage();
+                    $errors[] = "Failed to send to {$webhook->name} after {$sentHere} of " . count($messages) . " message(s): " . $e->getMessage();
                 }
             }
-            
+
             if ($sentCount > 0) {
-                $message = "Update sent to {$sentCount} Discord webhook(s) successfully!";
+                $message = "Update sent to {$sentCount} Discord webhook(s) successfully (" . count($messages) . " message(s) each)!";
                 if (!empty($errors)) {
                     $message .= " Some webhooks failed: " . implode(', ', $errors);
                 }
@@ -444,11 +467,7 @@ class UpdateController extends Controller
                         ];
                     }
                     
-                    $success = $this->sendDiscordMessageWithRetry($webhook->url, $payload);
-                    if (!$success) {
-                        throw new \Exception('Failed to send notification after retries');
-                    }
-                    
+                    $this->discordSender->send($webhook->url, $payload);
                     $sentCount++;
                 } catch (\Exception $e) {
                     $errors[] = "Failed to send to {$webhook->name}: " . $e->getMessage();
@@ -470,534 +489,20 @@ class UpdateController extends Controller
         }
     }
 
-    private function sendContentBlocksToDiscord($content, $webhookUrl, &$textBuffer = ''): bool
+    /**
+     * The ordered webhook payloads for an update (see DiscordUpdateFormatter).
+     */
+    private function buildDiscordMessages(Update $update): array
     {
-        if (!$content || !isset($content['blocks'])) {
-            return true;
-        }
+        $content = json_decode($update->content, true);
+        $blocks = is_array($content) && is_array($content['blocks'] ?? null) ? $content['blocks'] : [];
 
-        foreach ($content['blocks'] as $block) {
-            $success = $this->processBlockForDiscord($block, $webhookUrl, $textBuffer);
-            if (!$success) {
-                return false;
-            }
-        }
-        
-        // Send any remaining text
-        if (trim($textBuffer)) {
-            $messages = $this->splitDiscordMessage($textBuffer);
-            foreach ($messages as $msg) {
-                $success = $this->sendDiscordMessageWithRetry($webhookUrl, ['content' => $msg]);
-                if (!$success) {
-                    return false;
-                }
-            }
-            $textBuffer = '';
-        }
-        
-        return true;
-    }
-
-    private function sendDiscordMessageWithRetry($webhookUrl, $payload, $maxRetries = 3)
-    {
-        $attempt = 0;
-        
-        while ($attempt < $maxRetries) {
-            $attempt++;
-            
-            try {
-                $response = Http::timeout(10)->post($webhookUrl, $payload);
-                
-                if ($response->successful()) {
-                    usleep(350000);
-                    return true;
-                }
-                
-                if ($response->status() === 429) {
-                    $retryAfter = $response->header('Retry-After');
-                    $waitTime = $retryAfter ? (float)$retryAfter * 1000000 : 1000000;
-                    usleep((int)min($waitTime, 5000000));
-                    continue;
-                }
-                
-                usleep(500000);
-            } catch (\Exception $e) {
-                usleep(500000);
-            }
-        }
-        
-        return false;
-    }
-
-    private function processBlockForDiscord($block, $webhookUrl, &$textBuffer): bool
-    {
-        $type = $block['type'] ?? 'paragraph';
-        $data = $block['data'] ?? [];
-        
-        // Handle blocks with nested children (custom_section, patch_notes_section) as embeds
-        if (in_array($type, ['custom_section', 'patch_notes_section'])) {
-            // Flush any accumulated text before sending the embed
-            if (trim($textBuffer)) {
-                $messages = $this->splitDiscordMessage($textBuffer);
-                foreach ($messages as $msg) {
-                    $success = $this->sendDiscordMessageWithRetry($webhookUrl, ['content' => $msg]);
-                    if (!$success) {
-                        return false;
-                    }
-                }
-                $textBuffer = '';
-            }
-            
-            // Create and send section as embed
-            return $this->sendSectionAsEmbed($block, $webhookUrl);
-        }
-        
-        // Handle images - flush buffer first, then send image
-        if ($type === 'image') {
-            // Send accumulated text
-            if (trim($textBuffer)) {
-                $messages = $this->splitDiscordMessage($textBuffer);
-                foreach ($messages as $msg) {
-                    $success = $this->sendDiscordMessageWithRetry($webhookUrl, ['content' => $msg]);
-                    if (!$success) {
-                        return false;
-                    }
-                }
-                $textBuffer = '';
-            }
-            
-            // Send image
-            $imageUrl = $data['url'] ?? $data['file']['url'] ?? '';
-            if ($imageUrl) {
-                if (!str_starts_with($imageUrl, 'http')) {
-                    $imageUrl = url($imageUrl);
-                }
-                $caption = $data['caption'] ?? '';
-                $imageMessage = $imageUrl;
-                if ($caption) {
-                    $imageMessage .= "\n*" . strip_tags($caption) . "*";
-                }
-                return $this->sendDiscordMessageWithRetry($webhookUrl, ['content' => $imageMessage]);
-            }
-            return true;
-        }
-        
-        // Handle tables - send as separate message
-        if ($type === 'table') {
-            // Send accumulated text first
-            if (trim($textBuffer)) {
-                $messages = $this->splitDiscordMessage($textBuffer);
-                foreach ($messages as $msg) {
-                    $success = $this->sendDiscordMessageWithRetry($webhookUrl, ['content' => $msg]);
-                    if (!$success) {
-                        return false;
-                    }
-                }
-                $textBuffer = '';
-            }
-            
-            // Send table
-            $tableText = $this->formatTableForDiscord($data);
-            if ($tableText) {
-                return $this->sendDiscordMessageWithRetry($webhookUrl, ['content' => $tableText]);
-            }
-            return true;
-        }
-        
-        // All other blocks - accumulate as text
-        $blockText = $this->convertBlockToDiscord($block);
-        if ($blockText) {
-            $textBuffer .= ($textBuffer ? "\n\n" : '') . $blockText;
-        }
-        return true;
-    }
-
-    private function sendSectionAsEmbed($block, $webhookUrl): bool
-    {
-        $type = $block['type'] ?? 'paragraph';
-        $data = $block['data'] ?? [];
-        
-        // Determine section title and color
-        if ($type === 'custom_section') {
-            $title = $data['title'] ?? 'Section';
-            $tag = $data['tag'] ?? '';
-            $sectionTitle = $tag ? "[$tag] $title" : $title;
-            $color = 5814783; // Blue color
-        } else {
-            $sectionTitle = "🔧 PATCH NOTES";
-            $color = 15158332; // Red color
-        }
-        
-        $children = $data['children'] ?? [];
-        $description = '';
-        $currentFieldContent = '';
-        $images = [];
-        
-        foreach ($children as $child) {
-            $childType = $child['type'] ?? 'paragraph';
-            $childData = $child['data'] ?? [];
-            
-            // Collect images to display in embeds
-            if ($childType === 'image') {
-                // Flush current field content
-                if (trim($currentFieldContent)) {
-                    $description .= ($description ? "\n\n" : '') . trim($currentFieldContent);
-                    $currentFieldContent = '';
-                }
-                
-                // Store image for later
-                $imageUrl = $childData['url'] ?? $childData['file']['url'] ?? '';
-                if ($imageUrl && !str_starts_with($imageUrl, 'http')) {
-                    $imageUrl = url($imageUrl);
-                }
-                if ($imageUrl) {
-                    $caption = $childData['caption'] ?? '';
-                    $images[] = [
-                        'url' => $imageUrl,
-                        'caption' => $caption
-                    ];
-                }
-                continue;
-            }
-            
-            // Handle tables in embeds
-            if ($childType === 'table') {
-                // Flush current content
-                if (trim($currentFieldContent)) {
-                    $description .= ($description ? "\n\n" : '') . trim($currentFieldContent);
-                    $currentFieldContent = '';
-                }
-                
-                // Add table as field
-                $tableContent = $this->formatTableForEmbed($childData);
-                if ($tableContent && strlen($description . $tableContent) < 4000) {
-                    $description .= ($description ? "\n\n" : '') . $tableContent;
-                }
-                continue;
-            }
-            
-            // Regular text content
-            $childText = $this->convertBlockToDiscord($child);
-            if ($childText) {
-                $currentFieldContent .= ($currentFieldContent ? "\n\n" : '') . $childText;
-            }
-        }
-        
-        // Add remaining content to description
-        if (trim($currentFieldContent)) {
-            $description .= ($description ? "\n\n" : '') . trim($currentFieldContent);
-        }
-        
-        // Truncate description if too long
-        if (strlen($description) > 4000) {
-            $description = substr($description, 0, 3997) . '...';
-        }
-        
-        // Send main embed with first image
-        $embed = [
-            'title' => $sectionTitle,
-            'description' => $description ?: 'No content',
-            'color' => $color
-        ];
-        
-        // Add first image to the main embed
-        if (!empty($images)) {
-            $firstImage = array_shift($images);
-            $embed['image'] = ['url' => $firstImage['url']];
-            if ($firstImage['caption']) {
-                $embed['footer'] = ['text' => strip_tags($firstImage['caption'])];
-            }
-        }
-        
-        $success = $this->sendDiscordMessageWithRetry($webhookUrl, ['embeds' => [$embed]]);
-        if (!$success) {
-            return false;
-        }
-        
-        // Send additional images as separate embeds
-        foreach ($images as $img) {
-            $imageEmbed = [
-                'color' => $color,
-                'image' => ['url' => $img['url']]
-            ];
-            if ($img['caption']) {
-                $imageEmbed['description'] = '*' . strip_tags($img['caption']) . '*';
-            }
-            $success = $this->sendDiscordMessageWithRetry($webhookUrl, ['embeds' => [$imageEmbed]]);
-            if (!$success) {
-                return false;
-            }
-        }
-        
-        return true;
-    }
-
-    private function formatTableForEmbed($data)
-    {
-        $content = $data['content'] ?? [];
-        $withHeadings = $data['withHeadings'] ?? false;
-        
-        if (empty($content)) {
-            return '';
-        }
-        
-        $tableText = "```\n";
-        
-        foreach ($content as $rowIndex => $row) {
-            $cells = array_map(function($cell) {
-                return str_pad(strip_tags($cell ?? ''), 15);
-            }, $row);
-            
-            $tableText .= implode(' | ', $cells) . "\n";
-            
-            if ($withHeadings && $rowIndex === 0) {
-                $tableText .= str_repeat('-', count($row) * 18) . "\n";
-            }
-        }
-        
-        $tableText .= "```";
-        return $tableText;
-    }
-
-    private function formatTableForDiscord($data)
-    {
-        $content = $data['content'] ?? [];
-        $withHeadings = $data['withHeadings'] ?? false;
-        
-        if (empty($content)) {
-            return '';
-        }
-        
-        $tableText = "📊 **Table:**\n```\n";
-        
-        foreach ($content as $rowIndex => $row) {
-            $cells = array_map(function($cell) {
-                return str_pad(strip_tags($cell ?? ''), 20);
-            }, $row);
-            
-            $tableText .= implode(' | ', $cells) . "\n";
-            
-            if ($withHeadings && $rowIndex === 0) {
-                $tableText .= str_repeat('-', count($row) * 23) . "\n";
-            }
-        }
-        
-        $tableText .= "```";
-        return $tableText;
-    }
-
-
-    private function splitDiscordMessage($message, $limit = 1900)
-    {
-        if (strlen($message) <= $limit) {
-            return [$message];
-        }
-        
-        $messages = [];
-        $lines = explode("\n", $message);
-        $current = '';
-        
-        foreach ($lines as $line) {
-            if (strlen($current . "\n" . $line) > $limit) {
-                if ($current) {
-                    $messages[] = $current;
-                    $current = $line;
-                } else {
-                    // Single line is too long, split it
-                    $messages[] = substr($line, 0, $limit);
-                    $current = substr($line, $limit);
-                }
-            } else {
-                $current .= ($current ? "\n" : '') . $line;
-            }
-        }
-        
-        if ($current) {
-            $messages[] = $current;
-        }
-        
-        return $messages;
-    }
-
-    private function convertContentToDiscord($content)
-    {
-        if (!$content || !isset($content['blocks'])) {
-            return '';
-        }
-
-        $output = [];
-        
-        foreach ($content['blocks'] as $block) {
-            $blockText = $this->convertBlockToDiscord($block);
-            if ($blockText) {
-                $output[] = $blockText;
-            }
-        }
-
-        return implode("\n\n", $output);
-    }
-
-    private function formatParagraphForDiscord($text)
-    {
-        if (empty($text)) {
-            return '';
-        }
-
-        $lines = explode("\n", $text);
-        $output = [];
-        $listStack = [];
-
-        foreach ($lines as $line) {
-            $trimmedLine = ltrim($line);
-            $indentLevel = (strlen($line) - strlen($trimmedLine)) / 2; // Assuming 2 spaces per indent
-
-            // Check for markdown heading (# H1, ## H2, ### H3)
-            if (preg_match('/^(#{1,3})\s+(.+)$/', $trimmedLine, $matches)) {
-                // Flush any pending list items
-                if (!empty($listStack)) {
-                    $output[] = implode("\n", $listStack);
-                    $listStack = [];
-                }
-
-                $level = strlen($matches[1]);
-                $headingText = $matches[2];
-                $prefix = str_repeat('#', $level);
-                $output[] = "$prefix **$headingText**";
-            }
-            // Check for list items (- or *)
-            elseif (preg_match('/^([-*])\s+(.*)$/', $trimmedLine, $matches)) {
-                $itemContent = $matches[2];
-
-
-                // Add proper indentation for nested items
-                $prefix = str_repeat('  ', (int)$indentLevel) . '• ';
-                $listStack[] = $prefix . $itemContent;
-            } else {
-                // Flush any pending list items
-                if (!empty($listStack)) {
-                    $output[] = implode("\n", $listStack);
-                    $listStack = [];
-                }
-
-                // Regular line
-                if (trim($line) !== '') {
-                    $output[] = $line;
-                }
-            }
-        }
-
-        // Flush remaining list items
-        if (!empty($listStack)) {
-            $output[] = implode("\n", $listStack);
-        }
-
-        return implode("\n\n", $output);
-    }
-
-    private function convertBlockToDiscord($block)
-    {
-        $type = $block['type'] ?? 'paragraph';
-        $data = $block['data'] ?? [];
-
-        switch($type) {
-            case 'header':
-                $level = $data['level'] ?? 2;
-                $text = $data['text'] ?? '';
-                $prefix = str_repeat('#', min($level, 3));
-                return "$prefix **$text**";
-
-            case 'paragraph':
-                $text = $data['text'] ?? '';
-                return $this->formatParagraphForDiscord($text);
-
-            case 'list':
-                $items = $data['items'] ?? [];
-                $style = $data['style'] ?? 'unordered';
-                $listText = [];
-                foreach ($items as $index => $item) {
-                    if ($style === 'ordered') {
-                        $listText[] = ($index + 1) . ". $item";
-                    } else {
-                        $listText[] = "• $item";
-                    }
-                }
-                return implode("\n", $listText);
-
-            case 'code':
-                $code = $data['code'] ?? '';
-                return "```\n$code\n```";
-
-            case 'alert':
-                $type = $data['type'] ?? 'info';
-                $message = $data['message'] ?? '';
-                $icons = [
-                    'info' => 'ℹ️',
-                    'warning' => '⚠️',
-                    'success' => '✅',
-                    'danger' => '❌'
-                ];
-                $icon = $icons[$type] ?? 'ℹ️';
-                return "$icon **Alert:** $message";
-
-            case 'callout':
-                $title = $data['title'] ?? '';
-                $message = $data['message'] ?? '';
-                $type = $data['type'] ?? 'info';
-                $icons = [
-                    'info' => 'ℹ️',
-                    'tip' => '💡',
-                    'warning' => '⚠️',
-                    'important' => '❗',
-                    'new' => '✨'
-                ];
-                $icon = $icons[$type] ?? 'ℹ️';
-                return "$icon **$title**\n$message";
-
-            case 'osrs_header':
-                $header = $data['header'] ?? '';
-                $subheader = $data['subheader'] ?? '';
-                $text = "**>>> $header**";
-                if ($subheader) {
-                    $text .= "\n*$subheader*";
-                }
-                return $text;
-
-            case 'patch_notes_section':
-            case 'custom_section':
-                // Sections with children are handled recursively in processBlockForDiscord
-                return '';
-
-            case 'separator':
-                // Return empty for separators - they're handled contextually
-                return '';
-
-            case 'image':
-                // Images are handled separately in processBlockForDiscord
-                return '';
-
-            case 'table':
-                // Tables are handled separately in processBlockForDiscord
-                return '';
-
-            case 'quote':
-                $text = $data['text'] ?? '';
-                $caption = $data['caption'] ?? '';
-                $alignment = $data['alignment'] ?? 'left';
-                
-                $quoteText = "> " . str_replace("\n", "\n> ", $text);
-                if ($caption) {
-                    $quoteText .= "\n— *$caption*";
-                }
-                return $quoteText;
-
-            case 'delimiter':
-                return "✦ ✦ ✦";
-
-            case 'raw':
-                return $data['html'] ?? '';
-
-            default:
-                return '';
-        }
+        return (new DiscordUpdateFormatter())->build($blocks, [
+            'title' => $update->title,
+            'category' => $update->category,
+            'author' => $update->author,
+            'url' => route('updates.show', $update->slug),
+            'base_url' => url('/'),
+        ]);
     }
 }

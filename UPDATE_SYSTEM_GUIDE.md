@@ -52,7 +52,9 @@ This guide covers how **Updates** (news posts, patch notes, hotfixes) are writte
 | File | Responsibility |
 |---|---|
 | `app/Models/Update.php` | Eloquent model: auto slug, `published_at` handling, scopes, hotfix relations |
-| `app/Http/Controllers/Admin/UpdateController.php` | Admin CRUD, toggles, image upload, **Discord sender** |
+| `app/Http/Controllers/Admin/UpdateController.php` | Admin CRUD, toggles, image upload, import, *Send to Discord* / *Notify Client Update* actions |
+| `app/Services/Updates/DiscordUpdateFormatter.php` | Block JSON → ordered list of Discord webhook messages (embeds, galleries, tables). Pure PHP, unit tested in `tests/Unit/DiscordUpdateFormatterTest.php` |
+| `app/Services/Updates/DiscordWebhookSender.php` | Posts one message with `?wait=true`, rate limits and safe retries |
 | `app/Helpers/UpdateRenderer.php` | Block JSON → HTML (website) |
 | `app/Http/Controllers/Api/UpdateApiController.php` | Public JSON API |
 | `app/Services/DiscordWebhookService.php` | Looks up active webhooks (cached), sends promotion embeds, clears the cache |
@@ -123,29 +125,29 @@ Updates only use webhooks with `event_type = 'update.published'` and `is_active 
 
 | Type | `data` fields | Website | Discord |
 |---|---|---|---|
-| `header` | `text`, `level` (2–4) | `<h2>`–`<h4>` | `## **text**` (level capped at 3) |
-| `paragraph` | `text` (supports the mini-markdown in §5) | rich text | markdown text |
+| `header` | `text`, `level` (2–4) | `<h2>`–`<h4>` | top level: **starts a new embed** with this title; in a section: `## text` |
+| `paragraph` | `text` (supports the mini-markdown in §5) | rich text | markdown in the embed text |
 | `list` | `items[]`, `style` (`ordered`/`unordered`) | `<ul>`/`<ol>` | `1.` / `•` lines |
 | `code` | `code` | `<pre>` | ```` ``` ```` block |
-| `image` | `url` (or `file.url`), `caption` | `<img>` | posted on its own (image URL), or inside a section embed |
-| `alert` | `type` (`info`/`warning`/`success`/`danger`), `message` | colored box | `⚠️ **Alert:** message` |
+| `image` | `url` (or `file.url`), `caption` | `<img>` | image at the bottom of the current embed; images in a row form a gallery (§10.3) |
+| `alert` | `type` (`info`/`warning`/`success`/`danger`), `message` | colored box | `⚠️ message` |
 | `callout` | `type` (`info`/`tip`/`warning`/`important`/`new`), `title`, `message` | colored box | `💡 **title**\nmessage` |
-| `table` | `data` (array of rows, first row = header) | `<table>` | see [Known Issues](#14-limits-gotchas-and-known-issues) |
-| `separator` | — | `<hr>` | skipped |
-| `osrs_header` | `header`, `subheader`, `color` | styled banner | `**>>> header**\n*subheader*` |
-| `patch_notes_section` | `children[]` | red "Patch Notes" box | **red embed** |
-| `custom_section` | `title`, `tag`, `color`, `children[]` | colored box with tag badge | **blue embed** |
-| `quote`, `delimiter`, `raw` | — | rendered as a paragraph | `>` quote / `✦ ✦ ✦` / raw text |
+| `table` | `data` (array of rows, first row = header) | `<table>` | grid or list, see §10.4 |
+| `separator` | — | `<hr>` | top level: starts a new embed |
+| `osrs_header` | `header`, `subheader`, `color` | styled banner | top level: new embed titled `header`, `*subheader*` as its first line |
+| `patch_notes_section` | `children[]` | red "Patch Notes" box | red embed `🔧 PATCH NOTES` |
+| `custom_section` | `title`, `tag`, `color`, `children[]` | colored box with tag badge | embed `[TAG] Title` in the section's colour |
+| `quote`, `delimiter`, `raw` | — | rendered as a paragraph | `>` quote / `✦ ✦ ✦` / text with HTML removed |
 
 ---
 
 ## 5. Paragraph Formatting Syntax
 
-`paragraph.data.text` is plain text with a small markdown dialect. Both `UpdateRenderer::formatRichText()` (web) and `UpdateController::formatParagraphForDiscord()` (Discord) parse it **line by line** (`\n`):
+`paragraph.data.text` is plain text with a small markdown dialect. Both `UpdateRenderer::formatRichText()` (web) and `DiscordUpdateFormatter::formatParagraph()` (Discord) parse it **line by line** (`\n`). Blank lines are dropped on both:
 
 | Syntax | Website | Discord |
 |---|---|---|
-| `# Heading` / `## Heading` / `### Heading` | `<h2>` / `<h3>` / `<h4>` (one level down) | `# **Heading**` / `## **…**` / `### **…**` |
+| `# Heading` / `## Heading` / `### Heading` | `<h2>` / `<h3>` / `<h4>` (one level down) | passed through (Discord headings) |
 | `- item` or `* item` | `<ul><li>` | `• item` |
 | `  - nested` (2 spaces per level) | nested `<ul>` | `  • nested` (indented) |
 | `**bold**` | `<strong>` (primary color) | passed through (Discord bold) |
@@ -160,8 +162,6 @@ Quote contents use the same formatting, so a quote can hold lists, headings, bol
 HTML is escaped on the website (`e()`), so raw HTML in a paragraph shows up as text.
 
 > **Note: a paragraph can do the job of other components.** Because paragraph text understands headings, bullet lists, nested lists, bold, italics and inline code, a single `paragraph` block can replace separate `header` and `list` blocks. You can write a whole section's text as **one paragraph** instead of stacking header + list + paragraph components. It renders the same on the website and in Discord, and it is much easier to write by hand or paste into the importer (§15). See the sections-only example in §15.3.
-
-Example paragraph text:
 
 Example paragraph text:
 
@@ -195,7 +195,7 @@ Sections are **container blocks**. Their `data.children` array holds normal bloc
 ```
 
 - `tag`: short label shown as a badge (default `SECTION`).
-- `color`: `primary` | `gold` | `blue` | `green` | `purple` | `orange`. **Only used on the website.** Discord always uses blue (`5814783`).
+- `color`: `primary` | `gold` | `blue` | `green` | `purple` | `orange`. Used on the website and as the Discord embed colour.
 
 ### `patch_notes_section`
 
@@ -208,7 +208,9 @@ Sections are **container blocks**. Their `data.children` array holds normal bloc
 }
 ```
 
-It has a fixed title. On the website this is a "Patch Notes" box with a wrench icon. On Discord it is `🔧 PATCH NOTES` in red (`15158332`).
+It has a fixed title. On the website this is a "Patch Notes" box with a wrench icon. On Discord it is `🔧 PATCH NOTES` in red (`#E74C3C`).
+
+> **You don't need sections to keep a Discord post in order.** Sections are for grouping and colour. Order is kept for everything (see §10), and content outside sections is sent as embeds too.
 
 ---
 
@@ -435,7 +437,10 @@ Example `latest` response:
 
 ## 10. Discord Webhook Sender
 
-Entry point: `POST /admin/updates/{update}/send-to-discord` → `UpdateController@sendToDiscord`.
+Entry point: `POST /admin/updates/{update}/send-to-discord` → `UpdateController@sendToDiscord`. It uses two classes:
+
+- `App\Services\Updates\DiscordUpdateFormatter` turns the blocks into the **ordered list of messages** to send. It is pure PHP, so it can be unit tested: `vendor/bin/phpunit tests/Unit/DiscordUpdateFormatterTest.php`.
+- `App\Services\Updates\DiscordWebhookSender` posts **one message at a time**.
 
 ### 10.1 Webhook lookup
 
@@ -443,139 +448,149 @@ Entry point: `POST /admin/updates/{update}/send-to-discord` → `UpdateControlle
 $webhooks = $this->discordWebhook->getActiveWebhooks('update.published');
 ```
 
-`DiscordWebhookService::getActiveWebhooks()` caches the result for **300 seconds** under `webhooks.update.published`. `WebhookController` calls `clearCache()` after every create, update, delete or toggle, so changes in the admin show up right away. If no webhook is found, the admin gets redirected with an error.
+`DiscordWebhookService::getActiveWebhooks()` caches the result for **300 seconds** under `webhooks.update.published`. `WebhookController` calls `clearCache()` after every create, update, delete or toggle. If no webhook is found, the admin gets redirected with an error.
 
-### 10.2 Message order (per webhook)
+### 10.2 How order is kept
 
-Every webhook gets this **ordered sequence of separate POSTs**:
+Earlier versions posted every piece (header, each text run, each image, each section, footer) as its own webhook call, without Discord's `wait` option. Discord then answers right away, before the message is stored, so posts sent close together could appear **out of order**. Images in a row were the worst case.
+
+Now:
+
+1. **The whole update is built first**, as a list of embeds. The embeds are packed into as few messages as possible: up to **10 embeds and 6000 embed characters per message**. Inside one message, Discord always shows the embeds in order.
+2. **Each message is sent with `?wait=true`.** Discord only answers once the message exists, and the next message is not sent until then.
+3. **The send stops at the first failure** for a webhook. The admin message says how far it got, for example `after 1 of 3 message(s)`, and gives Discord's own error text.
+
+A typical update is now **2 or 3 messages** instead of 10–40:
 
 ```
-1. HEADER   (plain content)   📢 **New Update: <title>**
-                              **Category:** <category>   (if set)
-                              **Author:** <author>       (if set)
-
-2. BODY     (sendContentBlocksToDiscord) walks the top-level blocks in order:
-              ├─ text-like block      → appended to a text buffer
-              ├─ image                → flush buffer, then post the image URL (+ *caption*)
-              ├─ table                → flush buffer, then post a 📊 code-block table
-              └─ custom_section /
-                 patch_notes_section  → flush buffer, then post an EMBED (see 10.4)
-            any text left in the buffer at the end is posted
-
-3. FOOTER   (plain content)   🔗 **Read full update:** https://…/updates/<slug>
+Message 1   content: 📢 **New Update: <title>**  (+ Category / Author)
+            embeds:  first ≤10 embeds of the post
+Message 2…  embeds:  the next embeds (only for long posts)
+Last        content: 🔗 **Read full update:** <link>
 ```
 
-If any step fails after its retries, the remaining steps for **that webhook** stop (an exception is thrown). For example, the footer is not sent if the body failed, so messages never arrive out of order. Other webhooks still get their messages. The admin sees `Update sent to N Discord webhook(s) successfully!`, plus any per-webhook errors.
+Every message has `allowed_mentions: { parse: [] }`, so `@everyone`, `@here`, roles or users written in an update **never ping**.
 
-### 10.3 Text buffering and splitting
+### 10.3 Blocks → embeds
 
-Text-like blocks (`header`, `paragraph`, `list`, `code`, `alert`, `callout`, `osrs_header`, `quote`, `delimiter`, `raw`) are converted by `convertBlockToDiscord()` and joined with `\n\n` into one buffer. This sends as few messages as possible.
+The formatter walks the top-level blocks in order:
 
-When the buffer is flushed, `splitDiscordMessage($text, 1900)` breaks it into chunks of **1900 characters or less** (Discord's limit is 2000) at **line boundaries**. A single line longer than 1900 characters is cut hard.
+| Block | What happens |
+|---|---|
+| `custom_section` | New embed titled `[TAG] Title` in the section's `color`. Its children are added to it |
+| `patch_notes_section` | New red embed titled `🔧 PATCH NOTES` |
+| `header` (top level) | New embed with the header text as its title (gold, `#D4A574`) |
+| `osrs_header` (top level) | New embed titled with `header`, `*subheader*` as its first line |
+| `separator` (top level) | Ends the current embed; the next content starts a new one |
+| text blocks (`paragraph`, `list`, `code`, `alert`, `callout`, `quote`, `table`, …) | Added to the current embed's description, separated by a blank line. Outside sections they go into a gold embed |
+| `image` | Shown at the **bottom** of the current embed. The caption goes in the embed footer |
 
-### 10.4 Section → Embed conversion (`sendSectionAsEmbed`)
+Rules that keep the visual order right:
 
-| Embed field | `custom_section` | `patch_notes_section` |
-|---|---|---|
-| `title` | `"[TAG] Title"` (or just `Title` if there is no tag) | `"🔧 PATCH NOTES"` |
-| `color` | `5814783` (#58B9FF blue) | `15158332` (#E74C3C red) |
-| `description` | text from all non-image children, joined with `\n\n` | same |
-| `image` | **first** image child | same |
-| `footer.text` | caption of the first image (HTML stripped) | same |
+- **Text after an image starts a new embed** (untitled, same colour), so the text never moves above the image.
+- **Images in a row form a gallery.** Up to 4 images are sent as embeds sharing the same `url` (the update link plus `?gallery=N`), which Discord shows as one image grid. Their captions are joined with ` · ` in the footer. A 5th image starts a new gallery, and a gallery is never split across two messages.
+- **Long text** is split into several embeds at line breaks (each at most 4000 characters). A ```` ``` ```` code block cut in two is closed and reopened, so it never breaks.
+- **Relative image paths** (`/assets/updates/x.png`) are made absolute with the site's `url('/')`. **`APP_URL` must be the public address**, or Discord cannot load the images.
 
-Rules:
-- Children are converted with the same `convertBlockToDiscord()` used for top-level text, so paragraph markdown (§5) works inside embeds.
-- The description is cut to **4000 characters** plus `...` (Discord's limit is 4096). An empty section shows `No content`.
-- Relative image URLs (`/assets/updates/x.png`) become absolute with Laravel's `url()`. **`APP_URL` must be a public address**, or Discord cannot load the images.
-- **Each extra image** is sent as its own embed after the main one. It uses the same color, has no title, and shows the caption as an italic `description`.
+### 10.4 Tables
 
-Payload sent for the custom section from §7:
+Discord has no table markdown, so tables are turned into text. Rows come from `data.data`, which is what the editor saves; older content with `data.content` also works. The first row is the heading row.
 
-```json
-{
-  "embeds": [
-    {
-      "title": "[NEW] New Boss: The Ember Wyrm",
-      "description": "The **Ember Wyrm** lurks deep in the Volcanic Caverns.\n\n## **Drops**\n\n• Ember scale (`1/256`)\n• Wyrm fang\n  • Used to craft the *Ember blade*\n• Pet: Baby wyrm",
-      "color": 5814783,
-      "image": { "url": "https://your-domain.com/assets/updates/ember_wyrm.png" },
-      "footer": { "text": "The Ember Wyrm in its lair" }
-    }
-  ]
-}
-```
+- **Narrow tables** (the full row fits in **56 characters**) become an aligned monospace grid in a code block:
 
-…followed by:
+  ```
+  Item         | Price
+  -------------+------
+  Abyssal whip | 2.5m
+  Dragon claws | 40m
+  ```
 
-```json
-{
-  "embeds": [
-    {
-      "color": 5814783,
-      "image": { "url": "https://your-domain.com/assets/updates/ember_drops.png" },
-      "description": "*Unique drops*"
-    }
-  ]
-}
-```
+  Cells longer than 24 characters are shortened with `…`.
 
-### 10.5 Retry and rate limiting (`sendDiscordMessageWithRetry`)
+- **Wider tables** become a list with **one line per row**. The first column is the bold label, and the other cells are shown as `Heading: value`, with empty cells left out:
+
+  ```
+  • **Gorthak, The Ogre King** — Location: Orc Stronghold · Requirement: Warchief's Key · Unique drop: Omni Cape piece
+  • **Arachnyx** — Location: Araxxi Lair · Requirement: Brood Key
+  ```
+
+  A code block wider than about 56 characters wraps inside the embed on desktop (and sooner on phones), which breaks the columns. The list stays readable everywhere.
+
+### 10.5 Sending, retries and rate limits (`DiscordWebhookSender`)
 
 ```php
-Http::timeout(10)->post($webhookUrl, $payload);
+Http::timeout(20)->post($webhookUrl . '?wait=true', $payload);
 ```
 
-- Up to **3 attempts** per message.
-- **Success (2xx):** sleep **350 ms**, then continue. This keeps a long post under Discord's per-webhook rate limit (about 5 requests per 2 seconds).
-- **429 Too Many Requests:** wait `Retry-After` seconds (default 1s, **max 5s**), then retry.
-- **Other errors or exceptions:** wait 500 ms, then retry.
-- Returns `false` after 3 failed attempts, which stops that webhook's sequence (§10.2).
+| Discord answers | What the sender does |
+|---|---|
+| `200` + message | Done; the next message is sent |
+| `429` (rate limited) | Waits `retry_after` from the reply (at most 60 s), then sends the same message again |
+| `5xx` | Waits 2, 4, 8 s, then tries again (up to 4 attempts) |
+| `4xx` (bad payload, deleted webhook…) | Stops at once; the admin sees Discord's error, e.g. `Invalid Form Body: {"embeds":…}` |
+| no answer (connection error) | Tries again. A **timeout** is retried only once, since Discord may have stored the message and a second try could post it twice |
 
-> The request is **synchronous**. A long post with many sections and images can take several seconds, because of the 350 ms pause per message. Keep this in mind for PHP `max_execution_time`.
+It also reads the `X-RateLimit-Remaining` and `X-RateLimit-Reset-After` headers, and waits before the next call when the webhook's allowance is used up. `sendToDiscord` raises PHP's time limit to 300 s for long posts.
 
 ### 10.6 Calling the sender from your own code
 
-The block-conversion helpers are `private` to `UpdateController`. To send an update outside the admin UI (from a command or job, for example), call the controller action through the container:
-
 ```php
-$controller = app(\App\Http\Controllers\Admin\UpdateController::class);
-$controller->sendToDiscord(\App\Models\Update::where('slug', 'the-ember-update')->firstOrFail());
+use App\Services\Updates\DiscordUpdateFormatter;
+use App\Services\Updates\DiscordWebhookSender;
+
+$update = \App\Models\Update::where('slug', 'the-ember-update')->firstOrFail();
+$messages = (new DiscordUpdateFormatter())->build(
+    json_decode($update->content, true)['blocks'] ?? [],
+    [
+        'title' => $update->title,
+        'category' => $update->category,
+        'author' => $update->author,
+        'url' => route('updates.show', $update->slug),
+        'base_url' => url('/'),
+    ]
+);
+
+// Inspect without sending:
+dump($messages);
+
+// Or send to one webhook:
+$sender = app(DiscordWebhookSender::class);
+foreach ($messages as $payload) {
+    $sender->send('https://discord.com/api/webhooks/…', $payload); // returns the created message (with 'id')
+}
 ```
 
-For a standalone embed, use `DiscordWebhookService::sendNotification()`. It sends one payload to every active webhook for an event, with 2 attempts:
+For a one-off embed to every active webhook of an event, `DiscordWebhookService::sendNotification()` still exists (used by promotions). It does not use `?wait=true`.
 
-```php
-app(\App\Services\DiscordWebhookService::class)->sendNotification('update.published', [
-    'content' => '📢 Quick announcement',
-    'embeds'  => [[
-        'title'       => '[INFO] Server Maintenance',
-        'description' => "Servers restart at **12:00**.\n• Expected downtime: `10 min`",
-        'color'       => 5814783,
-        'footer'      => ['text' => 'Aragon Team'],
-        'timestamp'   => now()->toIso8601String(),
-    ]],
-]);
-```
+### 10.7 Testing with a test webhook
+
+The Discord button on each row of the updates list is a split button:
+
+- **The Discord icon** sends to the **live** webhooks (every active `update.published` webhook), after a confirmation.
+- **The arrow next to it** opens a menu:
+  - *Send to live webhooks*: same as the icon.
+  - *Send to test webhook…*: opens a modal where you paste one webhook URL. The update is sent exactly as the live button would send it, but **only to that URL**.
+
+How the test send works (`UpdateController@sendToDiscordTest`):
+
+- The URL must look like `https://discord.com/api/webhooks/<id>/<token>`. `discordapp.com`, `ptb.` / `canary.` and `/api/v10/` forms are also accepted. Anything else is rejected before Discord is called, and the modal reopens with the error.
+- The URL is **not stored or logged on the server**. Ticking *Remember this webhook in this browser* keeps it in the browser's `localStorage` (`aragon.updates.testWebhook`), so the modal is pre-filled next time. Untick it to forget the URL.
+- The result shows as the usual green/red banner, for example `Update sent to the test webhook (2 message(s)). The live webhooks were not used.`
+
+A good setup is a private channel with its own webhook. Send every new update there first, check it, then use the live button.
 
 ---
 
 ## 11. Example: What Discord Receives
 
-For the post in §7, every `update.published` webhook receives **7 messages** in this order:
+For the post in §7, every `update.published` webhook receives **2 messages**:
 
-| # | Kind | Content |
-|---|---|---|
-| 1 | text | `📢 **New Update: The Ember Update**`<br>`**Category:** Game Update`<br>`**Author:** Aragon Team` |
-| 2 | text | buffered `osrs_header` + `paragraph` + `callout`:<br>`**>>> The Ember Update**`<br>`*A new boss, a new skill cape, and lots of fixes*`<br><br>`Welcome adventurers! This week brings one of our **biggest** updates yet.`<br><br>`Read on for all the details.`<br><br>`✨ **Double XP Weekend**`<br>`Starts Friday at 18:00 server time.` |
-| 3 | embed (blue) | `[NEW] New Boss: The Ember Wyrm` + description + `ember_wyrm.png` + footer caption |
-| 4 | embed (blue) | `ember_drops.png` + `*Unique drops*` |
-| 5 | embed (red) | `🔧 PATCH NOTES`<br>`### **Bug Fixes**`<br>`• Fixed bank tabs resetting on logout`<br>`• Fixed an issue where the GE showed wrong prices`<br>`## **Balance**`<br>`• Whip accuracy *slightly* reduced in PvP` |
-| 6 | text | `⚠️ **Alert:** Servers restart at 12:00 for roughly 10 minutes.` (the remaining buffer) |
-| 7 | text | `🔗 **Read full update:** https://your-domain.com/updates/the-ember-update` |
+| Message | Content |
+|---|---|
+| 1 | Header `📢 **New Update: The Ember Update**` / `**Category:** Game Update` / `**Author:** Aragon Team`, then 4 embeds:<br>1. gold `The Ember Update`: `*A new boss, a new skill cape, and lots of fixes*`, the welcome paragraph, `✨ **Double XP Weekend**` + its message<br>2. orange `[NEW] New Boss: The Ember Wyrm`: the boss paragraph (with `## Drops` and the bullet list), then **both images as one gallery** (`ember_wyrm.png`, `ember_drops.png`), footer `The Ember Wyrm in its lair · Unique drops`<br>3. red `🔧 PATCH NOTES`: `### Bug Fixes`, the two fixes, `## Balance` and its bullet<br>4. gold, untitled: `⚠️ Servers restart at 12:00 for roughly 10 minutes.` |
+| 2 | `🔗 **Read full update:** https://your-domain.com/updates/the-ember-update` |
 
-(Messages 2 and 6 are the text buffer flushing before and after the sections. A buffer over 1900 characters would split into more messages.)
-
-> Note that `formatParagraphForDiscord` joins separate lines with a **blank line** (`\n\n`) between them, while list items stay together. This is why "Welcome…" and "Read on…" appear as separate paragraphs in Discord.
+The second gallery image counts as its own embed in the 10-per-message limit, so message 1 holds 5 embed objects in total.
 
 ---
 
@@ -622,7 +637,8 @@ All routes are under `/admin`, using the `auth` + `owner` middleware and named `
 | PATCH | `/admin/updates/{update}/toggle-publish` | Sets `published_at` when first published |
 | PATCH | `/admin/updates/{update}/toggle-featured` | |
 | PATCH | `/admin/updates/{update}/toggle-pinned` | |
-| POST | `/admin/updates/{update}/send-to-discord` | §10 |
+| POST | `/admin/updates/{update}/send-to-discord` | §10: send to every active `update.published` webhook |
+| POST | `/admin/updates/{update}/send-to-discord-test` | §10.7: send to one webhook URL typed in (`webhook_url`), for testing |
 | POST | `/admin/updates/{update}/notify-client-update` | §12 |
 | POST | `/admin/updates/upload-image` | `image` (jpeg/png/jpg/gif/webp, ≤ 5 MB) → saved to `public/assets/updates/`, returns `{ "success": true, "url": "/assets/updates/<file>" }` |
 
@@ -636,29 +652,22 @@ Public pages: `GET /updates` (list) and `GET /updates/{slug}` (`updates.show`, a
 
 | Item | Discord limit | Code |
 |---|---|---|
-| Message `content` | 2000 chars | split at 1900 |
-| Embed `description` | 4096 chars | cut at 4000 + `...` |
-| Table inside an embed | — | only added if `description + table < 4000` |
+| Message `content` | 2000 chars | the header is cut at 2000 |
+| Embeds per message | 10 | packed up to 10 |
+| Embed characters per message (title + description + footer) | 6000 | packed up to 6000 |
+| Embed `description` | 4096 chars | split at 4000 into more embeds |
+| Embed `title` | 256 chars | cut with `…` |
+| Images in one gallery | 4 | a 5th image starts a new gallery |
 
 **Gotchas**
 
 - **Sending is manual.** Publishing an update does not post it to Discord.
 - **Sending twice posts twice.** Nothing tracks whether an update was already sent.
-- **Section `color` does not affect Discord.** `custom_section` is always blue and `patch_notes_section` is always red.
-- **No nested sections.** The editor blocks them, and sections inside `children` are not handled by the Discord converter.
-- **`separator` is dropped** in Discord.
-- **HTML in captions** is removed with `strip_tags`. HTML in paragraph text is **not** removed for Discord (but is escaped on the website).
+- **Images must be reachable by Discord.** Relative paths use `APP_URL`; on `localhost` the images are blank in Discord.
+- **No nested sections.** The editor blocks them, and the formatter skips a section found inside another section's `children`.
+- **HTML is removed** from headers, list items, captions, table cells and `raw` blocks. Paragraph text is sent as written (Discord shows HTML tags as text).
+- **Mentions never ping** in update posts (`allowed_mentions` is empty). The *Notify Client Update* message is the only one that can ping, and only the role you enter.
 - **Webhook cache:** if you change the `webhooks` table directly in the database (not through the admin UI), call `app(DiscordWebhookService::class)->clearCache()` or wait 5 minutes.
-
-**Known issue: tables are not sent to Discord**
-
-The editor and `UpdateRenderer::renderTable()` store and read table rows in **`data.data`**:
-
-```json
-{ "type": "table", "data": { "data": [["Item", "Price"], ["Whip", "2.5m"]] } }
-```
-
-But `formatTableForDiscord()` / `formatTableForEmbed()` read **`data.content`** and **`data.withHeadings`**. Tables made in the admin editor therefore come out empty and are **skipped in Discord** without any error. To fix this, read `$data['data'] ?? $data['content'] ?? []` in both formatters and treat the first row as the heading row (as the website does).
 
 ---
 
@@ -806,16 +815,12 @@ This post uses **only `custom_section` blocks**. Every section holds **only `par
 
 **On Discord** (after you press *Send to Discord*), each webhook receives:
 
-| # | Kind | Content |
-|---|---|---|
-| 1 | text | `📢 **New Update: Winter Wonderland Update**` + category + author |
-| 2 | embed (blue) | `[EVENT] Winter Wonderland Event`: the paragraph as description, `winter_square.png` as image, caption in the footer |
-| 3 | embed (blue) | `winter_rewards.png` with `*Event reward cosmetics*` |
-| 4 | embed (blue) | `[NEW] Frozen Citadel: Hard Mode` + `citadel_hard.png` |
-| 5 | embed (blue) | `[QOL] Quality of Life` (text only) |
-| 6 | text | `🔗 **Read full update:** …/updates/winter-wonderland-update` |
+| Message | Content |
+|---|---|
+| 1 | header text (`📢 **New Update: Winter Wonderland Update**` + category + author), then 4 embeds:<br>• blue `[EVENT] Winter Wonderland Event`: the paragraph, then **both images as one gallery**, captions `Edgeville covered in snow · Event reward cosmetics` in the footer<br>• purple `[NEW] Frozen Citadel: Hard Mode` + `citadel_hard.png`<br>• green `[QOL] Quality of Life` (text only) |
+| 2 | `🔗 **Read full update:** …/updates/winter-wonderland-update` |
 
-There are no loose text messages between the embeds, because nothing sits outside a section. This is why the sections-only layout gives the cleanest Discord post. (Remember that Discord embeds are always blue for `custom_section`, whatever `color` you set; see §14.)
+The whole post is **2 messages**.
 
 ### 15.4 Minimal import
 

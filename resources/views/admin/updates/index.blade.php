@@ -108,17 +108,28 @@
                                        title="Edit">
                                         <i class="fas fa-edit"></i>
                                     </a>
-                                    <form action="{{ route('admin.updates.send-to-discord', $update) }}" 
-                                          method="POST" 
-                                          class="inline"
-                                          onsubmit="return confirm('Send this update to Discord as a screenshot?');">
-                                        @csrf
-                                        <button type="submit" 
-                                                class="px-3 py-1 bg-indigo-600 hover:bg-indigo-700 text-white rounded transition-colors"
-                                                title="Send to Discord">
-                                            <i class="fab fa-discord"></i>
+                                    <div class="inline-flex">
+                                        <form action="{{ route('admin.updates.send-to-discord', $update) }}"
+                                              method="POST"
+                                              class="inline"
+                                              id="discordLiveForm-{{ $update->id }}"
+                                              onsubmit="return confirm('Send this update to all live Discord webhooks?');">
+                                            @csrf
+                                            <button type="submit"
+                                                    class="px-3 py-1 bg-indigo-600 hover:bg-indigo-700 text-white rounded-l transition-colors"
+                                                    title="Send to Discord (live webhooks)">
+                                                <i class="fab fa-discord"></i>
+                                            </button>
+                                        </form>
+                                        <button type="button"
+                                                class="px-2 py-1 bg-indigo-700 hover:bg-indigo-800 text-white rounded-r border-l border-indigo-900 transition-colors"
+                                                title="More Discord options"
+                                                data-update-id="{{ $update->id }}"
+                                                data-update-title="{{ $update->title }}"
+                                                onclick="openDiscordMenu(this)">
+                                            <i class="fas fa-caret-down text-xs"></i>
                                         </button>
-                                    </form>
+                                    </div>
                                     <form action="{{ route('admin.updates.destroy', $update) }}" 
                                           method="POST" 
                                           class="inline" 
@@ -203,7 +214,69 @@
     </div>
 </div>
 
-<div id="importModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
+<div id="discordMenu" class="hidden fixed z-50 w-60 bg-dragon-surface border border-dragon-border rounded-lg shadow-xl py-1">
+    <button type="button" onclick="discordMenuSendLive()" class="w-full text-left px-4 py-2 text-sm text-dragon-silver hover:bg-dragon-black">
+        <i class="fab fa-discord text-indigo-400 mr-2"></i> Send to live webhooks
+    </button>
+    <button type="button" onclick="openTestWebhookModal()" class="w-full text-left px-4 py-2 text-sm text-dragon-silver hover:bg-dragon-black">
+        <i class="fas fa-vial text-yellow-400 mr-2"></i> Send to test webhook…
+    </button>
+</div>
+
+<div id="testWebhookModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
+    <div class="bg-dragon-surface border border-dragon-border rounded-lg shadow-xl max-w-lg w-full mx-4">
+        <div class="px-6 py-4 border-b border-dragon-border">
+            <h3 class="text-xl font-bold text-dragon-silver">
+                <i class="fas fa-vial text-yellow-400 mr-2"></i>
+                Send to Test Webhook
+            </h3>
+            <p class="text-sm text-dragon-silver-dark mt-1">Update: <span id="testWebhookUpdateTitle" class="text-dragon-silver"></span></p>
+        </div>
+        <form id="testWebhookForm" method="POST" action="">
+            @csrf
+            <input type="hidden" name="test_update_id" id="testWebhookUpdateId" value="{{ old('test_update_id') }}">
+            <input type="hidden" id="testWebhookUpdateTitleOld" value="{{ old('test_update_title') }}" name="test_update_title">
+            <div class="px-6 py-4">
+                <p class="text-dragon-silver-dark text-sm mb-4">
+                    Sends this update exactly as the live button would, but only to the webhook below.
+                    The saved live webhooks are not used, and the URL is not saved on the server.
+                </p>
+
+                @error('webhook_url')
+                    <div class="mb-3 p-3 bg-red-600 text-red-100 rounded-lg text-sm">
+                        <i class="fas fa-exclamation-circle mr-1"></i> {{ $message }}
+                    </div>
+                @enderror
+
+                <label for="testWebhookUrl" class="block text-sm font-medium text-dragon-silver mb-2">Discord webhook URL</label>
+                <input type="url"
+                       name="webhook_url"
+                       id="testWebhookUrl"
+                       value="{{ old('webhook_url') }}"
+                       required
+                       autocomplete="off"
+                       spellcheck="false"
+                       class="w-full px-4 py-2 bg-dragon-black border border-dragon-border rounded-lg text-dragon-silver font-mono text-xs focus:border-dragon-red focus:outline-none"
+                       placeholder="https://discord.com/api/webhooks/123456789/abcdef...">
+
+                <label class="flex items-center mt-3 text-sm text-dragon-silver-dark">
+                    <input type="checkbox" id="testWebhookRemember" class="mr-2 rounded bg-dragon-black border-dragon-border">
+                    Remember this webhook in this browser
+                </label>
+            </div>
+            <div class="px-6 py-4 border-t border-dragon-border flex justify-end gap-3">
+                <button type="button" onclick="closeTestWebhookModal()" class="px-4 py-2 bg-dragon-black border border-dragon-border text-dragon-silver hover:bg-dragon-border rounded-lg transition-colors">
+                    Cancel
+                </button>
+                <button type="submit" class="px-4 py-2 bg-yellow-600 hover:bg-yellow-700 text-white rounded-lg transition-colors">
+                    <i class="fas fa-paper-plane mr-2"></i> Send test
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="importModal"class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
     <div class="bg-dragon-surface border border-dragon-border rounded-lg shadow-xl max-w-3xl w-full mx-4 max-h-[90vh] flex flex-col">
         <div class="px-6 py-4 border-b border-dragon-border flex items-center justify-between">
             <h3 class="text-xl font-bold text-dragon-silver">
@@ -296,6 +369,104 @@ document.getElementById('notifyModal').addEventListener('click', function(e) {
         closeNotifyModal();
     }
 });
+
+// ── Send to Discord dropdown + test webhook modal ───────────────────
+const TEST_WEBHOOK_STORAGE_KEY = 'aragon.updates.testWebhook';
+const TEST_WEBHOOK_ACTION = @json(route('admin.updates.send-to-discord-test', ['update' => '__ID__']));
+let discordMenuUpdate = null;
+
+function openDiscordMenu(button) {
+    const menu = document.getElementById('discordMenu');
+    if (!menu.classList.contains('hidden') && discordMenuUpdate && discordMenuUpdate.button === button) {
+        closeDiscordMenu();
+        return;
+    }
+    discordMenuUpdate = { id: button.dataset.updateId, title: button.dataset.updateTitle, button: button };
+
+    // Fixed position next to the arrow, so the table's horizontal scroll cannot clip it.
+    menu.classList.remove('hidden');
+    const rect = button.getBoundingClientRect();
+    const left = Math.min(rect.right - menu.offsetWidth, window.innerWidth - menu.offsetWidth - 8);
+    let top = rect.bottom + 4;
+    if (top + menu.offsetHeight > window.innerHeight - 8) {
+        top = rect.top - menu.offsetHeight - 4;
+    }
+    menu.style.left = Math.max(8, left) + 'px';
+    menu.style.top = top + 'px';
+}
+
+function closeDiscordMenu() {
+    document.getElementById('discordMenu').classList.add('hidden');
+}
+
+function discordMenuSendLive() {
+    closeDiscordMenu();
+    const form = discordMenuUpdate && document.getElementById('discordLiveForm-' + discordMenuUpdate.id);
+    if (form && confirm('Send this update to all live Discord webhooks?')) {
+        form.submit();
+    }
+}
+
+function openTestWebhookModal(updateId, updateTitle) {
+    closeDiscordMenu();
+    const id = updateId || (discordMenuUpdate && discordMenuUpdate.id);
+    const title = updateTitle || (discordMenuUpdate && discordMenuUpdate.title) || '';
+    if (!id) return;
+
+    document.getElementById('testWebhookForm').action = TEST_WEBHOOK_ACTION.replace('__ID__', id);
+    document.getElementById('testWebhookUpdateId').value = id;
+    document.getElementById('testWebhookUpdateTitleOld').value = title;
+    document.getElementById('testWebhookUpdateTitle').textContent = title;
+
+    const input = document.getElementById('testWebhookUrl');
+    const saved = localStorage.getItem(TEST_WEBHOOK_STORAGE_KEY);
+    if (!input.value && saved) {
+        input.value = saved;
+    }
+    document.getElementById('testWebhookRemember').checked = !!saved;
+
+    document.getElementById('testWebhookModal').classList.remove('hidden');
+    input.focus();
+    input.select();
+}
+
+function closeTestWebhookModal() {
+    document.getElementById('testWebhookModal').classList.add('hidden');
+}
+
+document.getElementById('testWebhookForm').addEventListener('submit', function () {
+    const url = document.getElementById('testWebhookUrl').value.trim();
+    if (document.getElementById('testWebhookRemember').checked) {
+        localStorage.setItem(TEST_WEBHOOK_STORAGE_KEY, url);
+    } else {
+        localStorage.removeItem(TEST_WEBHOOK_STORAGE_KEY);
+    }
+});
+
+document.getElementById('testWebhookModal').addEventListener('click', function (e) {
+    if (e.target === this) {
+        closeTestWebhookModal();
+    }
+});
+
+document.addEventListener('click', function (e) {
+    const menu = document.getElementById('discordMenu');
+    if (!menu.classList.contains('hidden') && !menu.contains(e.target) && !e.target.closest('[data-update-id]')) {
+        closeDiscordMenu();
+    }
+});
+window.addEventListener('scroll', closeDiscordMenu, true);
+window.addEventListener('resize', closeDiscordMenu);
+document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+        closeDiscordMenu();
+        closeTestWebhookModal();
+    }
+});
+
+@if($errors->has('webhook_url') && old('test_update_id'))
+    openTestWebhookModal(@json(old('test_update_id')), @json(old('test_update_title')));
+@endif
 
 // ── Import Update modal ─────────────────────────────────────────────
 const IMPORT_EXAMPLE = {
