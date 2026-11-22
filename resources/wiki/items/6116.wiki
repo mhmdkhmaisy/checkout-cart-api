@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster.
 status: published
 ===
-**Soulbane Helm** is an item worn in the head slot.
+**Soulbane Helm** is an item worn in the head slot. It is part of the [[Soulbane Set]].
 
 {{stats item=6116}}
 

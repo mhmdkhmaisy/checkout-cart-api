@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster and a Starter Zone reward.
 status: published
 ===
-**Goolops helm** is an item worn in the head slot.
+**Goolops helm** is an item worn in the head slot. It is part of the [[Goolops Set]].
 
 {{stats item=3886}}
 

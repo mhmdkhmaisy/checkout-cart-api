@@ -13,6 +13,6 @@ status: published
 ## How to get it
 
 - Can be found in the [[item:16595]] (2 at a time).
-- Can be found in the **Mythical Pet Box**.
+- Can be found in the [[item:9329]].
 
 {{droppedby item=10600}}

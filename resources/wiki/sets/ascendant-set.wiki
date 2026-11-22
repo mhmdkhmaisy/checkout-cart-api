@@ -1,0 +1,29 @@
+title: Ascendant Set
+slug: ascendant-set
+category: Sets
+summary: The 5 pieces of the Ascendant Set and its weapons and where they come from.
+status: published
+===
+The **Ascendant Set** is an armour set of 5 pieces. It is the reward armour of the Advanced book of [[Adventure Tasks]]: five of its tasks give one piece each, and three Expert tasks give the Ascendant weapons. There is no extra effect for wearing all of it: the strength is in each piece.
+
+![The full Ascendant Set, worn](/assets/wiki/images/sets/ascendant-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:16480]] | full helmet |
+| [[item:16484]] | platebody |
+| [[item:16485]] | legs |
+| [[item:16486]] | gloves |
+| [[item:16479]] | boots |
+
+## Weapons
+
+Made or found with the set, not part of it:
+
+- [[item:16475]]
+- [[item:16476]]
+- [[item:16478]]
+
+Each piece's page says where it comes from.

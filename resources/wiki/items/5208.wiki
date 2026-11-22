@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster and found in the Skilling Box and Poke Raid Box.
 status: published
 ===
-**Thor Boots** is an item worn in the feet slot.
+**Thor Boots** is an item worn in the feet slot. It is part of the [[Thor Set]].
 
 {{stats item=5208}}
 

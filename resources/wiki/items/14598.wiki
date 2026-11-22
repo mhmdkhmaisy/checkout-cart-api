@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, dropped by 3 monsters and found in the Starter Box.
 status: published
 ===
-**Dormant Gloves** is an item worn in the hands slot.
+**Dormant Gloves** is an item worn in the hands slot. It is part of the [[Dormant Set]].
 
 {{stats item=14598}}
 

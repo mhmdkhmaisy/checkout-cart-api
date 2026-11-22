@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, dropped by 1 monster.
 status: published
 ===
-**Silent Whisperer gloves** is an item worn in the hands slot.
+**Silent Whisperer gloves** is an item worn in the hands slot. It is part of the [[Silent Whisperer Set]].
 
 {{stats item=7610}}
 

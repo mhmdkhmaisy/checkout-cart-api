@@ -1,0 +1,21 @@
+title: Spikerz Set
+slug: spikerz-set
+category: Sets
+summary: The 5 pieces of the Spikerz Set and where they come from.
+status: published
+===
+The **Spikerz Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:512|Spikerz]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Spikerz Set, worn](/assets/wiki/images/sets/spikerz-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:3955]] | full helmet |
+| [[item:3825]] | platebody |
+| [[item:3851]] | legs |
+| [[item:4036]] | gloves |
+| [[item:3248]] | boots |
+
+Each piece's page says where it comes from.

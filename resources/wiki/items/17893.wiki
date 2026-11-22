@@ -4,6 +4,6 @@ category: Items
 summary: Gloves, sold in the Prestige Points Store.
 status: published
 ===
-**Deluxe Stoner Gloves** is an item worn in the hands slot. No shop players can reach sells it today.
+**Deluxe Stoner Gloves** is an item worn in the hands slot. It is part of the [[Deluxe Stoner Set]]. No shop players can reach sells it today.
 
 {{stats item=17893}}

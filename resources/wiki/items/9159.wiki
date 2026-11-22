@@ -16,7 +16,7 @@ status: published
 - Can be found in the [[item:16595]] (1,000 at a time).
 - Can be found in the [[item:17878]] (20 or 150 at a time).
 - Can be found in the [[item:9119]] (10 or 25 or 50 or 100 at a time).
-- Can be found in the **Mythical Pet Box** (250 at a time).
+- Can be found in the [[item:9329]] (250 at a time).
 - Can be found in the [[item:11585]] (500 at a time).
 - Can be found in the [[item:9402]] (250 at a time).
 - Can be found in the [[item:9403]] (100 or 200 at a time).

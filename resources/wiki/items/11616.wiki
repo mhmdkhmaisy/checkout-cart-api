@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, dropped by 1 monster.
 status: published
 ===
-**Mustachio platebody** is an item worn in the body slot.
+**Mustachio platebody** is an item worn in the body slot. It is part of the [[Mustachio Set]].
 
 {{stats item=11616}}
 

@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster.
 status: published
 ===
-**Mustachio boots** is an item worn in the feet slot.
+**Mustachio boots** is an item worn in the feet slot. It is part of the [[Mustachio Set]].
 
 {{stats item=11626}}
 

@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, dropped by 1 monster.
 status: published
 ===
-**Silent Whisperer platebody** is an item worn in the body slot.
+**Silent Whisperer platebody** is an item worn in the body slot. It is part of the [[Silent Whisperer Set]].
 
 {{stats item=7607}}
 

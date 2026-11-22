@@ -1,0 +1,21 @@
+title: Goku Set
+slug: goku-set
+category: Sets
+summary: The 5 pieces of the Goku Set and where they come from.
+status: published
+===
+The **Goku Set** is an armour set of 5 pieces. Every piece is sold in the [[Loyalty Points Store]] for 200,000 Loyalty Points. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Goku Set, worn](/assets/wiki/images/sets/goku-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:13272]] | full helmet |
+| [[item:13274]] | platebody |
+| [[item:13273]] | legs |
+| [[item:13271]] | gloves |
+| [[item:13275]] | boots |
+
+Each piece's page says where it comes from.

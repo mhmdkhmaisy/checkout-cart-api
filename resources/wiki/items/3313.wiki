@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, dropped by 1 monster and found in the Fortune Box.
 status: published
 ===
-**Corrupt Platebody** is an item worn in the body slot.
+**Corrupt Platebody** is an item worn in the body slot. It is part of the [[Corrupt Set]].
 
 {{stats item=3313}}
 

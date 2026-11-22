@@ -4,7 +4,7 @@ category: Items
 summary: Pet, found in the Mythical Pet Box and Legendary Pet Mystery Box.
 status: published
 ===
-**Celestial Djinn Pet** is a pet. While it follows you, it gives the effects below. It can be found in the [[item:9323]] and **Mythical Pet Box**.
+**Celestial Djinn Pet** is a pet. While it follows you, it gives the effects below. It can be found in the [[item:9323]] and [[item:9329]].
 
 ## Effects
 

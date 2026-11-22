@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster.
 status: published
 ===
-**Ikelis Boots** is an item worn in the feet slot.
+**Ikelis Boots** is an item worn in the feet slot. It is part of the [[Ikelis Set]].
 
 {{stats item=6941}}
 

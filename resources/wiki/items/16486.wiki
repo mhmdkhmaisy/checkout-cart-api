@@ -4,6 +4,6 @@ category: Items
 summary: Gloves.
 status: published
 ===
-**Ascendant Gloves** is an item worn in the hands slot. A reward for the [[item:9391]] task "Medium Slayer Task" (25 tasks).
+**Ascendant Gloves** is an item worn in the hands slot. It is part of the [[Ascendant Set]]. A reward for the [[item:9391]] task "Medium Slayer Task" (25 tasks).
 
 {{stats item=16486}}

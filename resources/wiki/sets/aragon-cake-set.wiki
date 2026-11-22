@@ -1,0 +1,21 @@
+title: Aragon Cake Set
+slug: aragon-cake-set
+category: Sets
+summary: The 5 pieces of the Aragon Cake Set and where they come from.
+status: published
+===
+The **Aragon Cake Set** is an armour set of 5 pieces. Every piece came out of the [[item:11543]] during the July 2026 Donation Campaign, which has ended: only players who still have a cake can get one now. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Aragon Cake Set, worn](/assets/wiki/images/sets/aragon-cake-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:11544]] | full helmet |
+| [[item:11545]] | body |
+| [[item:11546]] | legs |
+| [[item:11547]] | gloves |
+| [[item:11548]] | boots |
+
+Each piece's page says where it comes from.

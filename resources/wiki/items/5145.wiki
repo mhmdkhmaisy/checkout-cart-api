@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, dropped by 1 monster and a Starter Zone reward.
 status: published
 ===
-**Infernal Mage Body** is an item worn in the body slot.
+**Infernal Mage Body** is an item worn in the body slot. It is part of the [[Infernal Mage Set]].
 
 {{stats item=5145}}
 

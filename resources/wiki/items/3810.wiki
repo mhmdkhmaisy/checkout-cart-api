@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster.
 status: published
 ===
-**Diablo Helmet** is an item worn in the head slot.
+**Diablo Helmet** is an item worn in the head slot. It is part of the [[Diablo Set]].
 
 {{stats item=3810}}
 

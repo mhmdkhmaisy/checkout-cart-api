@@ -1,0 +1,21 @@
+title: Osirian Set
+slug: osirian-set
+category: Sets
+summary: The 5 pieces of the Osirian Set and where they come from.
+status: published
+===
+The **Osirian Set** is an armour set of 5 pieces. Every piece is sold in the [[Tomb of Osiris Shop]] for 150 Tomb of Osiris Points. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Osirian Set, worn](/assets/wiki/images/sets/osirian-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9710]] | full helmet |
+| [[item:7039]] | platebody |
+| [[item:7619]] | legs |
+| [[item:7621]] | gloves |
+| [[item:7670]] | boots |
+
+Each piece's page says where it comes from.

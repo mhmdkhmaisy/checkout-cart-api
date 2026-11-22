@@ -4,6 +4,6 @@ category: Items
 summary: Boots.
 status: published
 ===
-**Ascendant Boots** is an item worn in the feet slot. A reward for the [[item:9391]] task "Complete Blood Slayer Tasks" (20 tasks).
+**Ascendant Boots** is an item worn in the feet slot. It is part of the [[Ascendant Set]]. A reward for the [[item:9391]] task "Complete Blood Slayer Tasks" (20 tasks).
 
 {{stats item=16479}}

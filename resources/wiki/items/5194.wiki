@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster and found in the Skilling Box, Fortune Box and more.
 status: published
 ===
-**Morphing boots** is an item worn in the feet slot.
+**Morphing boots** is an item worn in the feet slot. It is part of the [[Morphing Set]].
 
 {{stats item=5194}}
 

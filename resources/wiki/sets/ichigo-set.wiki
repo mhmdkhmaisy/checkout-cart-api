@@ -1,0 +1,20 @@
+title: Ichigo Set
+slug: ichigo-set
+category: Sets
+summary: The 4 pieces of the Ichigo Set and where they come from.
+status: published
+===
+The **Ichigo Set** is an armour set of 4 pieces. Every piece is dropped by [[npc:666|Ichigo]], and can also come out of the [[item:16461]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Ichigo Set, worn](/assets/wiki/images/sets/ichigo-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:5254]] | full helmet |
+| [[item:5269]] | platebody |
+| [[item:5270]] | legs |
+| [[item:5277]] | boots |
+
+Each piece's page says where it comes from.

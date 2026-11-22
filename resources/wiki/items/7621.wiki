@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, sold in the Tomb of Osiris Shop.
 status: published
 ===
-**Osirian Gloves** is an item worn in the hands slot. It is sold in the [[Tomb of Osiris Shop]] for 150 Tomb of Osiris Points.
+**Osirian Gloves** is an item worn in the hands slot. It is part of the [[Osirian Set]]. It is sold in the [[Tomb of Osiris Shop]] for 150 Tomb of Osiris Points.
 
 {{stats item=7621}}
 

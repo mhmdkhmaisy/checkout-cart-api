@@ -4,6 +4,6 @@ category: Items
 summary: Gloves.
 status: published
 ===
-**Aragon Cake Gloves** is an item worn in the hands slot. Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.
+**Aragon Cake Gloves** is an item worn in the hands slot. It is part of the [[Aragon Cake Set]]. Comes out of an [[item:11543]] (July 2026 Donation Campaign). Only players who still have a cake can get one now.
 
 {{stats item=11547}}

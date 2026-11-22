@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster.
 status: published
 ===
-**Monarch Boots** is an item worn in the feet slot.
+**Monarch Boots** is an item worn in the feet slot. It is part of the [[Monarch Set]].
 
 {{stats item=11645}}
 

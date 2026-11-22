@@ -4,7 +4,7 @@ category: Guides
 summary: The Adventure Book: three chapters of tasks, their rewards, and the Adventure and Ascendant gear sets they give you.
 status: published
 ===
-The Adventure Book is a checklist of goals in three chapters: **Beginner**, **Advanced** and **Expert**. Every task pays a reward, and between them they hand you two full gear sets: the **Adventure** set early on and the **Ascendant** set later.
+The Adventure Book is a checklist of goals in three chapters: **Beginner**, **Advanced** and **Expert**. Every task pays a reward, and between them they hand you two full gear sets: the [[Adventure Set|Adventure set]] early on and the [[Ascendant Set|Ascendant set]] later.
 
 ## Opening the book
 

@@ -4,6 +4,6 @@ category: Items
 summary: Body armour.
 status: published
 ===
-**Ascendant body** is an item worn in the body slot. A reward for the [[item:9391]] task "Claim 15 Votes".
+**Ascendant body** is an item worn in the body slot. It is part of the [[Ascendant Set]]. A reward for the [[item:9391]] task "Claim 15 Votes".
 
 {{stats item=16484}}

@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster.
 status: published
 ===
-**Vendetta Boots** is an item worn in the feet slot.
+**Vendetta Boots** is an item worn in the feet slot. It is part of the [[Vendetta Set]].
 
 {{stats item=17851}}
 

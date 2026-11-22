@@ -1,0 +1,21 @@
+title: Nymora Set
+slug: nymora-set
+category: Sets
+summary: The 5 pieces of the Nymora Set and where they come from.
+status: published
+===
+The **Nymora Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:710|Nymora]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Nymora Set, worn](/assets/wiki/images/sets/nymora-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:5218]] | full helmet |
+| [[item:5213]] | platebody |
+| [[item:5242]] | legs |
+| [[item:5233]] | gloves |
+| [[item:5234]] | boots |
+
+Each piece's page says where it comes from.

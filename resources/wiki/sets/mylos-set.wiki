@@ -1,0 +1,21 @@
+title: Mylos Set
+slug: mylos-set
+category: Sets
+summary: The 5 pieces of the Mylos Set and where they come from.
+status: published
+===
+The **Mylos Set** is an armour set of 5 pieces. Every piece is sold in the **Token Shop** for 15,000 Colorful tokens. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Mylos Set, worn](/assets/wiki/images/sets/mylos-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:3648]] | full helmet |
+| [[item:3649]] | platebody |
+| [[item:3650]] | legs |
+| [[item:3652]] | gloves |
+| [[item:3659]] | boots |
+
+Each piece's page says where it comes from.

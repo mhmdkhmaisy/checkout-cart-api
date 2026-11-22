@@ -1,0 +1,11 @@
+type: item
+subject: 9329
+category: Items
+summary: Loot box.
+status: published
+===
+**Mythical Pet Box** is a box: click it to open it and get a reward from the table below. It is sold in the [website store](https://aragonrsps.com/store), 1, 5 or 30 at a time; claim it in game with `::claimdonation`. Completing its collection log (Boxes tab) gives 3 more.
+
+## Contents
+
+{{loot item=9329}}

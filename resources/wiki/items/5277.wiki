@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster and found in the Skilling Box.
 status: published
 ===
-**Ichigo Boots** is an item worn in the feet slot.
+**Ichigo Boots** is an item worn in the feet slot. It is part of the [[Ichigo Set]].
 
 {{stats item=5277}}
 

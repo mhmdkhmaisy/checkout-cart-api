@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster.
 status: published
 ===
-**Silent Whisperer boots** is an item worn in the feet slot.
+**Silent Whisperer boots** is an item worn in the feet slot. It is part of the [[Silent Whisperer Set]].
 
 {{stats item=7609}}
 

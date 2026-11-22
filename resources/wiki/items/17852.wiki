@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, dropped by 1 monster.
 status: published
 ===
-**Vendetta Gloves** is an item worn in the hands slot.
+**Vendetta Gloves** is an item worn in the hands slot. It is part of the [[Vendetta Set]].
 
 {{stats item=17852}}
 

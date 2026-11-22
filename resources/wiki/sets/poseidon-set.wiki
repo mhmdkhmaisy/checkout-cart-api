@@ -1,0 +1,21 @@
+title: Poseidon Set
+slug: poseidon-set
+category: Sets
+summary: The 5 pieces of the Poseidon Set and where they come from.
+status: published
+===
+The **Poseidon Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:700|Poseidon]], and can also come out of the [[item:16461]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Poseidon Set, worn](/assets/wiki/images/sets/poseidon-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:5237]] | full helmet |
+| [[item:5241]] | platebody |
+| [[item:5240]] | legs |
+| [[item:5236]] | gloves |
+| [[item:5212]] | boots |
+
+Each piece's page says where it comes from.

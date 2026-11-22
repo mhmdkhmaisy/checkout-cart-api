@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster.
 status: published
 ===
-**Exotic Helmet** is an item worn in the head slot.
+**Exotic Helmet** is an item worn in the head slot. It is part of the [[Exotic Set]].
 
 {{stats item=8668}}
 

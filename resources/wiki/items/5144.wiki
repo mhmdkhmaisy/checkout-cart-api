@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster and a Starter Zone reward.
 status: published
 ===
-**Infernal Mage Hat** is an item worn in the head slot.
+**Infernal Mage Hat** is an item worn in the head slot. It is part of the [[Infernal Mage Set]].
 
 {{stats item=5144}}
 

@@ -1,7 +1,7 @@
 title: Omni Set
 slug: omni-set
 category: Sets
-summary: The 8 pieces of the Omni Set and its weapons and how they are made.
+summary: The 8 pieces of the Omni Set and its weapons and where they come from.
 status: published
 ===
 The **Omni Set** is an armour set of 8 pieces. It is the strongest gear in the game: every armour piece gives +150,000 to each attack, strength and defence bonus in melee, ranged and magic alike, +150% drop rate and +6% crit chance, the highest of any item in its slot, so one set fights in every style. There is no extra effect for wearing all of it: the strength is in each piece.

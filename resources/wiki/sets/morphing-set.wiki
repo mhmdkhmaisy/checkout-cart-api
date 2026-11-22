@@ -1,0 +1,21 @@
+title: Morphing Set
+slug: morphing-set
+category: Sets
+summary: The 5 pieces of the Morphing Set and where they come from.
+status: published
+===
+The **Morphing Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:1070|Belly Blob]], and can also come out of the [[item:16465]], the [[item:16461]] and the [[item:4556]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Morphing Set, worn](/assets/wiki/images/sets/morphing-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:5190]] | full helmet |
+| [[item:5191]] | platebody |
+| [[item:5192]] | legs |
+| [[item:5193]] | gloves |
+| [[item:5194]] | boots |
+
+Each piece's page says where it comes from.

@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster.
 status: published
 ===
-**Nymora Helmet** is an item worn in the head slot.
+**Nymora Helmet** is an item worn in the head slot. It is part of the [[Nymora Set]].
 
 {{stats item=5218}}
 

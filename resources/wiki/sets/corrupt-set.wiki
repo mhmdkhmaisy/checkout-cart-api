@@ -1,0 +1,21 @@
+title: Corrupt Set
+slug: corrupt-set
+category: Sets
+summary: The 5 pieces of the Corrupt Set and where they come from.
+status: published
+===
+The **Corrupt Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:1265|Emerald Crab]], and can also come out of the [[item:16465]] and the Starter Chest. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Corrupt Set, worn](/assets/wiki/images/sets/corrupt-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:3322]] | full helmet |
+| [[item:3313]] | platebody |
+| [[item:3314]] | legs |
+| [[item:3318]] | gloves |
+| [[item:3315]] | boots |
+
+Each piece's page says where it comes from.

@@ -4,6 +4,6 @@ category: Items
 summary: Helmet, sold in the Loyalty Points Store.
 status: published
 ===
-**Goku Hair** is an item worn in the head slot. It is sold in the [[Loyalty Points Store]] for 200,000 Loyalty Points.
+**Goku Hair** is an item worn in the head slot. It is part of the [[Goku Set]]. It is sold in the [[Loyalty Points Store]] for 200,000 Loyalty Points.
 
 {{stats item=13272}}

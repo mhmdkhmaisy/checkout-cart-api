@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster.
 status: published
 ===
-**MysteryMan Boots** is an item worn in the feet slot.
+**MysteryMan Boots** is an item worn in the feet slot. It is part of the [[MysteryMan Set]].
 
 {{stats item=6313}}
 

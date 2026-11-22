@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 3 monsters and found in the Starter Box.
 status: published
 ===
-**Dormant Boots** is an item worn in the feet slot.
+**Dormant Boots** is an item worn in the feet slot. It is part of the [[Dormant Set]].
 
 {{stats item=14599}}
 

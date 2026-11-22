@@ -1,0 +1,21 @@
+title: Soulbane Set
+slug: soulbane-set
+category: Sets
+summary: The 5 pieces of the Soulbane Set and where they come from.
+status: published
+===
+The **Soulbane Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:706|Avaryss]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Soulbane Set, worn](/assets/wiki/images/sets/soulbane-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:6116]] | full helmet |
+| [[item:6189]] | platebody |
+| [[item:6117]] | legs |
+| [[item:6115]] | gloves |
+| [[item:6114]] | boots |
+
+Each piece's page says where it comes from.

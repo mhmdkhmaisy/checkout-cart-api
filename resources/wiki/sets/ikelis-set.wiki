@@ -1,0 +1,21 @@
+title: Ikelis Set
+slug: ikelis-set
+category: Sets
+summary: The 5 pieces of the Ikelis Set and where they come from.
+status: published
+===
+The **Ikelis Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:556|Hollow]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Ikelis Set, worn](/assets/wiki/images/sets/ikelis-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:6937]] | full helmet |
+| [[item:6938]] | platebody |
+| [[item:6939]] | legs |
+| [[item:6940]] | gloves |
+| [[item:6941]] | boots |
+
+Each piece's page says where it comes from.

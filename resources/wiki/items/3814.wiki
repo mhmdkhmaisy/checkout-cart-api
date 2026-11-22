@@ -4,7 +4,7 @@ category: Items
 summary: Boots, dropped by 1 monster.
 status: published
 ===
-**Diablo Boots** is an item worn in the feet slot.
+**Diablo Boots** is an item worn in the feet slot. It is part of the [[Diablo Set]].
 
 {{stats item=3814}}
 

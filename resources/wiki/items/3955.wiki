@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster.
 status: published
 ===
-**Spikerz Helmet** is an item worn in the head slot.
+**Spikerz Helmet** is an item worn in the head slot. It is part of the [[Spikerz Set]].
 
 {{stats item=3955}}
 

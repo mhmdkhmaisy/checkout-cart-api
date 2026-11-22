@@ -1,0 +1,21 @@
+title: Dormant Set
+slug: dormant-set
+category: Sets
+summary: The 5 pieces of the Dormant Set and where they come from.
+status: published
+===
+The **Dormant Set** is an armour set of 5 pieces. It is early gear from the [[Starter Zone]]: its pieces come from Starter Zone tasks, the Starter Chest, the [[item:14926]] and drops of [[npc:11|Shadow Eye]], [[npc:11307|Killing Machine]] and [[npc:11380|ShadowLord]]; each piece's page says which. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Dormant Set, worn](/assets/wiki/images/sets/dormant-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:17901]] | full helmet |
+| [[item:17899]] | platebody |
+| [[item:17902]] | legs |
+| [[item:14598]] | gloves |
+| [[item:14599]] | boots |
+
+Each piece's page says where it comes from.

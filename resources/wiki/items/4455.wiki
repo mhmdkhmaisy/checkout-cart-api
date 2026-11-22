@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster.
 status: published
 ===
-**Hades Helm** is an item worn in the head slot.
+**Hades Helm** is an item worn in the head slot. It is part of the [[Hades Set]].
 
 {{stats item=4455}}
 

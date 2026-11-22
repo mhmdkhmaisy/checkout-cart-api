@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster and found in the Fortune Box.
 status: published
 ===
-**Morphing helm** is an item worn in the head slot.
+**Morphing helm** is an item worn in the head slot. It is part of the [[Morphing Set]].
 
 {{stats item=5190}}
 

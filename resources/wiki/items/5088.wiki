@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster and found in the Skilling Box and Poke Raid Box.
 status: published
 ===
-**Thor Helmet** is an item worn in the head slot.
+**Thor Helmet** is an item worn in the head slot. It is part of the [[Thor Set]].
 
 {{stats item=5088}}
 

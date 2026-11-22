@@ -4,7 +4,7 @@ category: Items
 summary: Item, found in the Mythical Pet Box and Legendary Pet Mystery Box and sold in the Event Token Store and Slayer Points Store.
 status: published
 ===
-**Pet Token** is a currency for the item upgrader's pet recipes (::upgrade, Pets): the top pets such as the [[item:14835]] and the [[item:9250]] take hundreds to thousands of them. Click it to put your Pet Tokens into your currency pouch. It is sold in the [[Event Token Store]] for 50 Event Token. It is sold in the [[Slayer Points Store]] for 100 Slayer Points. It can be found in the [[item:9323]] (100 or 250 or 500 or 1,000 at a time) and **Mythical Pet Box** (500 or 1,000 or 1,500 or 5,000 or 10,000 at a time).
+**Pet Token** is a currency for the item upgrader's pet recipes (::upgrade, Pets): the top pets such as the [[item:14835]] and the [[item:9250]] take hundreds to thousands of them. Click it to put your Pet Tokens into your currency pouch. It is sold in the [[Event Token Store]] for 50 Event Token. It is sold in the [[Slayer Points Store]] for 100 Slayer Points. It can be found in the [[item:9323]] (100 or 250 or 500 or 1,000 at a time) and [[item:9329]] (500 or 1,000 or 1,500 or 5,000 or 10,000 at a time).
 
 ## Used to make
 

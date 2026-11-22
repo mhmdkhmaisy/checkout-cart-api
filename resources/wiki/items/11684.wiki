@@ -4,6 +4,6 @@ category: Items
 summary: Boots, sold in the Pest Control Store.
 status: published
 ===
-**Void Boots** is an item worn in the feet slot. It is sold in the **Pest Control Store** for 1,000 Pest Control Points.
+**Void Boots** is an item worn in the feet slot. It is part of the [[Void Set]]. It is sold in the **Pest Control Store** for 1,000 Pest Control Points.
 
 {{stats item=11684}}

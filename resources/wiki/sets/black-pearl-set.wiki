@@ -1,0 +1,21 @@
+title: Black Pearl Set
+slug: black-pearl-set
+category: Sets
+summary: The 5 pieces of the Black Pearl Set and where they come from.
+status: published
+===
+The **Black Pearl Set** is an armour set of 5 pieces. Every piece comes out of the [[item:9403]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Black Pearl Set, worn](/assets/wiki/images/sets/black-pearl-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:9307]] | full helmet |
+| [[item:9308]] | platebody |
+| [[item:9309]] | legs |
+| [[item:9310]] | gloves |
+| [[item:9311]] | boots |
+
+Each piece's page says where it comes from.

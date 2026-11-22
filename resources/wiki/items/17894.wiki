@@ -4,6 +4,6 @@ category: Items
 summary: Boots, sold in the Prestige Points Store.
 status: published
 ===
-**Deluxe Stoner Boots** is an item worn in the feet slot. No shop players can reach sells it today.
+**Deluxe Stoner Boots** is an item worn in the feet slot. It is part of the [[Deluxe Stoner Set]]. No shop players can reach sells it today.
 
 {{stats item=17894}}

@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster and found in the Poke Raid Box and Skilling Box.
 status: published
 ===
-**Magician Hood** is an item worn in the head slot.
+**Magician Hood** is an item worn in the head slot. It is part of the [[Magician Set]].
 
 {{stats item=19721}}
 

@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster.
 status: published
 ===
-**Monarch Helm** is an item worn in the head slot.
+**Monarch Helm** is an item worn in the head slot. It is part of the [[Monarch Set]].
 
 {{stats item=11641}}
 

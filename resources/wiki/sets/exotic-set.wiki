@@ -1,0 +1,21 @@
+title: Exotic Set
+slug: exotic-set
+category: Sets
+summary: The 5 pieces of the Exotic Set and where they come from.
+status: published
+===
+The **Exotic Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:11205|Purplefire Huntress]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Exotic Set, worn](/assets/wiki/images/sets/exotic-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:8668]] | full helmet |
+| [[item:8670]] | platebody |
+| [[item:8669]] | legs |
+| [[item:8667]] | gloves |
+| [[item:8666]] | boots |
+
+Each piece's page says where it comes from.

@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, dropped by 3 monsters.
 status: published
 ===
-**Pilgrim Top** is an item worn in the body slot.
+**Pilgrim Top** is an item worn in the body slot. It is part of the [[Pilgrim Set]].
 
 {{stats item=8733}}
 

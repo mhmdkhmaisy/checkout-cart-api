@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, dropped by 1 monster and found in the Skilling Box and Poke Raid Box.
 status: published
 ===
-**Thor Gloves** is an item worn in the hands slot.
+**Thor Gloves** is an item worn in the hands slot. It is part of the [[Thor Set]].
 
 {{stats item=5206}}
 

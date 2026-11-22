@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster.
 status: published
 ===
-**Vendetta Helmet** is an item worn in the head slot.
+**Vendetta Helmet** is an item worn in the head slot. It is part of the [[Vendetta Set]].
 
 {{stats item=17850}}
 

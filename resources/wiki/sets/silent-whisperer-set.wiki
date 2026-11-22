@@ -1,0 +1,21 @@
+title: Silent Whisperer Set
+slug: silent-whisperer-set
+category: Sets
+summary: The 5 pieces of the Silent Whisperer Set and where they come from.
+status: published
+===
+The **Silent Whisperer Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:511|Silent whisper]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Silent Whisperer Set, worn](/assets/wiki/images/sets/silent-whisperer-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:10906]] | full helmet |
+| [[item:7607]] | platebody |
+| [[item:7608]] | legs |
+| [[item:7610]] | gloves |
+| [[item:7609]] | boots |
+
+Each piece's page says where it comes from.

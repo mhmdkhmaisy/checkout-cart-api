@@ -1,0 +1,21 @@
+title: Deluxe Stoner Set
+slug: deluxe-stoner-set
+category: Sets
+summary: The 5 pieces of the Deluxe Stoner Set and where they come from.
+status: published
+===
+The **Deluxe Stoner Set** is an armour set of 5 pieces. Its pieces were sold in the Prestige Points Store, which players can't open today, so the set can't be obtained right now. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Deluxe Stoner Set, worn](/assets/wiki/images/sets/deluxe-stoner-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:17891]] | full helmet |
+| [[item:17892]] | platebody |
+| [[item:17890]] | legs |
+| [[item:17893]] | gloves |
+| [[item:17894]] | boots |
+
+Each piece's page says where it comes from.

@@ -4,7 +4,7 @@ category: Items
 summary: Body armour, dropped by 1 monster.
 status: published
 ===
-**Diablo Platebody** is an item worn in the body slot.
+**Diablo Platebody** is an item worn in the body slot. It is part of the [[Diablo Set]].
 
 {{stats item=3811}}
 

@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster.
 status: published
 ===
-**Silent Whisperer helmet** is an item worn in the head slot.
+**Silent Whisperer helmet** is an item worn in the head slot. It is part of the [[Silent Whisperer Set]].
 
 {{stats item=10906}}
 

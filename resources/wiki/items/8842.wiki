@@ -4,6 +4,6 @@ category: Items
 summary: Gloves, sold in the Pest Control Store.
 status: published
 ===
-**Void knight gloves** is an item worn in the hands slot. It is sold in the **Pest Control Store** for 1,000 Pest Control Points.
+**Void knight gloves** is an item worn in the hands slot. It is part of the [[Void Set]]. It is sold in the **Pest Control Store** for 1,000 Pest Control Points.
 
 {{stats item=8842}}

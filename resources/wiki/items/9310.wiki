@@ -4,6 +4,6 @@ category: Items
 summary: Gloves, found in the Summer Casket.
 status: published
 ===
-**Black Pearl Gloves** is an item worn in the hands slot. It can be found in the [[item:9403]].
+**Black Pearl Gloves** is an item worn in the hands slot. It is part of the [[Black Pearl Set]]. It can be found in the [[item:9403]].
 
 {{stats item=9310}}

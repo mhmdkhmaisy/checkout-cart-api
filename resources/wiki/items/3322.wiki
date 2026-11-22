@@ -4,7 +4,7 @@ category: Items
 summary: Helmet, dropped by 1 monster and found in the Fortune Box.
 status: published
 ===
-**Corrupt Helmet** is an item worn in the head slot.
+**Corrupt Helmet** is an item worn in the head slot. It is part of the [[Corrupt Set]].
 
 {{stats item=3322}}
 

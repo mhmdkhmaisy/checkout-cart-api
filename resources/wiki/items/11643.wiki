@@ -4,7 +4,7 @@ category: Items
 summary: Leg armour, dropped by 1 monster.
 status: published
 ===
-**Monarch Platelegs** is an item worn in the legs slot.
+**Monarch Platelegs** is an item worn in the legs slot. It is part of the [[Monarch Set]].
 
 {{stats item=11643}}
 

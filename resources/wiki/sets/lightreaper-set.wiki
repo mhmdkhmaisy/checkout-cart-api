@@ -1,0 +1,21 @@
+title: Lightreaper Set
+slug: lightreaper-set
+category: Sets
+summary: The 5 pieces of the Lightreaper Set and where they come from.
+status: published
+===
+The **Lightreaper Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:510|Exodia]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Lightreaper Set, worn](/assets/wiki/images/sets/lightreaper-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:19131]] | full helmet |
+| [[item:19132]] | platebody |
+| [[item:19133]] | legs |
+| [[item:18873]] | gloves |
+| [[item:18872]] | boots |
+
+Each piece's page says where it comes from.

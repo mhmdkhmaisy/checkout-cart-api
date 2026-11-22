@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, dropped by 1 monster.
 status: published
 ===
-**Exotic Gloves** is an item worn in the hands slot.
+**Exotic Gloves** is an item worn in the hands slot. It is part of the [[Exotic Set]].
 
 {{stats item=8667}}
 

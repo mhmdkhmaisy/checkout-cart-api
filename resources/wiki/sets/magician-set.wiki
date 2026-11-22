@@ -1,0 +1,21 @@
+title: Magician Set
+slug: magician-set
+category: Sets
+summary: The 5 pieces of the Magician Set and where they come from.
+status: published
+===
+The **Magician Set** is an armour set of 5 pieces. Every piece is dropped by [[npc:1598|Magician]], and can also come out of the [[item:16461]] and the [[item:4556]]. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Magician Set, worn](/assets/wiki/images/sets/magician-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:19721]] | full helmet |
+| [[item:19722]] | platebody |
+| [[item:19723]] | legs |
+| [[item:19736]] | gloves |
+| [[item:19734]] | boots |
+
+Each piece's page says where it comes from.

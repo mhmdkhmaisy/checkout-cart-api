@@ -4,7 +4,7 @@ category: Items
 summary: Headgear, dropped by 3 monsters.
 status: published
 ===
-**Pilgrim Hat** is an item worn in the head slot.
+**Pilgrim Hat** is an item worn in the head slot. It is part of the [[Pilgrim Set]].
 
 {{stats item=8729}}
 

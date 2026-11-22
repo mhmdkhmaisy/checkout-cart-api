@@ -1,0 +1,21 @@
+title: Void Set
+slug: void-set
+category: Sets
+summary: The 5 pieces of the Void Set and where they come from.
+status: published
+===
+The **Void Set** is an armour set of 5 pieces. Every piece is sold in the **Pest Control Store** for 1,000 Pest Control Points. There is no extra effect for wearing all of it: the bonuses are in each piece.
+
+![The full Void Set, worn](/assets/wiki/images/sets/void-set.png)
+
+## Pieces
+
+| Piece | Slot |
+|---|---|
+| [[item:11664]] | hat |
+| [[item:8839]] | platebody |
+| [[item:8840]] | legs |
+| [[item:8842]] | gloves |
+| [[item:11684]] | boots |
+
+Each piece's page says where it comes from.

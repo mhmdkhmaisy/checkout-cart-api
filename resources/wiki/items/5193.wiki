@@ -4,7 +4,7 @@ category: Items
 summary: Gloves, dropped by 1 monster and found in the Skilling Box, Fortune Box and more.
 status: published
 ===
-**Morphing gloves** is an item worn in the hands slot.
+**Morphing gloves** is an item worn in the hands slot. It is part of the [[Morphing Set]].
 
 {{stats item=5193}}
 
