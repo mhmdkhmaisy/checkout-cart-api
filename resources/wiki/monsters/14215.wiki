@@ -29,4 +29,11 @@ It uses all three styles: it bites anyone next to it (melee), and from farther a
 {{drops npc=14215}}
 
 ## Collection log
-All four spiders fill one **Araxxi Lair** log: the Araxxi Silk, the four spider parts and the Broodcall Glands. Completing it pays a [[item:9265|Hydrix Casket]] and 500 Broodcall Glands. Its pet egg, the [[item:11221|Frostfang Egg]], goes in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones; that log pays a [[item:9402|Solaris Casket]].
+
+All four spiders fill one **Araxxi Lair** log.
+
+{{log npc=14215}}
+
+Its pet egg, the [[item:11221|Frostfang Egg]], goes in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones:
+
+{{log key=ELITE_RARITIES}}

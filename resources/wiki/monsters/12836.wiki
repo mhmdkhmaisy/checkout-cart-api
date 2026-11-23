@@ -29,4 +29,5 @@ It fights in melee, doesn't attack first and has 75,000 HP with a max hit of 340
 {{drops npc=12836}}
 
 ## Collection log
-Completing it pays 3 [[item:18019|Dark Angel Attachments]].
+
+{{log npc=12836}}

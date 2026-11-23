@@ -18,4 +18,5 @@ The **Orc Warrior** is the monster of **the Orc Stronghold**, Elite Zone I: the 
 {{drops npc=14217}}
 
 ## Collection log
-The Orc Stronghold log pays an [[item:17880|Apex Casket]].
+
+{{log npc=14217}}

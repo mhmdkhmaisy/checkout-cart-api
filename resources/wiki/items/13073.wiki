@@ -20,3 +20,9 @@ status: published
 - Can come out of the Starter Chest at home (common loot), opened with a [[item:13073]].
 
 {{droppedby item=13073}}
+
+## Collection log
+
+Every chest you open with it fills this collection log:
+
+{{log item=13073}}

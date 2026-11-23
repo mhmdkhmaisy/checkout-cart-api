@@ -36,7 +36,9 @@ The other three tables are on the [[npc:12821|Deadly Warrior]], [[npc:9944|Ocean
 
 ## Collection log
 
-The four warriors share the **Heroes Guild** log. It holds the four Prayer Scrolls, the [[item:1464|$1 Bond]], [[item:19935|$5 Bond]] and [[item:19936|$10 bond]], [[item:10835|Aragon Taxbags]] and [[item:7629|Mob tickets]]. Completing it pays a [[item:14024|Gold Casket]].
+The four warriors share the **Heroes Guild** log.
+
+{{log key=HEROES_GUILD}}
 
 The finished log is what unlocks the next content:
 - the [[Anubis Trials]], with a one-time sacrifice of 10 Prayer Scrolls;

@@ -19,6 +19,7 @@ class WikiBlocks
         'droppedby' => ['item', 'Every NPC that drops an item'],
         'list' => ['name|slot', 'A list from the game data: name=pets, bonds, bosses, slayer, rare-drops... or slot=RING'],
         'loot' => ['item', 'Rewards of a loot box (item=<box>) or a key chest (item=<key>), by rarity, never with chances'],
+        'log' => ['npc|item|key', 'Collection log: its items as slots and what completing it pays (npc=<id>, item=<box or key> or key=<log key>)'],
         'recipe' => ['make', 'An item upgrade: make=<result> needs=<id>x<amount>,... [lost=<ids>|all] [rate=<%>] [mark=<id>]'],
     ];
 
@@ -53,6 +54,10 @@ class WikiBlocks
 
         if ($name === 'recipe') {
             return ['html' => $this->recipeBlock($args), 'key' => null];
+        }
+
+        if ($name === 'log') {
+            return ['html' => $this->logBlock($npcId, $itemId, isset($args['key']) ? trim($args['key']) : null), 'key' => null];
         }
 
         if (in_array($name, ['infobox', 'drops'], true) && $npcId !== null) {
@@ -149,6 +154,33 @@ class WikiBlocks
             'mark' => isset($args['mark']) && ctype_digit($args['mark']) ? (int) $args['mark'] : null,
             'items' => $items,
         ])->render();
+    }
+
+    /** The collection logs of an NPC, a box or key item, or one log by key; a problem note when there is none. */
+    public function logBlock(?int $npcId, ?int $itemId, ?string $key): string
+    {
+        if ($npcId === null && $itemId === null && ($key === null || $key === '')) {
+            return $this->problem('{{log}} needs npc=<id>, item=<box or key id> or key=<log key>, e.g. {{log npc=701}}.');
+        }
+        $logs = $this->data->collectionLogs($npcId, $npcId === null ? $itemId : null, $npcId === null && $itemId === null ? $key : null);
+        if ($logs->isEmpty()) {
+            $what = $npcId !== null ? "NPC {$npcId}" : ($itemId !== null ? "Item {$itemId}" : "Log \"{$key}\"");
+
+            return $this->problem("{$what} has no collection log in the game data.");
+        }
+        $hidden = $this->data->hiddenIds('item');
+        $html = '';
+        foreach ($logs as $log) {
+            $slots = array_values(array_filter($log->items, fn ($r) => !in_array($r['item'], $hidden, true)));
+            $ids = array_merge(array_column($slots, 'item'), $log->reward ? [$log->reward['item']] : [], array_column($log->bonus, 'item'));
+            $html .= view('wiki.blocks.collection-log', [
+                'log' => $log,
+                'slots' => $slots,
+                'items' => $this->data->items($ids),
+            ])->render();
+        }
+
+        return $html;
     }
 
     /** Every loot table of the item (its box, the chest its key opens), or a problem note when it has none. */

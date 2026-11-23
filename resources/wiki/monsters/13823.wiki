@@ -27,4 +27,5 @@ It fights in melee with 300,000,000 HP and a max hit of 520. It doesn't attack f
 {{drops npc=13823}}
 
 ## Collection log
-The Isle of the Lost Souls (7th) log (Seasonal) holds its drops. Completing it gives an [[item:17880|Apex Casket]].
+
+{{log npc=13823}}

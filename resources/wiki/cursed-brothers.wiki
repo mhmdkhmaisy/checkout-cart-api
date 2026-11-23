@@ -55,7 +55,9 @@ The crypt keeper sells each Cursed armour piece for 50 Barrows Points, each Curs
 
 ## Collection log
 
-The **Cursed Brothers** log holds the three weapons and five armour pieces. Completing it pays a [[item:5020|$100 Bond]]. The log is one of the requirements of the [[item:14454|Iron Trophy]] (see [[Trophies]]).
+{{log key=CURSED_BARROWS}}
+
+The log is one of the requirements of the [[item:14454|Iron Trophy]] (see [[Trophies]]).
 
 ## Why it matters
 

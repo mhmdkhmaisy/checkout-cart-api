@@ -65,4 +65,6 @@ The [[item:16590|Vorthar Pet]] is one of the pets that make the [[item:12202|Emp
 
 ## Collection log
 
-The Vorthar log counts your Vorthar kills and fills from the chest. Completing it pays a [[item:10600|Legendary Card Pack]]. See [[Collection Logs]].
+The Vorthar log counts your Vorthar kills and fills from the chest. See [[Collection Logs]].
+
+{{log key=VORTHAR}}

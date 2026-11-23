@@ -17,3 +17,9 @@ status: published
 {{recipe make=8773 needs=8769x50000,8771x5000,7629x10000000}}
 
 {{droppedby item=8773}}
+
+## Collection log
+
+Every chest you open with it fills this collection log:
+
+{{log item=8773}}

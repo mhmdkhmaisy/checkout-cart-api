@@ -64,7 +64,9 @@ The Sanctum chest stands in the lobby. It has an option for each difficulty, and
 - **Rare, Hard and up:** [[item:15193|Hermes hide]], [[item:20950|Emperor Bar]] and [[item:9281|Voidweaver Crystal]].
 - **Rare, Elite only:** [[item:21156|Emperor's Soul]], [[item:9134|Hermes's Soul]] and [[item:9130|Voidweaver's Soul]].
 
-The **SOLK Chest Lover** account perk improves the chest's rare rewards. The Sanctum of the Lost Kings collection log holds these rare rewards; completing it gives 3 [[item:17878|Eternal Caskets]].
+The **SOLK Chest Lover** account perk improves the chest's rare rewards. The Sanctum of the Lost Kings collection log holds these rare rewards:
+
+{{log key=SANCTUM_OF_THE_LOST_KINGS}}
 
 ## The Sanctum shop
 

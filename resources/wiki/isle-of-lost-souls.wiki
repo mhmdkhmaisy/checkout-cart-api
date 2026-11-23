@@ -39,7 +39,21 @@ Seasons 1 to 6 need the Platinum Battlepass, seasons 7 to 9 the **Diamond Battle
 
 Click a Divine Tab to fight [[npc:13823|The Divine Overlord]], which drops [[item:15204|Wolf pelts]]. In the Upgrade window (Extras tab), a Wolf pelt with 1B Mob tickets and 200 Diamond Taxbags turns a Season 4 accessory into a Divine Prophet accessory, or a Season 3 armour piece into Divine Prophet armour. See [[Item Upgrader]].
 
-Seasons 1 to 7 each have a collection log. Completing one pays: 2 $100 bonds for seasons 1 and 2, a Goodiebag Island for seasons 3 and 4, 3 Goodiebag Islands for seasons 5 and 6, and an Apex Casket for the Season 7 log (The Divine Overlord).
+Seasons 1 to 7 each have a collection log (the Season 7 log is The Divine Overlord's drops):
+
+{{log key=ISLE_OF_THE_LOST_SOULS}}
+
+{{log key=ISLE_OF_THE_LOST_SOULS_2nd}}
+
+{{log key=ISLE_OF_THE_LOST_SOULS_3rd}}
+
+{{log key=ISLE_OF_THE_LOST_SOULS_4th}}
+
+{{log key=ISLE_OF_THE_LOST_SOULS_5th}}
+
+{{log key=ISLE_OF_THE_LOST_SOULS_6th}}
+
+{{log key=ISLE_OF_THE_LOST_SOULS_7th}}
 
 ## Prophet's Souls
 

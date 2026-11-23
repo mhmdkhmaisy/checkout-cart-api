@@ -52,8 +52,10 @@ You can get more boxes per run:
 
 Click a [[item:4556|Poke Raid Box]] to open it. Common rewards include [[item:10835|Aragon Taxbags]], [[item:16465|PvM Boxes]], [[item:16461|OP PvM Boxes]] and the Abyssal, Morphing, Thor and Magician gear. Rarer rewards are $1, $5 and $10 Bonds, a [[item:14025|Silver Casket]] and the Cursed weapons. The rarest are the Voltstrike set ([[item:12178|helmet]], [[item:12179|body]], [[item:12180|legs]], [[item:12181|boots]], [[item:12182|gloves]]) and the [[item:19843|Voltstrike Pet]].
 
-- Opened boxes fill the Poke Raid collection log. Completing it gives 2 [[item:5020|$100 Bonds]], and the log is one of the requirements of the Black trophy (see [[Trophies]]).
+- Opened boxes fill the Poke Raid collection log (below), one of the requirements of the Black trophy (see [[Trophies]]).
 - Opened boxes also count towards the [[Chamber of Aragon]]: you need **1,000 boxes opened** to unlock it.
 - A [[item:20435|Poke Raid Progress]] item adds 1 to that count when clicked. It is sold in the [[Useful Aragon Store]].
+
+{{log item=4556}}
 
 > [!tip] Bring one melee weapon and one ranged or magic weapon. Melee kills Charizard and Lugia, and ranged or magic kills Lucario.

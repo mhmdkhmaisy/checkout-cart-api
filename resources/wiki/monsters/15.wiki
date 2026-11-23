@@ -24,4 +24,5 @@ It fights with magic, attacks you first and has 100,000,000 HP with a max hit of
 Your drop rate bonus doesn't apply to its table, except to bonds.
 
 ## Collection log
-Completing it pays an [[item:17878|Eternal Casket]] (into your inventory, or your bank if it is full).
+
+{{log npc=15}}

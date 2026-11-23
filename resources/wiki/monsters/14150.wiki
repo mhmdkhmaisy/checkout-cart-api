@@ -27,4 +27,7 @@ status: published
 {{drops npc=14150}}
 
 ## Collection log
-Completing his log pays an [[item:17878|Eternal Casket]] and counts towards **Vorthar**.
+
+{{log npc=14150}}
+
+It counts towards **Vorthar**.

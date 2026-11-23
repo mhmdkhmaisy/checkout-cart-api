@@ -32,4 +32,5 @@ It has **300,000,000 HP** and an armour bar of 8,000,000,000 on top; the armour 
 {{drops npc=14211}}
 
 ## Collection log
-Completing it pays a [[item:9402|Solaris Casket]].
+
+{{log npc=14211}}

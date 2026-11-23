@@ -717,3 +717,36 @@ button.wk-ptab { font: inherit; font-size: 0.85rem; cursor: pointer; }
     color: #ffe08a; background: rgba(0, 0, 0, 0.85); border: 1px solid var(--wk-border); border-radius: 4px; font-variant-numeric: tabular-nums; }
 .wk-bag-name { font-size: 0.8rem; line-height: 1.25; overflow-wrap: anywhere; }
 @media (max-width: 520px) { .wk-bag-grid { grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); } }
+
+/* Collection logs (the {{log}} block, wiki/blocks/collection-log): a page of the game's log window */
+.wk-clog { margin: 0.6rem 0 1.1rem; background: linear-gradient(180deg, rgba(48, 34, 24, 0.55), rgba(18, 14, 12, 0.75));
+    border: 1px solid color-mix(in srgb, var(--wk-gold) 30%, var(--wk-border)); border-radius: 8px; overflow: hidden; }
+.wk-clog-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.65rem; padding: 0.6rem 0.85rem;
+    background: rgba(0, 0, 0, 0.35); border-bottom: 1px solid color-mix(in srgb, var(--wk-gold) 25%, var(--wk-border)); }
+.wk-clog-mark { color: var(--wk-gold); }
+.wk-clog-title { font-weight: 700; color: var(--wk-text); }
+.wk-clog-tab { padding: 0.05rem 0.5rem; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--wk-gold); border: 1px solid color-mix(in srgb, var(--wk-gold) 45%, transparent); border-radius: 999px; }
+.wk-clog-count { margin-left: auto; font-size: 0.8rem; color: var(--wk-dim); font-variant-numeric: tabular-nums; }
+.wk-clog .wk-clog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 0.45rem; margin: 0; padding: 0.75rem; list-style: none; }
+.wk-clog-item > a, .wk-clog-item > span { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; height: 100%;
+    padding: 0.5rem 0.3rem 0.45rem; text-align: center; background: rgba(0, 0, 0, 0.28); border: 1px solid var(--wk-border); border-radius: 5px; }
+.wk-clog-item > a:hover, .wk-clog-item > a:focus-visible { border-color: color-mix(in srgb, var(--wk-gold) 55%, var(--wk-border)); background: rgba(0, 0, 0, 0.4); }
+.wk-clog-item .wk-slot { width: 48px; height: 48px; background: transparent; border: 0; }
+.wk-clog-item .wk-slot img { width: 40px; height: 40px; }
+.wk-clog-name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    font-size: 0.75rem; line-height: 1.25; overflow-wrap: anywhere; }
+.wk-clog-item > span .wk-clog-name { color: var(--wk-dim); }
+.wk-clog-reward { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; padding: 0.65rem 0.85rem;
+    background: rgba(0, 0, 0, 0.3); border-top: 1px solid color-mix(in srgb, var(--wk-gold) 25%, var(--wk-border)); }
+.wk-clog-reward-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--wk-gold); }
+.wk-clog-reward-items { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+.wk-clog-plus { color: var(--wk-faint); font-weight: 700; }
+.wk-clog-prize { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; }
+.wk-clog-prize-slot { position: relative; display: inline-flex; }
+.wk-clog-prize .wk-slot { border-color: color-mix(in srgb, var(--wk-gold) 55%, var(--wk-border)); box-shadow: 0 0 10px rgba(212, 165, 116, 0.25); }
+.wk-clog-qty { position: absolute; top: -7px; left: -7px; padding: 0 0.3rem; font-size: 0.72rem; font-weight: 700; line-height: 1.4; white-space: nowrap;
+    color: #ffe08a; background: rgba(0, 0, 0, 0.85); border: 1px solid var(--wk-border); border-radius: 4px; font-variant-numeric: tabular-nums; }
+.wk-clog-note { flex-basis: 100%; font-size: 0.78rem; color: var(--wk-faint); }
+.wk-clog .wk-clog-item { margin: 0; list-style: none; }
+@media (max-width: 520px) { .wk-clog .wk-clog-grid { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); padding: 0.55rem; } }

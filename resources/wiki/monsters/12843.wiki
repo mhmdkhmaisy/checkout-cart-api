@@ -26,4 +26,5 @@ It has 10,000,000 HP, hits up to 1,030 and attacks first. **Ranged and Magic hav
 - **Toxin** ("You will be annihilated!"): toxin fills the hall and eight circles appear. Stand in one of them, or take 35 to 49 damage every few seconds until it clears.
 
 ## Collection log
-The Chamber of Aragon log (Minigames) holds the loot of the Chamber Keys. Completing it gives 4 [[item:5020|$100 Bonds]].
+
+{{log key=CHAMBER_OF_ARAGON}}

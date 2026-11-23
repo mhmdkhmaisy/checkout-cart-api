@@ -22,4 +22,5 @@ It casts magic, has 1,300 HP and hits up to 520. It doesn't attack first. Witch 
 {{drops npc=13472}}
 
 ## Collection log
-The Shadow Reaper log (Bosses) holds its drops. Completing it gives a [[item:11601|Hween Card Pack]].
+
+{{log npc=13472}}

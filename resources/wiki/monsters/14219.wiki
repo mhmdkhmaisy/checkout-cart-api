@@ -30,4 +30,11 @@ It casts green acid bolts (magic) from up to 6 tiles away, doesn't attack first 
 {{drops npc=14219}}
 
 ## Collection log
-All four orcs fill one **Orc Stronghold** log: the Warforged Scrap, the four orc parts and the Bloodoath Tokens. Completing it pays an [[item:17880|Apex Casket]] and 250 Bloodoath Tokens and opens the Revenant Caves. Its pet, [[item:9344|Hex]], goes in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones; that log pays a [[item:9402|Solaris Casket]] and opens nothing.
+
+All four orcs fill one **Orc Stronghold** log; completing it also opens the Revenant Caves.
+
+{{log npc=14219}}
+
+Its pet, [[item:9344|Hex]], goes in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones:
+
+{{log key=ELITE_RARITIES}}

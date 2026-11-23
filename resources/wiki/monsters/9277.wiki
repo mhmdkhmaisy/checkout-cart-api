@@ -19,4 +19,7 @@ The **Lord Valor** is one of the four warriors of the **Heroes Guild**, with [[n
 {{drops npc=9277}}
 
 ## Collection log
-The four warriors share the **Heroes Guild** log; completing it pays a [[item:14024|Gold Casket]].
+
+The four warriors share the **Heroes Guild** log.
+
+{{log key=HEROES_GUILD}}

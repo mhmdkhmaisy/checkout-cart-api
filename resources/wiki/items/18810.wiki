@@ -24,3 +24,9 @@ status: published
 - Can be found in the [[item:9265]] (20 at a time).
 
 {{droppedby item=18810}}
+
+## Collection log
+
+Every chest you open with it fills this collection log:
+
+{{log item=18810}}

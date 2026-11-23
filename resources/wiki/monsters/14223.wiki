@@ -29,4 +29,11 @@ It fights in melee with claw swipes and now and then a lunge. It doesn't attack 
 {{drops npc=14223}}
 
 ## Collection log
-Both revenants fill one **Revenant Caves** log: the Wraithdust, the Crystal Spine, the Hollowwing Membrane and the Runic Charges. Completing it pays an [[item:17880|Apex Casket]] and 400 Runic Charges and opens the Araxxi Lair. Its pet, [[item:8853|Horrorling]], goes in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones; that log pays a [[item:9402|Solaris Casket]] and opens nothing.
+
+Both revenants fill one **Revenant Caves** log; completing it also opens the Araxxi Lair.
+
+{{log npc=14223}}
+
+Its pet, [[item:8853|Horrorling]], goes in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones:
+
+{{log key=ELITE_RARITIES}}

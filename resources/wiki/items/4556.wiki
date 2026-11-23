@@ -9,3 +9,9 @@ status: published
 ## Contents
 
 {{loot item=4556}}
+
+## Collection log
+
+Opening it fills this collection log:
+
+{{log item=4556}}

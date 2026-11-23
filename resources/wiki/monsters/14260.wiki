@@ -39,4 +39,5 @@ She has **360,000,000 HP** and an armour bar of 5,760,000,000 on top. She is 5 t
 {{drops npc=14260}}
 
 ## Collection log
-Completing it pays a [[item:16595|Celestial Casket]].
+
+{{log npc=14260}}

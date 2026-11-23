@@ -16,3 +16,9 @@ status: published
 - Sold in the [[High-Tier Tickets Shop]] for 500 [[item:6532]].
 
 {{droppedby item=9402}}
+
+## Collection log
+
+Opening it fills this collection log:
+
+{{log item=9402}}

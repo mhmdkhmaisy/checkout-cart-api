@@ -54,7 +54,9 @@ The Chamber Chest stands in the chest area at home (`::chests`). Use your keys o
 - **Common rewards:** [[item:10835|Aragon Taxbags]], [[item:7629|Mob tickets]], [[item:16465|PvM Boxes]], [[item:16461|OP PvM Boxes]], [[item:1464|$1]], [[item:19935|$5]] and [[item:19936|$10]] Bonds, [[item:5606|Instance vouchers]], [[item:21108|25K Taxbags packs]] and a [[item:14025|Silver Casket]].
 - **Rare rewards:** the [[item:11314|Vanquisher Attachment]], [[item:20980|Hellraiser Pet]], [[item:21042|Vanquisher Wings]] and [[item:21122|Vanquisher Shield]].
 - The **Lucky Chamber** account perk improves the chest's rare rewards.
-- Keys you open fill the Chamber of Aragon collection log. Completing it gives 4 [[item:5020|$100 Bonds]], and the log is one of the requirements of the Adamant trophy (see [[Trophies]]).
+- Keys you open fill the Chamber of Aragon collection log (below), one of the requirements of the Adamant trophy (see [[Trophies]]).
+
+{{log key=CHAMBER_OF_ARAGON}}
 
 ## The Chamber of Aragon Shop
 

@@ -29,4 +29,11 @@ Next to you it claws (melee); farther away it casts a violet void orb (magic) fr
 {{drops npc=14224}}
 
 ## Collection log
-Both revenants fill one **Revenant Caves** log: the Wraithdust, the Crystal Spine, the Hollowwing Membrane and the Runic Charges. Completing it pays an [[item:17880|Apex Casket]] and 400 Runic Charges and opens the Araxxi Lair. Its cosmetic [[item:8835|Hollow Crown]] and its pet, [[item:8854|Hollow Imp]], go in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones; that log pays a [[item:9402|Solaris Casket]] and opens nothing.
+
+Both revenants fill one **Revenant Caves** log; completing it also opens the Araxxi Lair.
+
+{{log npc=14224}}
+
+Its cosmetic [[item:8835|Hollow Crown]] and its pet, [[item:8854|Hollow Imp]], go in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones:
+
+{{log key=ELITE_RARITIES}}

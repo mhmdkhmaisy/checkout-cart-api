@@ -16,3 +16,9 @@ status: published
 - Can be found in the [[item:9329]].
 
 {{droppedby item=10600}}
+
+## Collection log
+
+Opening it fills this collection log:
+
+{{log item=10600}}

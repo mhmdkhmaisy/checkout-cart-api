@@ -65,6 +65,7 @@ class WikiImporter
                     'dropTables' => count($bundle['dropTables']),
                     'items' => count($bundle['items']),
                     'lootTables' => count($bundle['lootTables'] ?? []),
+                    'collectionLogs' => count($bundle['collectionLogs'] ?? []),
                 ],
                 'compared_to_import_id' => $published?->id,
                 'uploaded_via' => $via,
@@ -227,6 +228,24 @@ class WikiImporter
             ];
         }
         $this->insert('wiki_loot_tables', $rows);
+
+        $rows = [];
+        $entry = fn ($r) => ['item' => $r['item'], 'name' => $r['name'], 'amount' => $r['amount'] ?? 1];
+        foreach ($bundle['collectionLogs'] ?? [] as $n => $l) {
+            $rows[] = [
+                'import_id' => $importId,
+                'sort' => $n,
+                'log_key' => $l['key'],
+                'name' => $l['name'],
+                'type' => $l['type'],
+                'npc_ids' => json_encode(array_values($l['npcs'])),
+                'item_id' => $l['item'] ?? null,
+                'items' => json_encode(array_map(fn ($r) => ['item' => $r['item'], 'name' => $r['name']], $l['items'])),
+                'reward' => isset($l['reward']) ? json_encode($entry($l['reward'])) : null,
+                'bonus' => json_encode(array_map($entry, $l['bonus'] ?? [])),
+            ];
+        }
+        $this->insert('wiki_collection_logs', $rows);
     }
 
     private function insert(string $table, array $rows): void

@@ -65,7 +65,9 @@ In the [[Item Upgrader]], each medallion turns a Dark Angel weapon into a Titanf
 
 ## Collection log
 
-The Rift of the Titans log fills from the chest, and counts one kill per key opened. Completing it pays 3 [[item:5020|$100 Bonds]].
+The Rift of the Titans log fills from the chest, and counts one kill per key opened.
+
+{{log key=RIFT_OF_THE_TITANS}}
 
 ## Unlocks
 

@@ -11,3 +11,9 @@ status: published
 {{loot item=16595}}
 
 {{droppedby item=16595}}
+
+## Collection log
+
+Opening it fills this collection log:
+
+{{log item=16595}}

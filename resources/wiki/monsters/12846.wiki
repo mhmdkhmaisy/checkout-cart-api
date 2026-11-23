@@ -27,4 +27,5 @@ She fights with magic, doesn't attack first and has 80,000 HP with a max hit of 
 {{drops npc=12846}}
 
 ## Collection log
-Completing it pays 2 [[item:5020|$100 Bonds]].
+
+{{log npc=12846}}

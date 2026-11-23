@@ -34,4 +34,5 @@ It has **200,000,000 HP** and an armour bar of 500,000,000 on top; the armour gr
 {{drops npc=14154}}
 
 ## Collection log
-Completing it pays an [[item:17880|Apex Casket]].
+
+{{log npc=14154}}

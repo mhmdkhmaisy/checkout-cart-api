@@ -81,7 +81,76 @@ class WikiBundleValidator
             $this->checkLootTables($bundle['lootTables']);
         }
 
+        if (array_key_exists('collectionLogs', $bundle)) {
+            $this->checkCollectionLogs($bundle['collectionLogs']);
+        }
+
         return array_slice($this->errors, 0, self::MAX_ERRORS);
+    }
+
+    /**
+     * Optional collectionLogs (added 2026-11-23): [{key, name, type, npcs: [id], item: id|null, items: [{item, name}],
+     * reward: {item, name, amount}|null, bonus: [{item, name, amount}]}], in the game's order. Item ids need not be
+     * exported items (the page shows them unlinked).
+     */
+    private function checkCollectionLogs(mixed $logs): void
+    {
+        if (!is_array($logs) || !array_is_list($logs)) {
+            $this->error('collectionLogs must be an array.');
+
+            return;
+        }
+        $seen = [];
+        $item = function (mixed $r, string $q, bool $amount) {
+            if (!is_array($r)) {
+                $this->error("$q must be an object.");
+
+                return;
+            }
+            $this->int($r['item'] ?? null, "$q.item");
+            $this->string($r['name'] ?? null, "$q.name", 255, true);
+            if ($amount) {
+                $this->int($r['amount'] ?? null, "$q.amount");
+            }
+        };
+        foreach ($logs as $i => $l) {
+            $p = "collectionLogs[$i]";
+            if (!is_array($l)) {
+                $this->error("$p must be an object.");
+                continue;
+            }
+            if ($this->string($l['key'] ?? null, "$p.key", 80)) {
+                if (isset($seen[$l['key']])) {
+                    $this->error("$p: key {$l['key']} is used twice.");
+                }
+                $seen[$l['key']] = true;
+            }
+            $this->string($l['name'] ?? null, "$p.name", 120);
+            $this->string($l['type'] ?? null, "$p.type", 20);
+            if (!is_array($l['npcs'] ?? null) || !array_is_list($l['npcs'])) {
+                $this->error("$p.npcs must be an array.");
+            } else {
+                foreach ($l['npcs'] as $j => $n) {
+                    $this->int($n, "$p.npcs[$j]");
+                }
+            }
+            if (($l['item'] ?? null) !== null) {
+                $this->int($l['item'], "$p.item");
+            }
+            if (!is_array($l['items'] ?? null) || !array_is_list($l['items']) || !$l['items']) {
+                $this->error("$p.items must be a non-empty array.");
+            } else {
+                foreach ($l['items'] as $j => $r) {
+                    $item($r, "$p.items[$j]", false);
+                }
+            }
+            if (($l['reward'] ?? null) !== null) {
+                $item($l['reward'], "$p.reward", true);
+            }
+            foreach (is_array($l['bonus'] ?? null) ? $l['bonus'] : [] as $j => $r) {
+                $item($r, "$p.bonus[$j]", true);
+            }
+        }
     }
 
     /**

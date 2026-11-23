@@ -62,7 +62,9 @@ The six armour pieces together are a set: +20% drop rate and +5% crit damage (se
 
 ## Collection log
 
-The **Elite Cursed Barrows** log holds every chest reward. Completing it pays 2 [[item:5020|$100 Bonds]], and it is one of the requirements of the [[item:14588|Mithril Trophy]] (see [[Trophies]]). That is why most players run this encounter.
+{{log key=ELITE_CURSED_BARROWS}}
+
+The **Elite Cursed Barrows** log holds every chest reward. It is one of the requirements of the [[item:14588|Mithril Trophy]] (see [[Trophies]]). That is why most players run this encounter.
 
 25 runs also finish an Advanced Adventure task: 10 Cursed Keys, 200,000 [[item:7629|Mob tickets]] and the [[item:16485|Ascendant legs]] (see [[Adventure Tasks]]).
 

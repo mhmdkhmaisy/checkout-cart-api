@@ -22,3 +22,9 @@ status: published
 - Reward for the Adventure task *Complete Easy Slayer tasks* (8 of them).
 
 {{droppedby item=14926}}
+
+## Collection log
+
+Opening it fills this collection log:
+
+{{log item=14926}}

@@ -205,7 +205,7 @@ export class BlockPopover extends Popover {
         this.type = h('select.wk-input', { 'aria-label': 'Block type' }, [
             ['drops', 'Drop table (monster)'], ['infobox', 'Infobox (monster or item)'], ['stats', 'Item stats'],
             ['droppedby', 'Dropped by (item)'], ['loot', 'Loot table (box or chest key)'], ['list', 'List from the game data'],
-            ['recipe', 'Upgrade recipe (edit as wiki text)'],
+            ['log', 'Collection log (monster, box or key)'], ['recipe', 'Upgrade recipe (edit as wiki text)'],
         ].map(([v, l]) => h('option', { value: v, text: l })));
         this.listName = h('select.wk-input', { 'aria-label': 'List' }, [
             ...Object.entries(c.lists || {}).map(([v, l]) => h('option', { value: 'name=' + v, text: l })),
@@ -237,7 +237,7 @@ export class BlockPopover extends Popover {
         this.view = view;
         this.pos = pos;
         this.attrs = { name: attrs.name, args: attrs.args || '' };
-        this.type.value = this.attrs.name in { drops: 1, infobox: 1, stats: 1, droppedby: 1, loot: 1, list: 1, recipe: 1 } ? this.attrs.name : 'drops';
+        this.type.value = this.attrs.name in { drops: 1, infobox: 1, stats: 1, droppedby: 1, loot: 1, list: 1, recipe: 1, log: 1 } ? this.attrs.name : 'drops';
         if (this.attrs.name === 'list' && this.attrs.args) {
             const opt = [...this.listName.options].find((o) => this.attrs.args.split(' ').includes(o.value));
             if (opt) this.listName.value = opt.value;
@@ -258,7 +258,8 @@ export class BlockPopover extends Popover {
         this.listRow.hidden = !isList;
         this.subjectRow.hidden = isList || this.type.value === 'recipe';
         const m = /(npc|item)=(\d+)/.exec(this.attrs.args);
-        this.subject.textContent = m ? (m[1] === 'npc' ? 'Monster ' : 'Item ') + m[2] + (this.subjectName ? ' (' + this.subjectName + ')' : '') : 'nothing chosen yet';
+        const key = /key=(\S+)/.exec(this.attrs.args);
+        this.subject.textContent = key ? 'Log ' + key[1] : m ? (m[1] === 'npc' ? 'Monster ' : 'Item ') + m[2] + (this.subjectName ? ' (' + this.subjectName + ')' : '') : 'nothing chosen yet';
     }
 
     toRaw() {
@@ -267,6 +268,9 @@ export class BlockPopover extends Popover {
         } else if (this.type.value === 'recipe') {
             // made=, needs=, lost=, rate= are typed in the wiki text field
             this.attrs = { name: 'recipe', args: this.attrs.name === 'recipe' ? this.attrs.args : 'make= needs=' };
+        } else if (this.type.value === 'log' && /key=\S+/.test(this.attrs.args)) {
+            // a log picked by its key (a minigame or event log) is edited as wiki text
+            this.attrs = { name: 'log', args: /key=\S+/.exec(this.attrs.args)[0] };
         } else {
             const m = /(npc|item)=(\d+)/.exec(this.attrs.args);
             this.attrs = { name: this.type.value, args: m ? m[1] + '=' + m[2] : '' };

@@ -46,9 +46,11 @@ The Magical Creature fights in melee, doesn't attack first, and has 1,500 HP wit
 ## Rewards
 
 - **The auras themselves**, into your inventory, or your bank if your inventory is full.
-- **Collection log:** the Aura Hunter log holds the seven auras. Completing it pays 2 [[item:5020|$100 Bonds]].
+- **Collection log:** the Aura Hunter log holds the seven auras (below).
 - **Steel Trophy:** completing the Aura Hunter log is one of the requirements of the [[item:14456|Steel Trophy]] (see [[Trophies]]).
 - **Expert Adventure task:** "Receive Shadow Aura" pays a [[item:13996|Mythical Casket]] and 500,000 [[item:7629|Mob tickets]] (see [[Adventure Tasks]]).
+
+{{log key=AURA_HUNTER}}
 
 ## Tips
 

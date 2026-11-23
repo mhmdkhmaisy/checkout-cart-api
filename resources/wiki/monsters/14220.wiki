@@ -30,4 +30,11 @@ It swings a maul (melee), doesn't attack first and has 714,000 HP with a max hit
 {{drops npc=14220}}
 
 ## Collection log
-All four orcs fill one **Orc Stronghold** log: the Warforged Scrap, the four orc parts and the Bloodoath Tokens. Completing it pays an [[item:17880|Apex Casket]] and 250 Bloodoath Tokens and opens the Revenant Caves. Its cosmetic [[item:11319|Gorehorn Helm]] and its pet, [[item:9345|Bruiser]], go in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones; that log pays a [[item:9402|Solaris Casket]] and opens nothing.
+
+All four orcs fill one **Orc Stronghold** log; completing it also opens the Revenant Caves.
+
+{{log npc=14220}}
+
+Its cosmetic [[item:11319|Gorehorn Helm]] and its pet, [[item:9345|Bruiser]], go in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones:
+
+{{log key=ELITE_RARITIES}}

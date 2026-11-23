@@ -35,4 +35,7 @@ It has **30,000,000 HP** and an armour bar of 15,000,000 on top; both grow by ha
 {{drops npc=3334}}
 
 ## Collection log
-Completing it pays 3 [[item:5020|$100 Bonds]], and it counts for the [[item:14628|Rune Trophy]].
+
+{{log npc=3334}}
+
+It counts for the [[item:14628|Rune Trophy]].

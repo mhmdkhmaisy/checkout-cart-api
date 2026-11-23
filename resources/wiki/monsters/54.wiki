@@ -22,4 +22,5 @@ It fights in melee, doesn't attack first and has 5,000,000 HP behind an armour b
 {{drops npc=54}}
 
 ## Collection log
-Completing it pays a [[item:18810|Goodiebag Island]].
+
+{{log npc=54}}

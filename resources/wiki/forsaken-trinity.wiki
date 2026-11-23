@@ -63,6 +63,8 @@ The [[item:11213|Forsaken Pet]] is one of the pets that make the [[item:12202|Em
 
 ## Collection log and the Torva Trophy
 
-The Forsaken Trinity log fills from the chest and counts one kill per key opened. It lists the Taxbags, Mob tickets, the four bonds, the Godly Key, the twelve Dread pieces and the pet. Completing it pays a [[item:9402|Solaris Casket]].
+The Forsaken Trinity log fills from the chest and counts one kill per key opened.
+
+{{log key=FORSAKEN_TRINITY}}
 
 It is also the log the [[item:16593|Torva Trophy]] asks for, the highest trophy. Torva also needs 2,500,000 NPC kills and 65 completed logs, and gives +100% drop rate, +10,000 to every stat, +15% crit damage, +10% crit chance and x1.15 damage. See [[Trophies]].

@@ -64,7 +64,9 @@ The Osiris chest has an option for each difficulty, and each uses that difficult
 - **Rare, Hard and up:** the [[item:7042|Osirian Shard]].
 - **Rare, Elite only:** [[item:16559|Osirian Greataxe]], [[item:16560|Osirian Staff]] and [[item:16561|Osirian Bow]].
 
-The Tombs of Osiris collection log holds these rare rewards; completing it gives a [[item:9265|Hydrix Casket]].
+The Tombs of Osiris collection log holds these rare rewards:
+
+{{log key=TOMB_OF_OSIRIS}}
 
 ## The Tomb of Osiris Shop
 

@@ -2,6 +2,7 @@
 
 namespace App\Services\Wiki;
 
+use App\Models\WikiCollectionLog;
 use App\Models\WikiDrop;
 use App\Models\WikiDropTable;
 use App\Models\WikiHiddenSubject;
@@ -81,6 +82,35 @@ class WikiData
         return $this->importId()
             ? WikiLootTable::where('import_id', $this->importId())->where('item_id', $itemId)->orderBy('kind')->get()
             : collect();
+    }
+
+    /**
+     * The collection logs about an NPC (its kills fill them), a box or key item, or with a log key: one log. In the
+     * game's order.
+     *
+     * @return Collection<int, WikiCollectionLog>
+     */
+    public function collectionLogs(?int $npcId = null, ?int $itemId = null, ?string $key = null): Collection
+    {
+        if (!$this->importId()) {
+            return collect();
+        }
+        $logs = $this->allCollectionLogs();
+        if ($key !== null) {
+            return $logs->filter(fn ($l) => strcasecmp($l->log_key, $key) === 0)->values();
+        }
+        if ($npcId !== null) {
+            return $logs->filter(fn ($l) => in_array($npcId, $l->npc_ids, true))->values();
+        }
+
+        return $itemId !== null ? $logs->where('item_id', $itemId)->values() : collect();
+    }
+
+    private ?Collection $logs = null;
+
+    private function allCollectionLogs(): Collection
+    {
+        return $this->logs ??= WikiCollectionLog::where('import_id', $this->importId())->orderBy('sort')->get();
     }
 
     /** Every box and key item id with a loot table, keyed by item id => kind. */

@@ -36,4 +36,5 @@ It has **300,000,000 HP** and an armour bar of 4,600,000,000 on top. It is 5 til
 {{drops npc=14255}}
 
 ## Collection log
-Completing it pays an [[item:11585|Omni Casket]].
+
+{{log npc=14255}}

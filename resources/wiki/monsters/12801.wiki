@@ -29,4 +29,5 @@ It fights with magic, doesn't attack first and has 50,000 HP with a max hit of 3
 {{drops npc=12801}}
 
 ## Collection log
-Completing it pays 3 [[item:13390|Hellfire Attachments]].
+
+{{log npc=12801}}

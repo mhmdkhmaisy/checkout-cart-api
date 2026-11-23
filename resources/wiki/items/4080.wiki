@@ -9,3 +9,9 @@ status: published
 ## Chest rewards
 
 {{loot item=4080}}
+
+## Collection log
+
+Every chest you open with it fills this collection log:
+
+{{log item=4080}}

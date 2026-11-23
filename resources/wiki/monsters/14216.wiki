@@ -28,4 +28,11 @@ It casts void orbs (magic) from up to 7 tiles away, doesn't attack first and has
 {{drops npc=14216}}
 
 ## Collection log
-All four spiders fill one **Araxxi Lair** log: the Araxxi Silk, the four spider parts and the Broodcall Glands. Completing it pays a [[item:9265|Hydrix Casket]] and 500 Broodcall Glands. Its cosmetic [[item:16575|Eightfold Crown]] and its pet egg, the [[item:11223|Voidfang Egg]], go in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones; that log pays a [[item:9402|Solaris Casket]].
+
+All four spiders fill one **Araxxi Lair** log.
+
+{{log npc=14216}}
+
+Its cosmetic [[item:16575|Eightfold Crown]] and its pet egg, the [[item:11223|Voidfang Egg]], go in the **Elite Rarities** log instead, with the cosmetics and pets of all three Elite zones:
+
+{{log key=ELITE_RARITIES}}
