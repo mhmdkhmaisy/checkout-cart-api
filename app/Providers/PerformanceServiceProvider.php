@@ -34,6 +34,10 @@ class PerformanceServiceProvider extends ServiceProvider
             if (stripos(ltrim($query->sql), 'insert') === 0) {
                 return;
             }
+            // The game server's Account Storage sync runs every 30 s; a metric row per query would only fill the table.
+            if (!app()->runningInConsole() && request()->is('api/storage/sync')) {
+                return;
+            }
 
             try {
                 $time = $query->time;

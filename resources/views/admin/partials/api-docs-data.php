@@ -125,7 +125,7 @@ JSON],
         'id' => 'claim',
         'icon' => 'fa-gift',
         'title' => 'Game Server Claims',
-        'intro' => 'Called by the game server for ::claimdonation and vote rewards. Calling an endpoint is the claim: the rows are marked claimed before the response is sent, so a lost response means lost items.',
+        'intro' => 'Called by the game server for ::claimdonation, vote rewards and Account Storage. For the two claim endpoints, calling is the claim: the rows are marked claimed before the response is sent, so a lost response means lost items. The Account Storage sync only marks rows delivered when the server reports them.',
         'auth_box' => true,
         'endpoints' => [
             [
@@ -185,6 +185,51 @@ JSON],
 JSON],
                 ],
                 'notes' => ['There is no count key when nothing was claimed.'],
+            ],
+            [
+                'method' => 'POST', 'path' => '/api/storage/sync', 'auth' => $claimAuth,
+                'summary' => 'Account Storage (docs/account-storage-plan.md), called by the game server every 30 s. Reports the rows it gave (delivered) and could not give (deferred) since the last call, and fetches the pending rows of the players online now. Reports are applied first, in the same transaction. Rows handed out stay pending until reported delivered, so a lost response loses nothing.',
+                'params' => [
+                    ['server_id', false, 'string, max 50', 'World name; stored as delivered_world.'],
+                    ['online', true, 'array of strings, max 2,000', 'Online game names. Matched case-insensitively, + and _ count as spaces. May be empty.'],
+                    ['delivered', false, 'array, max 2,000', '{id, username}: rows the server gave and saved. Marked delivered (also when cancelled meanwhile).'],
+                    ['deferred', false, 'array, max 2,000', '{id, username, reason}: rows it could not give (reason "full", "invalid_item"). Stay pending; the reason shows in /admin/account-storage.'],
+                ],
+                'request' => <<<'JSON'
+{
+  "server_id": "world1",
+  "online": ["Aragon", "Big Mike"],
+  "delivered": [{"id": 101, "username": "Aragon"}],
+  "deferred": [{"id": 103, "username": "Big Mike", "reason": "full"}]
+}
+JSON,
+                'responses' => [
+                    ['200 OK', <<<'JSON'
+{
+  "success": true,
+  "acked": [101, 103],
+  "items": [
+    {"id": 104, "username": "Aragon", "item_id": 14484, "amount": 1, "note": "Event prize"}
+  ],
+  "more": false,
+  "next_sync": 30
+}
+JSON],
+                    ['422', <<<'JSON'
+{"success": false, "message": "Invalid request: The online field must be present."}
+JSON],
+                    ['500', <<<'JSON'
+{"success": false, "message": "Sync failed"}
+JSON],
+                ],
+                'notes' => [
+                    'acked lists every reported id the site has finished with (delivered, deferred, unknown or already delivered); the server stops resending those. A report whose username does not match the row is not applied and is logged.',
+                    'At most 500 items per answer, oldest first; more: true means call again right away. Each row handed out gets sent_count + 1 and last_sent_at.',
+                    'next_sync is the suggested wait in seconds before the next call (the server clamps it to 10..300).',
+                    'Every successful call also records its time, next_sync and the online names in account_storage_sync_status (one row per server_id), for the countdown, the "not syncing" warning and the online tags in /admin/account-storage.',
+                    'Bodies over 256 KB get 413. The game server must keep the ids it gave in the player save, so a row sent twice (lost report) is not given twice.',
+                    'Requests with the right ARAGON-AUTH key share a 600/min limit instead of the 60/min per IP of the api group (all game-server calls come from one IP). Queries of this route are not written to performance_logs.',
+                ],
             ],
         ],
     ],

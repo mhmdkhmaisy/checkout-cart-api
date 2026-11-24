@@ -175,6 +175,12 @@
                                 Payment Logs
                             </a>
 
+                            <a href="{{ route('admin.account-storage.index') }}" 
+                               class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg {{ request()->routeIs('admin.account-storage.*') ? 'active' : '' }}">
+                                <i class="fas fa-box-archive mr-3"></i>
+                                Account Storage
+                            </a>
+
                             <a href="{{ route('admin.team-members.index') }}" 
                                class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg {{ request()->routeIs('admin.team-members.*') || request()->routeIs('admin.payouts') ? 'active' : '' }}">
                                 <i class="fas fa-users-cog mr-3"></i>

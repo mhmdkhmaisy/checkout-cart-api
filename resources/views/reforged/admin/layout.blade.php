@@ -61,6 +61,7 @@
             ['key' => 'payment', 'label' => 'Payments', 'links' => [
                 ['route' => 'admin.orders.index', 'active' => ['admin.orders.index', 'admin.orders.show'], 'icon' => 'fa-cart-shopping', 'label' => 'Orders'],
                 ['route' => 'admin.orders.logs', 'active' => ['admin.orders.logs'], 'icon' => 'fa-list-ul', 'label' => 'Payment Logs'],
+                ['route' => 'admin.account-storage.index', 'active' => ['admin.account-storage.*'], 'icon' => 'fa-box-archive', 'label' => 'Account Storage'],
                 ['route' => 'admin.team-members.index', 'active' => ['admin.team-members.*', 'admin.payouts'], 'icon' => 'fa-users-gear', 'label' => 'Team & Payouts'],
             ]],
             ['key' => 'vote', 'label' => 'Voting', 'links' => [

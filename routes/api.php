@@ -44,6 +44,10 @@ Route::get('/checkout/coinbase/cancel', [CheckoutController::class, 'coinbaseCan
 Route::middleware('claim.auth')->group(function () {
     Route::get('/claim/{username}', [ClaimController::class, 'claim']);
     Route::get('/claimVote/{playerName}', [ClaimController::class, 'claimVote']);
+
+    // Account Storage: the game server's periodic call (reports delivered ids, fetches online players' pending
+    // items). docs/account-storage-plan.md
+    Route::post('/storage/sync', [\App\Http\Controllers\Api\AccountStorageController::class, 'sync'])->name('api.storage.sync');
 });
 
 // Product routes (for testing)

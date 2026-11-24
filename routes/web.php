@@ -198,6 +198,16 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
     // Referral system management
     Route::resource('referrals', \App\Http\Controllers\Admin\ReferralController::class)->only(['index', 'store', 'show', 'destroy']);
 
+    // Account Storage: give players items that the game server delivers while they're online (docs/account-storage-plan.md)
+    Route::prefix('account-storage')->name('account-storage.')->controller(\App\Http\Controllers\Admin\AccountStorageController::class)->group(function () {
+        Route::get('/', 'index')->name('index');
+        Route::post('/', 'store')->name('store');
+        Route::get('/items', 'items')->name('items');
+        Route::get('/status', 'status')->name('status');
+        Route::post('/batch/{batch}/cancel', 'cancelBatch')->name('cancel-batch')->whereUuid('batch');
+        Route::post('/{item}/cancel', 'cancel')->name('cancel')->whereNumber('item');
+    });
+
     // Wiki editors (accounts that may open the private wiki and edit pages; no admin access)
     Route::get('wiki/editors', [\App\Http\Controllers\Admin\WikiEditorController::class, 'index'])->name('wiki.editors.index');
     Route::post('wiki/editors', [\App\Http\Controllers\Admin\WikiEditorController::class, 'store'])->name('wiki.editors.store');

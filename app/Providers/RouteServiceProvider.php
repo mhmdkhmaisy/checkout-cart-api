@@ -25,6 +25,14 @@ class RouteServiceProvider extends ServiceProvider
     public function boot(): void
     {
         RateLimiter::for('api', function (Request $request) {
+            // The game server makes every claim call (::claim, ::claimdonation, Account Storage sync) from one IP,
+            // so it gets its own, larger budget when it sends the right ARAGON-AUTH key; everyone else 60/min per IP.
+            $serverKey = config('app.rsps_server_key') ?: env('RSPS_SERVER_KEY');
+            $provided = $request->header('ARAGON-AUTH');
+            if ($serverKey && is_string($provided) && hash_equals((string) $serverKey, $provided)) {
+                return Limit::perMinute(600)->by('game-server');
+            }
+
             return Limit::perMinute(60)->by($request->ip());
         });
 
