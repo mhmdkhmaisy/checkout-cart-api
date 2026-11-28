@@ -2,7 +2,7 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>PayPal Dispute Response – Order #{{ $order->id }}</title>
+    <title>{{ $evidence['processor'] }} Dispute Response - Order #{{ $order->id }}</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
@@ -90,11 +90,13 @@
         .field-value {
             font-size: 13px;
             color: #1a1a1a;
-            word-break: break-all;
+            word-wrap: break-word;
         }
+        .field-note { font-size: 11px; color: #555; }
         .field-value.mono {
             font-family: "Courier New", monospace;
             font-size: 12px;
+            word-break: break-all;
             background: #f5f5f5;
             padding: 3px 6px;
             border-radius: 3px;
@@ -211,21 +213,56 @@
             font-style: italic;
             font-size: 12px;
         }
-    </style>
+    
+        /* ── Timeline, claims, policy ────────────── */
+        .utc { color: #888; font-size: 10px; }
+        .claim-box { border: 1px solid #d6e9da; background: #f6fbf7; border-radius: 4px; padding: 10px 12px; margin-bottom: 10px; page-break-inside: avoid; }
+        .claim-head { font-weight: bold; font-size: 12px; margin-bottom: 4px; }
+        .claim-meta { font-size: 11px; color: #555; margin-bottom: 6px; }
+        .claim-items { margin: 0 0 0 16px; font-size: 12px; }
+        .claim-items li { margin-bottom: 1px; }
+        .policy { border-left: 3px solid #999; padding: 4px 0 4px 12px; margin-bottom: 8px; font-size: 12px; color: #333; }
+        .policy b { color: #1a1a1a; }
+        .muted { color: #777; font-size: 11px; }
+        .avoid-break { page-break-inside: avoid; }
+</style>
 </head>
 <body>
+@php
+    $processor = $evidence['processor'];
+    $payment = $evidence['payment'];
+    $payer = $evidence['payer'];
+    $claims = $evidence['claims'];
+    // Local time (app timezone) with UTC beside it, since PayPal works in UTC.
+    $when = fn ($t) => $t ? $t->format('M j, Y g:i A T') : 'N/A';
+    $utc = fn ($t) => $t ? $t->copy()->utc()->format('M j, Y H:i') . ' UTC' : '';
+    $firstClaim = collect($claims)->first(fn ($c) => $c['at']);
+    $delay = ($firstClaim && $payment['captured_at'])
+        ? $payment['captured_at']->diffForHumans($firstClaim['at'], ['syntax' => \Carbon\CarbonInterface::DIFF_ABSOLUTE, 'parts' => 2])
+        : null;
+    $wasReversed = !empty($payment['reversals']);
+@endphp
 
     {{-- ── HEADER ──────────────────────────────────────────── --}}
     <div class="header">
         <div class="header-top">
             <div class="header-left">
                 <div class="brand">ARAGON RSPS</div>
-                <div class="doc-title">PayPal Dispute Response Document</div>
-                <div class="doc-sub">Prepared for submission to PayPal Resolution Centre</div>
+                <div class="doc-title">{{ $processor }} Dispute Response Document</div>
+                <div class="doc-sub">
+                    @if ($evidence['isPaypal'])
+                        Prepared for submission to the PayPal Resolution Center
+                    @else
+                        Prepared as evidence for a {{ $processor }} payment dispute
+                    @endif
+                </div>
             </div>
             <div class="header-right">
                 <div style="font-size:13px; font-weight:bold; color:#333;">Order #{{ $order->id }}</div>
-                <div class="generated">Generated: {{ $generatedAt->format('F j, Y \a\t g:i A T') }}</div>
+                @if ($caseId !== '')
+                    <div style="font-size:12px; color:#333;">Case ID: {{ $caseId }}</div>
+                @endif
+                <div class="generated">Generated: {{ $when($generatedAt) }}</div>
             </div>
         </div>
     </div>
@@ -234,6 +271,13 @@
     <div class="claim-banner">
         <div class="claim-banner-label">Dispute / Claim Type</div>
         <div class="claim-banner-type">{{ $claimTypeLabel }}</div>
+        @if ($caseId !== '' || $disputeDate)
+            <div class="field-note" style="margin-top:3px;">
+                @if ($caseId !== '') {{ $processor }} case {{ $caseId }} @endif
+                @if ($caseId !== '' && $disputeDate) · @endif
+                @if ($disputeDate) opened {{ $disputeDate->format('F j, Y') }} @endif
+            </div>
+        @endif
     </div>
 
     {{-- ── ORDER DETAILS ────────────────────────────────────── --}}
@@ -246,41 +290,33 @@
                     <div class="field-value">#{{ $order->id }}</div>
                 </div>
                 <div class="field">
-                    <div class="field-label">Player / Username</div>
+                    <div class="field-label">Game Account (Username)</div>
                     <div class="field-value">{{ $order->username ?? 'N/A' }}</div>
                 </div>
+                @if ($order->server_id)
                 <div class="field">
                     <div class="field-label">Server ID</div>
-                    <div class="field-value">{{ $order->server_id ?? 'N/A' }}</div>
+                    <div class="field-value">{{ $order->server_id }}</div>
                 </div>
+                @endif
                 <div class="field">
                     <div class="field-label">Payment Method</div>
-                    <div class="field-value">{{ ucfirst($order->payment_method ?? 'N/A') }}</div>
+                    <div class="field-value">{{ $processor }}</div>
                 </div>
                 <div class="field">
-                    <div class="field-label">Order Status</div>
-                    <div class="field-value">
-                        @php
-                            $badgeClass = match($order->status ?? '') {
-                                'paid'     => 'badge-paid',
-                                'pending'  => 'badge-pending',
-                                'failed'   => 'badge-failed',
-                                'refunded' => 'badge-refunded',
-                                default    => 'badge-default',
-                            };
-                        @endphp
-                        <span class="badge {{ $badgeClass }}">{{ ucfirst($order->status ?? 'Unknown') }}</span>
-                    </div>
+                    <div class="field-label">Order Date</div>
+                    <div class="field-value">{{ $when($order->created_at) }}</div>
+                    <div class="utc">{{ $utc($order->created_at) }}</div>
                 </div>
             </div>
             <div class="col">
                 <div class="field">
-                    <div class="field-label">PayPal Transaction / Order ID</div>
+                    <div class="field-label">{{ $evidence['isPaypal'] ? 'PayPal Order ID' : $processor . ' Charge / Transaction ID' }}</div>
                     <div class="field-value mono">{{ $order->payment_id ?? 'N/A' }}</div>
                 </div>
                 @if($order->paypal_capture_id)
                 <div class="field">
-                    <div class="field-label">PayPal Capture ID</div>
+                    <div class="field-label">PayPal Capture (Transaction) ID</div>
                     <div class="field-value mono">{{ $order->paypal_capture_id }}</div>
                 </div>
                 @endif
@@ -290,40 +326,93 @@
                         ${{ number_format($order->amount, 2) }} {{ $order->currency ?? 'USD' }}
                     </div>
                     @if ((float) $order->discount_amount > 0)
-                        <div style="font-size:11px; color:#555;">Store sale price: full price ${{ number_format($order->original_amount, 2) }}, ${{ number_format($order->discount_amount, 2) }} off{{ $order->sale ? ' (' . $order->sale->name . ')' : '' }}.</div>
+                        <div class="field-note">Store sale price: full price ${{ number_format($order->original_amount, 2) }}, ${{ number_format($order->discount_amount, 2) }} off{{ $order->sale ? ' (' . $order->sale->name . ')' : '' }}.</div>
                     @endif
                 </div>
                 <div class="field">
-                    <div class="field-label">Order Date</div>
-                    <div class="field-value">{{ $order->created_at->format('F j, Y \a\t g:i A T') }}</div>
-                </div>
-                @php $claimState = $order->claim_state; @endphp
-                <div class="field">
-                    <div class="field-label">Fulfilment State</div>
-                    <div class="field-value">
-                        <span class="badge {{ in_array($claimState, ['fully_claimed']) ? 'badge-claimed' : 'badge-unclaimed' }}">
-                            {{ ucwords(str_replace('_', ' ', $claimState)) }}
-                        </span>
-                    </div>
+                    <div class="field-label">Payment</div>
+                    @if ($payment['captured_at'])
+                        <div class="field-value">Captured {{ $when($payment['captured_at']) }}</div>
+                        <div class="utc">{{ $utc($payment['captured_at']) }}@if ($payment['capture_status']) · status {{ $payment['capture_status'] }}@endif</div>
+                    @else
+                        <div class="field-value">{{ ucfirst($order->status ?? 'Unknown') }} (no capture recorded)</div>
+                    @endif
+                    @if ($payment['seller_protection'])
+                        <div class="field-note">PayPal Seller Protection: {{ ucwords(strtolower(str_replace('_', ' ', $payment['seller_protection']))) }}@if ($payment['protection_categories']) ({{ implode(', ', array_map(fn ($c) => ucwords(strtolower(str_replace('_', ' ', $c))), $payment['protection_categories'])) }})@endif</div>
+                    @endif
+                    @foreach ($payment['reversals'] as $r)
+                        <div class="field-note">{{ $r['label'] }}: {{ $when($r['at']) }}</div>
+                    @endforeach
                 </div>
             </div>
         </div>
     </div>
 
+    {{-- ── PAYER ────────────────────────────────────────────── --}}
+    @if ($payer)
+    <div class="section avoid-break">
+        <div class="section-title">Payer (as reported by PayPal)</div>
+        <div class="grid-2">
+            <div class="col">
+                <div class="field">
+                    <div class="field-label">Payer Name</div>
+                    <div class="field-value">{{ $payer['name'] ?? 'N/A' }}</div>
+                </div>
+                <div class="field">
+                    <div class="field-label">Payer Email</div>
+                    <div class="field-value">{{ $payer['email'] ?? 'N/A' }}</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="field">
+                    <div class="field-label">PayPal Payer ID</div>
+                    <div class="field-value mono">{{ $payer['payer_id'] ?? 'N/A' }}</div>
+                </div>
+                <div class="field">
+                    <div class="field-label">Payer Country</div>
+                    <div class="field-value">{{ $payer['country'] ?? 'N/A' }}</div>
+                </div>
+            </div>
+        </div>
+        <p class="muted">The buyer logged in to this PayPal account and approved the payment on PayPal's own checkout page; the store never sees PayPal login details.</p>
+    </div>
+    @endif
+
+    {{-- ── TIMELINE ─────────────────────────────────────────── --}}
+    <div class="section avoid-break">
+        <div class="section-title">Timeline</div>
+        <table>
+            <thead>
+                <tr><th style="width:32%;">Time</th><th>Event</th></tr>
+            </thead>
+            <tbody>
+                @foreach ($evidence['timeline'] as $row)
+                    <tr>
+                        <td>{{ $when($row['at']) }}<br><span class="utc">{{ $utc($row['at']) }}</span></td>
+                        <td>{{ $row['label'] }}</td>
+                    </tr>
+                @endforeach
+            </tbody>
+        </table>
+        @if ($delay)
+            <p class="muted" style="margin-top:6px;">The items were delivered in game {{ $delay }} after the payment was captured.</p>
+        @endif
+    </div>
+
     {{-- ── ORDER ITEMS ──────────────────────────────────────── --}}
     <div class="section">
-        <div class="section-title">Purchased Items &amp; Fulfilment Proof</div>
+        <div class="section-title">Purchased Items</div>
         @if($order->orderItems->count() > 0)
             <table>
                 <thead>
                     <tr>
                         <th>#</th>
-                        <th>Item / Product</th>
+                        <th>Store Product</th>
                         <th>Unit Price</th>
                         <th>Qty</th>
-                        <th>Total Units</th>
-                        <th>Claimed In-Game</th>
-                        <th>Claimed At</th>
+                        <th>Delivered</th>
+                        <th>Delivered At</th>
+                        <th>Claim IP</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -333,29 +422,28 @@
                             <td><strong>{{ $item->product_name ?? 'Unknown Item' }}</strong></td>
                             <td>${{ number_format($item->price, 2) }}@if ($item->original_price !== null && (float) $item->original_price > (float) $item->price) <span style="color:#777; text-decoration:line-through;">${{ number_format($item->original_price, 2) }}</span>@endif</td>
                             <td>{{ $item->qty_units }}</td>
-                            <td>{{ $item->total_qty }}</td>
                             <td>
                                 <span class="badge {{ $item->claimed ? 'badge-claimed' : 'badge-unclaimed' }}">
-                                    {{ $item->claimed ? 'Yes – Claimed' : 'No' }}
+                                    {{ $item->claimed ? 'Yes' : 'Not yet' }}
                                 </span>
                             </td>
                             <td>
                                 @if($item->claimed && $item->claimed_at)
                                     {{ $item->claimed_at->format('M j, Y g:i A') }}
                                 @elseif($item->claimed)
-                                    <span class="no-data">Claimed (date N/A)</span>
+                                    <span class="no-data">Date not recorded</span>
                                 @else
-                                    <span class="no-data">—</span>
+                                    <span class="no-data">-</span>
                                 @endif
                             </td>
+                            <td>{{ $item->claim_ip ?: '-' }}</td>
                         </tr>
                     @endforeach
                 </tbody>
                 <tfoot>
                     <tr>
-                        <td colspan="2">Order Total</td>
-                        <td colspan="3">&nbsp;</td>
-                        <td colspan="2">${{ number_format($order->amount, 2) }} {{ $order->currency ?? 'USD' }}</td>
+                        <td colspan="4">Order Total</td>
+                        <td colspan="3">${{ number_format($order->amount, 2) }} {{ $order->currency ?? 'USD' }}</td>
                     </tr>
                 </tfoot>
             </table>
@@ -364,30 +452,57 @@
         @endif
     </div>
 
-    {{-- ── CLAIM / FULFILMENT EVENTS ────────────────────────── --}}
+    {{-- ── PROOF OF DELIVERY ────────────────────────────────── --}}
     <div class="section">
-        <div class="section-title">In-Game Claim Events (Fulfilment Log)</div>
-        @if($claimEvents->count() > 0)
-            @foreach($claimEvents as $event)
-                <div class="event-row">
-                    <div class="event-header">
-                        <div class="event-type">
-                            {{ str_replace(['_', ':'], [' ', ' → '], $event->event_type ?? 'Unknown Event') }}
-                        </div>
-                        <div class="event-time">{{ $event->created_at->format('M j, Y g:i A T') }}</div>
-                    </div>
-                    @if(!empty($event->payload))
-                        <div class="event-payload">{{ json_encode($event->payload, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) }}</div>
-                    @endif
+        <div class="section-title">Proof of Delivery (In-Game Claims)</div>
+        <p class="muted" style="margin-bottom:8px;">
+            Purchases are not delivered automatically: the player logs in to the game account "{{ $order->username }}" and types
+            the command ::claimdonation, and the game server then collects the items from this store and puts them in that account.
+        </p>
+        @forelse ($claims as $claim)
+            <div class="claim-box">
+                <div class="claim-head">
+                    Claimed {{ $claim['at'] ? $when($claim['at']) : '(time not recorded)' }}
+                    @if ($claim['at']) <span class="utc">{{ $utc($claim['at']) }}</span> @endif
                 </div>
-            @endforeach
-        @else
-            <p class="no-data">No in-game claim events recorded for this order.</p>
-        @endif
+                <div class="claim-meta">
+                    Game account: <b>{{ $claim['account'] }}</b>
+                    @if ($claim['ip']) · IP address: <b>{{ $claim['ip'] }}</b> @endif
+                    @if ($claim['event']) · claim record #{{ $claim['event']->id }}@if ($claim['event_on_other_order']) (logged on order #{{ $claim['event_on_other_order'] }}, delivered in the same claim)@endif @endif
+                </div>
+                @if ($claim['delivered'])
+                    <div class="claim-meta" style="margin-bottom:2px;">Game items handed to the account{{ $claim['from_listing'] ? ' (from the product contents as listed in the store)' : '' }}:</div>
+                    <ul class="claim-items">
+                        @foreach ($claim['delivered'] as $d)
+                            <li>{{ number_format($d['qty']) }} x {{ $d['name'] ?? 'Game item' }} <span class="muted">(item id {{ $d['item_id'] }})</span></li>
+                        @endforeach
+                    </ul>
+                @endif
+                @if ($claim['other_orders'])
+                    <div class="muted" style="margin-top:4px;">The same claim also delivered order(s) #{{ implode(', #', $claim['other_orders']) }} of this account.</div>
+                @endif
+            </div>
+        @empty
+            <p class="no-data">The items of this order have not been claimed in game yet.</p>
+        @endforelse
+    </div>
+
+    {{-- ── STORE POLICY ─────────────────────────────────────── --}}
+    {{-- Quoted word for word from store/terms.blade.php (sections 3.1, 3.3, 4.1); keep in sync. --}}
+    <div class="section avoid-break">
+        <div class="section-title">Store Terms Accepted at Checkout</div>
+        <p style="font-size:12px; margin-bottom:8px;">
+            The store's checkout cannot be started until the buyer ticks the box
+            "I agree to the Terms &amp; Conditions and understand all sales are final with no refunds."
+            The terms are published at {{ route('store.terms') }}. Relevant sections:
+        </p>
+        <div class="policy"><b>3.1 Virtual Items.</b> All items, currency, and services available for purchase in our store are virtual goods that exist solely within the Aragon RSPS game environment. These items have no real-world monetary value and cannot be exchanged for cash or real-world goods.</div>
+        <div class="policy"><b>3.3 Delivery.</b> Virtual items are typically delivered to your in-game account within 24 hours of payment confirmation. In rare cases, delivery may take up to 48 hours. If you do not receive your items within this timeframe, please contact our support team.</div>
+        <div class="policy"><b>4.1 No Refunds.</b> Due to the digital nature of our products and services, all purchases are final and non-refundable.</div>
     </div>
 
     {{-- ── ADDITIONAL NOTES ─────────────────────────────────── --}}
-    @if(!empty($notes))
+    @if($notes !== '')
     <div class="section">
         <div class="section-title">Additional Notes</div>
         <div class="notes-box">{{ $notes }}</div>
@@ -395,41 +510,40 @@
     @endif
 
     {{-- ── MERCHANT DECLARATION ────────────────────────────── --}}
-    <div class="section">
+    <div class="section avoid-break">
         <div class="section-title">Merchant Declaration</div>
         <div class="declaration">
             <p>
-                This document has been automatically generated from our order management system for the purpose
-                of responding to a PayPal dispute of type: <strong>{{ $claimTypeLabel }}</strong>.
+                This document has been generated from our order management system for the purpose
+                of responding to a {{ $processor }} dispute of type: <strong>{{ $claimTypeLabel }}</strong>.
             </p>
             <br>
             @if($claimTypeKey === 'item_not_received')
             <p>
                 Our records confirm that the digital goods associated with Order #{{ $order->id }} were
                 delivered to the player account <strong>{{ $order->username }}</strong> in-game.
-                The fulfilment log above captures the exact timestamp(s) at which each item was claimed
+                The proof of delivery above shows the exact time(s) at which each item was claimed
                 by the player, providing evidence that the goods were received.
             </p>
             @elseif($claimTypeKey === 'unauthorized')
             <p>
-                Our records show this order was placed using the PayPal account associated with the
+                Our records show this order was placed using the {{ $processor }} account associated with the
                 transaction ID <strong>{{ $order->payment_id }}</strong>. The checkout was successfully
-                completed with a confirmed payment (Capture ID:
-                <strong>{{ $order->paypal_capture_id ?? 'N/A' }}</strong>), after which the purchased
+                completed with a confirmed payment{!! $order->paypal_capture_id ? ' (Capture ID: <strong>' . e($order->paypal_capture_id) . '</strong>)' : '' !!}, after which the purchased
                 digital goods were manually claimed in-game by player
                 <strong>{{ $order->username }}</strong>. The corresponding fulfilment records, timestamps,
-                and claim information are included in this document for PayPal's review.
+                and claim information are included in this document for review.
             </p>
             @elseif($claimTypeKey === 'significantly_not_as_described')
             <p>
                 The items purchased are digital in-game currency / items for an online game server.
                 The line items listed above match exactly what was advertised and sold in our store.
-                Delivery was confirmed in-game as evidenced by the fulfilment log above.
+                Delivery was confirmed in-game as shown in the proof of delivery above.
             </p>
             @elseif($claimTypeKey === 'duplicate')
             <p>
-                Our system assigns a unique Order ID and PayPal Capture ID to every transaction.
-                Order #{{ $order->id }} carries a unique Capture ID of <strong>{{ $order->paypal_capture_id ?? $order->payment_id }}</strong>.
+                Our system assigns a unique Order ID and {{ $processor }} transaction ID to every transaction.
+                Order #{{ $order->id }} carries a unique transaction ID of <strong>{{ $order->paypal_capture_id ?? $order->payment_id }}</strong>.
                 This is a single, non-duplicate transaction.
             </p>
             @else
@@ -441,7 +555,7 @@
             @endif
             <br>
             <p>
-                We request that PayPal review the evidence provided herein and resolve this dispute in
+                We request that {{ $processor }} review the evidence provided herein and resolve this dispute in
                 the merchant's favour. We are happy to provide any additional information upon request.
             </p>
         </div>
@@ -450,9 +564,9 @@
     {{-- ── FOOTER ───────────────────────────────────────────── --}}
     <div class="footer">
         Aragon RSPS &nbsp;·&nbsp; Dispute Response Document &nbsp;·&nbsp;
-        Order #{{ $order->id }} &nbsp;·&nbsp; {{ $generatedAt->format('Y-m-d H:i:s T') }}
+        Order #{{ $order->id }}@if ($caseId !== '') &nbsp;·&nbsp; Case {{ $caseId }}@endif &nbsp;·&nbsp; {{ $generatedAt->copy()->utc()->format('Y-m-d H:i:s') }} UTC
         <br>
-        This document was generated automatically and is intended solely for use in PayPal dispute resolution.
+        This document was generated from our order records and is intended solely for use in {{ $processor }} dispute resolution.
     </div>
 
 </body>

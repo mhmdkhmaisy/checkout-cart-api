@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\Order;
+use App\Services\Orders\DisputeEvidence;
 use App\Models\OrderItem;
 use Barryvdh\DomPDF\Facade\Pdf;
 use Illuminate\Http\Request;
@@ -68,7 +69,7 @@ class OrderController extends Controller
         return view('admin.orders.show', compact('order'));
     }
 
-    public function generateDisputeResponse(Order $order, Request $request)
+    public function generateDisputeResponse(Order $order, Request $request, DisputeEvidence $evidence)
     {
         $claimTypes = [
             'item_not_received'    => 'Item Not Received',
@@ -79,23 +80,26 @@ class OrderController extends Controller
             'general'              => 'General Dispute',
         ];
 
-        $claimTypeKey   = $request->input('claim_type', 'general');
-        $claimTypeLabel = $claimTypes[$claimTypeKey] ?? 'General Dispute';
-        $notes          = $request->input('notes', '');
+        $data = $request->validate([
+            'claim_type'   => 'nullable|string|in:' . implode(',', array_keys($claimTypes)),
+            'case_id'      => 'nullable|string|max:64',
+            'dispute_date' => 'nullable|date',
+            'notes'        => 'nullable|string|max:5000',
+        ]);
 
-        $order->load(['orderItems', 'events']);
+        $claimTypeKey   = $data['claim_type'] ?? 'general';
+        $claimTypeLabel = $claimTypes[$claimTypeKey];
 
-        // Pull any claim-related events from order_events
-        $claimEvents = $order->events
-            ->filter(fn($e) => str_contains(strtolower($e->event_type ?? ''), 'claim'))
-            ->values();
+        $order->load(['orderItems.product.bundleItems', 'events', 'sale']);
 
         $pdf = Pdf::loadView('admin.orders.dispute-response-pdf', [
             'order'          => $order,
             'claimTypeKey'   => $claimTypeKey,
             'claimTypeLabel' => $claimTypeLabel,
-            'notes'          => $notes,
-            'claimEvents'    => $claimEvents,
+            'caseId'         => trim((string) ($data['case_id'] ?? '')),
+            'disputeDate'    => !empty($data['dispute_date']) ? \Carbon\Carbon::parse($data['dispute_date']) : null,
+            'notes'          => trim((string) ($data['notes'] ?? '')),
+            'evidence'       => $evidence->build($order),
             'generatedAt'    => now(),
         ])->setPaper('a4', 'portrait');
 

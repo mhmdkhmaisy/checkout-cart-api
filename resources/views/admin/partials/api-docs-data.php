@@ -158,7 +158,7 @@ JSON],
                 ],
                 'notes' => [
                     'Bundles are expanded: one entry per bundle item with qty = bundle qty_unit x quantity bought. Other products give qty = total_qty. Duplicate item_ids are not merged.',
-                    'Sets claimed, claimed_at and claim_ip (X-Client-IP header, else the caller IP) and writes one PLAYER.ORDER.CLAIMED order event.',
+                    'Sets claimed, claimed_at and claim_ip (X-Client-IP header, else the caller IP) and writes one PLAYER.ORDER.CLAIMED order event per order it delivers (payload: items handed out, order_amount, total_gross, claim_orders, claimed_by, claimed_at, claim_ip). Before 2026-11-28 a claim of several orders was logged on the first order only.',
                     'total_gross is the sum of the matched orders\' amounts.',
                     'Items whose product was deleted are skipped and stay unclaimed.',
                 ],

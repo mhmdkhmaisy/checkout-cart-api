@@ -214,7 +214,8 @@
             <span id="disputeOrderLabel" class="text-dragon-silver font-medium">this order</span>.
         </p>
 
-        <form id="disputeForm" action="" method="GET" target="_blank">
+        <form id="disputeForm" action="" method="POST" target="_blank">
+            @csrf
             <div class="mb-4">
                 <label class="block text-sm font-medium text-dragon-silver mb-2">Claim / Dispute Type</label>
                 <select name="claim_type" required
@@ -228,11 +229,24 @@
                 </select>
             </div>
 
+            <div class="grid grid-cols-2 gap-3 mb-4">
+                <div>
+                    <label class="block text-sm font-medium text-dragon-silver mb-2">Case ID <span class="text-dragon-silver-dark font-normal">(optional)</span></label>
+                    <input type="text" name="case_id" maxlength="64" placeholder="PP-D-12345678"
+                           class="w-full px-3 py-2 bg-dragon-black border border-dragon-border rounded-md text-dragon-silver focus:ring-2 focus:ring-dragon-red focus:border-transparent">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-dragon-silver mb-2">Dispute opened <span class="text-dragon-silver-dark font-normal">(optional)</span></label>
+                    <input type="date" name="dispute_date"
+                           class="w-full px-3 py-2 bg-dragon-black border border-dragon-border rounded-md text-dragon-silver focus:ring-2 focus:ring-dragon-red focus:border-transparent">
+                </div>
+            </div>
+
             <div class="mb-5">
                 <label class="block text-sm font-medium text-dragon-silver mb-2">
                     Additional Notes <span class="text-dragon-silver-dark font-normal">(optional)</span>
                 </label>
-                <textarea name="notes" rows="3"
+                <textarea name="notes" rows="3" maxlength="5000"
                           placeholder="Any extra context to include in the document…"
                           class="w-full px-3 py-2 bg-dragon-black border border-dragon-border rounded-md text-dragon-silver focus:ring-2 focus:ring-dragon-red focus:border-transparent resize-none"></textarea>
             </div>

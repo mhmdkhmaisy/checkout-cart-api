@@ -44,6 +44,7 @@ class ClaimController extends Controller
                 $claimableItems = [];
                 $orderItemsToUpdate = [];
                 $totalGross = 0;
+                $perOrder = []; // order id => [order, items handed out for it]
 
                 foreach ($orders as $order) {
                     $totalGross += (float) $order->amount;
@@ -52,6 +53,8 @@ class ClaimController extends Controller
                             $expandedItems = $this->expandOrderItem($orderItem);
                             $claimableItems = array_merge($claimableItems, $expandedItems);
                             $orderItemsToUpdate[] = $orderItem->id;
+                            $perOrder[$order->id]['order'] = $order;
+                            $perOrder[$order->id]['items'] = array_merge($perOrder[$order->id]['items'] ?? [], $expandedItems);
                         }
                     }
                 }
@@ -66,27 +69,34 @@ class ClaimController extends Controller
                 }
 
                 $clientIp = $request->header('X-Client-IP') ?? $request->ip();
+                $claimedAt = now();
 
                 // Mark order items as claimed
                 OrderItem::whereIn('id', $orderItemsToUpdate)->update([
                     'claimed' => true,
-                    'claimed_at' => now(),
+                    'claimed_at' => $claimedAt,
                     'claim_ip' => $clientIp
                 ]);
 
-                // ALWAYS log the event to OrderEvent table (full history)
-                OrderEvent::create([
-                    'order_id' => $orders->first()->id,
-                    'event_type' => 'PLAYER.ORDER.CLAIMED',
-                    'status' => 'claimed',
-                    'payload' => [
-                        'items_count' => count($claimableItems),
-                        'total_gross' => $totalGross,
-                        'claimed_by' => $username,
-                        'claimed_at' => now(),
-                        'claim_ip' => $clientIp
-                    ]
-                ]);
+                // One claim event per order (full history; the dispute PDF of each order needs its own).
+                // One ::claimdonation can deliver several orders; claim_orders lists them all.
+                foreach ($perOrder as $orderId => $entry) {
+                    OrderEvent::create([
+                        'order_id' => $orderId,
+                        'event_type' => 'PLAYER.ORDER.CLAIMED',
+                        'status' => 'claimed',
+                        'payload' => [
+                            'items_count' => count($entry['items']),
+                            'items' => $entry['items'],
+                            'order_amount' => (float) $entry['order']->amount,
+                            'total_gross' => $totalGross,
+                            'claim_orders' => array_keys($perOrder),
+                            'claimed_by' => $username,
+                            'claimed_at' => $claimedAt,
+                            'claim_ip' => $clientIp
+                        ]
+                    ]);
+                }
 
 
                 return response()->json([
