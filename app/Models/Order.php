@@ -20,14 +20,19 @@ class Order extends Model
         'discount_amount',
         'sale_id',
         'currency',
-        'status'
+        'status',
+        'checkout_ip',
+        'checkout_user_agent',
+        'terms_accepted_at',
+        'terms_version'
     ];
 
     protected $casts = [
         'amount' => 'decimal:2',
         'original_amount' => 'decimal:2',
         'discount_amount' => 'decimal:2',
-        'sale_id' => 'integer'
+        'sale_id' => 'integer',
+        'terms_accepted_at' => 'datetime'
     ];
 
     /**

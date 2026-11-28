@@ -308,6 +308,15 @@
                     <div class="field-value">{{ $when($order->created_at) }}</div>
                     <div class="utc">{{ $utc($order->created_at) }}</div>
                 </div>
+                @if ($order->checkout_ip)
+                <div class="field">
+                    <div class="field-label">Checkout IP Address</div>
+                    <div class="field-value">{{ $order->checkout_ip }}</div>
+                    @if ($order->checkout_user_agent)
+                        <div class="field-note" style="word-wrap:break-word;">Browser: {{ $order->checkout_user_agent }}</div>
+                    @endif
+                </div>
+                @endif
             </div>
             <div class="col">
                 <div class="field">
@@ -491,6 +500,7 @@
     @php
         $history = $evidence['history'];
         $nearby = $evidence['nearby'];
+        $hasIps = $order->checkout_ip || collect($claims)->pluck('ip')->filter()->isNotEmpty();
         $histCols = fn ($h) => $h['reversed'] ? 'Reversed / refunded' : ($h['claimed'] ? 'Yes' : 'Not yet');
     @endphp
     @if (in_array($claimTypeKey, ['unauthorized', 'general']) && $history)
@@ -498,7 +508,7 @@
             <div class="section-title">Purchase History of Game Account "{{ $order->username }}"</div>
             <table>
                 <thead>
-                    <tr><th>Order</th><th>Date</th><th>Amount</th><th>Items</th><th>Delivered</th>@if ($payer)<th>Same PayPal payer</th>@endif<th>Same claim IP</th></tr>
+                    <tr><th>Order</th><th>Date</th><th>Amount</th><th>Items</th><th>Delivered</th>@if ($payer)<th>Same PayPal payer</th>@endif<th>Same IP address</th></tr>
                 </thead>
                 <tbody>
                     @foreach ($history as $h)
@@ -509,12 +519,12 @@
                             <td>{{ $h['items'] }}</td>
                             <td>{{ $histCols($h) }}</td>
                             @if ($payer)<td>{{ $h['same_payer'] ? 'Yes' : 'No' }}</td>@endif
-                            <td>{{ $claims ? ($h['same_ip'] ? 'Yes' : 'No') : '-' }}</td>
+                            <td>{{ $hasIps ? ($h['same_ip'] ? 'Yes' : 'No') : '-' }}</td>
                         </tr>
                     @endforeach
                 </tbody>
             </table>
-            <p class="muted" style="margin-top:6px;">Other paid orders of this game account in our records (at most 50, oldest first).@if (!$claims) "Same claim IP" needs this order to have been claimed, so it is left empty.@endif</p>
+            <p class="muted" style="margin-top:6px;">Other paid orders of this game account in our records (at most 50, oldest first). "Same IP address": that order was placed or claimed from an IP address this order was placed or claimed from.@if (!$hasIps) No IP address is recorded for this order, so the column is left empty.@endif</p>
         </div>
     @endif
 
@@ -585,8 +595,15 @@
     <div class="section avoid-break">
         <div class="section-title">Store Terms Accepted at Checkout</div>
         <p style="font-size:12px; margin-bottom:8px;">
-            The store's checkout cannot be started until the buyer ticks the box
-            "I agree to the Terms &amp; Conditions and understand all sales are final with no refunds."
+            @if ($order->terms_accepted_at)
+                Before this order was created, the buyer ticked the box
+                "I agree to the Terms &amp; Conditions and understand all sales are final with no refunds."
+                Our server recorded the acceptance on <b>{{ $when($order->terms_accepted_at) }}</b> ({{ $utc($order->terms_accepted_at) }})@if ($order->checkout_ip) from IP address <b>{{ $order->checkout_ip }}</b>@endif;
+                terms version {{ $order->terms_version }}. The store refuses a checkout without it.
+            @else
+                The store's checkout cannot be started until the buyer ticks the box
+                "I agree to the Terms &amp; Conditions and understand all sales are final with no refunds."
+            @endif
             The terms are published at {{ route('store.terms') }}. Relevant sections:
         </p>
         <div class="policy"><b>3.1 Virtual Items.</b> All items, currency, and services available for purchase in our store are virtual goods that exist solely within the Aragon RSPS game environment. These items have no real-world monetary value and cannot be exchanged for cash or real-world goods.</div>
@@ -628,6 +645,14 @@
         $others = collect($history);
         $cleanOthers = $others->reject(fn ($h) => $h['reversed']);
         $samePayer = $others->where('same_payer', true)->count();
+        $claimIps = collect($claims)->pluck('ip')->filter()->unique();
+        $checkoutSentence = $order->checkout_ip
+            ? 'The order was placed from IP address ' . e($order->checkout_ip)
+                . ($claimIps->contains($order->checkout_ip) ? ', the same address the items were later claimed in game from' : '') . '.'
+            : null;
+        $termsSentence = $order->terms_accepted_at
+            ? 'Before paying, the buyer ticked the box agreeing to the store terms, which state that the items are virtual goods and that all sales are final (sections 3.1 and 4.1); our server recorded this on ' . $when($order->terms_accepted_at) . '.'
+            : 'Our checkout cannot be started until the buyer ticks agreement to the store terms, which state that the items are virtual goods and that all sales are final (sections 3.1 and 4.1).';
         $sameIp = $others->where('same_ip', true)->count();
     @endphp
     <div class="section avoid-break">
@@ -662,6 +687,7 @@
                     @endif
                     @if ($paidAt) It was {{ $captured }} on {{ $when($paidAt) }}. @endif
                     The buyer named the game account "{{ $order->username }}" to receive the items.
+                    @if ($checkoutSentence) {!! $checkoutSentence !!} @endif
                 </p>
                 @if ($deliveredSentence)
                     <br>
@@ -676,7 +702,7 @@
                         The game account "{{ $order->username }}" has {{ $others->count() }} other paid {{ \Illuminate\Support\Str::plural('order', $others->count()) }} in our records
                         (see Purchase History){{ implode('', array_map(fn ($x) => ', ' . $x, array_filter([
                             $payer && $samePayer ? $samePayer . ' of them paid from the same PayPal account' : null,
-                            $sameIp ? $sameIp . ' claimed in game from the same IP address' : null,
+                            $sameIp ? $sameIp . ' placed or claimed from the same IP address' : null,
                         ]))) }}.
                         @if ($cleanOthers->count() === $others->count())
                             None of those payments was disputed or reversed.
@@ -737,8 +763,7 @@
                     We contest this dispute. The payment was approved {!! $payerLine !!}{{ $paidAt ? ' and ' . $captured . ' on ' . $when($paidAt) : '' }}.
                     @if ($deliveredSentence) {!! $deliveredSentence !!} {!! $howDelivery !!} @endif
                     @if ($pendingSentence) {!! $pendingSentence !!} @endif
-                    Our checkout cannot be started until the buyer ticks agreement to the store terms, which state that the
-                    items are virtual goods and that all sales are final (sections 3.1 and 4.1).
+                    {!! $termsSentence !!}
                 </p>
             @endif
 

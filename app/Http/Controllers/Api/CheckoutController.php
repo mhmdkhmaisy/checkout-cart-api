@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Order;
 use App\Models\Product;
 use App\Services\Store\StorePricing;
+use App\Support\StoreTerms;
 use Illuminate\Http\Request;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\Http;
@@ -22,6 +23,15 @@ class CheckoutController extends Controller
     public function checkout(Request $request): JsonResponse
     {
         try {
+            // Both store pages send terms_accepted once the buyer ticks the terms box; it is recorded on the order
+            // (time, IP, browser, terms version) as dispute evidence, so a checkout without it is refused here too.
+            if (!$request->boolean('terms_accepted')) {
+                return response()->json([
+                    'success' => false,
+                    'error' => 'Please tick the box agreeing to the Terms & Conditions (reload the page if you do not see it), then try again.'
+                ], 422);
+            }
+
             $validated = $request->validate([
                 'user_id' => 'required|string',
                 'payment_method' => 'required|in:paypal,coinbase',
@@ -55,7 +65,9 @@ class CheckoutController extends Controller
             }
 
             // Create order and order items in a transaction
-            $order = DB::transaction(function () use ($validated, $items, $totalAmount, $originalAmount, $discountAmount, $saleId, $currency) {
+            $checkoutIp = $request->ip();
+            $userAgent = Str::limit((string) $request->userAgent(), 252, '...');
+            $order = DB::transaction(function () use ($validated, $items, $totalAmount, $originalAmount, $discountAmount, $saleId, $currency, $checkoutIp, $userAgent) {
                 // Create the order
                 $order = new Order();
                 $order->username = $validated['user_id'];
@@ -67,6 +79,10 @@ class CheckoutController extends Controller
                 $order->currency = $currency;
                 $order->status = 'pending';
                 $order->payment_id = null;
+                $order->checkout_ip = $checkoutIp;
+                $order->checkout_user_agent = $userAgent !== '' ? $userAgent : null;
+                $order->terms_accepted_at = now();
+                $order->terms_version = StoreTerms::version();
                 $order->save();
 
                 Log::info("Order created (cached ID)", [

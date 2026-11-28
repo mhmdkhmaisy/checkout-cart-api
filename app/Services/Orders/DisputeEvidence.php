@@ -69,14 +69,15 @@ class DisputeEvidence
             ->limit(50)
             ->get();
 
-        $myIps = collect($claims)->pluck('ip')->filter()->unique()->all();
+        // IP addresses this order was placed or claimed from, compared with the other orders' ones.
+        $myIps = collect($claims)->pluck('ip')->push($order->checkout_ip)->filter()->unique()->all();
 
         return $others->map(function (Order $o) use ($payer, $myIps) {
             $payerId = null;
             foreach ($o->events as $e) {
                 $payerId ??= $e->payload['resource']['payer']['payer_id'] ?? null;
             }
-            $ips = $o->orderItems->pluck('claim_ip')->filter()->unique()->values()->all();
+            $ips = $o->orderItems->pluck('claim_ip')->push($o->checkout_ip)->filter()->unique()->values()->all();
             $reversed = $o->status === 'refunded' || $o->events->contains(fn ($e) => in_array($e->event_type, ['PAYMENT.CAPTURE.REVERSED', 'PAYMENT.CAPTURE.REFUNDED'], true));
 
             return [
@@ -332,7 +333,9 @@ class DisputeEvidence
 
     private function timeline(Order $order, Collection $events, array $payment, array $claims): array
     {
-        $rows = [['at' => $order->created_at, 'label' => 'Order placed on the website store by account "' . $order->username . '"']];
+        $rows = [['at' => $order->created_at, 'label' => 'Order placed on the website store for game account "' . $order->username . '"'
+            . ($order->checkout_ip ? ' from IP ' . $order->checkout_ip : '')
+            . ($order->terms_accepted_at ? '; store terms accepted' : '')]];
 
         $approved = $events->firstWhere('event_type', 'CHECKOUT.ORDER.APPROVED');
         if ($approved) {

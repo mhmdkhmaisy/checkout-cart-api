@@ -45,12 +45,14 @@ JSON],
                     ['items.*.price', false, 'numeric', 'Ignored; the product price right now is used, live store sales included (a different value is logged as a price mismatch). The order keeps the full price, discount and sale id (orders.original_amount, discount_amount, sale_id; order_items.original_price, discount_percent, sale_id).'],
                     ['items.*.quantity', true, 'integer, min 1', 'total_qty = quantity x product qty_unit.'],
                     ['currency', false, 'USD | EUR | GBP', 'Default USD.'],
+                    ['terms_accepted', true, 'boolean', 'Must be true (the buyer ticked the terms box), otherwise 422 before anything else is checked. The order records terms_accepted_at, terms_version (App\Support\StoreTerms), checkout_ip and checkout_user_agent as dispute evidence.'],
                 ],
                 'request' => <<<'JSON'
 {
   "user_id": "DragonWarrior",
   "payment_method": "paypal",
   "currency": "USD",
+  "terms_accepted": true,
   "items": [
     {"product_id": 3, "name": "Donator Rank", "price": 9.99, "quantity": 1}
   ]

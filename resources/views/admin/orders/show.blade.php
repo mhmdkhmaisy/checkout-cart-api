@@ -177,6 +177,20 @@
                     <span class="text-dragon-silver font-medium">{{ $order->created_at->format('Y-m-d H:i:s') }}</span>
                 </div>
                 <div class="flex justify-between">
+                    <span class="text-dragon-silver-dark">Checkout IP:</span>
+                    <span class="text-dragon-silver font-medium text-right" @if ($order->checkout_user_agent) title="{{ $order->checkout_user_agent }}" @endif>{{ $order->checkout_ip ?? 'Not recorded' }}</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-dragon-silver-dark">Terms accepted:</span>
+                    <span class="text-dragon-silver font-medium text-right">
+                        @if ($order->terms_accepted_at)
+                            {{ $order->terms_accepted_at->format('Y-m-d H:i:s') }} <span class="text-dragon-silver-dark text-xs">(version {{ $order->terms_version }})</span>
+                        @else
+                            <span class="text-dragon-silver-dark">Not recorded (orders before 2026-11-28)</span>
+                        @endif
+                    </span>
+                </div>
+                <div class="flex justify-between">
                     <span class="text-dragon-silver-dark">Updated:</span>
                     <span class="text-dragon-silver font-medium">{{ $order->updated_at->format('Y-m-d H:i:s') }}</span>
                 </div>

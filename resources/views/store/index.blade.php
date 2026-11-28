@@ -1048,7 +1048,8 @@ async function checkout(paymentMethod) {
             price: parseFloat(item.price),
             quantity: parseInt(item.quantity)
         })),
-        currency: 'USD'
+        currency: 'USD',
+        terms_accepted: true // only reached once the terms box is ticked; the server records it on the order
     };
     
     try {
