@@ -118,6 +118,18 @@
                     <span class="text-dragon-silver-dark">Amount:</span>
                     <span class="text-dragon-silver font-medium">${{ number_format($order->amount, 2) }} {{ $order->currency }}</span>
                 </div>
+                @if ($order->hasDiscount())
+                <div class="flex justify-between">
+                    <span class="text-dragon-silver-dark">Sale discount:</span>
+                    <span class="text-amber-400 font-medium text-right">
+                        -${{ number_format($order->discount_amount, 2) }}
+                        <span class="text-dragon-silver-dark">(full price ${{ number_format($order->original_amount, 2) }})</span>
+                        @if ($order->sale)
+                            <br><a href="{{ route('admin.sales.edit', $order->sale_id) }}" class="text-xs underline">{{ $order->sale->name }}</a>{{ $order->sale->trashed() ? ' (deleted)' : '' }}
+                        @endif
+                    </span>
+                </div>
+                @endif
                 <div class="flex justify-between">
                     <span class="text-dragon-silver-dark">Status:</span>
                     <span class="px-3 py-1 rounded-full text-xs font-medium
@@ -175,6 +187,10 @@
                                 <div>
                                     <span class="text-dragon-silver-dark">Price:</span>
                                     <span class="text-dragon-silver ml-2">${{ number_format($item->price, 2) }}</span>
+                                    @if ($item->original_price !== null && (float) $item->original_price > (float) $item->price)
+                                        <span class="text-xs text-dragon-silver-dark line-through ml-1">${{ number_format($item->original_price, 2) }}</span>
+                                        <span class="text-xs text-amber-400">-{{ rtrim(rtrim(number_format($item->discount_percent, 2), '0'), '.') }}%</span>
+                                    @endif
                                 </div>
                                 <div>
                                     <span class="text-dragon-silver-dark">Qty Units:</span>

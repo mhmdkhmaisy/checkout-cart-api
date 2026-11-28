@@ -1,0 +1,111 @@
+/* Store sale banner (docs/discounts-plan.md, section 5). Theme colours come from the banner partial as
+   --sale-accent, --sale-accent2, --sale-bg and --sale-ink on :root. Used by both store designs;
+   .is-reforged adds the Reforged fonts and chamfered corners. */
+
+.sale-banner {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    border: 1px solid var(--sale-accent);
+    border-radius: 10px;
+    color: #fff;
+    background:
+        radial-gradient(ellipse 60% 120% at 0% 0%, color-mix(in srgb, var(--sale-accent2) 55%, transparent) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 120% at 100% 100%, color-mix(in srgb, var(--sale-accent) 22%, transparent) 0%, transparent 70%),
+        var(--sale-bg);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4) inset, 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.sale-effect {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.sale-banner-body {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.25rem 1.5rem;
+}
+
+.sale-banner-icon {
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    font-size: 1.8rem;
+    color: var(--sale-ink);
+    background: var(--sale-accent);
+    box-shadow: 0 0 24px color-mix(in srgb, var(--sale-accent) 55%, transparent);
+}
+
+.sale-banner-text { flex: 1 1 auto; min-width: 0; }
+.sale-banner-kicker { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sale-accent); }
+.sale-banner-headline { margin: 0.1rem 0 0.2rem; font-size: 1.9rem; font-weight: 900; line-height: 1.05; letter-spacing: 0.03em; color: #fff; }
+.sale-banner-subtitle { margin: 0; font-size: 0.92rem; color: rgba(255, 255, 255, 0.78); }
+
+.sale-banner-off {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.5rem 0.9rem;
+    line-height: 1;
+    color: var(--sale-ink);
+    background: var(--sale-accent);
+    border-radius: 8px;
+    transform: rotate(-3deg);
+}
+.sale-banner-off small { font-size: 0.65rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+.sale-banner-off b { font-size: 2rem; font-weight: 900; }
+
+.sale-countdown { flex: 0 0 auto; text-align: center; }
+.sale-countdown > small { display: block; margin-bottom: 0.3rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.7); }
+.sale-countdown-units { display: flex; gap: 0.35rem; }
+.sale-countdown-units span { display: flex; flex-direction: column; align-items: center; min-width: 48px; padding: 0.35rem 0.3rem; background: rgba(0, 0, 0, 0.45); border: 1px solid color-mix(in srgb, var(--sale-accent) 45%, transparent); border-radius: 6px; }
+.sale-countdown-units b { font-size: 1.25rem; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--sale-accent); }
+.sale-countdown-units i { font-style: normal; font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); }
+.sale-countdown.is-over .sale-countdown-units { opacity: 0.4; }
+
+.sale-preview-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.75rem;
+    padding: 0.6rem 0.9rem;
+    font-size: 0.85rem;
+    color: #fde68a;
+    background: rgba(120, 80, 0, 0.25);
+    border: 1px dashed #f59e0b;
+    border-radius: 6px;
+}
+.sale-preview-note span { flex: 1 1 auto; }
+.sale-preview-note a { color: #fbbf24; font-weight: 700; text-decoration: underline; }
+
+/* Reforged design */
+.sale-banner.is-reforged {
+    border-radius: 2px;
+    clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+}
+.sale-banner.is-reforged .sale-banner-headline { font-family: var(--rf-font-display, 'Cinzel', serif); }
+.sale-banner.is-reforged .sale-banner-kicker,
+.sale-banner.is-reforged .sale-countdown > small,
+.sale-banner.is-reforged .sale-banner-off small { font-family: var(--rf-font-pixel, inherit); font-weight: 400; }
+.sale-banner.is-reforged .sale-banner-off { border-radius: 2px; }
+.sale-banner.is-reforged .sale-countdown-units span { border-radius: 2px; }
+
+@media (max-width: 860px) {
+    .sale-banner-body { flex-wrap: wrap; gap: 0.9rem; padding: 1rem; }
+    .sale-banner-icon { width: 48px; height: 48px; font-size: 1.3rem; }
+    .sale-banner-text { flex-basis: calc(100% - 64px); }
+    .sale-banner-headline { font-size: 1.45rem; }
+    .sale-countdown { flex: 1 1 auto; }
+    .sale-countdown-units span { flex: 1; min-width: 0; }
+}

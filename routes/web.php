@@ -15,9 +15,7 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\Admin\EventController;
 use App\Http\Controllers\Admin\UpdateController;
 use App\Http\Controllers\Admin\PerformanceController;
-use App\Http\Controllers\Admin\PromotionController;
 use App\Http\Controllers\Admin\TeamMemberController;
-use App\Http\Controllers\PromotionUserController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Admin\ReforgedPreviewController;
 /*
@@ -60,7 +58,7 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
 
     // Fixed order logs and events routes
     Route::get('order-logs', function () {
-        $logs = \App\Models\OrderLog::with(['order.items'])->orderBy('created_at', 'desc')->paginate(20);
+        $logs = \App\Models\OrderLog::with(['order.items', 'order.sale'])->orderBy('created_at', 'desc')->paginate(20);
         
         // Calculate stats from orders
         $stats = [
@@ -68,6 +66,8 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
             'total_revenue' => \App\Models\Order::where('status', 'paid')->sum('amount'),
             'pending_orders' => \App\Models\Order::where('status', 'pending')->count(),
             'failed_orders' => \App\Models\Order::where('status', 'failed')->count(),
+            'discounted_orders' => \App\Models\Order::where('status', 'paid')->where('discount_amount', '>', 0)->count(),
+            'total_discount' => \App\Models\Order::where('status', 'paid')->sum('discount_amount'),
         ];
         
         return view('admin.orders.logs', compact('logs', 'stats'));
@@ -178,10 +178,6 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
         Route::delete('/clear-all', [PerformanceController::class, 'clearAll'])->name('clear-all');
     });
 
-    // Promotions management
-    Route::resource('promotions', PromotionController::class);
-    Route::patch('promotions/{promotion}/toggle-active', [PromotionController::class, 'toggleActive'])->name('promotions.toggle-active');
-
     // Webhook management
     Route::resource('webhooks', App\Http\Controllers\Admin\WebhookController::class)->except(['show']);
     Route::patch('webhooks/{webhook}/toggle-active', [App\Http\Controllers\Admin\WebhookController::class, 'toggleActive'])->name('webhooks.toggle-active');
@@ -189,6 +185,12 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
     // Store alerts management
     Route::post('store-alerts/update-order', [\App\Http\Controllers\Admin\StoreAlertController::class, 'updateOrder'])->name('store-alerts.update-order');
     Route::resource('store-alerts', \App\Http\Controllers\Admin\StoreAlertController::class)->only(['index', 'store', 'update', 'destroy']);
+
+    // Store sales: themed discounts (docs/discounts-plan.md)
+    Route::post('sales/preview', [\App\Http\Controllers\Admin\SaleController::class, 'preview'])->name('sales.preview');
+    Route::post('sales/{sale}/duplicate', [\App\Http\Controllers\Admin\SaleController::class, 'duplicate'])->name('sales.duplicate');
+    Route::post('sales/{sale}/end', [\App\Http\Controllers\Admin\SaleController::class, 'end'])->name('sales.end');
+    Route::resource('sales', \App\Http\Controllers\Admin\SaleController::class)->except(['show']);
 
     // Team members & payouts management
     Route::resource('team-members', TeamMemberController::class)->except(['show']);
@@ -302,13 +304,6 @@ Route::prefix('vote')->name('vote.')->group(function () {
     Route::get('/', [VoteController::class, 'index'])->name('index');
     Route::post('/set-username', [VoteController::class, 'setUsername'])->name('set-username');
     Route::get('/stats', [VoteController::class, 'stats'])->name('stats');
-});
-
-// Public promotion routes
-Route::prefix('promotions')->name('promotions.')->group(function () {
-    Route::get('/active', [PromotionUserController::class, 'getActive'])->name('active');
-    Route::get('/progress/{username}', [PromotionUserController::class, 'getUserProgress'])->name('progress');
-    Route::post('/{promotion}/claim', [PromotionUserController::class, 'claim'])->name('claim');
 });
 
 // Banner generation route

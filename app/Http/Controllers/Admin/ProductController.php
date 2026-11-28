@@ -48,11 +48,13 @@ class ProductController extends Controller
                 'item_id' => 'required|integer',
                 'qty_unit' => 'required|integer|min:1',
                 'price' => 'required|numeric|min:0.01',
-                'is_active' => 'boolean'
+                'is_active' => 'boolean',
+                'no_sale' => 'boolean'
             ]);
 
             $data = $validated;
             $data['is_active'] = $request->input('is_active', 0) ? 1 : 0;
+            $data['no_sale'] = $request->input('no_sale', 0) ? 1 : 0;
 
             $product = \DB::transaction(function () use ($data, $request) {
                 $product = new Product();
@@ -162,11 +164,13 @@ class ProductController extends Controller
                 'qty_unit' => 'required|integer|min:1',
                 'price' => 'required|numeric|min:0.01',
                 'is_active' => 'boolean',
+                'no_sale' => 'boolean',
                 'sort_order' => 'nullable|integer'
             ]);
 
             $data = $validated;
             $data['is_active'] = $request->input('is_active', 0) ? 1 : 0;
+            $data['no_sale'] = $request->input('no_sale', 0) ? 1 : 0;
 
             \DB::transaction(function () use ($product, $data, $request) {
                 $product->update($data);

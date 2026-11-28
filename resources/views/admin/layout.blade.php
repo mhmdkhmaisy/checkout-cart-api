@@ -142,10 +142,10 @@
                                 Categories
                             </a>
 
-                            <a href="{{ route('admin.promotions.index') }}" 
-                               class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg {{ request()->routeIs('admin.promotions.*') ? 'active' : '' }}">
+                            <a href="{{ route('admin.sales.index') }}" 
+                               class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg {{ request()->routeIs('admin.sales.*') ? 'active' : '' }}">
                                 <i class="fas fa-percent mr-3"></i>
-                                Promotions
+                                Sales
                             </a>
 
                             <a href="{{ route('admin.store-alerts.index') }}" 

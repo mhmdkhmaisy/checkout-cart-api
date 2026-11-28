@@ -1,10 +1,10 @@
 # CLAUDE.md
 
-Laravel 10 (PHP 8.1+, MySQL) backend for the **Aragon RSPS** game server: donation store, cache/patch distribution for the game launcher, voting, promotions, client downloads and an owner-only admin panel. Production is https://aragonrsps.com. `README.md` is the long-form reference; parts of it are outdated (noted below).
+Laravel 10 (PHP 8.1+, MySQL) backend for the **Aragon RSPS** game server: donation store, cache/patch distribution for the game launcher, voting, client downloads and an owner-only admin panel. Production is https://aragonrsps.com. `README.md` is the long-form reference; parts of it are outdated (noted below).
 
 ## Layout
 
-- `routes/web.php`: public pages (`/store`, `/vote`, `/promotions`, `/payment`, `/login`) and the admin panel under `/admin` (middleware `auth` + `owner`, i.e. user rights = 4).
+- `routes/web.php`: public pages (`/store`, `/vote`, `/payment`, `/login`) and the admin panel under `/admin` (middleware `auth` + `owner`, i.e. user rights = 4).
 - `routes/api.php` (prefix `/api`, `api` throttle = 60/min per IP):
   - Checkout `POST /api/checkout`, PayPal/Coinbase return URLs, webhooks `POST /api/webhooks/{paypal,coinbase}`.
   - Game-server claims `GET /api/claim/{username}`, `GET /api/claimVote/{playerName}` (middleware `claim.auth`).
@@ -12,7 +12,7 @@ Laravel 10 (PHP 8.1+, MySQL) backend for the **Aragon RSPS** game server: donati
 - `app/Http/Controllers/Admin/CacheFileController.php`: very large controller holding the cache file manager, chunked uploads, archive extraction **and** all patch endpoints (both `/admin/cache/patches/*` and `/api/cache/patches/*` point at it).
 - `app/Services/CachePatchService.php`: builds base/delta/combined patch zips and `public/patches/manifest.json`, merges patches.
 - `app/Console/Commands/GenerateCacheManifest.php` (`cache:generate-manifest`): rebuilds the cache manifest and generates a new patch when files changed. Run after uploads/deletes and daily at 03:00 (`app/Console/Kernel.php`).
-- Other services: `PromotionManager`, `PayoutService` (PayPal revenue-share payouts), `DiscordWebhookService`, `WebhookService`.
+- Other services: `PayoutService` (PayPal revenue-share payouts), `DiscordWebhookService`, `WebhookService`.
 - Updates (news posts): block JSON, editor, website rendering and Discord posting are documented in `UPDATE_SYSTEM_GUIDE.md`. Discord posting lives in `app/Services/Updates/`: `DiscordUpdateFormatter` packs a post into ordered embed messages (unit tested), `DiscordWebhookSender` sends with `?wait=true` (needed for order) and edits/deletes, `UpdateDiscordPublisher` records live posts in `update_discord_posts` so a re-send can edit in place. Only gallery embeds may carry a `url`: Discord merges embeds sharing a url.
 - Root `*.md` files other than README/this file are one-off fix notes from past sessions; root `*.php`/`*.sql` scripts are ad-hoc DB diagnostics. Neither is part of the app.
 - `tests/Unit` holds the only PHPUnit tests (wiki drop odds and page references; `vendor/bin/phpunit`); `tests/performance` holds k6 load tests.
@@ -46,6 +46,16 @@ Patch zips are served from the Bunny CDN pull zone at `https://cdn.aragonrsps.co
 - If a zip is replaced under the **same file name** (e.g. a patch version deleted and recreated), purge it in Bunny or players get the old cached copy.
 - Game clients (2026-11-21): `/download/{os}/{version}` (both launchers: Java `Aragon java-launcher`, OkHttp; Rust `Aragon-RSPS-Launcher`, reqwest; they read the static `public/manifest.json` on the host first) returns a 302 to `<CLIENT_CDN_URL>/storage/clients/<file>` when `CLIENT_CDN_URL` is set (`Client::cdnUrlFor`), else streams the file. Bunny pulls the file from `/storage/clients/` on the host, which needs the `public/storage` link and `storage/app/public` readable (chmod 755 on production since 2026-11-21; its `updates` folder stays 700). Uploads refuse a version that already exists, because the CDN keeps a file under its name for 30 days and the launchers only warn on a hash mismatch. The Bunny edge rule has to allow `*/storage/clients/*` too.
 - If Bunny is down: players already on the latest version are unaffected (`/latest` is on the host). Players needing a patch get a failed download (launcher timeouts 10 s connect, 30 s read), then a Retry / Continue prompt (`Client.waitForCacheUpdate`); Continue plays on the old cache, and the local version is only written after all patches apply, so nothing is corrupted. Fresh installs have no usable cache. Fallback for a long outage: empty `PATCH_CDN_URL` in production `.env` and run `php artisan config:cache`; downloads go back to the host (slower, 6 MB/s I/O limit) with no launcher change.
+
+## Store sales (discounts), phases 1 and 2 done 2026-11-28
+
+Themed discount campaigns; plan, decisions and later phases in `docs/discounts-plan.md`.
+- Tables `store_sales` (`StoreSale`: name, theme, dates, `is_active`, `priority`, soft deletes) and `store_sale_rules` (`StoreSaleRule`: scope store/category/product, `target_id`, type percent/fixed_price/exclude, `value`); `products.no_sale` ("Never discount" on the product forms: store and category rules skip it, product rules still apply). Orders keep `amount` / `order_items.price` as the paid price and add `original_amount`, `discount_amount`, `sale_id` (+ `order_items.original_price`, `discount_percent`, `sale_id`).
+- One price source: `App\Services\Store\StorePricing` (singleton; live sales = `is_active`, `starts_at <= now < ends_at`, reloaded every 15 s) over the pure `SalePriceCalculator` (unit tested in `tests/Unit/SalePriceCalculatorTest.php`): lowest price across live sales wins, no stacking, max 90% off, cents rounded half up. Used by the store pages (both designs), the basket (`StoreController` re-prices the session cart on every response and returns `savings`), `CheckoutController::priceItemsFromDatabase` and `/api/products` (`sale_price`, `original_price`, `percent_off`). The `POST /api/checkout` payload is unchanged; PayPal gets the sale unit prices with the sale in the item name.
+- Admin `/admin/sales` (`Admin\SaleController`, "Sales" in the Store sidebar group of both admin layouts): list with status, overlap warning and paid orders per sale; form with theme cards, rules editor and a live price table (`POST /admin/sales/preview`, this sale's rules only, warnings for >70% off, overlaps, rules on hidden products/categories); Duplicate (copy switched off, dates +1 year if ended), End now (live) / Switch off (scheduled), soft delete. Rule checks: the whole store only takes % off, a sale price only for one product, below full price and at most 90% off, at least one discounting rule.
+- Themes: `App\Support\StoreThemes` (code, not data; `custom` uses the sale's accent colour). `store/partials/sale-banner.blade.php` is included by both store views (headline, "up to X% off", countdown, falling effect from `public/assets/store/sale-effects.js`, off with reduced motion); it sets `--sale-accent` etc. on `:root`, which the sale price tags use. Owners preview any sale on the store with `/store?sale_preview=<id>` (page only, no-store; basket and checkout keep real prices).
+- Orders: `admin/partials/order-discount.blade.php` shows "Sale, full price, -$off, sale name" on Payment Logs (plus a "Sale discounts" total), All Orders, the order page (per-item full price and percent) and the timeline; the dispute PDF states the sale price. `Order::sale()` includes soft-deleted sales. Times are in the app timezone (Asia/Jerusalem).
+- Phase 3 (not started): Discord announcements, header strip, banner art, reports.
 
 ## Aragon Reforged preview (rebrand, launching 2027)
 
@@ -98,5 +108,6 @@ FastComet shared hosting (LiteSpeed, cPanel, DNS on FastComet nameservers, no Cl
 
 - Don't commit `.env`; document new settings in `.env.example`.
 - `Model::create()` ids: `PerformanceServiceProvider` used to log a metric row after every query, which replaced the id of the row just inserted (hence the old "cached auto-increment" workaround in `CheckoutController`). Fixed 2026-11-19 by skipping metrics for `INSERT` queries; keep it that way.
+- Promotions ("spend $X, get a reward") were removed on 2026-11-28 (unused): code, routes, admin pages and the hourly job are gone; the `promotions` / `promotion_claims` tables and the `promotion.*` values of the `webhooks.event_type` enum are left in the database. Store discounts and themed sales are planned in `docs/discounts-plan.md`.
 - Cache endpoints are consumed by already-installed launchers: keep response shapes and status codes backward compatible.
 - The admin API docs page content is in `resources/views/admin/partials/api-docs-data.php` (checked against the code 2026-11-19, including a Known issues list); update it when an endpoint changes.

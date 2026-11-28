@@ -16,12 +16,18 @@ class Order extends Model
         'payment_id',
         'paypal_capture_id', // Added for PayPal capture ID storage
         'amount',
+        'original_amount',
+        'discount_amount',
+        'sale_id',
         'currency',
         'status'
     ];
 
     protected $casts = [
-        'amount' => 'decimal:2'
+        'amount' => 'decimal:2',
+        'original_amount' => 'decimal:2',
+        'discount_amount' => 'decimal:2',
+        'sale_id' => 'integer'
     ];
 
     /**
@@ -46,6 +52,17 @@ class Order extends Model
     public function orderItems()
     {
         return $this->hasMany(OrderItem::class);
+    }
+
+    /** The store sale that took the most off this order (null without a discount). */
+    public function sale()
+    {
+        return $this->belongsTo(StoreSale::class, 'sale_id')->withTrashed();
+    }
+
+    public function hasDiscount(): bool
+    {
+        return (float) $this->discount_amount > 0;
     }
 
     public function logs()

@@ -13,7 +13,7 @@ class OrderController extends Controller
 {
     public function index(Request $request): View
     {
-        $query = Order::with('orderItems.product');
+        $query = Order::with('orderItems.product', 'sale');
 
         // Filter by status
         if ($request->filled('status')) {

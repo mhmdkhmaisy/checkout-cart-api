@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Api;
 use App\Http\Controllers\Controller;
 use App\Models\Order;
 use App\Models\Product;
+use App\Services\Store\StorePricing;
 use Illuminate\Http\Request;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\Http;
@@ -42,6 +43,9 @@ class CheckoutController extends Controller
             }
 
             $totalAmount = round(collect($items)->sum(fn($item) => $item['price'] * $item['quantity']), 2);
+            $originalAmount = round(collect($items)->sum(fn($item) => $item['original_price'] * $item['quantity']), 2);
+            $discountAmount = round(max(0, $originalAmount - $totalAmount), 2);
+            $saleId = $this->mainSaleId($items);
 
             if ($totalAmount <= 0) {
                 return response()->json([
@@ -51,12 +55,15 @@ class CheckoutController extends Controller
             }
 
             // Create order and order items in a transaction
-            $order = DB::transaction(function () use ($validated, $items, $totalAmount, $currency) {
+            $order = DB::transaction(function () use ($validated, $items, $totalAmount, $originalAmount, $discountAmount, $saleId, $currency) {
                 // Create the order
                 $order = new Order();
                 $order->username = $validated['user_id'];
                 $order->payment_method = $validated['payment_method'];
                 $order->amount = $totalAmount;
+                $order->original_amount = $originalAmount;
+                $order->discount_amount = $discountAmount;
+                $order->sale_id = $saleId;
                 $order->currency = $currency;
                 $order->status = 'pending';
                 $order->payment_id = null;
@@ -65,7 +72,9 @@ class CheckoutController extends Controller
                 Log::info("Order created (cached ID)", [
                     'order_id' => $order->id,
                     'user_id' => $validated['user_id'],
-                    'amount' => $totalAmount
+                    'amount' => $totalAmount,
+                    'discount_amount' => $discountAmount,
+                    'sale_id' => $saleId
                 ]);
 
                 // Create order items using the relationship
@@ -74,6 +83,9 @@ class CheckoutController extends Controller
                         'product_id' => $item['product_id'],
                         'product_name' => $item['name'],
                         'price' => $item['price'],
+                        'original_price' => $item['original_price'],
+                        'discount_percent' => $item['discount_percent'],
+                        'sale_id' => $item['sale_id'],
                         'qty_units' => $item['quantity'],
                         'total_qty' => $item['quantity'] * $item['qty_unit'],
                         'claimed' => false
@@ -170,7 +182,8 @@ class CheckoutController extends Controller
 
     /**
      * Replace the name and price sent by the browser with the product's own, so a buyer cannot
-     * change what they pay. Returns the priced items, or a 422 response when a product does not
+     * change what they pay. The price is the product's price right now, live sales included
+     * (StorePricing). Returns the priced items, or a 422 response when a product does not
      * exist or is not for sale.
      */
     private function priceItemsFromDatabase(array $requestItems): array|JsonResponse
@@ -188,15 +201,22 @@ class CheckoutController extends Controller
             ], 422);
         }
 
-        return collect($requestItems)->map(function ($item) use ($products) {
+        $quotes = app(StorePricing::class)->quotes($products->values());
+
+        return collect($requestItems)->map(function ($item) use ($products, $quotes) {
             $product = $products[$item['product_id']];
-            $price = (float) $product->price;
+            $quote = $quotes[$product->id];
+            $price = $quote->final;
 
             if (isset($item['price']) && abs((float) $item['price'] - $price) >= 0.005) {
-                Log::warning('Checkout price mismatch: using the database price', [
+                // A sale starting or ending while the basket was open is normal; anything else is worth a look.
+                $sentFullPrice = abs((float) $item['price'] - $quote->original) < 0.005;
+                Log::log($sentFullPrice || $quote->isDiscounted() ? 'info' : 'warning', 'Checkout price mismatch: using the database price', [
                     'product_id' => $product->id,
                     'sent_price' => $item['price'],
-                    'db_price' => $price
+                    'db_price' => $price,
+                    'full_price' => $quote->original,
+                    'sale_id' => $quote->isDiscounted() ? $quote->saleId : null,
                 ]);
             }
 
@@ -204,10 +224,42 @@ class CheckoutController extends Controller
                 'product_id' => $product->id,
                 'name' => $product->product_name,
                 'price' => $price,
+                'original_price' => $quote->original,
+                'discount_percent' => $quote->isDiscounted() ? $quote->percentOff() : null,
+                'sale_id' => $quote->isDiscounted() ? $quote->saleId : null,
+                'sale_name' => $quote->isDiscounted() ? $quote->saleName : null,
                 'quantity' => (int) $item['quantity'],
                 'qty_unit' => (int) ($product->qty_unit ?: 1),
             ];
         })->values()->all();
+    }
+
+    /** The sale that took the most off this order, for orders.sale_id (reports). */
+    private function mainSaleId(array $items): ?int
+    {
+        $bySale = [];
+        foreach ($items as $item) {
+            if ($item['sale_id']) {
+                $bySale[$item['sale_id']] = ($bySale[$item['sale_id']] ?? 0) + ($item['original_price'] - $item['price']) * $item['quantity'];
+            }
+        }
+        if (!$bySale) {
+            return null;
+        }
+        arsort($bySale);
+
+        return (int) array_key_first($bySale);
+    }
+
+    /** PayPal item name, with the sale in it ("Mystery Box (Black Friday -30%)"); PayPal allows 127 characters. */
+    private function paypalItemName(array $item): string
+    {
+        $name = $item['name'];
+        if ($item['sale_id']) {
+            $name .= ' (' . trim(($item['sale_name'] ?? 'Sale') . ' -' . (int) round($item['discount_percent']) . '%') . ')';
+        }
+
+        return mb_substr($name, 0, 127);
     }
 
     private function createPayPalOrder($order, $items, $amount, $currency): array
@@ -217,7 +269,7 @@ class CheckoutController extends Controller
             
             $paypalItems = collect($items)->map(function($item) use ($currency) {
                 return [
-                    'name' => $item['name'],
+                    'name' => $this->paypalItemName($item),
                     'quantity' => (string)$item['quantity'],
                     'unit_amount' => [
                         'currency_code' => $currency,
@@ -315,7 +367,8 @@ class CheckoutController extends Controller
         try {
             $chargeData = [
                 'name' => "Order #{$order->id}",
-                'description' => "RSPS Store Purchase - " . count($items) . " items",
+                'description' => "RSPS Store Purchase - " . count($items) . " items"
+                    . ($order->discount_amount > 0 ? ' (sale price)' : ''),
                 'pricing_type' => 'fixed_price',
                 'local_price' => [
                     'amount' => number_format($amount, 2, '.', ''),

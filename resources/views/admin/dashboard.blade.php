@@ -18,6 +18,25 @@
         </div>
     </div>
 
+    @if ($liveSale || $nextSale)
+        @php $dashSale = $liveSale ?: $nextSale; $dashTheme = \App\Support\StoreThemes::forSale($dashSale); @endphp
+        <a href="{{ route('admin.sales.edit', $dashSale) }}" class="block glass-effect rounded-xl p-4 border hover:opacity-90 transition-opacity" style="border-color: {{ $dashTheme['accent'] }};">
+            <div class="flex items-center gap-4">
+                <span class="w-10 h-10 rounded-full flex items-center justify-center shrink-0" style="background: {{ $dashTheme['accent'] }}; color: {{ $dashTheme['ink'] }};"><i class="fas {{ $dashTheme['icon'] }}"></i></span>
+                <div class="flex-1">
+                    @if ($liveSale)
+                        <div class="font-semibold text-dragon-silver">Sale live: {{ $liveSale->name }}</div>
+                        <div class="text-sm text-dragon-silver-dark">Ends {{ $liveSale->ends_at->diffForHumans() }} ({{ $liveSale->ends_at->format('M j, H:i') }})@if ($nextSale) · next: {{ $nextSale->name }} {{ $nextSale->starts_at->diffForHumans() }}@endif</div>
+                    @else
+                        <div class="font-semibold text-dragon-silver">Next sale: {{ $nextSale->name }}</div>
+                        <div class="text-sm text-dragon-silver-dark">Starts {{ $nextSale->starts_at->diffForHumans() }} ({{ $nextSale->starts_at->format('M j, H:i') }})</div>
+                    @endif
+                </div>
+                <i class="fas fa-chevron-right text-dragon-silver-dark"></i>
+            </div>
+        </a>
+    @endif
+
     <!-- Stats Cards -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
         <!-- Total Revenue -->

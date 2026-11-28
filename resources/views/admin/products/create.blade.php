@@ -158,6 +158,19 @@
                         </label>
                     </div>
 
+                    <div class="flex items-center p-4 bg-dragon-black rounded-lg border border-dragon-border">
+                        <input type="checkbox"
+                               id="no_sale"
+                               name="no_sale"
+                               value="1"
+                               
+                               class="w-5 h-5 text-dragon-red bg-dragon-black border-dragon-border rounded focus:ring-dragon-red focus:ring-2">
+                        <label for="no_sale" class="ml-3 text-sm font-medium text-dragon-silver">
+                            Never discount
+                            <span class="block text-xs text-dragon-silver-dark mt-1">Store-wide and category sales skip this product (bonds, items resold in game). A sale rule that names the product can still discount it.</span>
+                        </label>
+                    </div>
+
                     <div class="pt-4 border-t border-dragon-border">
                         <button type="submit" 
                                 class="w-full gradient-red hover:opacity-90 text-white font-medium py-4 rounded-lg transition-all transform hover:scale-105">
@@ -373,6 +386,7 @@ document.getElementById('product-form').addEventListener('submit', function(e) {
     }
     
     data.is_active = document.getElementById('is_active').checked ? 1 : 0;
+    data.no_sale = document.getElementById('no_sale').checked ? 1 : 0;
     
     const bundleItems = [];
     document.querySelectorAll('.bundle-item').forEach((item, index) => {

@@ -1,7 +1,7 @@
 @extends('layouts.public')
 
 {{-- Aragon Reforged store. Same data and behaviour as store/index.blade.php:
-     $products, $categories, $promotions, $userProgress, $alerts; session('cart_user');
+     $products, $categories, $alerts, $quotes (StorePricing, product id => PriceQuote), $sale; session('cart_user');
      endpoints /store/{set-user,clear-user,add-to-cart,cart,update-cart,remove-from-cart/{id},clear-cart}
      and POST /api/checkout (PayPal opens in a new tab; crypto goes through a Discord ticket). --}}
 
@@ -50,46 +50,7 @@
         </div>
     @endif
 
-    @if ($promotions->count() > 0)
-        <div class="rf-heading">
-            <h2>Active Promotions</h2>
-            <span class="rf-heading-line"></span>
-        </div>
-        <div class="rf-promos">
-            @foreach ($promotions as $promo)
-                @php $progress = collect($userProgress)->firstWhere('promo.id', $promo->id); @endphp
-                <article class="rf-panel rf-promo">
-                    <div class="rf-promo-top">
-                        <h3><i class="fas fa-trophy"></i>{{ $promo->title }}</h3>
-                        <span class="rf-tag rf-tag-gold">{{ strtoupper($promo->bonus_type) }}</span>
-                    </div>
-                    <p class="rf-promo-desc">{{ $promo->description }}</p>
-                    <div class="rf-promo-req"><i class="fas fa-coins" style="color: var(--rf-gold);"></i> Spend <b>${{ number_format($promo->min_amount, 2) }}</b> or more</div>
-
-                    @if ($progress && $cartUser)
-                        <div class="rf-xp">
-                            <div class="rf-xp-label">
-                                <span>Your progress</span>
-                                <b>${{ number_format($progress['progress_amount'] ?? 0, 2) }} / ${{ number_format($promo->min_amount, 2) }}</b>
-                            </div>
-                            <div class="rf-xp-bar"><div class="rf-xp-fill" style="width: {{ min(100, $progress['progress_percent'] ?? 0) }}%;"></div></div>
-                            @if ($progress['can_claim'] ?? false)
-                                <div class="rf-promo-done"><i class="fas fa-check-circle"></i> Goal reached! Log in to claim your rewards in-game.</div>
-                            @endif
-                        </div>
-                    @endif
-
-                    <div class="rf-promo-foot">
-                        <span><i class="far fa-clock"></i> {{ $promo->time_remaining }}</span>
-                        @if ($promo->global_claim_limit)
-                            @php $eligibleUsersCount = $promo->claims()->where('total_spent_during_promo', '>=', $promo->min_amount)->count(); @endphp
-                            <span><i class="fas fa-users"></i> {{ $eligibleUsersCount }} / {{ $promo->global_claim_limit }} claimed</span>
-                        @endif
-                    </div>
-                </article>
-            @endforeach
-        </div>
-    @endif
+    @include('store.partials.sale-banner')
 
     <div class="rf-panel rf-store-toolbar">
         <div class="rf-chips" role="tablist" aria-label="Categories">
@@ -114,10 +75,12 @@
                     @php
                         $inStock = $product->qty_unit > 0;
                         $isBundle = $product->bundleItems->count() > 0;
+                        $quote = $quotes[$product->id] ?? null;
+                        $onSale = $quote && $quote->isDiscounted();
                     @endphp
                     <div class="rf-panel rf-product product-card" data-category="{{ $product->category_id ?? 'none' }}">
                         <div class="rf-product-flags">
-                            <span>@if ($isBundle)<span class="rf-tag rf-tag-gold"><i class="fas fa-box-open"></i> Bundle</span>@endif</span>
+                            <span>@if ($onSale)<span class="rf-tag rf-tag-sale" title="{{ $quote->saleName }}"><i class="fas fa-tags"></i> -{{ $quote->percentLabel() }}%</span>@endif @if ($isBundle)<span class="rf-tag rf-tag-gold"><i class="fas fa-box-open"></i> Bundle</span>@endif</span>
                             <span>@if ($product->category)<span class="rf-tag">{{ $product->category->name }}</span>@endif</span>
                         </div>
 
@@ -127,7 +90,11 @@
                         </span>
 
                         <div class="rf-product-name">{{ $product->product_name }}</div>
-                        <div class="rf-price">${{ number_format($product->price, 2) }}</div>
+                        @if ($onSale)
+                            <div class="rf-price is-sale"><span class="rf-price-was">${{ number_format($quote->original, 2) }}</span>${{ number_format($quote->final, 2) }}</div>
+                        @else
+                            <div class="rf-price">${{ number_format($product->price, 2) }}</div>
+                        @endif
                         <div class="rf-stock {{ $inStock ? 'in-stock' : 'out-of-stock' }}"><i class="fas fa-circle"></i> {{ $inStock ? 'In stock' : 'Out of stock' }}</div>
 
                         @if ($isBundle)
@@ -193,6 +160,10 @@
                             <div class="rf-cart-empty"><i class="fas fa-basket-shopping"></i>Your basket is empty</div>
                         </div>
 
+                        <div class="rf-savings" id="cart-savings">
+                            <span><i class="fas fa-tags"></i> You save</span>
+                            <b id="cart-savings-amount">$0.00</b>
+                        </div>
                         <div class="rf-total">
                             <span>TOTAL</span>
                             <strong id="cart-total">$0.00</strong>
@@ -379,9 +350,16 @@ function addToCart(productId) {
         .fail(function () { alert('Failed to add item to cart'); });
 }
 function loadCart() {
-    $.get('/store/cart').done(function (response) { renderCart(response.cart, response.total); });
+    $.get('/store/cart').done(function (response) { renderCart(response.cart, response.total, response.savings); });
 }
-function renderCart(cart, total) {
+// Sale bits of a basket line: the struck-through full price and "(-30%)"
+function saleWas(item) {
+    return parseInt(item.percent_off, 10) > 0 ? '<span class="rf-cart-was">$' + parseFloat(item.original_price).toFixed(2) + '</span>' : '';
+}
+function saleOff(item) {
+    return parseInt(item.percent_off, 10) > 0 ? ' <span class="rf-cart-off">-' + parseInt(item.percent_off, 10) + '%</span>' : '';
+}
+function renderCart(cart, total, savings) {
     const cartItems = $('#cart-items');
     const paypalBtn = $('#paypal-checkout-btn');
     const coinbaseBtn = $('#coinbase-checkout-btn');
@@ -395,6 +373,7 @@ function renderCart(cart, total) {
     if (items.length === 0) {
         cartItems.html('<div class="rf-cart-empty"><i class="fas fa-basket-shopping"></i>Your basket is empty</div>');
         $('#cart-total').text('$0.00');
+        $('#cart-savings').removeClass('is-shown');
         paypalBtn.prop('disabled', true);
         coinbaseBtn.prop('disabled', true);
         return;
@@ -410,7 +389,7 @@ function renderCart(cart, total) {
                 <div class="rf-cart-row">
                     <div>
                         <div class="rf-cart-name">${escapeHtml(item.name)}</div>
-                        <div class="rf-cart-each">$${price.toFixed(2)} each</div>
+                        <div class="rf-cart-each">${saleWas(item)}$${price.toFixed(2)} each${saleOff(item)}</div>
                     </div>
                     <button type="button" class="rf-cart-remove" onclick="removeFromCart(${id})" aria-label="Remove"><i class="fas fa-xmark"></i></button>
                 </div>
@@ -427,16 +406,19 @@ function renderCart(cart, total) {
 
     cartItems.html(html);
     $('#cart-total').text('$' + total);
+    const saved = savings && parseFloat(String(savings).replace(/,/g, '')) > 0;
+    $('#cart-savings-amount').text('$' + (saved ? savings : '0.00'));
+    $('#cart-savings').toggleClass('is-shown', !!saved);
     paypalBtn.prop('disabled', false);
     coinbaseBtn.prop('disabled', false);
 }
 function updateQuantity(productId, quantity) {
     $.post('/store/update-cart', { product_id: productId, quantity: parseInt(quantity, 10), _token: csrfToken })
-        .done(function (response) { renderCart(response.cart, response.total); });
+        .done(function (response) { renderCart(response.cart, response.total, response.savings); });
 }
 function removeFromCart(productId) {
     $.ajax({ url: '/store/remove-from-cart/' + productId, type: 'DELETE', data: { _token: csrfToken } })
-        .done(function (response) { renderCart(response.cart, response.total); });
+        .done(function (response) { renderCart(response.cart, response.total, response.savings); });
 }
 function clearCartItems() {
     $.post('/store/clear-cart', { _token: csrfToken }).done(function () { loadCart(); });

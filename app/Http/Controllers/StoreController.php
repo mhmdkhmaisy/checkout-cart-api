@@ -5,22 +5,30 @@ namespace App\Http\Controllers;
 use App\Models\Product;
 use App\Models\Category;
 use App\Models\StoreAlert;
-use App\Services\PromotionManager;
+use App\Models\StoreSale;
+use App\Services\Store\StorePricing;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 use Illuminate\Http\JsonResponse;
 
 class StoreController extends Controller
 {
-    protected $promotionManager;
-
-    public function __construct(PromotionManager $promotionManager)
+    public function __construct(private StorePricing $pricing)
     {
-        $this->promotionManager = $promotionManager;
     }
 
-    public function index(Request $request): View
+    public function index(Request $request)
     {
+        // Owners can look at any sale before it starts: /store?sale_preview=<id> (docs/discounts-plan.md, section 7)
+        $salePreview = false;
+        if ($request->filled('sale_preview') && $request->user()?->isOwner()) {
+            $previewSale = StoreSale::find($request->integer('sale_preview'));
+            if ($previewSale) {
+                $this->pricing->preview($previewSale);
+                $salePreview = true;
+            }
+        }
+
         $query = Product::with(['category', 'bundleItems'])
             ->active()
             ->orderBy('sort_order')
@@ -36,19 +44,20 @@ class StoreController extends Controller
             ->orderBy('name')
             ->get();
 
-        // Get active promotions
-        $promotions = $this->promotionManager->getActivePromotions();
-
         // Get active store alerts
         $alerts = StoreAlert::active()->get();
+
+        // Prices right now, live sales included (docs/discounts-plan.md)
+        $quotes = $this->pricing->quotes($products);
+        $sale = $this->pricing->featuredSale();
         
-        // Get user progress if cart_user session exists
-        $userProgress = [];
-        if (session('cart_user')) {
-            $userProgress = $this->promotionManager->evaluateUserProgress(session('cart_user'));
+        $response = response()->view('store.index', compact('products', 'categories', 'alerts', 'quotes', 'sale', 'salePreview'));
+        if ($salePreview) {
+            $response->headers->set('Cache-Control', 'private, no-store');
+            $response->headers->set('X-Robots-Tag', 'noindex');
         }
 
-        return view('store.index', compact('products', 'categories', 'promotions', 'userProgress', 'alerts'));
+        return $response;
     }
 
     public function terms(): View
@@ -109,12 +118,15 @@ class StoreController extends Controller
         }
 
         session(['cart' => $cart]);
+        $cart = $this->pricedCart($cart);
 
         return response()->json([
             'success' => true,
             'message' => 'Product added to cart',
             'cart_count' => count($cart),
-            'cart' => $cart
+            'cart' => $cart,
+            'total' => number_format($this->cartTotal($cart), 2),
+            'savings' => number_format($this->cartSavings($cart), 2)
         ]);
     }
 
@@ -139,16 +151,16 @@ class StoreController extends Controller
 
         session(['cart' => $cart]);
 
-        $total = array_reduce($cart, function ($sum, $item) {
-            return $sum + ($item['price'] * $item['quantity']);
-        }, 0);
+        $cart = $this->pricedCart($cart);
+        $total = $this->cartTotal($cart);
 
         return response()->json([
             'success' => true,
             'message' => 'Cart updated',
             'cart_count' => count($cart),
             'cart' => $cart,
-            'total' => number_format($total, 2)
+            'total' => number_format($total, 2),
+            'savings' => number_format($this->cartSavings($cart), 2)
         ]);
     }
 
@@ -162,31 +174,31 @@ class StoreController extends Controller
 
         session(['cart' => $cart]);
 
-        $total = array_reduce($cart, function ($sum, $item) {
-            return $sum + ($item['price'] * $item['quantity']);
-        }, 0);
+        $cart = $this->pricedCart($cart);
+        $total = $this->cartTotal($cart);
 
         return response()->json([
             'success' => true,
             'message' => 'Product removed from cart',
             'cart_count' => count($cart),
             'cart' => $cart,
-            'total' => number_format($total, 2)
+            'total' => number_format($total, 2),
+            'savings' => number_format($this->cartSavings($cart), 2)
         ]);
     }
 
     public function getCart(): JsonResponse
     {
         $cart = session()->get('cart', []);
-        $total = array_reduce($cart, function ($sum, $item) {
-            return $sum + ($item['price'] * $item['quantity']);
-        }, 0);
+        $cart = $this->pricedCart($cart);
+        $total = $this->cartTotal($cart);
 
         return response()->json([
             'success' => true,
             'cart' => $cart,
             'cart_count' => count($cart),
             'total' => number_format($total, 2),
+            'savings' => number_format($this->cartSavings($cart), 2),
             'username' => session('cart_user')
         ]);
     }
@@ -199,5 +211,44 @@ class StoreController extends Controller
             'success' => true,
             'message' => 'Cart cleared successfully'
         ]);
+    }
+
+    /**
+     * The session basket with today's prices: the session keeps the price from when the item was added, which is
+     * stale once a sale starts or ends. Each line gets price (to pay), original_price, percent_off and sale_name.
+     * Checkout prices again on its own (CheckoutController), so this is only what the basket shows.
+     */
+    private function pricedCart(array $cart): array
+    {
+        if (!$cart) {
+            return $cart;
+        }
+
+        $products = Product::whereIn('id', array_keys($cart))->get()->keyBy('id');
+        $quotes = $this->pricing->quotes($products);
+
+        foreach ($cart as $id => $item) {
+            $quote = $quotes[$id] ?? null;
+            if (!$quote) {
+                $cart[$id]['original_price'] = $item['price'];
+                $cart[$id]['percent_off'] = 0;
+                $cart[$id]['sale_name'] = null;
+                continue;
+            }
+            $cart[$id] = array_merge($item, $quote->toArray());
+            unset($cart[$id]['sale_id']);
+        }
+
+        return $cart;
+    }
+
+    private function cartTotal(array $cart): float
+    {
+        return round(array_reduce($cart, fn ($sum, $item) => $sum + $item['price'] * $item['quantity'], 0), 2);
+    }
+
+    private function cartSavings(array $cart): float
+    {
+        return round(array_reduce($cart, fn ($sum, $item) => $sum + (($item['original_price'] ?? $item['price']) - $item['price']) * $item['quantity'], 0), 2);
     }
 }

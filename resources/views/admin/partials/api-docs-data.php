@@ -16,7 +16,7 @@ return [
         'id' => 'store',
         'icon' => 'fa-cart-shopping',
         'title' => 'Store & Checkout',
-        'intro' => 'Used by the store page. Prices and product names always come from the products table; buyers pay on PayPal or Coinbase and are sent back to the web pages /payment/success or /payment/cancel.',
+        'intro' => 'Used by the store page. Prices and product names always come from the products table, with live store sales applied (StorePricing); buyers pay on PayPal or Coinbase and are sent back to the web pages /payment/success or /payment/cancel.',
         'endpoints' => [
             [
                 'method' => 'GET', 'path' => '/api/products', 'auth' => $public,
@@ -25,12 +25,13 @@ return [
                     ['200 OK', <<<'JSON'
 {
   "products": [
-    {"id": 3, "product_name": "Donator Rank", "item_id": 13190, "qty_unit": 1, "price": "9.99", "is_active": true}
+    {"id": 3, "product_name": "Donator Rank", "item_id": 13190, "qty_unit": 1, "price": "9.99", "is_active": true,
+     "original_price": 9.99, "sale_price": 6.99, "percent_off": 30}
   ]
 }
 JSON],
                 ],
-                'notes' => ['price is a decimal string. Bundle contents and categories are not included.'],
+                'notes' => ['price is the full price, a decimal string. sale_price is the price right now while a store sale is live (null otherwise), percent_off rounded to a whole number (0 without a sale). Bundle contents and categories are not included.'],
             ],
             [
                 'method' => 'POST', 'path' => '/api/checkout', 'auth' => $public,
@@ -41,7 +42,7 @@ JSON],
                     ['items', true, 'array, min 1', ''],
                     ['items.*.product_id', true, 'integer', 'Must be an active product, otherwise 422.'],
                     ['items.*.name', false, 'string', 'Ignored; the product name is used.'],
-                    ['items.*.price', false, 'numeric', 'Ignored; the product price is used (a different value is logged as a price mismatch).'],
+                    ['items.*.price', false, 'numeric', 'Ignored; the product price right now is used, live store sales included (a different value is logged as a price mismatch). The order keeps the full price, discount and sale id (orders.original_amount, discount_amount, sale_id; order_items.original_price, discount_percent, sale_id).'],
                     ['items.*.quantity', true, 'integer, min 1', 'total_qty = quantity x product qty_unit.'],
                     ['currency', false, 'USD | EUR | GBP', 'Default USD.'],
                 ],
@@ -114,7 +115,7 @@ JSON],
 JSON],
                 ],
                 'notes' => [
-                    'paypal/success with ?token= captures that PayPal order and marks the order paid, without promotion tracking or order events. It answers success even when the capture fails.',
+                    'paypal/success with ?token= captures that PayPal order and marks the order paid, without order events. It answers success even when the capture fails.',
                     'coinbase/success and both cancel routes have no side effects.',
                 ],
             ],
@@ -546,7 +547,7 @@ JSON],
                 'method' => 'POST', 'path' => '/api/webhooks/paypal', 'auth' => 'None (signature not verified)',
                 'summary' => 'PayPal order and capture events.',
                 'events' => [
-                    ['CHECKOUT.ORDER.APPROVED', 'Captures the order with PayPal; on COMPLETED marks it paid and tracks promotion spending.'],
+                    ['CHECKOUT.ORDER.APPROVED', 'Captures the order with PayPal; on COMPLETED marks it paid.'],
                     ['PAYMENT.CAPTURE.COMPLETED', 'Verifies the capture with PayPal, marks the order paid, tracks spending and runs team payouts. Already-paid orders only re-run payouts.'],
                     ['PAYMENT.CAPTURE.DENIED', 'Marks the order failed.'],
                     ['PAYMENT.CAPTURE.REFUNDED / REVERSED', 'Marks the order refunded.'],
@@ -564,7 +565,7 @@ JSON],
                 'method' => 'POST', 'path' => '/api/webhooks/coinbase', 'auth' => 'X-CC-Webhook-Signature',
                 'summary' => 'Coinbase Commerce charge events. The signature is HMAC-SHA256 of the raw body with COINBASE_WEBHOOK_SECRET.',
                 'events' => [
-                    ['charge:confirmed', 'Marks the order paid and tracks promotion spending (no team payouts).'],
+                    ['charge:confirmed', 'Marks the order paid (no team payouts).'],
                     ['charge:failed / charge:canceled', 'Marks the order failed.'],
                     ['charge:resolved', 'Marks the order refunded.'],
                     ['charge:pending, others', 'Logged only.'],

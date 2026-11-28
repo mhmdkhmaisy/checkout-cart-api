@@ -289,6 +289,9 @@
                     <div class="field-value" style="font-size:15px; font-weight:bold; color:#c0392b;">
                         ${{ number_format($order->amount, 2) }} {{ $order->currency ?? 'USD' }}
                     </div>
+                    @if ((float) $order->discount_amount > 0)
+                        <div style="font-size:11px; color:#555;">Store sale price: full price ${{ number_format($order->original_amount, 2) }}, ${{ number_format($order->discount_amount, 2) }} off{{ $order->sale ? ' (' . $order->sale->name . ')' : '' }}.</div>
+                    @endif
                 </div>
                 <div class="field">
                     <div class="field-label">Order Date</div>
@@ -328,7 +331,7 @@
                         <tr>
                             <td>{{ $i + 1 }}</td>
                             <td><strong>{{ $item->product_name ?? 'Unknown Item' }}</strong></td>
-                            <td>${{ number_format($item->price, 2) }}</td>
+                            <td>${{ number_format($item->price, 2) }}@if ($item->original_price !== null && (float) $item->original_price > (float) $item->price) <span style="color:#777; text-decoration:line-through;">${{ number_format($item->original_price, 2) }}</span>@endif</td>
                             <td>{{ $item->qty_units }}</td>
                             <td>{{ $item->total_qty }}</td>
                             <td>

@@ -81,7 +81,13 @@ class DashboardController extends Controller
             ->get()
             ->reverse();
 
+        // Store sales: the one running now (banner owner) and the next one (docs/discounts-plan.md)
+        $liveSale = \App\Models\StoreSale::live()->orderByDesc('priority')->orderBy('ends_at')->first();
+        $nextSale = \App\Models\StoreSale::where('is_active', true)->where('starts_at', '>', now())->orderBy('starts_at')->first();
+
         return view('admin.dashboard', compact(
+            'liveSale',
+            'nextSale',
             'totalRevenue',
             'totalOrders',
             'paidOrders',

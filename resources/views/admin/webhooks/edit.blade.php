@@ -66,18 +66,6 @@
                         class="w-full px-4 py-3 bg-dragon-black border border-dragon-border rounded-lg text-dragon-silver focus:outline-none focus:ring-2 focus:ring-dragon-red focus:border-transparent transition-all @error('event_type') border-red-500 @enderror"
                         required>
                     <option value="">Select an event type...</option>
-                    <option value="promotion.created" {{ old('event_type', $webhook->event_type) == 'promotion.created' ? 'selected' : '' }}>
-                        Promotion Created
-                    </option>
-                    <option value="promotion.claimed" {{ old('event_type', $webhook->event_type) == 'promotion.claimed' ? 'selected' : '' }}>
-                        Promotion Claimed
-                    </option>
-                    <option value="promotion.limit_reached" {{ old('event_type', $webhook->event_type) == 'promotion.limit_reached' ? 'selected' : '' }}>
-                        Promotion Limit Reached
-                    </option>
-                    <option value="promotion.expired" {{ old('event_type', $webhook->event_type) == 'promotion.expired' ? 'selected' : '' }}>
-                        Promotion Expired
-                    </option>
                     <option value="update.published" {{ old('event_type', $webhook->event_type) == 'update.published' ? 'selected' : '' }}>
                         Update Published
                     </option>

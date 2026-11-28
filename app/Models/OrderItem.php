@@ -14,6 +14,9 @@ class OrderItem extends Model
         'product_id', 
         'product_name',
         'price',
+        'original_price',
+        'discount_percent',
+        'sale_id',
         'qty_units',
         'total_qty',
         'claimed',
@@ -23,6 +26,9 @@ class OrderItem extends Model
 
     protected $casts = [
         'price'       => 'decimal:2',
+        'original_price' => 'decimal:2',
+        'discount_percent' => 'decimal:2',
+        'sale_id'     => 'integer',
         'qty_units'   => 'integer',
         'total_qty'   => 'integer',
         'product_id'  => 'integer',

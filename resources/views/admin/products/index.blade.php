@@ -108,6 +108,14 @@
                                    class="w-5 h-5 text-crimson-primary bg-dragon-surface border-dragon rounded focus:ring-crimson-primary focus:ring-offset-dragon-surface transition-all">
                             <span class="ml-3 text-[11px] font-bold text-metallic-silver group-hover:text-crimson-primary transition-colors uppercase tracking-widest">Product is active</span>
                         </label>
+                        <label class="flex items-center cursor-pointer group ml-6" title="Store-wide and category sales skip this product. A sale rule that names the product can still discount it.">
+                            <input type="checkbox"
+                                   id="no_sale"
+                                   name="no_sale"
+                                   value="1"
+                                   class="w-5 h-5 text-crimson-primary bg-dragon-surface border-dragon rounded focus:ring-crimson-primary focus:ring-offset-dragon-surface transition-all">
+                            <span class="ml-3 text-[11px] font-bold text-metallic-silver group-hover:text-crimson-primary transition-colors uppercase tracking-widest">Never discount</span>
+                        </label>
                     </div>
                 </div>
 
@@ -229,6 +237,7 @@ function showCreateForm() {
     document.getElementById('form-method').value = 'POST';
     document.getElementById('product-form').reset();
     document.getElementById('is_active').checked = true;
+    document.getElementById('no_sale').checked = false;
     loadBundleItems([]);
     document.getElementById('product-modal').classList.remove('hidden');
     clearErrors();
@@ -274,6 +283,7 @@ function editProduct(productId) {
             document.getElementById('qty_unit').value = product.qty_unit || '';
             document.getElementById('price').value = product.price || '';
             document.getElementById('is_active').checked = Boolean(product.is_active);
+            document.getElementById('no_sale').checked = Boolean(product.no_sale);
             
             loadBundleItems(product.bundle_items || []);
             
@@ -464,6 +474,7 @@ document.getElementById('product-form').addEventListener('submit', function(e) {
     
     // Handle checkbox
     data.is_active = document.getElementById('is_active').checked ? 1 : 0;
+    data.no_sale = document.getElementById('no_sale').checked ? 1 : 0;
     
     // Collect bundle items
     const bundleItems = [];

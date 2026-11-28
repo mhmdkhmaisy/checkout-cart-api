@@ -38,6 +38,7 @@
             <div class="text-center">
                 <div class="text-2xl font-bold text-green-400">${{ number_format($order->amount, 2) }}</div>
                 <div class="text-sm text-dragon-silver-dark">Amount</div>
+                <div class="flex justify-center">@include('admin.partials.order-discount', ['order' => $order])</div>
             </div>
             <div class="text-center">
                 <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium

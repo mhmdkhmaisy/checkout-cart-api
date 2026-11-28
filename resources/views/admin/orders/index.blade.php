@@ -200,7 +200,9 @@
                         <tr class="hover:bg-dragon-surface transition-colors">
                             <td class="px-6 py-4 text-metallic-silver">#{{ $order->id }}</td>
                             <td class="px-6 py-4 font-medium text-metallic-silver">{{ $order->username }}</td>
-                            <td class="px-6 py-4 text-metallic-silver">${{ number_format($order->amount, 2) }}</td>
+                            <td class="px-6 py-4 text-metallic-silver">${{ number_format($order->amount, 2) }}
+                                @include('admin.partials.order-discount', ['order' => $order, 'compact' => true])
+                            </td>
                             <td class="px-6 py-4 capitalize text-metallic-silver">{{ $order->payment_method }}</td>
                             <td class="px-6 py-4">
                                 <span class="px-3 py-1 rounded-full text-xs font-medium

@@ -7,7 +7,6 @@ use App\Models\Order;
 use App\Models\OrderLog;
 use App\Models\OrderEvent;
 use App\Services\WebhookService;
-use App\Services\PromotionManager;
 use App\Services\PayoutService;
 use Illuminate\Http\Request;
 use Illuminate\Http\JsonResponse;
@@ -18,13 +17,11 @@ use Illuminate\Support\Str;
 class WebhookController extends Controller
 {
     protected $webhookService;
-    protected $promotionManager;
     protected $payoutService;
 
-    public function __construct(WebhookService $webhookService, PromotionManager $promotionManager, PayoutService $payoutService)
+    public function __construct(WebhookService $webhookService, PayoutService $payoutService)
     {
         $this->webhookService = $webhookService;
-        $this->promotionManager = $promotionManager;
         $this->payoutService = $payoutService;
     }
 
@@ -123,11 +120,6 @@ class WebhookController extends Controller
                     'paid',
                     array_merge($payload, ['capture' => $captureResult])
                 );
-
-                // Track promotion progress
-                if ($order->username) {
-                    $this->promotionManager->trackSpending($order->username, $order->amount);
-                }
 
                 Log::info("Order {$order->id} marked as paid with capture ID: {$captureResult['capture_id']}");
             } else {
@@ -287,11 +279,6 @@ class WebhookController extends Controller
                 $payload
             );
 
-            // Track promotion progress
-            if ($order->username) {
-                $this->promotionManager->trackSpending($order->username, $order->amount);
-            }
-
             // Process auto payouts to team members (only happens once due to idempotency check)
             Log::info("DEBUG: Processing payouts for newly captured order", [
                 'order_id' => $order->id,
@@ -406,12 +393,7 @@ class WebhookController extends Controller
                             'paid',
                             $data
                         );
-                        
-                        // Track promotion progress
-                        if ($order->username) {
-                            $this->promotionManager->trackSpending($order->username, $order->amount);
-                        }
-                        
+
                         Log::info("Order {$order->id} marked as paid via Coinbase");
                     }
                     break;

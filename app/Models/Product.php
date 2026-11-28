@@ -16,12 +16,14 @@ class Product extends Model
         'qty_unit',
         'price',
         'is_active',
+        'no_sale',
         'sort_order'
     ];
 
     protected $casts = [
         'price' => 'decimal:2',
-        'is_active' => 'boolean'
+        'is_active' => 'boolean',
+        'no_sale' => 'boolean'
     ];
 
     public function category()

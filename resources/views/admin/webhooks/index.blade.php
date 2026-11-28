@@ -38,8 +38,6 @@
                         </td>
                         <td class="px-6 py-4">
                             <span class="inline-block px-2 py-1 text-xs rounded 
-                                {{ $webhook->event_type == 'promotion.created' ? 'bg-green-600 text-green-100' : '' }}
-                                {{ $webhook->event_type == 'promotion.claimed' ? 'bg-blue-600 text-blue-100' : '' }}
                                 {{ $webhook->event_type == 'update.published' ? 'bg-purple-600 text-purple-100' : '' }}">
                                 {{ str_replace('.', ' - ', ucwords($webhook->event_type, '.')) }}
                             </span>

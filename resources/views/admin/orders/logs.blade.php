@@ -98,6 +98,7 @@
                             <td class="px-6 py-4 whitespace-nowrap">
                                 <div class="text-sm font-bold text-dragon-red">${{ number_format($log->amount ?? 0, 2) }}</div>
                                 <div class="text-sm text-dragon-silver-dark">{{ $log->currency ?? 'USD' }}</div>
+                                @include('admin.partials.order-discount', ['order' => $log->order])
                             </td>
                             <td class="px-6 py-4 whitespace-nowrap">
                                 <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium
@@ -173,7 +174,7 @@
     </div>
 
     <!-- Summary Stats -->
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+    <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
         <div class="glass-effect rounded-xl p-6 border border-dragon-border text-center">
             <div class="text-2xl font-bold text-dragon-red">{{ $stats['total_orders'] ?? 0 }}</div>
             <div class="text-sm text-dragon-silver-dark mt-1">Total Orders</div>
@@ -189,6 +190,10 @@
         <div class="glass-effect rounded-xl p-6 border border-dragon-border text-center">
             <div class="text-2xl font-bold text-red-400">{{ $stats['failed_orders'] ?? 0 }}</div>
             <div class="text-sm text-dragon-silver-dark mt-1">Failed Orders</div>
+        </div>
+        <div class="glass-effect rounded-xl p-6 border border-dragon-border text-center">
+            <div class="text-2xl font-bold text-amber-400">${{ number_format($stats['total_discount'] ?? 0, 2) }}</div>
+            <div class="text-sm text-dragon-silver-dark mt-1">Sale discounts ({{ $stats['discounted_orders'] ?? 0 }} paid orders)</div>
         </div>
     </div>
 </div>

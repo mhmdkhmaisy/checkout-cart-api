@@ -55,7 +55,7 @@
             ['key' => 'store', 'label' => 'Store', 'links' => [
                 ['route' => 'admin.products.index', 'active' => ['admin.products.*'], 'icon' => 'fa-box', 'label' => 'Products'],
                 ['route' => 'admin.categories.index', 'active' => ['admin.categories.*'], 'icon' => 'fa-tags', 'label' => 'Categories'],
-                ['route' => 'admin.promotions.index', 'active' => ['admin.promotions.*'], 'icon' => 'fa-percent', 'label' => 'Promotions'],
+                ['route' => 'admin.sales.index', 'active' => ['admin.sales.*'], 'icon' => 'fa-percent', 'label' => 'Sales'],
                 ['route' => 'admin.store-alerts.index', 'active' => ['admin.store-alerts.*'], 'icon' => 'fa-bell', 'label' => 'Store Alerts'],
             ]],
             ['key' => 'payment', 'label' => 'Payments', 'links' => [

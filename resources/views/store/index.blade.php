@@ -152,6 +152,47 @@
     margin-bottom: 0.5rem;
 }
 
+.product-price.on-sale {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #8b1028 100%);
+    box-shadow: 0 0 0 1px var(--sale-accent, var(--accent-gold)) inset;
+}
+
+.product-price .price-was {
+    margin-right: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    opacity: 0.7;
+    text-decoration: line-through;
+}
+
+.product-price .sale-off {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    background: var(--sale-accent, var(--accent-gold));
+    color: var(--sale-ink, #000);
+    font-size: 0.7rem;
+    font-weight: 800;
+    vertical-align: middle;
+}
+
+.cart-price-was {
+    margin-right: 0.25rem;
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.cart-savings {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--sale-accent, var(--accent-gold));
+}
+
 .stock-badge {
     display: flex;
     align-items: center;
@@ -423,73 +464,7 @@
         @endif
 
 
-        <!-- Active Promotions Banner Carousel -->
-        @if($promotions->count() > 0)
-        <div style="margin-bottom: 2rem;">
-            <div class="section-title">
-                <i class="fas fa-gift"></i> ACTIVE PROMOTIONS
-            </div>
-
-            <!-- Promotion Details Grid -->
-            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 1rem;">
-                @foreach($promotions as $promo)
-                @php
-                    $progress = collect($userProgress)->firstWhere('promo.id', $promo->id);
-                @endphp
-                <div style="background: linear-gradient(135deg, rgba(212, 165, 116, 0.08) 0%, rgba(196, 30, 58, 0.08) 100%); border: 1px solid var(--border-gold); border-radius: 8px; padding: 1.25rem; position: relative; overflow: hidden;">
-                    <div style="position: absolute; top: -10px; right: -10px; background: var(--accent-gold); color: #000; padding: 0.25rem 2rem; transform: rotate(25deg); font-size: 0.65rem; font-weight: 800; box-shadow: 0 2px 8px rgba(0,0,0,0.3);">
-                        {{ strtoupper($promo->bonus_type) }}
-                    </div>
-                    
-                    <div style="margin-bottom: 0.75rem;">
-                        <h3 style="color: var(--text-gold); font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">
-                            <i class="fas fa-trophy"></i> {{ $promo->title }}
-                        </h3>
-                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;">{{ $promo->description }}</p>
-                    </div>
-                    
-                    <div style="background: rgba(0, 0, 0, 0.3); border-radius: 6px; padding: 0.75rem; margin-bottom: 0.75rem;">
-                        <div style="font-size: 0.7rem; color: var(--text-muted); margin-bottom: 0.25rem; text-transform: uppercase;">
-                            Requirements:
-                        </div>
-                        <div style="color: var(--text-light); font-weight: 600; font-size: 0.9rem;">
-                            <i class="fas fa-dollar-sign"></i> Spend ${{ number_format($promo->min_amount, 2) }} or more
-                        </div>
-                    </div>
-                    
-                    @if($progress && session('cart_user'))
-                    <div style="margin-bottom: 0.75rem;">
-                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.25rem;">
-                            <span style="font-size: 0.75rem; color: var(--text-muted);">Your Progress:</span>
-                            <span style="font-size: 0.75rem; font-weight: 700; color: var(--text-gold);">
-                                ${{ number_format($progress['progress_amount'] ?? 0, 2) }} / ${{ number_format($promo->min_amount, 2) }}
-                            </span>
-                        </div>
-                        <div style="background: rgba(0, 0, 0, 0.4); border-radius: 4px; height: 8px; overflow: hidden;">
-                            <div style="background: linear-gradient(90deg, var(--accent-gold) 0%, var(--accent-ember) 100%); height: 100%; width: {{ min(100, $progress['progress_percent'] ?? 0) }}%; transition: width 0.3s ease;"></div>
-                        </div>
-                        @if($progress['can_claim'] ?? false)
-                        <div style="width: 100%; margin-top: 0.75rem; background: linear-gradient(135deg, rgba(34, 197, 94, 0.2) 0%, rgba(34, 197, 94, 0.1) 100%); border: 1px solid #22c55e; color: #22c55e; font-weight: 700; padding: 0.75rem; font-size: 0.75rem; text-align: center; border-radius: 6px;">
-                            <i class="fas fa-check-circle"></i> GOAL REACHED! Login to claim your rewards in-game
-                        </div>
-                        @endif
-                    </div>
-                    @endif
-                    
-                    <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.7rem; color: var(--text-muted); border-top: 1px solid rgba(212, 165, 116, 0.2); padding-top: 0.5rem;">
-                        <span><i class="fas fa-clock"></i> {{ $promo->time_remaining }}</span>
-                        @if($promo->global_claim_limit)
-                        @php
-                            $eligibleUsersCount = $promo->claims()->where('total_spent_during_promo', '>=', $promo->min_amount)->count();
-                        @endphp
-                        <span><i class="fas fa-users"></i> {{ $eligibleUsersCount }} / {{ $promo->global_claim_limit }} claimed</span>
-                        @endif
-                    </div>
-                </div>
-                @endforeach
-            </div>
-        </div>
-        @endif
+        @include('store.partials.sale-banner')
 
         <div class="store-container">
             <!-- Products Section -->
@@ -517,7 +492,14 @@
                             
                             <div class="product-name">{{ $product->product_name }}</div>
                             
-                            <div class="product-price">${{ number_format($product->price, 2) }}</div>
+                            @php $quote = $quotes[$product->id] ?? null; @endphp
+                            @if ($quote && $quote->isDiscounted())
+                                <div class="product-price on-sale" title="{{ $quote->saleName }}">
+                                    <span class="price-was">${{ number_format($quote->original, 2) }}</span>${{ number_format($quote->final, 2) }}<span class="sale-off">-{{ $quote->percentLabel() }}%</span>
+                                </div>
+                            @else
+                                <div class="product-price">${{ number_format($product->price, 2) }}</div>
+                            @endif
                             
                             <div class="stock-badge {{ $product->qty_unit > 0 ? 'in-stock' : 'out-of-stock' }}">
                                 <i class="fas fa-circle"></i>
@@ -624,6 +606,10 @@
                                 </div>
                                 
                                 <div class="total-section">
+                                    <div class="cart-savings" id="cart-savings">
+                                        <span><i class="fas fa-tags"></i> YOU SAVE:</span>
+                                        <span id="cart-savings-amount">$0.00</span>
+                                    </div>
                                     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
                                         <span style="font-weight: 700; text-transform: uppercase; font-size: 0.8rem;">TOTAL COST:</span>
                                         <span class="text-primary" style="font-size: 1.5rem; font-weight: 800;" id="cart-total">$0.00</span>
@@ -911,12 +897,20 @@ function addToCart(productId) {
 function loadCart() {
     $.get('/store/cart')
         .done(function(response) {
-            renderCart(response.cart, response.total);
+            renderCart(response.cart, response.total, response.savings);
         });
 }
 
+// Sale bits of a basket line: the struck-through full price and "(-30%)"
+function saleWas(item) {
+    return parseInt(item.percent_off, 10) > 0 ? '<span class="cart-price-was">$' + parseFloat(item.original_price).toFixed(2) + '</span>' : '';
+}
+function saleOff(item) {
+    return parseInt(item.percent_off, 10) > 0 ? ' (-' + parseInt(item.percent_off, 10) + '%)' : '';
+}
+
 // Render Cart
-function renderCart(cart, total) {
+function renderCart(cart, total, savings) {
     const cartItems = $('#cart-items');
     const paypalBtn = $('#paypal-checkout-btn');
     const coinbaseBtn = $('#coinbase-checkout-btn');
@@ -929,6 +923,7 @@ function renderCart(cart, total) {
             </div>
         `);
         $('#cart-total').text('$0.00');
+        $('#cart-savings').hide();
         if (paypalBtn.length) paypalBtn.prop('disabled', true);
         if (coinbaseBtn.length) coinbaseBtn.prop('disabled', true);
         return;
@@ -945,7 +940,7 @@ function renderCart(cart, total) {
                 <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
                     <div style="flex: 1;">
                         <div class="text-light" style="font-weight: 700; font-size: 0.85rem; margin-bottom: 0.15rem;">${item.name}</div>
-                        <div class="text-muted" style="font-size: 0.75rem;">$${parseFloat(item.price).toFixed(2)} each</div>
+                        <div class="text-muted" style="font-size: 0.75rem;">${saleWas(item)}$${parseFloat(item.price).toFixed(2)} each${saleOff(item)}</div>
                     </div>
                     <button class="quantity-btn" onclick="removeFromCart(${item.id})" style="width: auto; padding: 0 0.5rem;">
                         <i class="fas fa-times"></i>
@@ -971,6 +966,12 @@ function renderCart(cart, total) {
     
     cartItems.html(html);
     $('#cart-total').text('$' + total);
+    if (savings && parseFloat(String(savings).replace(/,/g, '')) > 0) {
+        $('#cart-savings-amount').text('$' + savings);
+        $('#cart-savings').css('display', 'flex');
+    } else {
+        $('#cart-savings').hide();
+    }
     if (paypalBtn.length) paypalBtn.prop('disabled', false);
     if (coinbaseBtn.length) coinbaseBtn.prop('disabled', false);
 }
@@ -985,7 +986,7 @@ function updateQuantity(productId, quantity) {
         _token: '{{ csrf_token() }}'
     })
     .done(function(response) {
-        renderCart(response.cart, response.total);
+        renderCart(response.cart, response.total, response.savings);
     });
 }
 
@@ -999,7 +1000,7 @@ function removeFromCart(productId) {
         }
     })
     .done(function(response) {
-        renderCart(response.cart, response.total);
+        renderCart(response.cart, response.total, response.savings);
     });
 }
 

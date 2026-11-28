@@ -15,6 +15,9 @@ class AppServiceProvider extends ServiceProvider
     {
         // One lookup of the published wiki import per request (docs/wiki-plan.md).
         $this->app->singleton(\App\Services\Wiki\WikiData::class);
+
+        // One lookup of the live store sales per request (docs/discounts-plan.md).
+        $this->app->singleton(\App\Services\Store\StorePricing::class);
     }
 
     /**
