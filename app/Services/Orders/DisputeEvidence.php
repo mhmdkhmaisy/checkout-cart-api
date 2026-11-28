@@ -18,6 +18,9 @@ class DisputeEvidence
     /** A claim event and the order items it belongs to are matched when their times are this close. */
     private const CLAIM_MATCH_SECONDS = 5;
 
+    /** Orders this close to the disputed one are listed for a "duplicate" claim. */
+    private const NEARBY_DAYS = 7;
+
     public function __construct(private WikiData $wiki)
     {
     }
@@ -31,6 +34,7 @@ class DisputeEvidence
         $payment = $this->payment($order, $events);
         $claims = $this->claims($order);
         $this->attachDeliveredItems($order, $claims);
+        $history = $this->history($order, $payer, $claims);
 
         return [
             'processor' => $this->processorLabel($order),
@@ -39,7 +43,101 @@ class DisputeEvidence
             'payment' => $payment,
             'claims' => $claims,
             'timeline' => $this->timeline($order, $events, $payment, $claims),
+            'contents' => $this->contents($order),
+            'history' => $history,
+            'nearby' => array_values(array_filter($history, fn ($h) => abs($h['at']->diffInDays($order->created_at, false)) <= self::NEARBY_DAYS)),
+            'sameTransaction' => $this->sameTransaction($order),
         ];
+    }
+
+    /**
+     * The account's other orders (newest last, at most 50), each with its PayPal payer ID, claim IPs and whether
+     * the payment was later reversed or refunded. Used for "unauthorized" (a paying history) and "duplicate"
+     * (separate checkouts).
+     */
+    private function history(Order $order, ?array $payer, array $claims): array
+    {
+        if (!$order->username) {
+            return [];
+        }
+
+        $others = Order::where('username', $order->username)
+            ->where('id', '!=', $order->id)
+            ->whereIn('status', ['paid', 'refunded'])
+            ->with(['orderItems', 'events' => fn ($q) => $q->whereIn('event_type', ['CHECKOUT.ORDER.APPROVED', 'PAYMENT.CAPTURE.REVERSED', 'PAYMENT.CAPTURE.REFUNDED'])])
+            ->orderBy('created_at')
+            ->limit(50)
+            ->get();
+
+        $myIps = collect($claims)->pluck('ip')->filter()->unique()->all();
+
+        return $others->map(function (Order $o) use ($payer, $myIps) {
+            $payerId = null;
+            foreach ($o->events as $e) {
+                $payerId ??= $e->payload['resource']['payer']['payer_id'] ?? null;
+            }
+            $ips = $o->orderItems->pluck('claim_ip')->filter()->unique()->values()->all();
+            $reversed = $o->status === 'refunded' || $o->events->contains(fn ($e) => in_array($e->event_type, ['PAYMENT.CAPTURE.REVERSED', 'PAYMENT.CAPTURE.REFUNDED'], true));
+
+            return [
+                'id' => $o->id,
+                'at' => $o->created_at,
+                'amount' => (float) $o->amount,
+                'currency' => $o->currency ?? 'USD',
+                'method' => $this->processorLabel($o),
+                'transaction' => $o->paypal_capture_id ?: $o->payment_id,
+                'items' => $o->orderItems->map(fn ($i) => $i->qty_units . ' x ' . $i->product_name)->implode(', '),
+                'claimed' => $o->orderItems->isNotEmpty() && $o->orderItems->every(fn ($i) => $i->claimed),
+                'same_payer' => $payer && $payer['payer_id'] && $payerId === $payer['payer_id'],
+                'same_ip' => (bool) array_intersect($ips, $myIps),
+                'reversed' => $reversed,
+            ];
+        })->all();
+    }
+
+    /** What each store product in the order contains (as the product is set up now), with game item names. */
+    private function contents(Order $order): array
+    {
+        $rows = [];
+        $ids = [];
+        foreach ($order->orderItems as $item) {
+            $lines = [];
+            $product = $item->product;
+            if ($product && $product->bundleItems->isNotEmpty()) {
+                foreach ($product->bundleItems as $b) {
+                    $lines[] = ['item_id' => (int) $b->item_id, 'qty' => (int) $b->qty_unit];
+                }
+            } elseif ($product && $product->item_id) {
+                $lines[] = ['item_id' => (int) $product->item_id, 'qty' => (int) ($product->qty_unit ?: 1)];
+            }
+            foreach ($lines as $l) {
+                $ids[] = $l['item_id'];
+            }
+            $rows[] = ['name' => $item->product_name, 'qty_units' => (int) $item->qty_units, 'per_unit' => $lines];
+        }
+
+        $names = $this->itemNames(array_unique($ids));
+        foreach ($rows as &$row) {
+            foreach ($row['per_unit'] as &$l) {
+                $l['name'] = $names[$l['item_id']] ?? null;
+            }
+        }
+
+        return $rows;
+    }
+
+    /** Other orders in our records that carry this order's PayPal order or capture ID (should be none). */
+    private function sameTransaction(Order $order): array
+    {
+        $ids = array_filter([$order->payment_id, $order->paypal_capture_id]);
+        if (!$ids) {
+            return [];
+        }
+
+        return Order::where('id', '!=', $order->id)
+            ->where(fn ($q) => $q->whereIn('payment_id', $ids)->orWhereIn('paypal_capture_id', $ids))
+            ->pluck('id')
+            ->all();
     }
 
     private function processorLabel(Order $order): string
@@ -242,7 +340,7 @@ class DisputeEvidence
             $rows[] = ['at' => $approved->created_at, 'label' => 'Buyer approved the payment on PayPal'];
         }
         if ($payment['captured_at']) {
-            $rows[] = ['at' => $payment['captured_at'], 'label' => 'Payment captured (' . ($payment['capture_status'] ?? 'completed') . ')'];
+            $rows[] = ['at' => $payment['captured_at'], 'label' => (strtolower((string) $order->payment_method) === 'paypal' ? 'Payment captured' : 'Payment confirmed') . ' (' . ($payment['capture_status'] ?? 'completed') . ')'];
         }
         foreach ($claims as $claim) {
             if ($claim['at']) {

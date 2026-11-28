@@ -332,7 +332,7 @@
                 <div class="field">
                     <div class="field-label">Payment</div>
                     @if ($payment['captured_at'])
-                        <div class="field-value">Captured {{ $when($payment['captured_at']) }}</div>
+                        <div class="field-value">{{ $evidence['isPaypal'] ? 'Captured' : 'Confirmed' }} {{ $when($payment['captured_at']) }}</div>
                         <div class="utc">{{ $utc($payment['captured_at']) }}@if ($payment['capture_status']) · status {{ $payment['capture_status'] }}@endif</div>
                     @else
                         <div class="field-value">{{ ucfirst($order->status ?? 'Unknown') }} (no capture recorded)</div>
@@ -487,6 +487,99 @@
         @endforelse
     </div>
 
+    {{-- ── EVIDENCE FOR THIS CLAIM TYPE ─────────────────────── --}}
+    @php
+        $history = $evidence['history'];
+        $nearby = $evidence['nearby'];
+        $histCols = fn ($h) => $h['reversed'] ? 'Reversed / refunded' : ($h['claimed'] ? 'Yes' : 'Not yet');
+    @endphp
+    @if (in_array($claimTypeKey, ['unauthorized', 'general']) && $history)
+        <div class="section">
+            <div class="section-title">Purchase History of Game Account "{{ $order->username }}"</div>
+            <table>
+                <thead>
+                    <tr><th>Order</th><th>Date</th><th>Amount</th><th>Items</th><th>Delivered</th>@if ($payer)<th>Same PayPal payer</th>@endif<th>Same claim IP</th></tr>
+                </thead>
+                <tbody>
+                    @foreach ($history as $h)
+                        <tr>
+                            <td>#{{ $h['id'] }}</td>
+                            <td>{{ $h['at']->format('M j, Y') }}</td>
+                            <td>${{ number_format($h['amount'], 2) }}</td>
+                            <td>{{ $h['items'] }}</td>
+                            <td>{{ $histCols($h) }}</td>
+                            @if ($payer)<td>{{ $h['same_payer'] ? 'Yes' : 'No' }}</td>@endif
+                            <td>{{ $claims ? ($h['same_ip'] ? 'Yes' : 'No') : '-' }}</td>
+                        </tr>
+                    @endforeach
+                </tbody>
+            </table>
+            <p class="muted" style="margin-top:6px;">Other paid orders of this game account in our records (at most 50, oldest first).@if (!$claims) "Same claim IP" needs this order to have been claimed, so it is left empty.@endif</p>
+        </div>
+    @endif
+
+    @if ($claimTypeKey === 'duplicate')
+        <div class="section avoid-break">
+            <div class="section-title">Other Orders Within 7 Days</div>
+            @if ($nearby)
+                <table>
+                    <thead>
+                        <tr><th>Order</th><th>Date</th><th>Amount</th><th>Transaction ID</th><th>Items</th><th>Delivered</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background:#fdf2f2;">
+                            <td><b>#{{ $order->id }}</b> (this order)</td>
+                            <td>{{ $when($order->created_at) }}</td>
+                            <td>${{ number_format($order->amount, 2) }}</td>
+                            <td style="font-family:'Courier New', monospace; font-size:10px;">{{ $order->paypal_capture_id ?: $order->payment_id }}</td>
+                            <td>{{ $order->orderItems->map(fn ($i) => $i->qty_units . ' x ' . $i->product_name)->implode(', ') }}</td>
+                            <td>{{ $claims ? 'Yes' : 'Not yet' }}</td>
+                        </tr>
+                        @foreach ($nearby as $h)
+                            <tr>
+                                <td>#{{ $h['id'] }}</td>
+                                <td>{{ $when($h['at']) }}</td>
+                                <td>${{ number_format($h['amount'], 2) }}</td>
+                                <td style="font-family:'Courier New', monospace; font-size:10px;">{{ $h['transaction'] }}</td>
+                                <td>{{ $h['items'] }}</td>
+                                <td>{{ $histCols($h) }}</td>
+                            </tr>
+                        @endforeach
+                    </tbody>
+                </table>
+            @else
+                <p style="font-size:12px;">Game account "{{ $order->username }}" placed no other paid order within 7 days before or after this one.</p>
+            @endif
+        </div>
+    @endif
+
+    @if ($claimTypeKey === 'significantly_not_as_described')
+        <div class="section avoid-break">
+            <div class="section-title">What Each Product Contains</div>
+            <p class="muted" style="margin-bottom:6px;">Each store product is a fixed set of game items. Contents per unit bought, as the product is set up in the store:</p>
+            <table>
+                <thead>
+                    <tr><th>Store Product</th><th>Qty Bought</th><th>Game Items per Unit</th></tr>
+                </thead>
+                <tbody>
+                    @foreach ($evidence['contents'] as $c)
+                        <tr>
+                            <td><b>{{ $c['name'] }}</b></td>
+                            <td>{{ $c['qty_units'] }}</td>
+                            <td>
+                                @forelse ($c['per_unit'] as $l)
+                                    {{ number_format($l['qty']) }} x {{ $l['name'] ?? 'Game item' }} <span class="muted">(item id {{ $l['item_id'] }})</span><br>
+                                @empty
+                                    <span class="no-data">Product no longer in the store</span>
+                                @endforelse
+                            </td>
+                        </tr>
+                    @endforeach
+                </tbody>
+            </table>
+        </div>
+    @endif
+
     {{-- ── STORE POLICY ─────────────────────────────────────── --}}
     {{-- Quoted word for word from store/terms.blade.php (sections 3.1, 3.3, 4.1); keep in sync. --}}
     <div class="section avoid-break">
@@ -510,53 +603,150 @@
     @endif
 
     {{-- ── MERCHANT DECLARATION ────────────────────────────── --}}
+    {{-- Every sentence states only what the records above show: wording changes with what was delivered. --}}
+    @php
+        $total = $order->orderItems->count();
+        $claimedCount = $order->orderItems->where('claimed', true)->count();
+        $money = '$' . number_format($order->amount, 2) . ' ' . ($order->currency ?? 'USD');
+        $account = e($order->username);
+        $ips = collect($claims)->pluck('ip')->filter()->unique()->implode(', ');
+        $paidAt = $payment['captured_at'];
+        $captured = $evidence['isPaypal'] ? 'captured' : 'confirmed';
+        $payerLine = $payer
+            ? 'by the holder of the PayPal account ' . e($payer['email'] ?? $payer['payer_id'] ?? '') . ($payer['payer_id'] ? ' (payer ID ' . e($payer['payer_id']) . ')' : '')
+            : 'by the buyer on ' . e($processor) . "'s own payment page";
+        $deliveredSentence = $firstClaim
+            ? 'The items were delivered in game to the account "' . $account . '" on ' . $when($firstClaim['at'])
+                . ($ips !== '' ? ' (IP address ' . e($ips) . ')' : '') . ($delay ? ', ' . $delay . ' after the payment was captured' : '') . '.'
+            : null;
+        $pendingSentence = $total > 0 && $claimedCount < $total
+            ? ($claimedCount === 0
+                ? 'As of ' . $when($generatedAt) . ' the items have not been collected yet. They are held for the account "' . $account . '" and are handed over in full whenever the player logs in and types ::claimdonation; nothing has been withheld.'
+                : $claimedCount . ' of ' . $total . ' products have been collected so far; the rest are held for the account "' . $account . '" and are handed over in full whenever the player types ::claimdonation.')
+            : null;
+        $howDelivery = 'Delivery happens only when someone logged in to the game account "' . $account . '", with its password, types the command ::claimdonation in game.';
+        $others = collect($history);
+        $cleanOthers = $others->reject(fn ($h) => $h['reversed']);
+        $samePayer = $others->where('same_payer', true)->count();
+        $sameIp = $others->where('same_ip', true)->count();
+    @endphp
     <div class="section avoid-break">
         <div class="section-title">Merchant Declaration</div>
         <div class="declaration">
             <p>
-                This document has been generated from our order management system for the purpose
-                of responding to a {{ $processor }} dispute of type: <strong>{{ $claimTypeLabel }}</strong>.
+                We are responding to a {{ $processor }} dispute of type <strong>{{ $claimTypeLabel }}</strong>
+                about order #{{ $order->id }} ({{ $money }}), made in our online store for the game Aragon RSPS.
+                The order bought virtual game items, which are delivered inside the game rather than shipped.
             </p>
             <br>
-            @if($claimTypeKey === 'item_not_received')
-            <p>
-                Our records confirm that the digital goods associated with Order #{{ $order->id }} were
-                delivered to the player account <strong>{{ $order->username }}</strong> in-game.
-                The proof of delivery above shows the exact time(s) at which each item was claimed
-                by the player, providing evidence that the goods were received.
-            </p>
-            @elseif($claimTypeKey === 'unauthorized')
-            <p>
-                Our records show this order was placed using the {{ $processor }} account associated with the
-                transaction ID <strong>{{ $order->payment_id }}</strong>. The checkout was successfully
-                completed with a confirmed payment{!! $order->paypal_capture_id ? ' (Capture ID: <strong>' . e($order->paypal_capture_id) . '</strong>)' : '' !!}, after which the purchased
-                digital goods were manually claimed in-game by player
-                <strong>{{ $order->username }}</strong>. The corresponding fulfilment records, timestamps,
-                and claim information are included in this document for review.
-            </p>
-            @elseif($claimTypeKey === 'significantly_not_as_described')
-            <p>
-                The items purchased are digital in-game currency / items for an online game server.
-                The line items listed above match exactly what was advertised and sold in our store.
-                Delivery was confirmed in-game as shown in the proof of delivery above.
-            </p>
-            @elseif($claimTypeKey === 'duplicate')
-            <p>
-                Our system assigns a unique Order ID and {{ $processor }} transaction ID to every transaction.
-                Order #{{ $order->id }} carries a unique transaction ID of <strong>{{ $order->paypal_capture_id ?? $order->payment_id }}</strong>.
-                This is a single, non-duplicate transaction.
-            </p>
+
+            @if ($claimTypeKey === 'item_not_received')
+                <p>
+                    @if ($deliveredSentence)
+                        {!! $deliveredSentence !!} {!! $howDelivery !!}
+                        The game items handed over are listed under Proof of Delivery.
+                    @endif
+                    @if ($pendingSentence) {!! $pendingSentence !!} @endif
+                    @if (!$deliveredSentence && !$pendingSentence)
+                        No items are recorded for this order.
+                    @endif
+                </p>
+
+            @elseif ($claimTypeKey === 'unauthorized')
+                <p>
+                    @if ($payer)
+                        The payment was approved {!! $payerLine !!}{{ $payer['country'] ? ', country ' . $payer['country'] : '' }},
+                        on PayPal's own checkout page; our store never sees or handles PayPal logins.
+                    @else
+                        The payment was approved {!! $payerLine !!}; our store never handles the buyer's wallet or payment details.
+                    @endif
+                    @if ($paidAt) It was {{ $captured }} on {{ $when($paidAt) }}. @endif
+                    The buyer named the game account "{{ $order->username }}" to receive the items.
+                </p>
+                @if ($deliveredSentence)
+                    <br>
+                    <p>{!! $deliveredSentence !!} {!! $howDelivery !!}</p>
+                @elseif ($pendingSentence)
+                    <br>
+                    <p>{!! $pendingSentence !!}</p>
+                @endif
+                @if ($others->isNotEmpty())
+                    <br>
+                    <p>
+                        The game account "{{ $order->username }}" has {{ $others->count() }} other paid {{ \Illuminate\Support\Str::plural('order', $others->count()) }} in our records
+                        (see Purchase History){{ implode('', array_map(fn ($x) => ', ' . $x, array_filter([
+                            $payer && $samePayer ? $samePayer . ' of them paid from the same PayPal account' : null,
+                            $sameIp ? $sameIp . ' claimed in game from the same IP address' : null,
+                        ]))) }}.
+                        @if ($cleanOthers->count() === $others->count())
+                            None of those payments was disputed or reversed.
+                        @endif
+                    </p>
+                @endif
+
+            @elseif ($claimTypeKey === 'significantly_not_as_described')
+                <p>
+                    Each product in our store is a fixed set of game items, and the order bought:
+                    {{ $order->orderItems->map(fn ($i) => $i->qty_units . ' x ' . $i->product_name)->implode(', ') }}.
+                    The contents of each product are listed under What Each Product Contains.
+                    @if ($firstClaim)
+                        The game items handed to the account, listed under Proof of Delivery, are those contents.
+                    @endif
+                </p>
+                <br>
+                <p>
+                    @if ($deliveredSentence) {!! $deliveredSentence !!} @endif
+                    @if ($pendingSentence) {!! $pendingSentence !!} @endif
+                    The items are virtual goods that exist only inside the game and have no value outside it, as the store terms
+                    (section 3.1) state.
+                </p>
+
+            @elseif ($claimTypeKey === 'duplicate')
+                <p>
+                    Order #{{ $order->id }} is a single payment with {{ $order->paypal_capture_id ? 'PayPal capture ID' : 'transaction ID' }}
+                    <strong>{{ $order->paypal_capture_id ?: $order->payment_id }}</strong>{{ $paidAt ? ', ' . $captured . ' once on ' . $when($paidAt) : '' }}.
+                    @if (empty($evidence['sameTransaction']))
+                        No other order in our records carries this transaction.
+                    @endif
+                </p>
+                <br>
+                <p>
+                    @if ($nearby)
+                        The game account "{{ $order->username }}" placed {{ count($nearby) }} other paid {{ \Illuminate\Support\Str::plural('order', count($nearby)) }}
+                        within 7 days of this one (see Other Orders Within 7 Days). Each was a separate checkout the buyer approved,
+                        with its own transaction ID and its own items.
+                    @else
+                        The game account "{{ $order->username }}" placed no other paid order within 7 days of this one, so the buyer was charged once.
+                    @endif
+                </p>
+
+            @elseif ($claimTypeKey === 'subscription_cancelled')
+                <p>
+                    Our store sells one-time purchases only. It has no subscriptions or recurring billing and keeps no
+                    billing agreement that would let it charge the buyer again. Order #{{ $order->id }} was a single payment of
+                    {{ $money }} approved {!! $payerLine !!}{{ $paidAt ? ' and ' . $captured . ' on ' . $when($paidAt) : '' }}.
+                    No further charges were made from it, and none can be.
+                </p>
+                @if ($deliveredSentence)
+                    <br>
+                    <p>{!! $deliveredSentence !!}</p>
+                @endif
+
             @else
-            <p>
-                We respectfully contest this dispute. Our records demonstrate that the transaction was
-                legitimate, the goods were delivered in-game, and the player account associated with
-                this order received and acknowledged the purchased items.
-            </p>
+                <p>
+                    We contest this dispute. The payment was approved {!! $payerLine !!}{{ $paidAt ? ' and ' . $captured . ' on ' . $when($paidAt) : '' }}.
+                    @if ($deliveredSentence) {!! $deliveredSentence !!} {!! $howDelivery !!} @endif
+                    @if ($pendingSentence) {!! $pendingSentence !!} @endif
+                    Our checkout cannot be started until the buyer ticks agreement to the store terms, which state that the
+                    items are virtual goods and that all sales are final (sections 3.1 and 4.1).
+                </p>
             @endif
+
             <br>
             <p>
-                We request that {{ $processor }} review the evidence provided herein and resolve this dispute in
-                the merchant's favour. We are happy to provide any additional information upon request.
+                The records above come from our order system and from the payment events {{ $processor }} sent us.
+                We ask {{ $processor }} to review them and resolve this dispute in the merchant's favour, and we are happy to
+                provide anything else that would help.
             </p>
         </div>
     </div>
