@@ -20,7 +20,7 @@ This guide covers how **Updates** (news posts, patch notes, hotfixes) are writte
 12. [Client Update Notification](#12-client-update-notification)
 13. [Admin Routes](#13-admin-routes)
 14. [Limits, Gotchas and Known Issues](#14-limits-gotchas-and-known-issues)
-15. [Importing an Update from JSON](#15-importing-an-update-from-json)
+15. [Importing and Exporting an Update as JSON](#15-importing-and-exporting-an-update-as-json)
 
 ---
 
@@ -707,6 +707,7 @@ All routes are under `/admin`, using the `auth` + `owner` middleware and named `
 | PATCH | `/admin/updates/{update}/toggle-pinned` | |
 | POST | `/admin/updates/{update}/send-to-discord` | §10: send to every active `update.published` webhook; `mode` = `new` \| `edit` \| `repost` (§10.8) |
 | GET | `/admin/updates/{update}/discord-preview` | §10.8: preview of the Discord messages, sends nothing |
+| GET | `/admin/updates/{update}/export` | `export`: download the update as `<slug>.json` in the import format (§15.5) |
 | POST | `/admin/updates/{update}/send-to-discord-test` | §10.7: send to one webhook URL typed in (`webhook_url`), for testing |
 | POST | `/admin/updates/{update}/notify-client-update` | §12 |
 | POST | `/admin/updates/upload-image` | `image` (jpeg/png/jpg/gif/webp, ≤ 5 MB) → saved to `public/assets/updates/`, returns `{ "success": true, "url": "/assets/updates/<file>" }` |
@@ -740,7 +741,7 @@ Public pages: `GET /updates` (list) and `GET /updates/{slug}` (`updates.show`, a
 
 ---
 
-## 15. Importing an Update from JSON
+## 15. Importing and Exporting an Update as JSON
 
 The **Updates** page in the admin panel has an **Import Update** button. It opens a modal where you paste (or load from a `.json` file) a complete update, and it is saved as a new update in one step.
 
@@ -912,3 +913,16 @@ The whole post is **2 messages**.
   ]
 }
 ```
+
+### 15.5 Exporting an update
+
+Any update can be downloaded as a `.json` file in exactly the import format, to back it up, copy it to another site, or edit it by hand and import it again:
+
+- **Updates list:** arrow menu next to the Discord button → **Export as JSON**.
+- **Edit page:** **Export JSON** button at the bottom of the form (exports the **saved** version, so save first).
+
+Route: `GET /admin/updates/{update}/export` (`UpdateController::export`), file name `<slug>.json`. The file holds `title`, `excerpt`, `category`, `author`, `featured_image`, `meta_description`, `client_update`, `is_published`, `is_featured`, `is_pinned` and `blocks` (the update's content blocks, unchanged).
+
+On purpose, an export always says `"is_published": false` and leaves out `published_at`, `slug` and the hotfix link, so importing it creates an undated **draft** copy instead of a second live post. Set `is_published` to `true` in the file if you want the copy live straight away. Images are kept as the URLs stored in the blocks (nothing is re-uploaded).
+
+An update with no content blocks exports fine, but the importer refuses it (it needs at least one block).

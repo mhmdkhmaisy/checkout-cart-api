@@ -180,6 +180,9 @@
                     <a href="{{ route('admin.updates.discord-preview', $update) }}" target="_blank" class="px-6 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition-colors" title="Shows the saved version">
                         <i class="fab fa-discord mr-2"></i> Discord preview
                     </a>
+                    <a href="{{ route('admin.updates.export', $update) }}" class="px-6 py-2 bg-dragon-black border border-dragon-border text-dragon-silver rounded-lg hover:bg-dragon-surface transition-colors" title="Downloads the saved version in the import format">
+                        <i class="fas fa-file-export mr-2"></i> Export JSON
+                    </a>
                 @endif
             </div>
         </form>

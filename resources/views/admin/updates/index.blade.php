@@ -234,6 +234,10 @@
     <button type="button" onclick="openTestWebhookModal()" class="w-full text-left px-4 py-2 text-sm text-dragon-silver hover:bg-dragon-black">
         <i class="fas fa-vial text-yellow-400 mr-2"></i> Send to test webhook…
     </button>
+    <div class="border-t border-dragon-border my-1"></div>
+    <a id="discordMenuExport" href="#" onclick="closeDiscordMenu()" class="block w-full text-left px-4 py-2 text-sm text-dragon-silver hover:bg-dragon-black">
+        <i class="fas fa-file-export text-green-400 mr-2"></i> Export as JSON
+    </a>
 </div>
 
 <div id="resendModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
@@ -435,6 +439,7 @@ document.getElementById('notifyModal').addEventListener('click', function(e) {
 const TEST_WEBHOOK_STORAGE_KEY = 'aragon.updates.testWebhook';
 const TEST_WEBHOOK_ACTION = @json(route('admin.updates.send-to-discord-test', ['update' => '__ID__']));
 const DISCORD_PREVIEW_URL = @json(route('admin.updates.discord-preview', ['update' => '__ID__']));
+const EXPORT_URL = @json(route('admin.updates.export', ['update' => '__ID__']));
 let discordMenuUpdate = null;
 let resendForm = null;
 
@@ -480,6 +485,7 @@ function openDiscordMenu(button) {
     }
     discordMenuUpdate = { id: button.dataset.updateId, title: button.dataset.updateTitle, button: button };
     document.getElementById('discordMenuPreview').href = DISCORD_PREVIEW_URL.replace('__ID__', button.dataset.updateId);
+    document.getElementById('discordMenuExport').href = EXPORT_URL.replace('__ID__', button.dataset.updateId);
 
     // Fixed position next to the arrow, so the table's horizontal scroll cannot clip it.
     menu.classList.remove('hidden');

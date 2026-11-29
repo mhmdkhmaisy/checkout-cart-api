@@ -206,6 +206,40 @@ class UpdateController extends Controller
     }
 
     /**
+     * Download an update as JSON in the import format, so it can be re-imported (here or on another site).
+     * is_published is always false and published_at is left out, so a re-import lands as an undated draft
+     * instead of a second live copy.
+     */
+    public function export(Update $update)
+    {
+        $content = json_decode($update->content ?? '', true);
+        $blocks = is_array($content) && isset($content['blocks']) && is_array($content['blocks']) ? $content['blocks'] : [];
+
+        $payload = [
+            'title' => $update->title,
+            'excerpt' => $update->excerpt,
+            'category' => $update->category,
+            'author' => $update->author,
+            'featured_image' => $update->featured_image,
+            'meta_description' => $update->meta_description,
+            'client_update' => (bool) $update->client_update,
+            'is_published' => false,
+            'is_featured' => (bool) $update->is_featured,
+            'is_pinned' => (bool) $update->is_pinned,
+            'blocks' => $blocks,
+        ];
+
+        $json = json_encode($payload, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+        $filename = ($update->slug ?: 'update-' . $update->id) . '.json';
+
+        return response($json, 200, [
+            'Content-Type' => 'application/json; charset=UTF-8',
+            'Content-Disposition' => 'attachment; filename="' . $filename . '"',
+            'Cache-Control' => 'private, no-store',
+        ]);
+    }
+
+    /**
      * Returns an error message for the first invalid block, or null if all blocks are valid.
      */
     private function validateImportBlocks(array $blocks, string $path, bool $allowSections): ?string
