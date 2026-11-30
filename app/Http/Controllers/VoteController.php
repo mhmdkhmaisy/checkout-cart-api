@@ -111,7 +111,7 @@ class VoteController extends Controller
         elseif ($request->has('postback')) {
             $uid = $request->get('postback');
         }
-        // Rulocus (Runelocus) sends: callback, ip, and secret
+        // Rulocus (Runelocus) and RSPS List (rspslist.com) send: callback, ip, and secret
         elseif ($request->has('callback')) {
             $uid = $request->get('callback');
         }
@@ -135,33 +135,33 @@ class VoteController extends Controller
             $uid = $request->get('uid');
         }
         
+        // Validate the secret if one was sent (Arena-Top100, RSPS-List, RSPS List), before anything else
+        if ($request->has('secret') && !$this->validVoteSecret((string) $request->get('secret'))) {
+            return response('Invalid secret', 403);
+        }
+
+        // RSPS List: the "Test callback" button on the listing page
+        if ($uid === 'callback-test') {
+            return response('OK', 200);
+        }
+
+        // RSPS List sends an empty callback when it has no player name: nothing to reward
+        if (!$uid && $request->has('callback')) {
+            return response('OK', 200);
+        }
+
         if (!$uid) {
             return response('Missing uid parameter', 400);
         }
 
         $vote = Vote::where('uid', $uid)->first();
-        
+
         if (!$vote) {
             return response('Vote not found', 404);
         }
 
         if ($vote->callback_date) {
             return response('Vote already processed', 200);
-        }
-
-        // For Arena-Top100 & RSPS-List: Validate secret if provided
-        if ($request->has('secret')) {
-            $secret = $request->get('secret');
-            $arenaSecret = config('services.vote.arena_top100_secret');
-            $rspsListSecret = config('services.vote.rsps_list_secret');
-            
-            // Allow TEST secret for development, or validate against configured secrets
-            if ($secret !== 'TEST' && $secret !== $arenaSecret && $secret !== $rspsListSecret) {
-                // Only reject if we have a configured secret to validate against
-                if ($arenaSecret || $rspsListSecret) {
-                    return response('Invalid secret', 403);
-                }
-            }
         }
 
         // For Arena-Top100 & RSPS-List: check if the vote was successful (voted=1)
@@ -178,6 +178,35 @@ class VoteController extends Controller
         // Example: GameRewardService::giveVoteReward($vote->username);
 
         return response('OK', 200);
+    }
+
+    /**
+     * A callback secret is valid when it matches one of the configured toplist secrets.
+     * "TEST" and an unconfigured setup still pass, as before.
+     */
+    private function validVoteSecret(string $secret): bool
+    {
+        if ($secret === 'TEST') {
+            return true;
+        }
+
+        $configured = array_filter([
+            config('services.vote.arena_top100_secret'),
+            config('services.vote.rsps_list_secret'),
+            config('services.vote.rspslist_secret'),
+        ]);
+
+        if (!$configured) {
+            return true;
+        }
+
+        foreach ($configured as $expected) {
+            if (hash_equals((string) $expected, $secret)) {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     public function stats()

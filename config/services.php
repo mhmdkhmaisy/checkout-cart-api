@@ -52,6 +52,7 @@ return [
     'vote' => [
         'arena_top100_secret' => env('VOTE_ARENA_TOP100_SECRET'),
         'rsps_list_secret' => env('VOTE_RSPS_LIST_SECRET'),
+        'rspslist_secret' => env('VOTE_RSPSLIST_SECRET'), // rspslist.com, not rsps-list.com
     ],
     
     'wiki' => [
