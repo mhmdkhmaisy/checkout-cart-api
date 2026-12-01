@@ -111,11 +111,11 @@ class VoteController extends Controller
         elseif ($request->has('postback')) {
             $uid = $request->get('postback');
         }
-        // Rulocus (Runelocus) and RSPS List (rspslist.com) send: callback, ip, and secret
+        // Rulocus (Runelocus) sends: callback, ip, and secret
         elseif ($request->has('callback')) {
             $uid = $request->get('callback');
         }
-        // RSPS-List & Arena-Top100 sends: userid, voted, userip, and secret
+        // RSPS-List (rsps-list.com, by POST) & Arena-Top100 send: userid, voted, userip, reset, and secret
         elseif ($request->has('userid')) {
             $uid = $request->get('userid');
         }
@@ -135,19 +135,13 @@ class VoteController extends Controller
             $uid = $request->get('uid');
         }
         
-        // Validate the secret if one was sent (Arena-Top100, RSPS-List, RSPS List), before anything else
-        if ($request->has('secret') && !$this->validVoteSecret((string) $request->get('secret'))) {
+        // TopG (p_resp) and RuneLocus (callback) are left alone: the Arena-Top100 / RSPS-List
+        // secrets are not theirs, so setting one of those must not reject their callbacks.
+        $secretChecked = !$request->has('p_resp') && !$request->has('callback');
+
+        // Validate the secret if one was sent (Arena-Top100, RSPS-List), before anything else
+        if ($secretChecked && $request->has('secret') && !$this->validVoteSecret((string) $request->get('secret'))) {
             return response('Invalid secret', 403);
-        }
-
-        // RSPS List: the "Test callback" button on the listing page
-        if ($uid === 'callback-test') {
-            return response('OK', 200);
-        }
-
-        // RSPS List sends an empty callback when it has no player name: nothing to reward
-        if (!$uid && $request->has('callback')) {
-            return response('OK', 200);
         }
 
         if (!$uid) {
@@ -193,7 +187,6 @@ class VoteController extends Controller
         $configured = array_filter([
             config('services.vote.arena_top100_secret'),
             config('services.vote.rsps_list_secret'),
-            config('services.vote.rspslist_secret'),
         ]);
 
         if (!$configured) {
