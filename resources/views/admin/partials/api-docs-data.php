@@ -423,7 +423,7 @@ JSON],
         'id' => 'vote',
         'icon' => 'fa-check-to-slot',
         'title' => 'Voting',
-        'intro' => 'Web routes (session + CSRF token on POST, except the callback). Flow: the player sets a username, clicks a site, the toplist calls back, and the game server pays out through /api/claimVote. Cooldown: 12 hours per username and site, counted from the click. Pages: GET /vote and GET /vote/stats (HTML).',
+        'intro' => 'Web routes (session + CSRF token on POST, except the callback). Flow: the player sets a username, clicks a site, the toplist calls back, and the game server pays out through /api/claimVote. Cooldown: 12 hours per username and site, counted from the vote the toplist confirmed (callback_date); a click alone does not lock the site. Pages: GET /vote and GET /vote/stats (HTML).',
         'endpoints' => [
             [
                 'method' => 'POST', 'path' => '/vote/set-username', 'auth' => 'Session + CSRF',
@@ -433,24 +433,24 @@ JSON],
             ],
             [
                 'method' => 'POST', 'path' => '/vote/{site}', 'auth' => 'Session + CSRF',
-                'summary' => 'Starts a vote: creates a votes row with a unique uid and returns the toplist URL ({sid} and {incentive} filled in).',
+                'summary' => 'Starts a vote and returns the toplist URL ({sid} and {incentive} filled in). Reuses the uid of an unconfirmed vote on this site from the last 12 hours, else creates a votes row with a new uid. Refused only when a vote on this site was confirmed in the last 12 hours.',
                 'params' => [
                     ['site', true, 'path', 'vote_sites.id (digits only)'],
                     ['username', true, 'same rule as above', ''],
                 ],
                 'responses' => [
                     ['200 Started', '{"success": true, "vote_url": "https://toplist.example/vote/1234?incentive=6740a1f2c3d4e"}'],
-                    ['200 Cooldown', '{"success": false, "message": "You can vote again in 11 hours from now"}'],
+                    ['200 Cooldown', '{"success": false, "message": "You can vote again 11 hours from now"}'],
                 ],
             ],
             [
                 'method' => 'GET', 'path' => '/vote/user-votes', 'auth' => $public,
-                'summary' => 'For each active site, whether this username can vote now. Returns [] without a username.',
+                'summary' => 'For each active site, whether this username can vote now (no confirmed vote in the last 12 hours) and whether a click from the last 15 minutes is still waiting for the toplist (pending). Returns [] without a username.',
                 'params' => [['username', false, 'query', '']],
                 'responses' => [
                     ['200 OK', <<<'JSON'
 [
-  {"site": {"id": 1, "title": "RuneLocus", "url": "https://...", "site_id": "1234", "active": true}, "can_vote": false, "time_remaining": "11 hours from now"}
+  {"site": {"id": 1, "title": "RuneLocus", "url": "https://...", "site_id": "1234", "active": true}, "can_vote": false, "time_remaining": "11 hours from now", "pending": false}
 ]
 JSON],
                 ],

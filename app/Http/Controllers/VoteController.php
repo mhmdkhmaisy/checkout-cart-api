@@ -9,6 +9,43 @@ use Carbon\Carbon;
 
 class VoteController extends Controller
 {
+    /** Hours a confirmed vote (callback received) locks the site for that player. */
+    private const COOLDOWN_HOURS = 12;
+
+    /** Hours an unconfirmed vote's uid is reused when the player clicks Vote again. */
+    private const PENDING_REUSE_HOURS = 12;
+
+    /** Minutes after a click during which the site shows "waiting for confirmation". */
+    private const PENDING_DISPLAY_MINUTES = 15;
+
+    /** The player's latest vote on this site that the toplist confirmed within the cooldown. */
+    private function confirmedVote(string $username, int $siteId, ?int $exceptId = null): ?Vote
+    {
+        return Vote::where('username', $username)
+            ->where('site_id', $siteId)
+            ->whereNotNull('callback_date')
+            ->where('callback_date', '>=', Carbon::now()->subHours(self::COOLDOWN_HOURS))
+            ->when($exceptId, fn ($q) => $q->where('id', '!=', $exceptId))
+            ->orderBy('callback_date', 'desc')
+            ->first();
+    }
+
+    /** The player's latest vote on this site that is still waiting for the toplist's callback. */
+    private function pendingVote(string $username, int $siteId): ?Vote
+    {
+        return Vote::where('username', $username)
+            ->where('site_id', $siteId)
+            ->whereNull('callback_date')
+            ->where('started', '>=', Carbon::now()->subHours(self::PENDING_REUSE_HOURS))
+            ->orderBy('started', 'desc')
+            ->first();
+    }
+
+    private function nextVoteTime(Vote $confirmed): Carbon
+    {
+        return Carbon::parse($confirmed->callback_date)->addHours(self::COOLDOWN_HOURS);
+    }
+
     public function index()
     {
         $sites = VoteSite::where('active', true)->withCount([
@@ -19,14 +56,14 @@ class VoteController extends Controller
             }
         ])->get();
 
-        // Get user votes for cooldown checking
+        // Confirmed votes in the cooldown, for cooldown checking (a click alone does not count)
         $userVotes = [];
         if (session('vote_username')) {
-            $recentVotes = Vote::where('username', session('vote_username'))
-                ->where('started', '>=', Carbon::now()->subHours(12))
-                ->pluck('started', 'site_id')
+            $userVotes = Vote::where('username', session('vote_username'))
+                ->whereNotNull('callback_date')
+                ->where('callback_date', '>=', Carbon::now()->subHours(self::COOLDOWN_HOURS))
+                ->pluck('callback_date', 'site_id')
                 ->toArray();
-            $userVotes = $recentVotes;
         }
 
         return view('vote.index', compact('sites', 'userVotes'));
@@ -57,28 +94,31 @@ class VoteController extends Controller
 
         $username = $request->username;
 
-        // Check if user has voted on this site in the last 12 hours
-        $recentVote = Vote::where('username', $username)
-            ->where('site_id', $site->id)
-            ->where('started', '>=', Carbon::now()->subHours(12))
-            ->first();
+        // Only a vote the toplist confirmed starts the cooldown; a click that went nowhere does not
+        $confirmed = $this->confirmedVote($username, $site->id);
 
-        if ($recentVote) {
-            $nextVoteTime = Carbon::parse($recentVote->started)->addHours(12);
+        if ($confirmed) {
             return response()->json([
                 'success' => false,
-                'message' => "You can vote again in " . $nextVoteTime->diffForHumans()
+                'message' => "You can vote again " . $this->nextVoteTime($confirmed)->diffForHumans()
             ]);
         }
 
-        // Create vote record
-        $vote = Vote::create([
-            'username' => $username,
-            'site_id' => $site->id,
-            'ip_address' => $request->ip(),
-            'started' => Carbon::now(),
-            'uid' => uniqid()
-        ]);
+        // Clicking again while a vote is still unconfirmed sends the player back with the same uid,
+        // so a late callback from the first tab still counts and no extra rows pile up
+        $vote = $this->pendingVote($username, $site->id);
+
+        if ($vote) {
+            $vote->update(['started' => Carbon::now(), 'ip_address' => $request->ip()]);
+        } else {
+            $vote = Vote::create([
+                'username' => $username,
+                'site_id' => $site->id,
+                'ip_address' => $request->ip(),
+                'started' => Carbon::now(),
+                'uid' => uniqid()
+            ]);
+        }
 
         // Store username in session for persistence
         session(['vote_username' => $username]);
@@ -161,6 +201,11 @@ class VoteController extends Controller
         // For Arena-Top100 & RSPS-List: check if the vote was successful (voted=1)
         if ($request->has('voted') && $request->get('voted') != '1') {
             return response('Vote not successful', 400);
+        }
+
+        // One credited vote per player and site per cooldown, even if an older uid calls back late
+        if ($this->confirmedVote($vote->username, $vote->site_id, $vote->id)) {
+            return response('Already voted on this site recently', 200);
         }
 
         // Mark vote as completed
@@ -254,26 +299,27 @@ class VoteController extends Controller
         $result = [];
 
         foreach ($sites as $site) {
-            $lastVote = Vote::where('username', $username)
-                ->where('site_id', $site->id)
-                ->orderBy('started', 'desc')
-                ->first();
-
             $canVote = true;
             $timeRemaining = null;
+            $pending = false;
 
-            if ($lastVote) {
-                $nextVoteTime = Carbon::parse($lastVote->started)->addHours(12);
-                if ($nextVoteTime->isFuture()) {
-                    $canVote = false;
-                    $timeRemaining = $nextVoteTime->diffForHumans();
-                }
+            $confirmed = $this->confirmedVote($username, $site->id);
+
+            if ($confirmed) {
+                $canVote = false;
+                $timeRemaining = $this->nextVoteTime($confirmed)->diffForHumans();
+            } else {
+                // Clicked recently but the toplist has not confirmed yet: still allowed to vote (again)
+                $waiting = $this->pendingVote($username, $site->id);
+                $pending = $waiting
+                    && Carbon::parse($waiting->started)->gt(Carbon::now()->subMinutes(self::PENDING_DISPLAY_MINUTES));
             }
 
             $result[] = [
                 'site' => $site,
                 'can_vote' => $canVote,
-                'time_remaining' => $timeRemaining
+                'time_remaining' => $timeRemaining,
+                'pending' => $pending,
             ];
         }
 

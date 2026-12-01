@@ -253,7 +253,14 @@ function loadVoteStatus() {
                 const button = $(`#vote-btn-${siteId}`);
                 const buttonText = $(`#vote-text-${siteId}`);
                 
-                if (siteData.can_vote) {
+                if (siteData.can_vote && siteData.pending) {
+                    // Clicked, toplist has not confirmed yet: the button stays usable
+                    if (!statusDiv.find('.vote-fallback-link').length) {
+                        statusDiv.html('<span style="color: #f59e0b;"><i class="fas fa-hourglass-half"></i> Waiting for the toplist to confirm your vote</span>');
+                    }
+                    button.prop('disabled', false).removeClass('btn-dark').addClass('btn-primary');
+                    buttonText.text('Open Again');
+                } else if (siteData.can_vote) {
                     statusDiv.html('<span class="status-online"><i class="fas fa-check-circle"></i> Ready to vote</span>');
                     button.prop('disabled', false).removeClass('btn-dark').addClass('btn-primary');
                     buttonText.text('Vote Now');
@@ -280,28 +287,65 @@ function vote(siteId) {
     
     button.prop('disabled', true);
     buttonText.text('Processing...');
-    
+
+    // Open the tab now, while the click still counts, or popup blockers stop it
+    const tab = openVoteTab();
+
     $.post(`/vote/${siteId}`, {
         username: currentUsername,
         _token: $('meta[name="csrf-token"]').attr('content')
     })
     .done(function(response) {
         if (response.success) {
-            window.open(response.vote_url, '_blank');
+            if (!sendVoteTab(tab, response.vote_url)) {
+                showVoteLink(siteId, response.vote_url);
+            }
             setTimeout(function() {
                 loadVoteStatus();
             }, 2000);
         } else {
+            closeVoteTab(tab);
             alert(response.message);
-            button.prop('disabled', false);
-            buttonText.text('Vote Now');
+            loadVoteStatus();
         }
     })
     .fail(function() {
+        closeVoteTab(tab);
         alert('An error occurred. Please try again.');
         button.prop('disabled', false);
         buttonText.text('Vote Now');
     });
+}
+
+function openVoteTab() {
+    const tab = window.open('', '_blank');
+    if (tab) {
+        try { tab.document.title = 'Opening vote page...'; tab.document.body.innerHTML = '<p style="font-family: sans-serif;">Opening the vote page...</p>'; } catch (e) {}
+    }
+    return tab;
+}
+
+function sendVoteTab(tab, url) {
+    if (!tab || tab.closed) return false;
+    try {
+        tab.opener = null; // the toplist page gets no handle on this page
+        tab.location.href = url;
+        return true;
+    } catch (e) {
+        return false;
+    }
+}
+
+function closeVoteTab(tab) {
+    if (tab && !tab.closed) tab.close();
+}
+
+// The browser blocked the new tab: give the player the link to click instead
+function showVoteLink(siteId, url) {
+    const link = $('<a target="_blank" rel="noopener" class="vote-fallback-link" style="color: #f59e0b; text-decoration: underline;"></a>')
+        .attr('href', url)
+        .html('<i class="fas fa-external-link-alt"></i> Your browser blocked the new tab. Click here to open the vote page');
+    $(`#site-status-${siteId}`).empty().append(link);
 }
 
 // Auto-refresh vote status every 30 seconds

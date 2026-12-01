@@ -2,7 +2,7 @@
 
 {{-- Aragon Reforged vote page. Same behaviour as vote/index.blade.php: username stored via POST /vote/set-username
      (session vote_username), per-site status from GET /vote/user-votes (refreshed every 30s), voting via
-     POST /vote/{site} which opens the toplist in a new tab. 12-hour cooldown per site (server side). --}}
+     POST /vote/{site} which opens the toplist in a new tab. 12-hour cooldown per site from the toplist's confirmed vote (server side); a click alone only shows "waiting". --}}
 
 @section('title', 'Vote - Aragon Reforged')
 @section('description', 'Vote for Aragon Reforged on the top RSPS lists every 12 hours and earn in-game rewards.')
@@ -221,7 +221,15 @@ function loadVoteStatus() {
                 const button = $(`#vote-btn-${siteId}`);
                 const text = $(`#vote-text-${siteId}`);
 
-                if (siteData.can_vote) {
+                if (siteData.can_vote && siteData.pending) {
+                    // Clicked, toplist has not confirmed yet: the button stays usable
+                    card.addClass('is-ready').removeClass('is-waiting');
+                    if (!status.find('.vote-fallback-link').length) {
+                        status.html('<span class="is-wait"><i class="fas fa-hourglass-half"></i> Waiting for the toplist to confirm</span>');
+                    }
+                    button.prop('disabled', false).removeClass('rf-btn-steel').addClass('rf-btn-primary');
+                    text.text('Open Again');
+                } else if (siteData.can_vote) {
                     card.addClass('is-ready').removeClass('is-waiting');
                     status.html('<span class="is-ok"><i class="fas fa-circle-check"></i> Ready to vote</span>');
                     button.prop('disabled', false).removeClass('rf-btn-steel').addClass('rf-btn-primary');
@@ -251,22 +259,57 @@ function vote(siteId) {
     button.prop('disabled', true);
     text.text('Processing...');
 
+    // Open the tab now, while the click still counts, or popup blockers stop it
+    const tab = openVoteTab();
+
     $.post(`/vote/${siteId}`, { username: currentUsername, _token: voteCsrf })
         .done(function (response) {
             if (response.success) {
-                window.open(response.vote_url, '_blank');
+                if (!sendVoteTab(tab, response.vote_url)) showVoteLink(siteId, response.vote_url);
                 setTimeout(loadVoteStatus, 2000);
             } else {
+                closeVoteTab(tab);
                 alert(response.message);
-                button.prop('disabled', false);
-                text.text('Vote Now');
+                loadVoteStatus();
             }
         })
         .fail(function () {
+            closeVoteTab(tab);
             alert('An error occurred. Please try again.');
             button.prop('disabled', false);
             text.text('Vote Now');
         });
+}
+
+function openVoteTab() {
+    const tab = window.open('', '_blank');
+    if (tab) {
+        try { tab.document.title = 'Opening vote page...'; tab.document.body.innerHTML = '<p style="font-family: sans-serif;">Opening the vote page...</p>'; } catch (e) {}
+    }
+    return tab;
+}
+
+function sendVoteTab(tab, url) {
+    if (!tab || tab.closed) return false;
+    try {
+        tab.opener = null; // the toplist page gets no handle on this page
+        tab.location.href = url;
+        return true;
+    } catch (e) {
+        return false;
+    }
+}
+
+function closeVoteTab(tab) {
+    if (tab && !tab.closed) tab.close();
+}
+
+// The browser blocked the new tab: give the player the link to click instead
+function showVoteLink(siteId, url) {
+    const link = $('<a target="_blank" rel="noopener" class="vote-fallback-link is-wait" style="text-decoration: underline;"></a>')
+        .attr('href', url)
+        .html('<i class="fas fa-up-right-from-square"></i> Tab blocked by your browser. Open the vote page');
+    $(`#site-status-${siteId}`).empty().append(link);
 }
 
 setInterval(function () { if (currentUsername) loadVoteStatus(); }, 30000);
