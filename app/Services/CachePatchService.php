@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Support\CacheChannel;
 use ZipArchive;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Storage;
@@ -26,7 +27,7 @@ class CachePatchService
         
         $oldManifest = [];
         if ($currentVersion) {
-            $manifestPath = "cache/manifests/{$currentVersion}.json";
+            $manifestPath = CacheChannel::current()->manifestDir() . "/{$currentVersion}.json";
             if (Storage::exists($manifestPath)) {
                 $oldManifest = json_decode(Storage::get($manifestPath), true) ?? [];
             } else {
@@ -76,14 +77,15 @@ class CachePatchService
         $isFirstPatch = !$currentVersion;
         
         // Create delta patch file
-        $deltaZipPath = $isFirstPatch ? "patches/base_{$newVersion}.zip" : "patches/delta_{$currentVersion}_{$newVersion}.zip";
+        $channel = CacheChannel::current();
+        $deltaZipPath = $isFirstPatch ? $channel->zipPath("base_{$newVersion}.zip") : $channel->zipPath("delta_{$currentVersion}_{$newVersion}.zip");
         $filesToZip = $isFirstPatch ? $newFiles : $diff;
         $this->createZipInPublic(array_keys($filesToZip), $deltaZipPath);
 
         $zipFullPath = public_path($deltaZipPath);
         $zipSize = file_exists($zipFullPath) ? filesize($zipFullPath) : 0;
 
-        $manifestPath = "cache/manifests/{$newVersion}.json";
+        $manifestPath = $channel->manifestDir() . "/{$newVersion}.json";
         Storage::put($manifestPath, json_encode($newFiles));
 
         // Update or create the combined patch for new users
@@ -91,7 +93,7 @@ class CachePatchService
             $this->updateCombinedPatch($deltaZipPath, $newVersion);
         } else {
             // For first patch, combined = base
-            $combinedPath = "patches/combined_0.0.0_{$newVersion}.zip";
+            $combinedPath = $channel->zipPath("combined_0.0.0_{$newVersion}.zip");
             if (!file_exists(public_path($combinedPath))) {
                 copy(public_path($deltaZipPath), public_path($combinedPath));
             }
@@ -279,7 +281,8 @@ class CachePatchService
         }
 
         $latestVersion = CachePatch::getLatestVersion();
-        $manifestPath = "cache/manifests/{$latestVersion}.json";
+        $channel = CacheChannel::current();
+        $manifestPath = $channel->manifestDir() . "/{$latestVersion}.json";
         
         if (Storage::exists($manifestPath)) {
             $fullManifest = json_decode(Storage::get($manifestPath), true) ?? [];
@@ -319,7 +322,7 @@ class CachePatchService
             }
         }
 
-        $newZipPath = "patches/{$newBaseVersion}.zip";
+        $newZipPath = $channel->zipPath("{$newBaseVersion}.zip");
         $this->createZipInPublicFromTemp($tempDir, array_keys($fullManifest), $newZipPath);
 
         Storage::deleteDirectory($tempDir);
@@ -327,7 +330,7 @@ class CachePatchService
         $zipFullPath = public_path($newZipPath);
         $zipSize = file_exists($zipFullPath) ? filesize($zipFullPath) : 0;
 
-        $newManifestPath = "cache/manifests/{$newBaseVersion}.json";
+        $newManifestPath = $channel->manifestDir() . "/{$newBaseVersion}.json";
         Storage::put($newManifestPath, json_encode($fullManifest));
 
         $newPatch = CachePatch::create([
@@ -393,7 +396,7 @@ class CachePatchService
 
         // Special case: new user (version 0.0.0) - serve the pre-built combined patch ONLY
         if ($fromVersion === '0.0.0') {
-            $combinedPath = "patches/combined_0.0.0_{$latestVersion}.zip";
+            $combinedPath = CacheChannel::current()->zipPath("combined_0.0.0_{$latestVersion}.zip");
             if (file_exists(public_path($combinedPath))) {
                 return $combinedPath;
             }
@@ -463,7 +466,9 @@ class CachePatchService
     {
         // Find the current combined patch
         $patchesDir = public_path('patches');
-        $combinedFiles = glob($patchesDir . '/combined_0.0.0_*.zip');
+        $channel = CacheChannel::current();
+        // live: combined_0.0.0_*.zip; remaster: remaster_combined_0.0.0_*.zip (the live pattern never matches those)
+        $combinedFiles = glob($patchesDir . '/' . $channel->zipPrefix() . 'combined_0.0.0_*.zip');
         
         $currentCombinedPath = null;
         if (!empty($combinedFiles)) {
@@ -474,7 +479,7 @@ class CachePatchService
             $currentCombinedPath = $combinedFiles[0];
         }
 
-        $newCombinedPath = public_path("patches/combined_0.0.0_{$newVersion}.zip");
+        $newCombinedPath = public_path($channel->zipPath("combined_0.0.0_{$newVersion}.zip"));
 
         // If no existing combined patch, create new one from delta
         if (!$currentCombinedPath || !file_exists($currentCombinedPath)) {
@@ -556,12 +561,12 @@ class CachePatchService
 
         // Add combined patch entry if it exists
         if ($latestVersion) {
-            $combinedPath = public_path("patches/combined_0.0.0_{$latestVersion}.zip");
+            $combinedPath = public_path(CacheChannel::current()->zipPath("combined_0.0.0_{$latestVersion}.zip"));
             if (file_exists($combinedPath)) {
                 $manifestData['patches'][] = [
                     'from' => '0.0.0',
                     'to' => $latestVersion,
-                    'file' => "combined_0.0.0_{$latestVersion}.zip",
+                    'file' => basename($combinedPath),
                     'size' => filesize($combinedPath),
                     'file_count' => null,
                     'is_base' => false,
@@ -571,8 +576,8 @@ class CachePatchService
             }
         }
 
-        // Save manifest to public/patches/manifest.json
-        $manifestPath = public_path('patches/manifest.json');
+        // Save manifest to public/patches/manifest.json (remaster: public/patches/remaster-manifest.json)
+        $manifestPath = public_path(CacheChannel::current()->publicManifest());
         $dir = dirname($manifestPath);
         if (!is_dir($dir)) {
             mkdir($dir, 0755, true);
@@ -586,7 +591,7 @@ class CachePatchService
      */
     public function getPatchManifest(): ?array
     {
-        $manifestPath = public_path('patches/manifest.json');
+        $manifestPath = public_path(CacheChannel::current()->publicManifest());
         
         if (!file_exists($manifestPath)) {
             return null;

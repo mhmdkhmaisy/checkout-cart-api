@@ -74,6 +74,15 @@ Route::prefix('cache')->name('api.cache.')->group(function () {
     });
 });
 
+// Remaster game cache (App\Support\CacheChannel "remaster"): the same patch endpoints as the live ones above, for
+// Aragon Reforged's client; its own patches, versions and zips (patches/remaster_*.zip). The live routes are unchanged.
+Route::group(['prefix' => 'cache/remaster/patches', 'as' => 'api.cache.remaster.patches.', 'cache_channel' => 'remaster'], function () {
+    Route::get('/latest', [\App\Http\Controllers\Admin\CacheFileController::class, 'getLatestVersion'])->name('latest');
+    Route::post('/check-updates', [\App\Http\Controllers\Admin\CacheFileController::class, 'checkForUpdates'])->name('check-updates');
+    Route::get('/{patch}/download', [\App\Http\Controllers\Admin\CacheFileController::class, 'downloadPatch'])->name('download');
+    Route::post('/download-combined', [\App\Http\Controllers\Admin\CacheFileController::class, 'downloadCombinedPatches'])->name('download-combined');
+});
+
 // Updates API routes (public access with rate limiting)
 Route::prefix('updates')->name('api.updates.')->middleware('throttle:60,1')->group(function () {
     Route::get('/latest', [\App\Http\Controllers\Api\UpdateApiController::class, 'latest'])->name('latest');

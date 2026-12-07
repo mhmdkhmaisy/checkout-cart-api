@@ -270,6 +270,16 @@ JSON],
                     'Each request also deletes leftover combined_from_*.zip files.',
                 ],
             ],
+            [
+                'method' => 'GET', 'path' => '/api/cache/remaster/patches/latest', 'auth' => $public,
+                'summary' => 'Remaster cache (Aragon Reforged client): the same as /api/cache/patches/latest, for the patches uploaded on the "Remaster cache" side of the admin cache page. Its own versions (starting at 1.0.0) and ids.',
+                'responses' => [
+                    ['200 OK', <<<'JSON'
+{"latest_version": "1.0.1", "patches": [{"id": 2, "version": "1.0.1", "is_base": false, "size": 257, "file_count": 2, "created_at": "2026-12-07T15:08:42.000000Z"}]}
+JSON],
+                ],
+                'notes' => ['Server cache key remaster_patch_latest_version (300 s). Also: POST /api/cache/remaster/patches/check-updates, GET /api/cache/remaster/patches/{id}/download and POST /api/cache/remaster/patches/download-combined, same parameters and answers as the live ones; ids are remaster_cache_patches ids and the redirects go to patches/remaster_*.zip (on the CDN like the live zips).'],
+            ],
         ],
     ],
 

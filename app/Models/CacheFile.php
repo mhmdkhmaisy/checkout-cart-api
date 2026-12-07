@@ -3,11 +3,18 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use App\Support\CacheChannel;
 use Illuminate\Database\Eloquent\Model;
 
 class CacheFile extends Model
 {
     use HasFactory;
+
+    /** cache_files for the live cache, remaster_cache_files for the remaster one (the request's CacheChannel). */
+    public function getTable()
+    {
+        return $this->table ?? CacheChannel::current()->fileTable();
+    }
 
     protected $fillable = [
         'filename',

@@ -104,8 +104,10 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
     Route::patch('clients/{client}/toggle', [ClientController::class, 'toggle'])->name('clients.toggle');
     Route::get('clients-manifest', [ClientController::class, 'manifest'])->name('clients.manifest');
 
-        // Cache management routes
-    Route::prefix('cache')->name('cache.')->group(function () {
+        // Cache management routes. The same list serves two game caches (App\Support\CacheChannel): the remaster
+        // cache under /admin/cache/remaster (route names admin.cache.remaster.*, action cache_channel=remaster) and
+        // the live cache under /admin/cache as before.
+    $cacheRoutes = function () {
         Route::get('/', [CacheFileController::class, 'index'])->name('index');
         Route::post('/', [CacheFileController::class, 'store'])->name('store');
         Route::post('/finalize-upload', [CacheFileController::class, 'finalizeUpload'])->name('finalize-upload');
@@ -147,6 +149,10 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'owner'])->group(fun
         
         // Wildcard delete route must be LAST to avoid catching specific routes
         Route::delete('/{cacheFile}', [CacheFileController::class, 'destroy'])->name('destroy');
+    };
+    Route::prefix('cache')->name('cache.')->group(function () use ($cacheRoutes) {
+        Route::group(['prefix' => 'remaster', 'as' => 'remaster.', 'cache_channel' => 'remaster'], $cacheRoutes);
+        $cacheRoutes();
     });
 
     // Event management

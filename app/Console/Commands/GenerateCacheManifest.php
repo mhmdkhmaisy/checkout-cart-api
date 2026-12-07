@@ -6,6 +6,7 @@ use Illuminate\Console\Command;
 use App\Models\CacheFile;
 use App\Models\CachePatch;
 use App\Services\CachePatchService;
+use App\Support\CacheChannel;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Log;
@@ -15,7 +16,7 @@ class GenerateCacheManifest extends Command
     /**
      * The name and signature of the console command.
      */
-    protected $signature = 'cache:generate-manifest {--force : Force regeneration even if manifest exists}';
+    protected $signature = 'cache:generate-manifest {--force : Force regeneration even if manifest exists} {--channel= : live (default) or remaster}';
 
     /**
      * The console command description.
@@ -27,7 +28,16 @@ class GenerateCacheManifest extends Command
      */
     public function handle(): int
     {
+        // Called from a remaster admin request (Artisan::call) the channel already comes from the route; --channel
+        // picks it from the command line. Live keeps every file name it always had.
+        if ($this->option('channel')) {
+            CacheChannel::use($this->option('channel'));
+        }
+        $channel = CacheChannel::current();
+        $manifestName = $channel->isRemaster() ? 'remaster_cache_manifest' : 'cache_manifest';
+
         try {
+            $this->info('Cache: ' . $channel->label());
             $this->info('🔄 Generating cache manifest with directory structure...');
 
             // Get all cache files with directory structure
@@ -109,18 +119,18 @@ class GenerateCacheManifest extends Command
             }
 
             // Write manifest file
-            $manifestPath = $manifestDir . '/cache_manifest.json';
+            $manifestPath = $manifestDir . '/' . $manifestName . '.json';
             file_put_contents(
                 $manifestPath,
                 json_encode($manifest, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES)
             );
 
             // Also create a backup with timestamp
-            $backupPath = $manifestDir . '/cache_manifest_' . $manifest['version'] . '.json';
+            $backupPath = $manifestDir . '/' . $manifestName . '_' . $manifest['version'] . '.json';
             copy($manifestPath, $backupPath);
 
             // Clean up old manifest backups (keep only the last 10)
-            $this->cleanupOldManifests($manifestDir);
+            $this->cleanupOldManifests($manifestDir, $manifestName);
 
             $this->info("✅ Cache manifest generated successfully!");
             $this->info("📁 Files: {$totalFiles}");
@@ -165,13 +175,13 @@ class GenerateCacheManifest extends Command
                 }
                 
                 // Clear patch-related caches after manifest and patch generation
-                $this->clearPatchCaches();
+                $this->clearPatchCaches($channel);
                 $this->info('🔄 Patch caches cleared');
                 
                 // Clean up temporary upload files after patch creation (keep database records)
                 $this->info('');
                 $this->info('🧹 Cleaning up temporary files...');
-                $tempUploadPath = storage_path('app/temp_uploads');
+                $tempUploadPath = storage_path('app/' . $channel->tempUploads());
                 if (is_dir($tempUploadPath)) {
                     $deletedFiles = 0;
                     $iterator = new \RecursiveIteratorIterator(
@@ -352,9 +362,9 @@ class GenerateCacheManifest extends Command
     /**
      * Clean up old manifest backups, keeping only the latest 10
      */
-    private function cleanupOldManifests(string $manifestDir): void
+    private function cleanupOldManifests(string $manifestDir, string $manifestName = 'cache_manifest'): void
     {
-        $backupFiles = glob($manifestDir . '/cache_manifest_*.json');
+        $backupFiles = glob($manifestDir . '/' . $manifestName . '_*.json');
         
         if (count($backupFiles) <= 10) {
             return; // Keep all if 10 or fewer
@@ -383,13 +393,13 @@ class GenerateCacheManifest extends Command
     /**
      * Clear all patch-related caches
      */
-    private function clearPatchCaches(): void
+    private function clearPatchCaches(CacheChannel $channel): void
     {
         // Clear latest version cache
-        Cache::forget('patch_latest_version');
+        Cache::forget($channel->cacheKey('patch_latest_version'));
         
         // Clear all check-updates caches
-        $cachePrefix = 'patch_check_updates_';
+        $cachePrefix = $channel->cacheKey('patch_check_updates_');
         $commonVersions = ['0.0.0', '1.0.0', '2.0.0', '3.0.0'];
         
         foreach ($commonVersions as $version) {

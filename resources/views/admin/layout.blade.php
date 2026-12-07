@@ -225,7 +225,7 @@
                                Client Management
                             </a>
                             <a href="{{ route('admin.cache.index') }}" 
-                               class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg {{ request()->routeIs('admin.cache.index') ? 'active' : '' }}">
+                               class="nav-link flex items-center px-4 py-2 text-dragon-silver-dark rounded-lg {{ request()->routeIs('admin.cache.index', 'admin.cache.remaster.index') ? 'active' : '' }}">
                                 <i class="fas fa-memory mr-3"></i>
                                Cache Management
                             </a>

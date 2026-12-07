@@ -4,7 +4,32 @@
 @section('header', 'Cache Files Management')
 
 @section('content')
+@php
+    // Which game cache this page manages (App\Support\CacheChannel): live or remaster. Every link, form and
+    // request on the page goes to that cache's own routes.
+    $cacheRoute = $cacheChannel->routePrefix();
+    // Merging patches is hidden for now (the code and route stay).
+    $showMerge = false;
+@endphp
 <div class="space-y-6">
+    <!-- Live / Remaster cache switch -->
+    <div class="glass-effect rounded-lg p-2 flex flex-wrap items-center gap-2">
+        <a href="{{ route('admin.cache.index') }}"
+           class="px-4 py-2 rounded-lg text-sm font-medium transition-colors {{ $cacheChannel->isRemaster() ? 'text-dragon-silver-dark hover:text-dragon-silver hover:bg-dragon-black/40' : 'bg-dragon-red text-dragon-silver' }}">
+            <i class="fas fa-gamepad mr-2"></i>Live cache
+        </a>
+        <a href="{{ route('admin.cache.remaster.index') }}"
+           class="px-4 py-2 rounded-lg text-sm font-medium transition-colors {{ $cacheChannel->isRemaster() ? 'bg-purple-600 text-white' : 'text-dragon-silver-dark hover:text-dragon-silver hover:bg-dragon-black/40' }}">
+            <i class="fas fa-hammer mr-2"></i>Remaster cache
+        </a>
+        <span class="ml-auto px-3 text-xs text-dragon-silver-dark">
+            @if($cacheChannel->isRemaster())
+                Uploads here only reach the remaster client (<code>/api/cache/remaster/patches/...</code>, zips named <code>remaster_*.zip</code>). Live players are not affected.
+            @else
+                Uploads here reach every live player's launcher (<code>/api/cache/patches/...</code>).
+            @endif
+        </span>
+    </div>
     <!-- Stats Cards -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="glass-effect rounded-lg p-6">
@@ -61,7 +86,9 @@
         <div class="px-6 py-4 border-b border-dragon-border bg-dragon-black/30">
             <div class="flex justify-between items-center">
                 <div class="flex items-center gap-4">
-                    <h3 class="text-lg font-semibold text-dragon-silver">Patch Management</h3>
+                    <h3 class="text-lg font-semibold text-dragon-silver">Patch Management
+                        <span class="ml-2 px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wide {{ $cacheChannel->isRemaster() ? 'bg-purple-600 text-white' : 'bg-dragon-red/30 text-dragon-silver' }}">{{ $cacheChannel->label() }}</span>
+                    </h3>
                     @if($latestVersion)
                         <span class="px-3 py-1 bg-dragon-red/20 text-dragon-red rounded-full text-sm font-medium">
                             <i class="fas fa-code-branch mr-1"></i>v{{ $latestVersion }}
@@ -70,11 +97,12 @@
                 </div>
                 <div class="flex gap-3">
                     <div class="relative inline-block">
-                        <button onclick="toggleUploadMenu()" id="upload-menu-btn" class="px-4 py-2 bg-dragon-red hover:bg-dragon-red-bright text-dragon-silver rounded-lg transition-colors flex items-center">
-                            <i class="fas fa-upload mr-2"></i>Upload Files
-                            <i class="fas fa-chevron-down ml-2 text-xs"></i>
+                        {{-- Only "ZIP -> Extract -> Patch" is offered. The chunked and standard uploads below stay in the
+                             code (menu kept hidden) in case they are needed again. --}}
+                        <button onclick="showZipPatchModal()" id="upload-menu-btn" class="px-4 py-2 bg-dragon-red hover:bg-dragon-red-bright text-dragon-silver rounded-lg transition-colors flex items-center" title="Upload a .zip: it is extracted and a patch is made">
+                            <i class="fas fa-file-archive mr-2"></i>Upload .zip &amp; extract
                         </button>
-                        <div id="upload-menu" class="hidden absolute left-0 mt-2 w-72 bg-dragon-black border border-dragon-border rounded-lg shadow-xl z-50">
+                        <div id="upload-menu" class="hidden absolute left-0 mt-2 w-72 bg-dragon-black border border-dragon-border rounded-lg shadow-xl z-50" aria-hidden="true">
                             <button onclick="showChunkedUploadModal(); hideUploadMenu();" class="w-full px-4 py-3 text-left hover:bg-dragon-red/20 transition-colors border-b border-dragon-border">
                                 <div class="flex items-center">
                                     <i class="fas fa-bolt text-yellow-400 mr-3 text-lg"></i>
@@ -104,7 +132,7 @@
                             </button>
                         </div>
                     </div>
-                    @if($canMerge)
+                    @if($canMerge && $showMerge)
                         <button onclick="mergePatches()" class="px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-lg transition-colors">
                             <i class="fas fa-object-group mr-2"></i>Merge Patches
                         </button>
@@ -241,13 +269,13 @@
                                                     title="View Data">
                                                 <i class="fas fa-folder-tree"></i>
                                             </button>
-                                            <a href="{{ route('admin.cache.patches.download', $patch) }}" 
+                                            <a href="{{ route($cacheRoute . 'patches.download', $patch) }}" 
                                                class="p-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-colors inline-flex items-center justify-center" 
                                                title="Download Patch">
                                                 <i class="fas fa-download"></i>
                                             </a>
                                             @if(!$patch->is_base)
-                                                <form method="POST" action="{{ route('admin.cache.patches.delete', $patch) }}" 
+                                                <form method="POST" action="{{ route($cacheRoute . 'patches.delete', $patch) }}" 
                                                       onsubmit="return confirm('Are you sure you want to delete patch v{{ $patch->version }}?\n\nThis action cannot be undone.')" 
                                                       class="inline">
                                                     @csrf
@@ -274,8 +302,8 @@
                             <p class="text-dragon-silver-dark mb-8 max-w-md mx-auto">
                                 Upload cache files to automatically generate your first patch. The system will create base patches and incremental updates as you upload new content.
                             </p>
-                            <button onclick="showUploadModal()" class="px-8 py-3 bg-dragon-red hover:bg-dragon-red-bright text-dragon-silver rounded-lg transition-colors font-medium">
-                                <i class="fas fa-upload mr-2"></i>Upload Your First Files
+                            <button onclick="showZipPatchModal()" class="px-8 py-3 bg-dragon-red hover:bg-dragon-red-bright text-dragon-silver rounded-lg transition-colors font-medium">
+                                <i class="fas fa-file-archive mr-2"></i>Upload Your First .zip
                             </button>
                         </div>
                     @endif
@@ -286,7 +314,7 @@
 
     <!-- Patch System Stats -->
 
-            @if($canMerge)
+            @if($canMerge && $showMerge)
                 <div class="mb-6 p-4 bg-yellow-500/10 border border-yellow-500/30 rounded-lg">
                     <div class="flex items-start">
                         <i class="fas fa-info-circle text-yellow-400 mt-1 mr-3"></i>
@@ -296,7 +324,7 @@
                                 You have {{ $incrementalPatches }} incremental patches. Consider merging them into a new base version for optimal performance.
                             </p>
                         </div>
-                        <form method="POST" action="{{ route('admin.cache.patches.merge') }}" class="ml-3">
+                        <form method="POST" action="{{ route($cacheRoute . 'patches.merge') }}" class="ml-3">
                             @csrf
                             <button type="submit" class="px-4 py-2 bg-yellow-600 hover:bg-yellow-700 text-white rounded-lg transition-colors text-sm"
                                     onclick="return confirm('Merge all patches into a new base version?')">
@@ -329,12 +357,12 @@
                                 </div>
                             </div>
                             <div class="flex items-center gap-2">
-                                <a href="{{ route('admin.cache.patches.download', $patch) }}" 
+                                <a href="{{ route($cacheRoute . 'patches.download', $patch) }}" 
                                    class="text-blue-400 hover:text-blue-300 p-2" title="Download Patch">
                                     <i class="fas fa-download"></i>
                                 </a>
                                 @if(!$patch->is_base)
-                                    <form method="POST" action="{{ route('admin.cache.patches.delete', $patch) }}" 
+                                    <form method="POST" action="{{ route($cacheRoute . 'patches.delete', $patch) }}" 
                                           onsubmit="return confirm('Delete this patch?')" class="inline">
                                         @csrf
                                         @method('DELETE')
@@ -933,6 +961,8 @@
 
 @push('scripts')
 <script>
+// This page's cache: /admin/cache (live) or /admin/cache/remaster. Every request below starts with it.
+const CACHE_BASE = @json($cacheChannel->adminBase());
 let selectedFiles = [];
 let uploadQueue = [];
 let isUploading = false;
@@ -1029,7 +1059,7 @@ function showDeleteContextModal() {
 // Clear All Patches Function
 async function clearAllPatches() {
     try {
-        const response = await fetch('/admin/cache/patches/clear-all', {
+        const response = await fetch(CACHE_BASE + '/patches/clear-all', {
             method: 'POST',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -1254,7 +1284,7 @@ async function extractFile(fileId, fileName) {
         formData.append('file_id', fileId);
         formData.append('_token', document.querySelector('meta[name="csrf-token"]').getAttribute('content'));
         
-        const response = await fetch('/admin/cache/extract-file', {
+        const response = await fetch(CACHE_BASE + '/extract-file', {
             method: 'POST',
             body: formData
         });
@@ -1282,7 +1312,7 @@ async function extractFile(fileId, fileName) {
 async function pollFileExtractionProgress(extractionId, fileName) {
     const pollInterval = setInterval(async () => {
         try {
-            const response = await fetch('/admin/cache/extraction-progress?id=' + extractionId);
+            const response = await fetch(CACHE_BASE + '/extraction-progress?id=' + extractionId);
             
             if (!response.ok) {
                 throw new Error(`HTTP ${response.status}: ${response.statusText}`);
@@ -1333,7 +1363,7 @@ function hideExtractModal() {
 function deleteFile(fileId) {
     const form = document.createElement('form');
     form.method = 'POST';
-    form.action = `/admin/cache/${fileId}`;
+    form.action = `${CACHE_BASE}/${fileId}`;
     form.innerHTML = `
         @csrf
         @method('DELETE')
@@ -1465,7 +1495,7 @@ async function deleteSelected() {
         selectedFileItems.forEach(id => formData.append('file_ids[]', id));
         formData.append('_token', document.querySelector('meta[name="csrf-token"]').getAttribute('content'));
         
-        const response = await fetch('/admin/cache/bulk-delete', {
+        const response = await fetch(CACHE_BASE + '/bulk-delete', {
             method: 'POST',
             body: formData
         });
@@ -1781,7 +1811,7 @@ async function startBatchUpload() {
     
     // Call finalize endpoint to generate manifest/patch once
     try {
-        const response = await fetch('/admin/cache/finalize-upload', {
+        const response = await fetch(CACHE_BASE + '/finalize-upload', {
             method: 'POST',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -1891,7 +1921,7 @@ async function uploadTarFile(file, index) {
 
         updateFileStatus(index, 'Uploading TAR...', 'text-purple-400');
         
-        xhr.open('POST', '/admin/cache/store-tar');
+        xhr.open('POST', CACHE_BASE + '/store-tar');
         xhr.send(formData);
     });
 }
@@ -1900,7 +1930,7 @@ async function pollExtractionProgress(extractionId, fileIndex, resolve) {
     const pollInterval = setInterval(async () => {
         try {
             // Fixed URL construction
-            const response = await fetch('/admin/cache/extraction-progress?id=' + extractionId);
+            const response = await fetch(CACHE_BASE + '/extraction-progress?id=' + extractionId);
             
             if (!response.ok) {
                 throw new Error(`HTTP ${response.status}: ${response.statusText}`);
@@ -2038,7 +2068,7 @@ async function uploadBatchOptimized(batch) {
             updateFileStatus(index, 'Uploading...', 'text-blue-400');
         });
 
-        xhr.open('POST', '/admin/cache');
+        xhr.open('POST', CACHE_BASE + '');
         xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
         xhr.send(formData);
     });
@@ -2115,7 +2145,7 @@ async function uploadSingleFileOptimized(file, index) {
 
         updateFileStatus(index, 'Uploading...', 'text-blue-400');
         
-        xhr.open('POST', '/admin/cache');
+        xhr.open('POST', CACHE_BASE + '');
         
         // OPTIMIZED: Set headers for better performance
         xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
@@ -2217,12 +2247,12 @@ document.addEventListener('click', function(e) {
 
 // Patch Management Functions
 function downloadPatch(version) {
-    window.location.href = `/admin/cache/patches/${version}/download`;
+    window.location.href = `${CACHE_BASE}/patches/${version}/download`;
 }
 
 function deletePatch(version) {
     if (confirm(`Are you sure you want to delete patch v${version}?\n\nThis action cannot be undone.`)) {
-        fetch(`/admin/cache/patches/${version}`, {
+        fetch(`${CACHE_BASE}/patches/${version}`, {
             method: 'DELETE',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -2251,7 +2281,7 @@ function mergePatches() {
         btn.disabled = true;
         btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Merging...';
         
-        fetch('/admin/cache/patches/merge', {
+        fetch(CACHE_BASE + '/patches/merge', {
             method: 'POST',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -2445,7 +2475,7 @@ function comparePatchesAction() {
         return;
     }
     
-    fetch(`/admin/cache/patches/compare?from=${fromId}&to=${toId}`)
+    fetch(`${CACHE_BASE}/patches/compare?from=${fromId}&to=${toId}`)
         .then(response => {
             if (!response.ok) {
                 throw new Error(`HTTP error! status: ${response.status}`);
@@ -2529,7 +2559,7 @@ function generateChangelog() {
     
     const patchId = currentPatchData.id;
     
-    fetch(`/admin/cache/patches/${patchId}/changelog`)
+    fetch(`${CACHE_BASE}/patches/${patchId}/changelog`)
         .then(response => {
             if (!response.ok) {
                 throw new Error(`HTTP error! status: ${response.status}`);
@@ -2610,7 +2640,7 @@ function hideChangelogModal() {
 
 // File History Tracking
 function showFileHistory(filePath) {
-    fetch(`/admin/cache/patches/file-history?path=${encodeURIComponent(filePath)}`)
+    fetch(`${CACHE_BASE}/patches/file-history?path=${encodeURIComponent(filePath)}`)
         .then(response => {
             if (!response.ok) {
                 throw new Error(`HTTP error! status: ${response.status}`);
@@ -2676,7 +2706,7 @@ function verifyIntegrity() {
     document.getElementById('integrity-progress').classList.remove('hidden');
     document.getElementById('integrity-results').innerHTML = '<p class="text-dragon-silver-dark">Starting verification...</p>';
     
-    fetch(`/admin/cache/patches/${patchId}/verify`)
+    fetch(`${CACHE_BASE}/patches/${patchId}/verify`)
         .then(response => {
             if (!response.ok) {
                 throw new Error(`HTTP error! status: ${response.status}`);
@@ -2924,7 +2954,7 @@ async function startChunkedBatchUpload() {
     
     // Call finalize endpoint
     try {
-        const response = await fetch('/admin/cache/finalize-upload', {
+        const response = await fetch(CACHE_BASE + '/finalize-upload', {
             method: 'POST',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -2982,7 +3012,7 @@ async function uploadFileInChunks(file, index) {
     
     try {
         // Step 1: Initialize upload
-        const initResponse = await fetch('/admin/cache/chunked-init', {
+        const initResponse = await fetch(CACHE_BASE + '/chunked-init', {
             method: 'POST',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -3016,7 +3046,7 @@ async function uploadFileInChunks(file, index) {
             formData.append('chunk_index', chunkIndex);
             formData.append('chunk', chunk);
             
-            const chunkResponse = await fetch('/admin/cache/chunked-upload', {
+            const chunkResponse = await fetch(CACHE_BASE + '/chunked-upload', {
                 method: 'POST',
                 headers: {
                     'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -3040,7 +3070,7 @@ async function uploadFileInChunks(file, index) {
         // Step 3: Complete upload
         updateChunkedFileStatus(index, 'Assembling file...', 'text-yellow-400');
         
-        const completeResponse = await fetch('/admin/cache/chunked-complete', {
+        const completeResponse = await fetch(CACHE_BASE + '/chunked-complete', {
             method: 'POST',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -3125,7 +3155,7 @@ async function uploadFileDirectly(file, index) {
             });
         });
         
-        xhr.open('POST', '/admin/cache');
+        xhr.open('POST', CACHE_BASE + '');
         xhr.setRequestHeader('X-CSRF-TOKEN', document.querySelector('meta[name="csrf-token"]').getAttribute('content'));
         xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
         xhr.send(formData);
@@ -3279,7 +3309,7 @@ async function startZipPatchUpload() {
         // Step 1: Initialize chunked upload
         updateZipStatus('upload', 'processing', 'Initializing upload...');
         
-        const initResponse = await fetch('/admin/cache/chunked-init', {
+        const initResponse = await fetch(CACHE_BASE + '/chunked-init', {
             method: 'POST',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -3315,7 +3345,7 @@ async function startZipPatchUpload() {
             formData.append('chunk_index', chunkIndex);
             formData.append('chunk', chunk);
             
-            const chunkResponse = await fetch('/admin/cache/chunked-upload', {
+            const chunkResponse = await fetch(CACHE_BASE + '/chunked-upload', {
                 method: 'POST',
                 headers: {
                     'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -3341,7 +3371,7 @@ async function startZipPatchUpload() {
         // Step 3: Complete chunked upload (reassemble file)
         updateZipStatus('upload', 'processing', 'Finalizing upload...');
         
-        const completeResponse = await fetch('/admin/cache/chunked-complete', {
+        const completeResponse = await fetch(CACHE_BASE + '/chunked-complete', {
             method: 'POST',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
@@ -3365,7 +3395,7 @@ async function startZipPatchUpload() {
         // Step 4: Start extraction and patch generation
         updateZipStatus('extract', 'processing', 'Starting extraction...');
         
-        const extractResponse = await fetch('/admin/cache/zip-extract-patch', {
+        const extractResponse = await fetch(CACHE_BASE + '/zip-extract-patch', {
             method: 'POST',
             headers: {
                 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),

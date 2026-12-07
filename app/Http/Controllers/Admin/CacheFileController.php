@@ -7,6 +7,7 @@ use App\Models\CacheFile;
 use App\Models\CachePatch;
 use App\Models\UploadSession;
 use App\Services\CachePatchService;
+use App\Support\CacheChannel;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\Artisan;
@@ -129,7 +130,7 @@ class CacheFileController extends Controller
         return view('admin.cache.index', compact(
             'files', 'totalSize', 'totalFiles', 'totalDirectories', 'fileExtensions', 'currentPath',
             'patches', 'latestVersion', 'basePatches', 'incrementalPatches', 'totalPatchSize', 'canMerge'
-        ));
+        ) + ['cacheChannel' => CacheChannel::current()]);
     }
     
     /**
@@ -906,6 +907,16 @@ class CacheFileController extends Controller
      */
     public function zipExtractPatch(Request $request)
     {
+        try {
+            return $this->runZipExtractPatch($request);
+        } finally {
+            // Free the one-at-a-time lock taken in runZipExtractPatch (does nothing when it wasn't taken)
+            \DB::select('SELECT RELEASE_LOCK(?)', ['cache_zip_patch_' . CacheChannel::current()->name]);
+        }
+    }
+
+    private function runZipExtractPatch(Request $request)
+    {
         set_time_limit(600); // 10 minutes for large ZIPs
         ini_set('memory_limit', '2G');
 
@@ -915,7 +926,19 @@ class CacheFileController extends Controller
             ]);
 
             $uploadKey = $request->input('upload_id');
-            
+
+            // One ZIP at a time per cache. A second request waits here (up to 10 minutes) for the first to
+            // finish. When it is the same upload sent again (the host resends a request PHP hasn't answered in
+            // about a minute), it then returns the first run's result instead of processing the ZIP twice.
+            $lockName = 'cache_zip_patch_' . CacheChannel::current()->name;
+            $locked = (int) (\DB::selectOne('SELECT GET_LOCK(?, 600) AS l', [$lockName])->l ?? 0) === 1;
+            if (!$locked) {
+                return response()->json([
+                    'success' => false,
+                    'message' => 'Another ZIP upload is still being processed. Wait for it to finish, then try again.'
+                ], 409);
+            }
+
             // Get upload session from database
             $uploadSession = UploadSession::where('upload_key', $uploadKey)->first();
             if (!$uploadSession) {
@@ -923,6 +946,16 @@ class CacheFileController extends Controller
                     'success' => false,
                     'message' => 'Upload session not found'
                 ], 404);
+            }
+
+            $previous = $uploadSession->metadata['zip_patch_result'] ?? null;
+            if ($uploadSession->status === 'completed' && is_array($previous)) {
+                Log::info('ZIP extraction request repeated; returning the first run\'s result', [
+                    'upload_key' => $uploadKey,
+                    'patch_version' => $previous['patch_version'] ?? null,
+                ]);
+
+                return response()->json($previous + ['repeated_request' => true]);
             }
 
             // Get the file path from metadata (stored by chunkedUploadComplete)
@@ -1043,7 +1076,7 @@ class CacheFileController extends Controller
 
             // Step 4: Cleanup
             Storage::deleteDirectory('temp_zips');
-            Storage::deleteDirectory('temp_uploads');
+            Storage::deleteDirectory(CacheChannel::current()->tempUploads());
             $this->deleteDirectory($tempDir);
             
             // Clean up upload session temp directory
@@ -1051,8 +1084,19 @@ class CacheFileController extends Controller
                 $this->deleteDirectory($uploadSession->temp_dir);
             }
             
-            // Mark upload session as completed
-            $uploadSession->markAsCompleted();
+            // Mark upload session as completed, keeping the result for a repeated request
+            $result = [
+                'success' => true,
+                'message' => 'ZIP file processed successfully',
+                'extracted_count' => $extractedCount,
+                'file_count' => count($uploadedFiles),
+                'skipped_count' => count($skippedFiles),
+                'patch_version' => $patchVersion
+            ];
+            $uploadSession->update([
+                'status' => 'completed',
+                'metadata' => array_merge($uploadSession->metadata ?? [], ['zip_patch_result' => $result]),
+            ]);
 
             Log::info('ZIP extraction completed successfully (synchronous)', [
                 'upload_key' => $uploadKey,
@@ -1062,14 +1106,7 @@ class CacheFileController extends Controller
                 'patch_version' => $patchVersion
             ]);
 
-            return response()->json([
-                'success' => true,
-                'message' => 'ZIP file processed successfully',
-                'extracted_count' => $extractedCount,
-                'file_count' => count($uploadedFiles),
-                'skipped_count' => count($skippedFiles),
-                'patch_version' => $patchVersion
-            ]);
+            return response()->json($result);
 
         } catch (\Exception $e) {
             // Ensure any uncommitted database transaction is rolled back
@@ -1084,7 +1121,7 @@ class CacheFileController extends Controller
             }
             
             Storage::deleteDirectory('temp_zips');
-            Storage::deleteDirectory('temp_uploads');
+            Storage::deleteDirectory(CacheChannel::current()->tempUploads());
             
             if (isset($uploadSession) && is_dir($uploadSession->temp_dir)) {
                 $this->deleteDirectory($uploadSession->temp_dir);
@@ -1641,24 +1678,24 @@ class CacheFileController extends Controller
                     $directory = implode('/', $pathParts);
 
                     if ($directory) {
-                        $storagePath = 'temp_uploads/' . $directory . '/' . $originalName;
-                        $storageDir = 'temp_uploads/' . $directory;
+                        $storagePath = CacheChannel::current()->tempUploads() . '/' . $directory . '/' . $originalName;
+                        $storageDir = CacheChannel::current()->tempUploads() . '/' . $directory;
                     } else {
-                        $storagePath = 'temp_uploads/' . $originalName;
-                        $storageDir = 'temp_uploads';
+                        $storagePath = CacheChannel::current()->tempUploads() . '/' . $originalName;
+                        $storageDir = CacheChannel::current()->tempUploads();
                     }
                     $path = $file->storeAs($storageDir, $originalName);
                 } elseif ($currentPath) {
                     // Upload to current directory
                     $safePath = str_replace(['..', '\\'], ['', '/'], $currentPath);
                     $safePath = trim($safePath, '/');
-                    $storagePath = 'temp_uploads/' . $safePath . '/' . $originalName;
-                    $storageDir = 'temp_uploads/' . $safePath;
+                    $storagePath = CacheChannel::current()->tempUploads() . '/' . $safePath . '/' . $originalName;
+                    $storageDir = CacheChannel::current()->tempUploads() . '/' . $safePath;
                     $path = $file->storeAs($storageDir, $originalName);
                 } else {
                     // Flat storage with unique ID
-                    $storagePath = 'temp_uploads/' . uniqid() . '_' . $originalName;
-                    $path = $file->storeAs('temp_uploads', basename($storagePath));
+                    $storagePath = CacheChannel::current()->tempUploads() . '/' . uniqid() . '_' . $originalName;
+                    $path = $file->storeAs(CacheChannel::current()->tempUploads(), basename($storagePath));
                 }
 
                 // PERFORMANCE FIX: Skip hashing during upload for maximum speed
@@ -1781,8 +1818,8 @@ class CacheFileController extends Controller
         }
 
         // Store in temporary location for patch processing
-        $storagePath = 'temp_uploads/' . uniqid() . '_' . $originalName;
-        $path = $file->storeAs('temp_uploads', basename($storagePath));
+        $storagePath = CacheChannel::current()->tempUploads() . '/' . uniqid() . '_' . $originalName;
+        $path = $file->storeAs(CacheChannel::current()->tempUploads(), basename($storagePath));
 
         // Create or update database record with enhanced metadata (overwrite if hash differs)
         CacheFile::updateOrCreate(
@@ -1937,12 +1974,12 @@ class CacheFileController extends Controller
             // Sanitize path to prevent directory traversal
             $safePath = str_replace(['..', '\\'], ['', '/'], $directoryPath);
             $safePath = trim($safePath, '/');
-            $storagePath = 'temp_uploads/' . $safePath . '/' . $filename;
-            $storageDir = 'temp_uploads/' . $safePath;
+            $storagePath = CacheChannel::current()->tempUploads() . '/' . $safePath . '/' . $filename;
+            $storageDir = CacheChannel::current()->tempUploads() . '/' . $safePath;
         } else {
             // Root level file
-            $storagePath = 'temp_uploads/' . $filename;
-            $storageDir = 'temp_uploads';
+            $storagePath = CacheChannel::current()->tempUploads() . '/' . $filename;
+            $storageDir = CacheChannel::current()->tempUploads();
         }
         
         $destinationPath = storage_path('app/' . $storagePath);
@@ -2003,11 +2040,11 @@ class CacheFileController extends Controller
             // Regenerate manifest
             Artisan::call('cache:generate-manifest');
 
-            return redirect()->route('admin.cache.index')
+            return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                 ->with('success', "Cache file '{$filename}' deleted successfully.");
 
         } catch (\Exception $e) {
-            return redirect()->route('admin.cache.index')
+            return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                 ->with('error', 'Failed to delete cache file: ' . $e->getMessage());
         }
     }
@@ -2019,10 +2056,10 @@ class CacheFileController extends Controller
     {
         try {
             Artisan::call('cache:generate-manifest');
-            return redirect()->route('admin.cache.index')
+            return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                 ->with('success', 'Cache manifest regenerated successfully.');
         } catch (\Exception $e) {
-            return redirect()->route('admin.cache.index')
+            return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                 ->with('error', 'Failed to regenerate manifest: ' . $e->getMessage());
         }
     }
@@ -2035,7 +2072,7 @@ class CacheFileController extends Controller
         $manifestPath = storage_path('app/manifests/cache_manifest.json');
         
         if (!file_exists($manifestPath)) {
-            return redirect()->route('admin.cache.index')
+            return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                 ->with('error', 'Manifest file not found. Please regenerate it first.');
         }
 
@@ -2087,11 +2124,11 @@ class CacheFileController extends Controller
     private function clearPatchCaches(): void
     {
         // Clear latest version cache
-        \Cache::forget('patch_latest_version');
-        
+        \Cache::forget(CacheChannel::current()->cacheKey('patch_latest_version'));
+
         // Clear all check-updates caches (pattern-based)
         // Get all cache keys that match our pattern and clear them
-        $cachePrefix = 'patch_check_updates_';
+        $cachePrefix = CacheChannel::current()->cacheKey('patch_check_updates_');
         
         // For Laravel file/database cache drivers, we need to manually track versions
         // For now, clear known versions (you could also store active versions in a set)
@@ -2166,7 +2203,7 @@ class CacheFileController extends Controller
     public function getLatestVersion()
     {
         // Cache the version info for 5 minutes to reduce DB queries
-        $cacheKey = 'patch_latest_version';
+        $cacheKey = CacheChannel::current()->cacheKey('patch_latest_version');
         
         $data = \Cache::remember($cacheKey, 300, function() {
             $latestVersion = CachePatch::getLatestVersion();
@@ -2200,7 +2237,7 @@ class CacheFileController extends Controller
         $currentVersion = $request->input('current_version');
         
         // Cache per client version for 5 minutes
-        $cacheKey = "patch_check_updates_{$currentVersion}";
+        $cacheKey = CacheChannel::current()->cacheKey("patch_check_updates_{$currentVersion}");
         
         $data = \Cache::remember($cacheKey, 300, function() use ($currentVersion) {
             $latestVersion = CachePatch::getLatestVersion();
@@ -2338,7 +2375,7 @@ class CacheFileController extends Controller
             $patchService = new CachePatchService();
             
             if (!$patchService->shouldMergePatches()) {
-                return redirect()->route('admin.cache.index')
+                return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                     ->with('info', 'Not enough patches to merge yet (threshold is ' . CachePatchService::PATCH_THRESHOLD . ').');
             }
 
@@ -2348,15 +2385,15 @@ class CacheFileController extends Controller
                 // Clear patch caches after merge
                 $this->clearPatchCaches();
                 
-                return redirect()->route('admin.cache.index')
+                return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                     ->with('success', "Patches merged successfully into new base version {$newBase->version}.");
             }
 
-            return redirect()->route('admin.cache.index')
+            return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                 ->with('error', 'Failed to merge patches.');
 
         } catch (\Exception $e) {
-            return redirect()->route('admin.cache.index')
+            return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                 ->with('error', 'Failed to merge patches: ' . $e->getMessage());
         }
     }
@@ -2365,7 +2402,7 @@ class CacheFileController extends Controller
     {
         try {
             if ($patch->is_base) {
-                return redirect()->route('admin.cache.index')
+                return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                     ->with('error', 'Cannot delete base patches. Please merge patches first.');
             }
 
@@ -2404,7 +2441,7 @@ class CacheFileController extends Controller
             $patch->delete();
             
             // Delete corresponding combined patch if it exists
-            $combinedPath = public_path("patches/combined_0.0.0_{$patch->version}.zip");
+            $combinedPath = public_path(CacheChannel::current()->zipPath("combined_0.0.0_{$patch->version}.zip"));
             if (file_exists($combinedPath)) {
                 unlink($combinedPath);
             }
@@ -2416,11 +2453,11 @@ class CacheFileController extends Controller
             // Clear patch caches
             $this->clearPatchCaches();
 
-            return redirect()->route('admin.cache.index')
+            return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                 ->with('success', "Patch {$patch->version} deleted successfully. Associated cache files have been removed.");
 
         } catch (\Exception $e) {
-            return redirect()->route('admin.cache.index')
+            return redirect()->route(CacheChannel::current()->routePrefix() . 'index')
                 ->with('error', 'Failed to delete patch: ' . $e->getMessage());
         }
     }
@@ -2456,24 +2493,29 @@ class CacheFileController extends Controller
                 $file->delete();
             }
 
-            Storage::deleteDirectory('cache/patches');
-            Storage::deleteDirectory('cache/manifests');
-            Storage::deleteDirectory('cache/files');
-            Storage::makeDirectory('cache/patches');
-            Storage::makeDirectory('cache/manifests');
-            Storage::makeDirectory('cache/files');
-            
-            // Delete all combined patches from public/patches
+            $channel = CacheChannel::current();
+            if (!$channel->isRemaster()) {
+                // Live only: the old shared folders (the remaster cache never used them)
+                Storage::deleteDirectory('cache/patches');
+                Storage::deleteDirectory('cache/files');
+                Storage::makeDirectory('cache/patches');
+                Storage::makeDirectory('cache/files');
+            }
+            Storage::deleteDirectory($channel->manifestDir());
+            Storage::makeDirectory($channel->manifestDir());
+
+            // Delete all combined patches from public/patches (live: combined_*, remaster: remaster_combined_*;
+            // the live pattern never matches remaster files)
             $patchesDir = public_path('patches');
             if (is_dir($patchesDir)) {
-                $combinedFiles = glob($patchesDir . '/combined_*.zip');
+                $combinedFiles = glob($patchesDir . '/' . $channel->zipPrefix() . 'combined_*.zip');
                 foreach ($combinedFiles as $file) {
                     unlink($file);
                 }
             }
-            
-            // Delete manifest.json from public/patches
-            $manifestPath = public_path('patches/manifest.json');
+
+            // Delete this channel's manifest from public/patches
+            $manifestPath = public_path($channel->publicManifest());
             if (file_exists($manifestPath)) {
                 unlink($manifestPath);
             }
