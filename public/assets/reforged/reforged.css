@@ -891,8 +891,8 @@ img { max-width: 100%; }
 .rf-product::before, .rf-product::after { display: none; }
 .rf-product-flags { position: absolute; top: 0.55rem; left: 0.55rem; right: 0.55rem; display: flex; justify-content: space-between; gap: 0.3rem; pointer-events: none; }
 .rf-product-flags .rf-tag { font-size: 0.6rem; padding: 0.1rem 0.4rem; }
-.rf-product .rf-slot { width: 76px; height: 76px; margin: 0.6rem auto 0.8rem; }
-.rf-product .rf-slot img { width: 56px; height: 56px; }
+.rf-product .rf-slot { width: 88px; height: 88px; margin: 0.6rem auto 0.8rem; }
+.rf-product .rf-slot img { width: 64px; height: 64px; } /* exactly 2x the 32x32 sprite: every pixel stays square */
 .rf-slot-missing { font-size: 1.4rem; color: var(--rf-steel); }
 .rf-product-name { margin-bottom: 0.7rem; font-family: var(--rf-font-display); font-weight: 700; font-size: 1rem; line-height: 1.25; color: var(--rf-white); min-height: 2.5em; display: flex; align-items: center; justify-content: center; }
 .rf-price {
@@ -955,9 +955,9 @@ img { max-width: 100%; }
 
 /* List view */
 .rf-products.is-list { grid-template-columns: 1fr; }
-.rf-products.is-list .rf-product { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto auto minmax(220px, 260px); align-items: center; gap: 1rem; padding: 0.8rem 1rem; text-align: left; }
+.rf-products.is-list .rf-product { display: grid; grid-template-columns: 76px minmax(0, 1fr) auto auto minmax(220px, 260px); align-items: center; gap: 1rem; padding: 0.8rem 1rem; text-align: left; }
 .rf-products.is-list .rf-product-flags { display: none; }
-.rf-products.is-list .rf-product .rf-slot { width: 64px; height: 64px; margin: 0; }
+.rf-products.is-list .rf-product .rf-slot { width: 76px; height: 76px; margin: 0; }
 .rf-products.is-list .rf-product-name { min-height: 0; justify-content: flex-start; margin: 0; }
 .rf-products.is-list .rf-price, .rf-products.is-list .rf-stock { margin: 0; }
 .rf-products.is-list .rf-bundle-toggle, .rf-products.is-list .bundle-items, .rf-products.is-list .rf-buy-hint { grid-column: 2 / -1; margin: 0; }

@@ -122,9 +122,12 @@
 }
 
 .product-image {
-    width: 56px;
-    height: 56px;
+    /* Item sprites are 32x32 (exported from the game client): drawn at exactly 2x (64px inside the 8px padding)
+       with hard pixel edges, so they look bigger without blurring. */
+    width: 80px;
+    height: 80px;
     object-fit: contain;
+    image-rendering: pixelated;
     background: rgba(10, 10, 10, 0.8);
     border-radius: 6px;
     padding: 8px;
@@ -264,8 +267,9 @@
 }
 
 .bundle-item img {
-    width: 24px;
-    height: 24px;
+    width: 32px;
+    height: 32px;
+    image-rendering: pixelated;
     margin: 0 auto 0.25rem;
 }
 
