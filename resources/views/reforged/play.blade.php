@@ -100,19 +100,19 @@
 
 <ol class="rf-quickstart">
     <li class="rf-panel">
-        <span class="rf-slot"><img src="{{ asset('assets/items/13691.png') }}" alt="" width="32" height="32"></span>
+        <span class="rf-slot"><x-rf-emblem name="download" /></span>
         <span class="rf-quickstart-step">Step 1</span>
         <h3>Download</h3>
         <p>Grab the launcher for your platform above.</p>
     </li>
     <li class="rf-panel">
-        <span class="rf-slot"><img src="{{ asset('assets/items/10946.png') }}" alt="" width="32" height="32"></span>
+        <span class="rf-slot"><x-rf-emblem name="install" /></span>
         <span class="rf-quickstart-step">Step 2</span>
         <h3>Install</h3>
         <p>Run the installer and follow the prompts.</p>
     </li>
     <li class="rf-panel">
-        <span class="rf-slot"><img src="{{ asset('assets/items/21003.png') }}" alt="" width="32" height="32"></span>
+        <span class="rf-slot"><x-rf-emblem name="play" /></span>
         <span class="rf-quickstart-step">Step 3</span>
         <h3>Play</h3>
         <p>Launch the game and create your account to begin.</p>

@@ -9,7 +9,6 @@
 @php
     $latest = $updates->first();
     $weekVotes = (int) $topVotersWeek->sum('votes');
-    $sprite = fn ($id) => asset('assets/items/' . $id . '.png');
     $excerpt = fn ($update) => \Illuminate\Support\Str::limit(trim(strip_tags(html_entity_decode($update->excerpt_or_generate))), 180);
 @endphp
 
@@ -34,7 +33,7 @@
 
         <div class="rf-hero-facts">
             @if ($latest)
-                <span><i class="fas fa-scroll"></i> Latest update: <strong>{{ \Illuminate\Support\Str::limit($latest->title, 40) }}</strong> &middot; {{ $latest->created_at->diffForHumans() }}</span>
+                <span><i class="fas fa-newspaper"></i> Latest update: <strong>{{ \Illuminate\Support\Str::limit($latest->title, 40) }}</strong> &middot; {{ $latest->created_at->diffForHumans() }}</span>
             @endif
             <span><i class="fas fa-crown"></i> <strong>{{ number_format($weekVotes) }}</strong> votes this week</span>
         </div>
@@ -97,7 +96,7 @@
                 <div class="rf-news-list">
                     @foreach ($updates->skip(1) as $update)
                         <a href="{{ route('updates.show', $update->slug) }}" class="rf-panel rf-news-row">
-                            <span class="rf-slot"><img src="{{ $sprite($update->client_update ? 13691 : 11322) }}" alt="" width="32" height="32"></span>
+                            <span class="rf-slot"><x-rf-emblem :update="$update" /></span>
                             <span>
                                 <h3>{{ $update->title }}</h3>
                                 <p>{{ $update->created_at->format('M j, Y') }} &middot; {{ $update->created_at->diffForHumans() }}</p>
@@ -108,7 +107,7 @@
                 </div>
             @endif
         @else
-            <div class="rf-panel rf-empty"><i class="fas fa-scroll"></i>No news yet. Check back soon.</div>
+            <div class="rf-panel rf-empty"><i class="fas fa-newspaper"></i>No news yet. Check back soon.</div>
         @endif
     </section>
 

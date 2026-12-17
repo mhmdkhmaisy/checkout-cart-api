@@ -7,7 +7,6 @@
 @section('description', 'The latest news, patch notes and announcements from Aragon Reforged.')
 
 @php
-    $sprite = fn ($id) => asset('assets/items/' . $id . '.png');
     $excerpt = fn ($update, $limit = 160) => \Illuminate\Support\Str::limit(trim(preg_replace('/[*`#]+/', '', strip_tags(html_entity_decode($update->excerpt_or_generate)))), $limit);
     $feature = $updates->onFirstPage() ? $updates->first() : null;
     $list = $feature ? $updates->getCollection()->slice(1) : $updates->getCollection();
@@ -64,7 +63,7 @@
                 <a href="{{ route('updates.show', $update->slug) }}" class="rf-panel rf-newscard">
                     <span class="rf-newscard-art" @if ($update->featured_image) style="background-image: url('{{ $update->featured_image }}');" @endif>
                         @unless ($update->featured_image)
-                            <span class="rf-slot"><img src="{{ $sprite($update->client_update ? 13691 : 11322) }}" alt="" width="32" height="32"></span>
+                            <x-rf-emblem :update="$update" />
                         @endunless
                         <span class="rf-newscard-tags">
                             @if ($update->is_pinned) <span class="rf-tag rf-tag-crimson"><i class="fas fa-thumbtack"></i> Pinned</span> @endif
@@ -111,6 +110,6 @@
         </nav>
     @endif
 @else
-    <div class="rf-panel rf-empty"><i class="fas fa-scroll"></i>No news yet. Check back soon.</div>
+    <div class="rf-panel rf-empty"><i class="fas fa-newspaper"></i>No news yet. Check back soon.</div>
 @endif
 @endsection

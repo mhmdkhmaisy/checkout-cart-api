@@ -128,7 +128,7 @@
         </section>
 
         <section class="rf-panel rf-cta rf-cta-side">
-            <span class="rf-slot"><img src="{{ asset('assets/items/6503.png') }}" alt="" width="32" height="32"></span>
+            <span class="rf-slot"><x-rf-emblem name="trophy" /></span>
             <h2>Climb the ranks</h2>
             <p>Vote on every toplist every 12 hours to earn rewards and a place on the hiscores.</p>
             <a href="{{ route('vote.index') }}" class="rf-btn rf-btn-primary"><i class="fas fa-check-to-slot"></i> Vote now</a>

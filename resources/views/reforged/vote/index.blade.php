@@ -48,7 +48,7 @@
     <div>
         {{-- Username --}}
         <section class="rf-panel rf-vote-user" aria-label="Your username">
-            <span class="rf-slot"><img src="{{ asset('assets/items/6503.png') }}" alt="" width="32" height="32"></span>
+            <span class="rf-slot"><x-rf-emblem name="helm" /></span>
             <div class="rf-vote-user-main">
                 <div id="username-form" style="{{ $voteUser ? 'display: none;' : '' }}">
                     <label class="rf-vote-user-label" for="username">Enter your username to vote</label>
@@ -109,7 +109,7 @@
 
     <aside class="rf-home-side">
         <section class="rf-panel" aria-labelledby="rf-vote-how">
-            <div class="rf-panel-head"><h2 class="rf-panel-title" id="rf-vote-how"><i class="fas fa-scroll"></i> How it works</h2></div>
+            <div class="rf-panel-head"><h2 class="rf-panel-title" id="rf-vote-how"><i class="fas fa-circle-question"></i> How it works</h2></div>
             <div class="rf-panel-body">
                 <ol class="rf-howto">
                     <li><span><b>Set your username</b>Use your in-game name so your votes are tracked.</span></li>

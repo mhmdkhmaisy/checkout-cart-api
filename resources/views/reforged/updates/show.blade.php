@@ -13,7 +13,6 @@
         ->latest()
         ->take(4)
         ->get();
-    $sprite = fn ($id) => asset('assets/items/' . $id . '.png');
 @endphp
 
 @push('styles')
@@ -54,7 +53,7 @@
 
             @if ($update->client_update)
                 <div class="rf-client-note">
-                    <span class="rf-slot"><img src="{{ $sprite(13691) }}" alt="" width="32" height="32"></span>
+                    <span class="rf-slot"><x-rf-emblem name="download" /></span>
                     <div>
                         <h3>Client update required</h3>
                         <p>Restart your launcher and it will download the latest version automatically.</p>
@@ -85,24 +84,24 @@
     <aside class="rf-home-side">
         <section class="rf-panel" aria-labelledby="rf-more-news">
             <div class="rf-panel-head">
-                <h2 class="rf-panel-title" id="rf-more-news"><i class="fas fa-scroll"></i> More news</h2>
+                <h2 class="rf-panel-title" id="rf-more-news"><i class="fas fa-newspaper"></i> More news</h2>
                 <a href="{{ route('updates') }}" class="rf-heading-link">All <i class="fas fa-arrow-right"></i></a>
             </div>
             @forelse ($moreNews as $item)
                 <a href="{{ route('updates.show', $item->slug) }}" class="rf-morenews">
-                    <span class="rf-slot"><img src="{{ $sprite($item->client_update ? 13691 : 11322) }}" alt="" width="32" height="32"></span>
+                    <span class="rf-slot"><x-rf-emblem :update="$item" /></span>
                     <span>
                         <b>{{ $item->title }}</b>
                         <small>{{ $item->created_at->format('M j, Y') }}</small>
                     </span>
                 </a>
             @empty
-                <div class="rf-empty"><i class="fas fa-scroll"></i>No other news yet.</div>
+                <div class="rf-empty"><i class="fas fa-newspaper"></i>No other news yet.</div>
             @endforelse
         </section>
 
         <section class="rf-panel rf-cta rf-cta-side">
-            <span class="rf-slot"><img src="{{ $sprite(21003) }}" alt="" width="32" height="32"></span>
+            <span class="rf-slot"><x-rf-emblem name="play" /></span>
             <h2>Ready to play?</h2>
             <p>Download the launcher and see the update in game.</p>
             <a href="{{ route('play') }}" class="rf-btn rf-btn-primary"><i class="fas fa-play"></i> Play now</a>

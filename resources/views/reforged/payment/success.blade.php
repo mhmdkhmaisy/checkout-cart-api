@@ -60,7 +60,7 @@
         <div>
             @if ($paid && !$allClaimed)
                 <section class="rf-panel rf-claim">
-                    <span class="rf-slot"><img src="{{ asset('assets/items/6503.png') }}" alt="" width="32" height="32"></span>
+                    <span class="rf-slot"><x-rf-emblem name="chest" /></span>
                     <div>
                         <h2>Claim your items</h2>
                         <ol>
